@@ -1,0 +1,99 @@
+{
+  "id": "AI-044",
+  "sourceId": "AI-044",
+  "domain": "AI",
+  "title": "트랜스포머(Transformer)",
+  "english": "Transformer",
+  "definition": "어텐션으로 토큰 간 관계를 계산하고 위치 정보를 반영해 시퀀스 표현을 학습하는 신경망 구조.",
+  "sourceDefinition": "어텐션 메커니즘을 활용하여 입력 요소 간 관계를 학습하고 병렬 처리를 지원하는 신경망 아키텍처.",
+  "keywords": [
+    "입력 표현",
+    "어텐션",
+    "표현 변환",
+    "과업 출력"
+  ],
+  "diagrams": [
+    {
+      "title": "트랜스포머(Transformer) 구성도",
+      "file": "architecture.svg",
+      "alt": "트랜스포머(Transformer) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력 표현",
+      "description": "토큰 임베딩에 위치 정보 반영"
+    },
+    {
+      "category": "02",
+      "element": "어텐션",
+      "description": "Q·K·V로 문맥 정보 집계"
+    },
+    {
+      "category": "03",
+      "element": "표현 변환",
+      "description": "잔차·정규화·FFN 적용"
+    },
+    {
+      "category": "04",
+      "element": "과업 출력",
+      "description": "과업별 예측 헤드에 전달"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "인코더형",
+        "자기회귀 디코더형"
+      ],
+      "rows": [
+        [
+          "자기 어텐션",
+          "일반적으로 양방향",
+          "미래 토큰 마스크 적용"
+        ],
+        [
+          "활용",
+          "분류·표현 학습",
+          "다음 토큰 생성"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-044",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "Q·K·V로 문맥 정보 집계 / 과업별 예측 헤드에 전달",
+  "purpose": "토큰 간 문맥 관계 학습",
+  "summary": "어텐션으로 토큰 간 관계를 계산하고 위치 정보를 반영해 시퀀스 표현을 학습하는 신경망 구조.",
+  "advantages": [
+    "위치별 연산 병렬화 가능"
+  ],
+  "limitations": [
+    "표준 어텐션의 긴 입력 처리 비용"
+  ],
+  "mnemonic": "입어변출",
+  "mnemonicDetail": [
+    "입력 표현",
+    "어텐션",
+    "표현 변환",
+    "과업 출력"
+  ],
+  "drawingSteps": [
+    "입력 표현 → 어텐션 → 표현 변환 → 과업 출력"
+  ],
+  "verificationNotes": [
+    "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
+  ],
+  "diagramType": "process"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "SWE-059",
+  "sourceId": "SWE-059",
+  "domain": "SWE",
+  "category": "SW 유지보수·프로세스",
+  "title": "레만의 소프트웨어 변화 법칙(Lehman’s Laws)",
+  "english": "",
+  "definition": "지속 사용하는 소프트웨어의 변화·복잡성 증가·품질 유지 필요성을 설명하는 진화의 법칙이며, 소프트웨어의 지속적 진화에 대해 여러 유형으로 분류해 설명한 경험적 원칙.",
+  "sourceDefinition": "지속 사용하는 소프트웨어의 변화·복잡성 증가·품질 유지 필요성을 설명하는 진화의 법칙이며, 소프트웨어의 지속적 진화에 대해 여러 유형으로 분류해 설명한 경험적 원칙.",
+  "importance": "상",
+  "keywords": [
+    "SW 유지보수·프로세스",
+    "지속 변화",
+    "복잡도 증가",
+    "변화",
+    "복잡도",
+    "피드백"
+  ],
+  "diagrams": [
+    {
+      "title": "레만의 소프트웨어 변화 법칙(Lehman’s Laws) 구성도",
+      "file": "architecture.svg",
+      "alt": "레만의 소프트웨어 변화 법칙(Lehman’s Laws) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "변화",
+      "description": "환경 변화에 맞춰 수정"
+    },
+    {
+      "category": "02",
+      "element": "복잡도",
+      "description": "변경 누적에 따른 구조 악화 관리"
+    },
+    {
+      "category": "03",
+      "element": "피드백",
+      "description": "운영 관측을 다음 변경에 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "지속 변화",
+        "복잡도 증가"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "적응 필요",
+          "변경이 구조를 복잡하게 함"
+        ],
+        [
+          "활용·사례",
+          "변경 체계",
+          "구조 개선"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-059 / Scan_20261121_225734.pdf 11페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "환경과 상호작용하는 시스템의 경험적 경향으로 이해한다.",
+  "purpose": "운영 관측을 다음 변경에 반영",
+  "summary": "변화: 환경 변화에 맞춰 수정 / 복잡도: 변경 누적에 따른 구조 악화 관리 / 피드백: 운영 관측을 다음 변경에 반영",
+  "advantages": [
+    "검토 초점: 지속 변화 - 적응 필요"
+  ],
+  "limitations": [
+    "환경과 상호작용하는 시스템의 경험적 경향으로 이해한다."
+  ],
+  "drawingSteps": [
+    "변화 → 복잡도 → 피드백",
+    "환경과 상호작용하는 시스템의 경험적 경향으로 이해한다."
+  ],
+  "mnemonic": "변복피",
+  "mnemonicDetail": [
+    "변화",
+    "복잡도",
+    "피드백"
+  ],
+  "diagramType": "process"
+}

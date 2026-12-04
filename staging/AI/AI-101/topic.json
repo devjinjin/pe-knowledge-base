@@ -1,0 +1,104 @@
+{
+  "id": "AI-101",
+  "sourceId": "AI-101",
+  "domain": "AI",
+  "title": "AI BOM(AI Bill of Materials)",
+  "english": "AI Bill of Materials",
+  "definition": "AI 시스템 또는 모델의 구성요소와 데이터·모델의 출처, 버전, 의존 관계 등을 릴리스 단위로 기록하는 구성 명세.",
+  "sourceDefinition": "AI 시스템을 구성하는 데이터·모델·소프트웨어 라이브러리·인프라 등 구성요소를 체계적으로 목록화하는 관리 문서.",
+  "keywords": [
+    "범위 식별",
+    "구성 목록",
+    "관계·출처",
+    "운영 활용"
+  ],
+  "diagrams": [
+    {
+      "title": "AI BOM(AI Bill of Materials) 구성도",
+      "file": "architecture.svg",
+      "alt": "모델과 자료의 관계까지 릴리스별로 추적한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위 식별",
+      "description": "대상 모델·서비스와 릴리스 버전 지정"
+    },
+    {
+      "category": "02",
+      "element": "구성 목록",
+      "description": "모델·데이터·라이브러리와 필요한 환경 정보 수집"
+    },
+    {
+      "category": "03",
+      "element": "관계·출처",
+      "description": "모델과 데이터의 계보 및 의존 관계 기록"
+    },
+    {
+      "category": "04",
+      "element": "운영 활용",
+      "description": "변경·라이선스·안전 보안 검토에 연결"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "일반 SBOM",
+        "AI/ML-BOM"
+      ],
+      "rows": [
+        [
+          "중심 범위",
+          "소프트웨어 구성요소와 의존성",
+          "모델·데이터 계보 및 관련 구성요소"
+        ],
+        [
+          "대표 정보",
+          "패키지·버전·라이선스",
+          "모델 메타데이터·데이터 출처"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-101",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "CycloneDX — AI/ML-BOM",
+      "url": "https://cyclonedx.org/capabilities/mlbom/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "AI BOM은 소프트웨어 목록에 더해 모델과 데이터가 어디에서 왔고 어느 구성에서 쓰이는지 추적한다. CycloneDX의 AI/ML-BOM은 표현 사례다.",
+  "purpose": "구성요소 변경과 공급망의 위험·영향을 추적",
+  "summary": "AI 시스템 또는 모델의 구성요소와 데이터·모델의 출처, 버전, 의존 관계 등을 릴리스 단위로 기록하는 구성 명세. AI BOM은 소프트웨어 목록에 더해 모델과 데이터가 어디에서 왔고 어느 구성에서 쓰이는지 추적한다. CycloneDX의 AI/ML-BOM은 표현 사례다.",
+  "advantages": [
+    "공급망 추적과 변경 영향 분석을 위한 증거 제공"
+  ],
+  "limitations": [
+    "미공개 데이터나 외부 서비스의 내부 구성은 파악이 제한될 수 있음"
+  ],
+  "mnemonic": "범구관운",
+  "mnemonicDetail": [
+    "범위 식별",
+    "구성 목록",
+    "관계·출처",
+    "운영 활용"
+  ],
+  "drawingSteps": [
+    "학습 데이터 / 모델 / 라이브러리·환경 / 릴리스 AI BOM / 영향 검토",
+    "모델과 자료의 관계까지 릴리스별로 추적한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

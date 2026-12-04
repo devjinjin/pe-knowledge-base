@@ -1,0 +1,104 @@
+{
+  "id": "AI-089",
+  "sourceId": "AI-089",
+  "domain": "AI",
+  "title": "범용 인공지능 위험관리 프레임워크",
+  "english": "General-Purpose AI Risk Management Framework",
+  "definition": "여러 용도로 쓰이는 범용 AI의 위험을 모델 제공부터 후속 시스템 통합과 실제 사용까지 식별·평가·대응하는 관리 체계.",
+  "sourceDefinition": "범용 AI의 개발 및 활용 과정에서 발생하는 다양한 위험요소를 사전에 식별·제거·관리하기 위한 관리체계.",
+  "keywords": [
+    "범위 정의",
+    "모델 평가",
+    "사용처 평가",
+    "대응·공유"
+  ],
+  "diagrams": [
+    {
+      "title": "범용 인공지능 위험관리 프레임워크 구성도",
+      "file": "architecture.svg",
+      "alt": "공통 모델 위험과 배치 시 새로 생기는 위험을 분리해 관리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위 정의",
+      "description": "모델 능력과 배포 방식 및 예상 사용처 파악"
+    },
+    {
+      "category": "02",
+      "element": "모델 평가",
+      "description": "공통 위험·한계와 완화 조치를 시험하고 문서화"
+    },
+    {
+      "category": "03",
+      "element": "사용처 평가",
+      "description": "통합 환경과 영향을 받는 대상별 위험 및 담당자 확인"
+    },
+    {
+      "category": "04",
+      "element": "대응·공유",
+      "description": "허용 기준과 사고 보고·변경 절차를 공급망 주체 간 연결"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "모델 수준",
+        "사용처 수준"
+      ],
+      "rows": [
+        [
+          "평가 대상",
+          "여러 시스템에 전파될 공통 능력·한계",
+          "특정 업무의 데이터·권한·노출 맥락"
+        ],
+        [
+          "증거",
+          "모델 평가 및 제한사항",
+          "배포 환경 검증과 운영 대응 기록"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-089",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "TTA — 범용 인공지능(GPAI) 위험 관리 프레임워크 연구 서지·목차",
+      "url": "https://k-knowledge.kr/srch/read.jsp?id=287658151",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "원문은 범용 AI 위험관리의 일반 개념을 설명한다. TTA 연구는 참고 사례이며 아래 단계는 학습용 요약이다.",
+  "purpose": "재사용되는 모델의 공통 위험과 사용처에서 새로 발생하는 위험을 함께 관리",
+  "summary": "여러 용도로 쓰이는 범용 AI의 위험을 모델 제공부터 후속 시스템 통합과 실제 사용까지 식별·평가·대응하는 관리 체계. 원문은 범용 AI 위험관리의 일반 개념을 설명한다. TTA 연구는 참고 사례이며 아래 단계는 학습용 요약이다.",
+  "advantages": [
+    "모델 제공자와 활용 조직의 책임과 증거를 연결"
+  ],
+  "limitations": [
+    "미래 사용처를 모두 예상하기 어려워 배포 이후 재평가가 필요함"
+  ],
+  "mnemonic": "범모사대",
+  "mnemonicDetail": [
+    "범위 정의",
+    "모델 평가",
+    "사용처 평가",
+    "대응·공유"
+  ],
+  "drawingSteps": [
+    "모델 제공자 / 인수 증거 / 사용처 A / 사용처 B / 운영 대응",
+    "공통 모델 위험과 배치 시 새로 생기는 위험을 분리해 관리한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

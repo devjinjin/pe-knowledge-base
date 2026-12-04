@@ -1,0 +1,104 @@
+{
+  "id": "AI-065",
+  "sourceId": "AI-065",
+  "domain": "AI",
+  "title": "MLPerf",
+  "english": "MLPerf",
+  "definition": "MLCommons가 제시하는 워크로드와 품질·실행 규칙에 따라 머신러닝 시스템 성능을 측정·비교하는 벤치마크 모음.",
+  "sourceDefinition": "AI 하드웨어와 소프트웨어의 학습 및 추론 성능을 다양한 조건에서 평가하는 벤치마크.",
+  "keywords": [
+    "규칙",
+    "훈련 측정",
+    "추론 측정",
+    "결과 비교"
+  ],
+  "diagrams": [
+    {
+      "title": "MLPerf 구성도",
+      "file": "architecture.svg",
+      "alt": "MLPerf 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "규칙",
+      "description": "벤치마크 버전·부문·워크로드 선택"
+    },
+    {
+      "category": "02",
+      "element": "훈련 측정",
+      "description": "지정 품질 목표까지 걸린 시간 관측"
+    },
+    {
+      "category": "03",
+      "element": "추론 측정",
+      "description": "시나리오에 따라 지연·처리량과 품질 조건 확인"
+    },
+    {
+      "category": "04",
+      "element": "결과 비교",
+      "description": "시스템 구성·제출 구분·조건이 맞는 결과 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "MLPerf Training",
+        "MLPerf Inference"
+      ],
+      "rows": [
+        [
+          "주된 측정",
+          "목표 품질에 도달하는 훈련 시간",
+          "정해진 시나리오의 처리량·지연"
+        ],
+        [
+          "비교 전제",
+          "목표 품질·워크로드·규칙",
+          "품질 제약·워크로드·요청 시나리오"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-065",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "MLCommons — Benchmark Work",
+      "url": "https://mlcommons.org/benchmarks/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "훈련과 추론의 측정값과 조건이 다르다. 다른 벤치마크 버전·시나리오·제출 구분의 숫자를 그대로 비교하지 않는다.",
+  "purpose": "같은 조건에서 하드웨어·소프트웨어 조합의 ML 성능 비교",
+  "summary": "MLCommons가 제시하는 워크로드와 품질·실행 규칙에 따라 머신러닝 시스템 성능을 측정·비교하는 벤치마크 모음. 훈련과 추론의 측정값과 조건이 다르다. 다른 벤치마크 버전·시나리오·제출 구분의 숫자를 그대로 비교하지 않는다.",
+  "advantages": [
+    "공통 규칙을 적용해 시스템 비교 근거 제공"
+  ],
+  "limitations": [
+    "벤치마크의 입력·부하와 실제 서비스 조건 사이에 차이가 날 수 있음"
+  ],
+  "mnemonic": "규훈추비",
+  "mnemonicDetail": [
+    "규칙",
+    "훈련 측정",
+    "추론 측정",
+    "결과 비교"
+  ],
+  "drawingSteps": [
+    "공통 규칙 / Training / Inference / 비교",
+    "학습과 추론의 수치는 단위와 평가 조건이 서로 다르다."
+  ],
+  "verificationNotes": [
+    "공식 자료로 핵심 개념을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

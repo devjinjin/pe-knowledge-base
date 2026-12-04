@@ -1,0 +1,98 @@
+{
+  "id": "SWE-080",
+  "sourceId": "SWE-080",
+  "domain": "SWE",
+  "category": "정보시스템 감리",
+  "title": "지능정보기술 감리 실무가이드 - 빅데이터 감리",
+  "english": "",
+  "definition": "빅데이터 구축 및 분석하는 정보화 사업 감리 수행 시 필요한 사업 단계별 감리·점검 항목을 제시하기 위한 실무지침.",
+  "sourceDefinition": "빅데이터 구축 및 분석하는 정보화 사업 감리 수행 시 필요한 사업 단계별 감리·점검 항목을 제시하기 위한 실무지침.",
+  "importance": "상",
+  "keywords": [
+    "정보시스템 감리",
+    "데이터 품질",
+    "분석 품질",
+    "수집",
+    "처리",
+    "활용"
+  ],
+  "diagrams": [
+    {
+      "title": "지능정보기술 감리 실무가이드 - 빅데이터 감리 구성도",
+      "file": "architecture.svg",
+      "alt": "지능정보기술 감리 실무가이드 - 빅데이터 감리 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수집",
+      "description": "원천·스키마·품질 규칙 확인"
+    },
+    {
+      "category": "02",
+      "element": "처리",
+      "description": "변환 결과와 데이터 계보 검토"
+    },
+    {
+      "category": "03",
+      "element": "활용",
+      "description": "분석 재현성과 접근 통제 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "데이터 품질",
+        "분석 품질"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "결측·중복·정합성",
+          "분석 결과의 목적 적합성"
+        ],
+        [
+          "활용·사례",
+          "프로파일링",
+          "실험·검증 기록"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-080 / Scan_20261121_225734.pdf 16페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "원천 버전과 처리 규칙이 재현에 충분한지 확인한다.",
+  "purpose": "분석 재현성과 접근 통제 검증",
+  "summary": "수집: 원천·스키마·품질 규칙 확인 / 처리: 변환 결과와 데이터 계보 검토 / 활용: 분석 재현성과 접근 통제 검증",
+  "advantages": [
+    "검토 초점: 데이터 품질 - 결측·중복·정합성"
+  ],
+  "limitations": [
+    "원천 버전과 처리 규칙이 재현에 충분한지 확인한다."
+  ],
+  "drawingSteps": [
+    "수집 → 처리 → 활용",
+    "원천 버전과 처리 규칙이 재현에 충분한지 확인한다."
+  ],
+  "mnemonic": "수처활",
+  "mnemonicDetail": [
+    "수집",
+    "처리",
+    "활용"
+  ],
+  "diagramType": "process"
+}

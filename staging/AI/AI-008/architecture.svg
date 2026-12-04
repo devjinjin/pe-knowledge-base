@@ -1,0 +1,79 @@
+<svg role="img" width="347pt" height="210pt"
+ viewBox="0.00 0.00 347.18 209.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 193.84)">
+<title>G</title>
+<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-193.84 331.34,-193.84 331.34,15.84 -15.84,15.84"/>
+
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M238.5,-178C238.5,-178 172.5,-178 172.5,-178 166.5,-178 160.5,-172 160.5,-166 160.5,-166 160.5,-154 160.5,-154 160.5,-148 166.5,-142 172.5,-142 172.5,-142 238.5,-142 238.5,-142 244.5,-142 250.5,-148 250.5,-154 250.5,-154 250.5,-166 250.5,-166 250.5,-172 244.5,-178 238.5,-178"/>
+<text text-anchor="middle" x="205.5" y="-156.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">중앙 모델</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M73,-107C73,-107 12,-107 12,-107 6,-107 0,-101 0,-95 0,-95 0,-83 0,-83 0,-77 6,-71 12,-71 12,-71 73,-71 73,-71 79,-71 85,-77 85,-83 85,-83 85,-95 85,-95 85,-101 79,-107 73,-107"/>
+<text text-anchor="middle" x="42.5" y="-85.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">참여자 A</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M165.21,-141.94C142.38,-132.28 113.71,-120.14 89.82,-110.03"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="90.82,-107.61 82.89,-107.1 88.78,-112.44 90.82,-107.61"/>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M182.5,-107C182.5,-107 120.5,-107 120.5,-107 114.5,-107 108.5,-101 108.5,-95 108.5,-95 108.5,-83 108.5,-83 108.5,-77 114.5,-71 120.5,-71 120.5,-71 182.5,-71 182.5,-71 188.5,-71 194.5,-77 194.5,-83 194.5,-83 194.5,-95 194.5,-95 194.5,-101 188.5,-107 182.5,-107"/>
+<text text-anchor="middle" x="151.5" y="-85.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">참여자 B</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>n0&#45;&gt;n2</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M192.15,-141.94C185.39,-133.3 177.07,-122.68 169.73,-113.29"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="171.76,-111.63 165.07,-107.34 167.62,-114.86 171.76,-111.63"/>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M291.5,-107C291.5,-107 229.5,-107 229.5,-107 223.5,-107 217.5,-101 217.5,-95 217.5,-95 217.5,-83 217.5,-83 217.5,-77 223.5,-71 229.5,-71 229.5,-71 291.5,-71 291.5,-71 297.5,-71 303.5,-77 303.5,-83 303.5,-83 303.5,-95 303.5,-95 303.5,-101 297.5,-107 291.5,-107"/>
+<text text-anchor="middle" x="260.5" y="-85.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">참여자 C</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M219.1,-141.94C225.98,-133.3 234.45,-122.68 241.93,-113.29"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="244.06,-114.84 246.68,-107.34 239.95,-111.57 244.06,-114.84"/>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M222,-36C222,-36 189,-36 189,-36 183,-36 177,-30 177,-24 177,-24 177,-12 177,-12 177,-6 183,0 189,0 189,0 222,0 222,0 228,0 234,-6 234,-12 234,-12 234,-24 234,-24 234,-30 228,-36 222,-36"/>
+<text text-anchor="middle" x="205.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">집계</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n4</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M82.79,-70.94C109.51,-59.64 144.24,-44.93 169.93,-34.06"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="171.03,-36.44 176.92,-31.1 168.99,-31.61 171.03,-36.44"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n2&#45;&gt;n4</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M164.85,-70.94C171.61,-62.3 179.93,-51.68 187.27,-42.29"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="189.38,-43.86 191.93,-36.34 185.24,-40.63 189.38,-43.86"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M246.9,-70.94C240.02,-62.3 231.55,-51.68 224.07,-42.29"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="226.05,-40.57 219.32,-36.34 221.94,-43.84 226.05,-40.57"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>n4&#45;&gt;n0</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M234.11,-32.53C266.71,-47.93 315.5,-71 315.5,-71 315.5,-71 315.5,-107 315.5,-107 315.5,-107 279.28,-124.12 248.41,-138.71"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="247.18,-136.39 241.52,-141.97 249.42,-141.14 247.18,-136.39"/>
+</g>
+</g>
+</svg>

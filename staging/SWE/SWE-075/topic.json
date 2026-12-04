@@ -1,0 +1,103 @@
+{
+  "id": "SWE-075",
+  "sourceId": "SWE-075",
+  "domain": "SWE",
+  "category": "정보시스템 감리",
+  "title": "공통감리 절차",
+  "english": "",
+  "definition": "모든 유형의 정보화 사업에 공통적으로 적용되는 감리 절차.",
+  "sourceDefinition": "모든 유형의 정보화 사업에 공통적으로 적용되는 감리 절차.",
+  "importance": "상",
+  "keywords": [
+    "정보시스템 감리",
+    "현장 감리",
+    "시정조치 확인",
+    "착수",
+    "현장",
+    "후속"
+  ],
+  "diagrams": [
+    {
+      "title": "공통감리 절차 구성도",
+      "file": "architecture.svg",
+      "alt": "공통감리 절차 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "착수",
+      "description": "대상과 일정 및 자료 확정"
+    },
+    {
+      "category": "02",
+      "element": "현장",
+      "description": "인터뷰와 증거 점검"
+    },
+    {
+      "category": "03",
+      "element": "후속",
+      "description": "권고 보고와 조치 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "현장 감리",
+        "시정조치 확인"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "현황과 위험 확인",
+          "권고 이행 검증"
+        ],
+        [
+          "활용·사례",
+          "발견 사항",
+          "이행 확인 결과"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-075 / Scan_20261121_225734.pdf 15페이지",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIA",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=25210&cbIdx=99860&parentSeq=25210",
+      "type": "external-reference"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "쟁점별 확인 사실과 판단 근거를 구분한다.",
+  "purpose": "권고 보고와 조치 확인",
+  "summary": "착수: 대상과 일정 및 자료 확정 / 현장: 인터뷰와 증거 점검 / 후속: 권고 보고와 조치 확인",
+  "advantages": [
+    "검토 초점: 현장 감리 - 현황과 위험 확인"
+  ],
+  "limitations": [
+    "쟁점별 확인 사실과 판단 근거를 구분한다."
+  ],
+  "drawingSteps": [
+    "착수 → 현장 → 후속",
+    "쟁점별 확인 사실과 판단 근거를 구분한다."
+  ],
+  "mnemonic": "착현후",
+  "mnemonicDetail": [
+    "착수",
+    "현장",
+    "후속"
+  ],
+  "diagramType": "process"
+}

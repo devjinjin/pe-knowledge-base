@@ -1,0 +1,104 @@
+{
+  "id": "AI-081",
+  "sourceId": "AI-081",
+  "domain": "AI",
+  "title": "XAI(설명 가능한 인공지능)",
+  "english": "Explainable Artificial Intelligence",
+  "definition": "AI 판단의 근거와 한계를 대상 사용자가 이해하고 평가할 수 있는 형태로 제공하는 기술과 설계 접근.",
+  "sourceDefinition": "인공지능의 판단 과정과 논리를 사람이 이해하고 설명할 수 있도록 하는 인공지능.",
+  "keywords": [
+    "설명 범위",
+    "설명 생성",
+    "충실도 확인",
+    "한계 전달"
+  ],
+  "diagrams": [
+    {
+      "title": "XAI(설명 가능한 인공지능) 구성도",
+      "file": "architecture.svg",
+      "alt": "모델 충실도와 사람이 이해할 수 있는 설명인지 둘 다 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "설명 범위",
+      "description": "개별 예측 또는 전역 동작 중 설명 대상을 정함"
+    },
+    {
+      "category": "02",
+      "element": "설명 생성",
+      "description": "중요 특성 또는 대표 사례 등 적절한 방법 선택"
+    },
+    {
+      "category": "03",
+      "element": "충실도 확인",
+      "description": "설명이 실제 모델의 동작을 반영하는지 검증"
+    },
+    {
+      "category": "04",
+      "element": "한계 전달",
+      "description": "이해관계자에게 적용 범위와 불확실성을 설명"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "국소 설명",
+        "전역 설명"
+      ],
+      "rows": [
+        [
+          "대상",
+          "한 건의 예측",
+          "여러 예측에 걸친 모델 행동"
+        ],
+        [
+          "예시",
+          "해당 승인 결과의 주요 특성",
+          "전체 데이터에서의 특성 의존 패턴"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-081",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NISTIR 8312 — Four Principles of Explainable AI",
+      "url": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "NIST는 근거 제공, 설명의 의미성, 설명 정확성, 지식 한계를 제시한다. 특성 기여도는 모델 동작에 대한 설명이며 인과 효과를 보장하지 않는다.",
+  "purpose": "판단을 점검하고 오류와 한계를 사용자에게 전달",
+  "summary": "AI 판단의 근거와 한계를 대상 사용자가 이해하고 평가할 수 있는 형태로 제공하는 기술과 설계 접근. NIST는 근거 제공, 설명의 의미성, 설명 정확성, 지식 한계를 제시한다. 특성 기여도는 모델 동작에 대한 설명이며 인과 효과를 보장하지 않는다.",
+  "advantages": [
+    "판단 근거의 검토와 오류 분석을 지원"
+  ],
+  "limitations": [
+    "간결한 설명과 모델 충실도 사이에 절충이 생길 수 있음"
+  ],
+  "mnemonic": "범생충한",
+  "mnemonicDetail": [
+    "설명 범위",
+    "설명 생성",
+    "충실도 확인",
+    "한계 전달"
+  ],
+  "drawingSteps": [
+    "모델 예측 / 국소 설명 / 전역 설명 / 충실도·한계 / 사용자",
+    "모델 충실도와 사람이 이해할 수 있는 설명인지 둘 다 확인한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 공개 연구 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

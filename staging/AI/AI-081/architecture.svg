@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 348" role="img" aria-labelledby="title">
+<title id="title">XAI(설명 가능한 인공지능) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="348" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="24">XAI(설명 가능한 인공지능) 구성도</text>
+<path d="M231 128.067L299 109.933" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M231 184.926L299 205.074" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M501 107.24L599 130.76" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M501 208.067L599 181.933" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M801 155L877 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="30" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="130" y="151" text-anchor="middle" font-size="19">모델 예측</text>
+<text x="130" y="172" text-anchor="middle" font-size="14">입력과 결과</text>
+<rect x="300" y="53" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="400" y="79" text-anchor="middle" font-size="19">국소 설명</text>
+<text x="400" y="100" text-anchor="middle" font-size="14">개별 판단</text>
+<rect x="300" y="205" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="400" y="231" text-anchor="middle" font-size="19">전역 설명</text>
+<text x="400" y="252" text-anchor="middle" font-size="14">전체 동작</text>
+<rect x="600" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="700" y="151" text-anchor="middle" font-size="19">충실도·한계</text>
+<text x="700" y="172" text-anchor="middle" font-size="14">실제 동작과 대조</text>
+<rect x="878" y="125" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="978" y="151" text-anchor="middle" font-size="19">사용자</text>
+<text x="978" y="172" text-anchor="middle" font-size="14">이해 가능한 근거</text>
+<rect x="25" y="293" width="1070" height="38" rx="7" fill="#e0efee"/>
+<text x="560" y="318" text-anchor="middle" font-size="16">모델 충실도와 사람이 이해할 수 있는 설명인지 둘 다 확인한다.</text>
+</g>
+</svg>

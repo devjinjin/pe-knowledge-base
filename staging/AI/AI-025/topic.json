@@ -1,0 +1,121 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "정규화·규제화·표준화",
+  "english": "Normalization, Regularization, Standardization",
+  "definition": "데이터 스케일 조정과 모델 복잡도 제어를 구분하는 세 가지 기법",
+  "background": "보완 학습: 정규화와 표준화는 대안적 전처리일 수 있으며 규제화와 다른 개념",
+  "purpose": "학습 안정성·일반화 향상",
+  "diagrams": [
+    {
+      "title": "정규화·규제화·표준화 개념도",
+      "file": "architecture.svg",
+      "alt": "정규화·규제화·표준화 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "원본 데이터",
+      "description": "특징 값"
+    },
+    {
+      "category": "02",
+      "element": "정규화",
+      "description": "범위 또는 벡터 노름 조정"
+    },
+    {
+      "category": "03",
+      "element": "표준화",
+      "description": "평균·표준편차 기반 변환"
+    },
+    {
+      "category": "04",
+      "element": "규제화",
+      "description": "모델 복잡도 제약"
+    },
+    {
+      "category": "05",
+      "element": "학습 모델",
+      "description": "변환 데이터와 제약 적용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "정규화",
+        "표준화"
+      ],
+      "rows": [
+        [
+          "예시",
+          "min-max 범위 조정",
+          "z-score"
+        ],
+        [
+          "특징",
+          "범위 제한 가능",
+          "평균 0·분산 1(학습 통계 기준)"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "수치 안정성·과적합 완화"
+  ],
+  "limitations": [
+    "데이터 누수·과도한 제약"
+  ],
+  "summary": "데이터 스케일 조정과 모델 복잡도 제어를 구분하는 세 가지 기법 — 학습 안정성·일반화 향상",
+  "keywords": [
+    "원본 데이터",
+    "정규화",
+    "표준화",
+    "규제화",
+    "학습 모델"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-025",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "scikit-learn Preprocessing",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-025",
+  "category": "AI · 신경망 학습과 데이터 처리",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "정규화와 표준화는 대안적 전처리일 수 있으며 규제화와 다른 개념",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "정규화는 데이터의 값 범위를 조정하고, 규제화는 모델 복잡도를 제한하며, 표준화는 평균과 표준편차를 기준으로 데이터를 변환하는 기법.",
+  "relatedSourceIds": [
+    "AI-024",
+    "AI-026"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "원본 데이터→정규화→학습 모델",
+    "원본 데이터→표준화→학습 모델",
+    "규제화→학습 모델"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "정표규",
+  "mnemonicDetail": [
+    "정규화",
+    "표준화",
+    "규제화"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

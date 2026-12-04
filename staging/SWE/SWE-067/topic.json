@@ -1,0 +1,98 @@
+{
+  "id": "SWE-067",
+  "sourceId": "SWE-067",
+  "domain": "SWE",
+  "category": "안전·위험 분석",
+  "title": "FMEA(Failure Mode and Effects Analysis)",
+  "english": "Failure Mode and Effects Analysis",
+  "definition": "구성요소별 고장 형태·원인·영향을 분석하여 위험을 예방하고 우선순위화하는 귀납적 기법으로, 시스템의 고장 모드를 도출하고 영향도에 따라 우선순위를 결정한다.",
+  "sourceDefinition": "구성요소별 고장 형태·원인·영향을 분석하여 위험을 예방하고 우선순위화하는 귀납적 기법으로, 시스템의 고장 모드를 도출하고 영향도에 따라 우선순위를 결정한다.",
+  "importance": "상",
+  "keywords": [
+    "안전·위험 분석",
+    "FMEA",
+    "FTA",
+    "고장 형태",
+    "원인·영향",
+    "조치"
+  ],
+  "diagrams": [
+    {
+      "title": "FMEA(Failure Mode and Effects Analysis) 구성도",
+      "file": "architecture.svg",
+      "alt": "FMEA(Failure Mode and Effects Analysis) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "고장 형태",
+      "description": "기능별 실패 양상 정의"
+    },
+    {
+      "category": "02",
+      "element": "원인·영향",
+      "description": "고장과 결과를 연결"
+    },
+    {
+      "category": "03",
+      "element": "조치",
+      "description": "심각도와 통제 수준 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "FMEA",
+        "FTA"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "부품 또는 기능",
+          "원치 않는 상위 사건"
+        ],
+        [
+          "활용·사례",
+          "영향과 조치",
+          "원인 조합"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-067 / Scan_20261121_225734.pdf 13페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "우선순위 점수가 낮아도 높은 심각도는 별도로 검토한다.",
+  "purpose": "심각도와 통제 수준 검토",
+  "summary": "고장 형태: 기능별 실패 양상 정의 / 원인·영향: 고장과 결과를 연결 / 조치: 심각도와 통제 수준 검토",
+  "advantages": [
+    "검토 초점: FMEA - 부품 또는 기능"
+  ],
+  "limitations": [
+    "우선순위 점수가 낮아도 높은 심각도는 별도로 검토한다."
+  ],
+  "drawingSteps": [
+    "고장 형태 → 원인·영향 → 조치",
+    "우선순위 점수가 낮아도 높은 심각도는 별도로 검토한다."
+  ],
+  "mnemonic": "고원조",
+  "mnemonicDetail": [
+    "고장 형태",
+    "원인·영향",
+    "조치"
+  ],
+  "diagramType": "process"
+}

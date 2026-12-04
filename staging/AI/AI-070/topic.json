@@ -1,0 +1,104 @@
+{
+  "id": "AI-070",
+  "sourceId": "AI-070",
+  "domain": "AI",
+  "title": "VLM(Vision Language Model)",
+  "english": "Vision-Language Model",
+  "definition": "이미지나 영상의 시각 표현을 텍스트 표현과 연결해 시각·언어 과업을 수행하는 모델.",
+  "sourceDefinition": "이미지와 자연어를 함께 처리하여 장면을 설명하거나 시각적 질의응답을 수행하는 멀티모달 모델.",
+  "keywords": [
+    "시각 인코더",
+    "언어 입력",
+    "모달 연결",
+    "과업 출력"
+  ],
+  "diagrams": [
+    {
+      "title": "VLM(Vision Language Model) 구성도",
+      "file": "architecture.svg",
+      "alt": "VLM(Vision Language Model) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "시각 인코더",
+      "description": "이미지를 특징 또는 시각 토큰으로 표현"
+    },
+    {
+      "category": "02",
+      "element": "언어 입력",
+      "description": "텍스트를 임베딩 또는 토큰으로 표현"
+    },
+    {
+      "category": "03",
+      "element": "모달 연결",
+      "description": "공유 공간 정렬 또는 시각 토큰을 언어 모델에 전달"
+    },
+    {
+      "category": "04",
+      "element": "과업 출력",
+      "description": "유사도·분류 점수 또는 자연어 응답 생성"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "정렬형 VLM",
+        "생성형 VLM"
+      ],
+      "rows": [
+        [
+          "결합",
+          "공유 임베딩 공간에서 비교",
+          "시각 표현을 조건으로 토큰 생성"
+        ],
+        [
+          "출력 예",
+          "이미지·텍스트 매칭 점수",
+          "이미지 질문에 대한 응답"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-070",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Radford et al. — CLIP",
+      "url": "https://arxiv.org/abs/2103.00020",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "CLIP 같은 정렬형 모델은 이미지와 텍스트의 유사도를 계산한다. 생성형 VLM은 시각 표현을 언어 모델에 조건으로 제공해 답변을 생성할 수 있다.",
+  "purpose": "시각 정보와 언어를 함께 활용해 검색·질의응답 등 수행",
+  "summary": "이미지나 영상의 시각 표현을 텍스트 표현과 연결해 시각·언어 과업을 수행하는 모델. CLIP 같은 정렬형 모델은 이미지와 텍스트의 유사도를 계산한다. 생성형 VLM은 시각 표현을 언어 모델에 조건으로 제공해 답변을 생성할 수 있다.",
+  "advantages": [
+    "언어 설명을 시각 분류·검색·추론에 활용 가능"
+  ],
+  "limitations": [
+    "작은 객체·세부 수량 등에서 시각적 오류가 남을 수 있음"
+  ],
+  "mnemonic": "시언결출",
+  "mnemonicDetail": [
+    "시각 인코더",
+    "언어 입력",
+    "모달 연결",
+    "과업 출력"
+  ],
+  "drawingSteps": [
+    "이미지·영상 / 텍스트 / 시각 인코더 / 언어 처리 / 모달 연결 / 정렬형 출력 / 생성형 출력",
+    "두 출력은 가능한 구조의 예시다. 모든 VLM이 문장을 생성하지는 않는다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 원 논문 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

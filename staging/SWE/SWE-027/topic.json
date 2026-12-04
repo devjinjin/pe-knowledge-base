@@ -1,0 +1,98 @@
+{
+  "id": "SWE-027",
+  "sourceId": "SWE-027",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "SAGA 패턴",
+  "english": "",
+  "definition": "서비스별 로컬 트랜잭션을 연계하고 실패 시 보상 트랜잭션으로 정합성을 회복하는 패턴.",
+  "sourceDefinition": "서비스별 로컬 트랜잭션을 연계하고 실패 시 보상 트랜잭션으로 정합성을 회복하는 패턴.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "조정자 방식",
+    "이벤트 방식",
+    "지역 거래",
+    "후속 단계",
+    "보상"
+  ],
+  "diagrams": [
+    {
+      "title": "SAGA 패턴 구성도",
+      "file": "architecture.svg",
+      "alt": "SAGA 패턴 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "지역 거래",
+      "description": "서비스별 저장소에 반영"
+    },
+    {
+      "category": "02",
+      "element": "후속 단계",
+      "description": "단계 성공을 전달"
+    },
+    {
+      "category": "03",
+      "element": "보상",
+      "description": "실패 시 이전 효과를 상쇄"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "조정자 방식",
+        "이벤트 방식"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "중앙 흐름 관리",
+          "분산 구독"
+        ],
+        [
+          "활용·사례",
+          "흐름 추적 용이",
+          "중앙 조정 의존 감소"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-027 / Scan_20261121_225734.pdf 6페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "보상 실패와 재처리에 대비해 멱등성을 설계한다.",
+  "purpose": "실패 시 이전 효과를 상쇄",
+  "summary": "지역 거래: 서비스별 저장소에 반영 / 후속 단계: 단계 성공을 전달 / 보상: 실패 시 이전 효과를 상쇄",
+  "advantages": [
+    "검토 초점: 조정자 방식 - 중앙 흐름 관리"
+  ],
+  "limitations": [
+    "보상 실패와 재처리에 대비해 멱등성을 설계한다."
+  ],
+  "drawingSteps": [
+    "지역 거래 → 후속 단계 → 보상",
+    "보상 실패와 재처리에 대비해 멱등성을 설계한다."
+  ],
+  "mnemonic": "지후보",
+  "mnemonicDetail": [
+    "지역 거래",
+    "후속 단계",
+    "보상"
+  ],
+  "diagramType": "process"
+}

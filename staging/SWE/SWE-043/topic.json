@@ -1,0 +1,97 @@
+{
+  "id": "SWE-043",
+  "sourceId": "SWE-043",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "테스트 프로세스(계획~완료)",
+  "english": "",
+  "definition": "테스트 계획에서 테스트 케이스 설계, 테스트 실행 및 추적, 결과 분석·보고, 종료 활동으로 이어지는 테스트 수행 절차.",
+  "sourceDefinition": "테스트 계획에서 테스트 케이스 설계, 테스트 실행 및 추적, 결과 분석·보고, 종료 활동으로 이어지는 테스트 수행 절차.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "분석",
+    "설계",
+    "완료"
+  ],
+  "diagrams": [
+    {
+      "title": "테스트 프로세스(계획~완료) 구성도",
+      "file": "architecture.svg",
+      "alt": "테스트 프로세스(계획~완료) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분석",
+      "description": "범위·위험·조건 정의"
+    },
+    {
+      "category": "02",
+      "element": "설계",
+      "description": "데이터와 환경 및 케이스 준비"
+    },
+    {
+      "category": "03",
+      "element": "완료",
+      "description": "실행 결과와 잔여 위험 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "분석",
+        "설계"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "무엇을 검증할지",
+          "어떻게 검증할지"
+        ],
+        [
+          "활용·사례",
+          "테스트 조건",
+          "케이스와 데이터"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-043 / Scan_20261121_225734.pdf 9페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "확인 필요: 손글씨 흐름도를 문장으로 옮김",
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "위험 변화와 진척을 실행 중에도 추적한다.",
+  "purpose": "실행 결과와 잔여 위험 기록",
+  "summary": "분석: 범위·위험·조건 정의 / 설계: 데이터와 환경 및 케이스 준비 / 완료: 실행 결과와 잔여 위험 기록",
+  "advantages": [
+    "검토 초점: 분석 - 무엇을 검증할지"
+  ],
+  "limitations": [
+    "위험 변화와 진척을 실행 중에도 추적한다."
+  ],
+  "drawingSteps": [
+    "분석 → 설계 → 완료",
+    "위험 변화와 진척을 실행 중에도 추적한다."
+  ],
+  "mnemonic": "분설완",
+  "mnemonicDetail": [
+    "분석",
+    "설계",
+    "완료"
+  ],
+  "diagramType": "process"
+}

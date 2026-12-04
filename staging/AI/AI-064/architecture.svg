@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">TTS(Test-Time Scaling) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">TTS(Test-Time Scaling) 구성도</text>
+<path d="M221 170L289 170" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M491 142.486L579 118.514" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M491 194.379L579 215.621" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M781 118.047L874 142.953" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M781 216.034L874 193.966" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="20" y="140" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="166" text-anchor="middle" font-size="19">입력</text>
+<text x="120" y="187" text-anchor="middle" font-size="14">난도 또는 불확실성</text>
+<rect x="290" y="140" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="390" y="166" text-anchor="middle" font-size="19">예산 정책</text>
+<text x="390" y="187" text-anchor="middle" font-size="14">상한과 중단 기준</text>
+<rect x="580" y="61" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="680" y="87" text-anchor="middle" font-size="19">낮은 예산</text>
+<text x="680" y="108" text-anchor="middle" font-size="14">짧게 생성</text>
+<rect x="580" y="210" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="680" y="236" text-anchor="middle" font-size="19">높은 예산</text>
+<text x="680" y="257" text-anchor="middle" font-size="14">복수 후보·검증</text>
+<rect x="875" y="140" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="975" y="166" text-anchor="middle" font-size="19">효과 비교</text>
+<text x="975" y="187" text-anchor="middle" font-size="14">품질·비용·지연</text>
+<rect x="25" y="315" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="338" text-anchor="middle" font-size="16">동일 모델의 추론 예산을 바꾸고 입력별 효과를 비교한다.</text>
+</g>
+</svg>

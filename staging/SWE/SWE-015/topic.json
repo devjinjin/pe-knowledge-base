@@ -1,0 +1,98 @@
+{
+  "id": "SWE-015",
+  "sourceId": "SWE-015",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "소프트웨어 품질 속성 시나리오",
+  "english": "",
+  "definition": "소프트웨어의 비기능 요구사항을 도출하기 위해 시스템과 이해관계자의 상호작용으로 표현한 시나리오 기반 요구사항 도출 기법.",
+  "sourceDefinition": "소프트웨어의 비기능 요구사항을 도출하기 위해 시스템과 이해관계자의 상호작용으로 표현한 시나리오 기반 요구사항 도출 기법.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "기능 사례",
+    "품질 사례",
+    "자극",
+    "환경·대상",
+    "응답·척도"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 품질 속성 시나리오 구성도",
+      "file": "architecture.svg",
+      "alt": "소프트웨어 품질 속성 시나리오 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "자극",
+      "description": "발생 주체와 사건 설명"
+    },
+    {
+      "category": "02",
+      "element": "환경·대상",
+      "description": "조건과 영향을 받는 요소 명시"
+    },
+    {
+      "category": "03",
+      "element": "응답·척도",
+      "description": "기대 동작과 측정 기준 정의"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "기능 사례",
+        "품질 사례"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "수행 동작",
+          "성능과 운영조건"
+        ],
+        [
+          "활용·사례",
+          "주문 저장",
+          "피크 부하 응답시간"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-015 / Scan_20261121_225734.pdf 4페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "같은 자극도 정상·장애 환경에 따라 응답을 구분한다.",
+  "purpose": "기대 동작과 측정 기준 정의",
+  "summary": "자극: 발생 주체와 사건 설명 / 환경·대상: 조건과 영향을 받는 요소 명시 / 응답·척도: 기대 동작과 측정 기준 정의",
+  "advantages": [
+    "검토 초점: 기능 사례 - 수행 동작"
+  ],
+  "limitations": [
+    "같은 자극도 정상·장애 환경에 따라 응답을 구분한다."
+  ],
+  "drawingSteps": [
+    "자극 → 환경·대상 → 응답·척도",
+    "같은 자극도 정상·장애 환경에 따라 응답을 구분한다."
+  ],
+  "mnemonic": "자환응",
+  "mnemonicDetail": [
+    "자극",
+    "환경·대상",
+    "응답·척도"
+  ],
+  "diagramType": "process"
+}

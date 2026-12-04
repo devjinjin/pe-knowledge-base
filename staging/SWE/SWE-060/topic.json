@@ -1,0 +1,96 @@
+{
+  "id": "SWE-060",
+  "sourceId": "SWE-060",
+  "domain": "SWE",
+  "category": "SW 유지보수·프로세스",
+  "title": "3R(역공학·재공학·재사용)",
+  "english": "",
+  "definition": "소프트웨어 생산성 극대화를 위해 레퍼지토리 기반으로 역공학·재공학·재사용 기법을 사용하는 공학적 접근법.",
+  "sourceDefinition": "소프트웨어 생산성 극대화를 위해 레퍼지토리 기반으로 역공학·재공학·재사용 기법을 사용하는 공학적 접근법.",
+  "importance": "상",
+  "keywords": [
+    "SW 유지보수·프로세스",
+    "역공학",
+    "재공학",
+    "재사용"
+  ],
+  "diagrams": [
+    {
+      "title": "3R(역공학·재공학·재사용) 구성도",
+      "file": "architecture.svg",
+      "alt": "3R(역공학·재공학·재사용) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "역공학",
+      "description": "현행 코드에서 설계 정보 회수"
+    },
+    {
+      "category": "02",
+      "element": "재공학",
+      "description": "개선된 구조로 재구성"
+    },
+    {
+      "category": "03",
+      "element": "재사용",
+      "description": "검증된 자산을 다른 시스템에 적용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "역공학",
+        "재공학"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "구조 이해",
+          "구조 개선"
+        ],
+        [
+          "활용·사례",
+          "현행 모델",
+          "개선된 시스템"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-060 / Scan_20261121_225734.pdf 11페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "재사용 전에 품질과 라이선스 및 호환성을 확인한다.",
+  "purpose": "검증된 자산을 다른 시스템에 적용",
+  "summary": "역공학: 현행 코드에서 설계 정보 회수 / 재공학: 개선된 구조로 재구성 / 재사용: 검증된 자산을 다른 시스템에 적용",
+  "advantages": [
+    "검토 초점: 역공학 - 구조 이해"
+  ],
+  "limitations": [
+    "재사용 전에 품질과 라이선스 및 호환성을 확인한다."
+  ],
+  "drawingSteps": [
+    "역공학 → 재공학 → 재사용",
+    "재사용 전에 품질과 라이선스 및 호환성을 확인한다."
+  ],
+  "mnemonic": "역재재",
+  "mnemonicDetail": [
+    "역공학",
+    "재공학",
+    "재사용"
+  ],
+  "diagramType": "process"
+}

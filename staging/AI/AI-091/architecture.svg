@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 370" role="img" aria-labelledby="title">
+<title id="title">AI RMF(AI Risk Management Framework) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="370" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">AI RMF(AI Risk Management Framework) 구성도</text>
+<path d="M490.629 109L309.371 190" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M560 109L560 190" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M630.455 109L814.545 190" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<path d="M341 221L459 221" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M661 221L784 221" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M885 252V294H240V252" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="435" y="48" width="250" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="560" y="74" text-anchor="middle" font-size="19">GOVERN</text>
+<text x="560" y="96" text-anchor="middle" font-size="14">전 과정의 조직 정책·책임</text>
+<rect x="140" y="191" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="240" y="217" text-anchor="middle" font-size="19">MAP</text>
+<text x="240" y="239" text-anchor="middle" font-size="14">맥락·영향 파악</text>
+<rect x="460" y="191" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="560" y="217" text-anchor="middle" font-size="19">MEASURE</text>
+<text x="560" y="239" text-anchor="middle" font-size="14">위험 측정·평가</text>
+<rect x="785" y="191" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="885" y="217" text-anchor="middle" font-size="19">MANAGE</text>
+<text x="885" y="239" text-anchor="middle" font-size="14">우선순위·대응</text>
+<rect x="25" y="318" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="341" text-anchor="middle" font-size="16">GOVERN은 전 과정에 적용되며 나머지 기능은 지속적으로 반복된다.</text>
+</g>
+</svg>

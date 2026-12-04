@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 370" role="img" aria-labelledby="title">
+<title id="title">AI TRiSM 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="370" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">AI TRiSM 구성도</text>
+<path d="M236 137.866L369 102.134" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M236 165L369 165" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M236 192.134L369 227.866" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M571 95.6591L809 144.341" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M571 165L809 165" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M571 234.341L809 185.659" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="35" y="135" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="135" y="161" text-anchor="middle" font-size="19">AI 거버넌스</text>
+<text x="135" y="183" text-anchor="middle" font-size="14">책임·기준 설정</text>
+<rect x="370" y="45" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="470" y="71" text-anchor="middle" font-size="19">신뢰성</text>
+<text x="470" y="93" text-anchor="middle" font-size="14">품질·공정성 검증</text>
+<rect x="370" y="135" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="470" y="161" text-anchor="middle" font-size="19">위험</text>
+<text x="470" y="183" text-anchor="middle" font-size="14">사용 맥락과 영향 평가</text>
+<rect x="370" y="225" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="470" y="251" text-anchor="middle" font-size="19">보안</text>
+<text x="470" y="273" text-anchor="middle" font-size="14">접근·데이터 보호</text>
+<rect x="810" y="135" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="910" y="161" text-anchor="middle" font-size="19">운영 집행</text>
+<text x="910" y="183" text-anchor="middle" font-size="14">감시·예외·개선</text>
+<rect x="25" y="318" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="341" text-anchor="middle" font-size="16">정책을 검증, 관측, 접근 통제 같은 실제 운영 활동으로 연결한다.</text>
+</g>
+</svg>

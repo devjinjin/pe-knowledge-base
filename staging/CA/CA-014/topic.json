@@ -1,0 +1,24 @@
+{
+  "id": "CA-014",
+  "sourceId": "CA-014",
+  "domain": "CA",
+  "title": "DMA (Direct Memory Access)",
+  "english": "",
+  "definition": "CPU를 통하지 않고 주변장치와 주기억장치 사이의 데이터 전송을 담당하는 장치 또는 기술.",
+  "sourceDefinition": "CPU를 통하지 않고 주변장치와 주기억장치 사이의 데이터 전송을 담당하는 장치 또는 기술.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-014",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "SWE-009",
+  "sourceId": "SWE-009",
+  "domain": "SWE",
+  "category": "요구공학",
+  "title": "요구공학(Requirements Engineering)",
+  "english": "Requirements Engineering",
+  "definition": "이해관계자 요구를 도출·분석·명세·검증하고 변경 이력을 추적하는 체계적 활동.",
+  "sourceDefinition": "요구사항의 수집·분석·명세·검증·변경·관리 등의 원칙과 제반 활동에 대한 종합적인 접근체계.",
+  "importance": "상",
+  "keywords": [
+    "요구공학",
+    "도출",
+    "분석",
+    "명세",
+    "검증·관리"
+  ],
+  "diagrams": [
+    {
+      "title": "요구공학(Requirements Engineering) 구성도",
+      "file": "architecture.svg",
+      "alt": "요구공학(Requirements Engineering) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "도출",
+      "description": "이해관계자와 업무 맥락 파악"
+    },
+    {
+      "category": "02",
+      "element": "분석",
+      "description": "우선순위·충돌·실현성 검토"
+    },
+    {
+      "category": "03",
+      "element": "명세",
+      "description": "수용 기준과 함께 요구 기록"
+    },
+    {
+      "category": "04",
+      "element": "검증·관리",
+      "description": "검토 및 요구·테스트 간 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "기능 요구",
+        "품질 요구"
+      ],
+      "rows": [
+        [
+          "초점",
+          "시스템이 수행할 동작",
+          "동작 또는 운영에 적용되는 품질 수준"
+        ],
+        [
+          "수용 기준 예",
+          "입력 조건과 기대 결과",
+          "부하 조건과 응답 시간 한계"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-009 / Scan_20261121_225734.pdf 3페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의를 유지한 학습용 상세 답안 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "purpose": "검증 가능한 요구를 합의하고 변경의 영향을 통제",
+  "background": "변경 승인 후 설계 항목과 테스트의 추적 링크를 함께 갱신",
+  "summary": "이해관계자 요구를 도출·분석·명세·검증하고 변경 이력을 추적하는 체계적 활동.",
+  "advantages": [
+    "누락과 재작업을 줄이고 변경 영향을 분석 가능"
+  ],
+  "limitations": [
+    "관계자 참여와 변경 통제가 부족하면 명세가 낡아짐"
+  ],
+  "drawingSteps": [
+    "도출 → 분석 → 명세 → 검증·관리",
+    "변경 승인 후 설계 항목과 테스트의 추적 링크를 함께 갱신"
+  ],
+  "mnemonic": "도분명검",
+  "mnemonicDetail": [
+    "도출",
+    "분석",
+    "명세",
+    "검증·관리"
+  ],
+  "diagramType": "process"
+}

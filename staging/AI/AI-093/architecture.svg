@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" role="img" aria-labelledby="title">
+<title id="title">AI 시스템 테스트 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="360" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">AI 시스템 테스트 구성도</text>
+<path d="M226 136.328L344 108.672" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M226 185.25L344 214.75" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M546 103.036L764 141.964" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M546 220.762L764 179.238" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="25" y="130" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="125" y="156" text-anchor="middle" font-size="19">수용 기준</text>
+<text x="125" y="178" text-anchor="middle" font-size="14">위험·허용 범위</text>
+<rect x="345" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="445" y="81" text-anchor="middle" font-size="19">모델 시험</text>
+<text x="445" y="103" text-anchor="middle" font-size="14">예측·강건성</text>
+<rect x="345" y="210" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="445" y="236" text-anchor="middle" font-size="19">통합 시험</text>
+<text x="445" y="258" text-anchor="middle" font-size="14">데이터·운영 통제</text>
+<rect x="765" y="130" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="865" y="156" text-anchor="middle" font-size="19">판정</text>
+<text x="865" y="178" text-anchor="middle" font-size="14">증거 대조</text>
+<rect x="25" y="310" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="333" text-anchor="middle" font-size="16">모델 단위 결과와 통합 결과를 함께 수용 기준에 대조한다.</text>
+</g>
+</svg>

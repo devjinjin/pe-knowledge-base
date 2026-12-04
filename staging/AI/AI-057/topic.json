@@ -1,0 +1,104 @@
+{
+  "id": "AI-057",
+  "sourceId": "AI-057",
+  "domain": "AI",
+  "title": "LAM(Large Action Model)",
+  "english": "Large Action Model",
+  "definition": "사용자 목표와 환경 관측을 바탕으로 실행 가능한 행동을 선택하고, 실행 결과를 관측해 후속 행동을 결정하는 모델 또는 시스템 접근.",
+  "sourceDefinition": "언어 이해 능력과 실제 행동 수행 능력을 결합하여 물리적 또는 디지털 작업을 수행하는 AI 모델.",
+  "keywords": [
+    "관측",
+    "행동 선택",
+    "실행 통제",
+    "피드백"
+  ],
+  "diagrams": [
+    {
+      "title": "LAM(Large Action Model) 구성도",
+      "file": "architecture.svg",
+      "alt": "LAM(Large Action Model) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "관측",
+      "description": "목표와 현재 환경 상태 입력"
+    },
+    {
+      "category": "02",
+      "element": "행동 선택",
+      "description": "현재 상태에 맞는 실행 후보 생성"
+    },
+    {
+      "category": "03",
+      "element": "실행 통제",
+      "description": "허용 범위 확인 후 실행기에 요청"
+    },
+    {
+      "category": "04",
+      "element": "피드백",
+      "description": "관측값으로 성공·실패와 다음 행동 판단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "텍스트 응답 중심 LLM",
+        "행동 중심 LAM"
+      ],
+      "rows": [
+        [
+          "주된 출력",
+          "자연어 응답",
+          "실행 가능한 행동 표현"
+        ],
+        [
+          "평가",
+          "응답의 정확성·유용성",
+          "과업 성공률·행동 오류·부작용"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-057",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Large Action Models: From Inception to Implementation",
+      "url": "https://arxiv.org/abs/2412.10047",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "브라우저·GUI·API 등 실행 환경과 연결될 수 있다. 모델이 제안한 행동과 실행기의 권한 검사는 별도 책임이다.",
+  "purpose": "목표를 실행 가능한 행동으로 연결하고 결과에 따라 조정",
+  "summary": "사용자 목표와 환경 관측을 바탕으로 실행 가능한 행동을 선택하고, 실행 결과를 관측해 후속 행동을 결정하는 모델 또는 시스템 접근. 브라우저·GUI·API 등 실행 환경과 연결될 수 있다. 모델이 제안한 행동과 실행기의 권한 검사는 별도 책임이다.",
+  "advantages": [
+    "상태 변화에 따라 행동을 조정할 수 있음"
+  ],
+  "limitations": [
+    "잘못된 행동의 부작용을 줄일 실행 권한·확인 절차 필요"
+  ],
+  "mnemonic": "관선실피",
+  "mnemonicDetail": [
+    "관측",
+    "행동 선택",
+    "실행 통제",
+    "피드백"
+  ],
+  "drawingSteps": [
+    "목표·관측 / 행동 선택 / 실행 통제 / 환경",
+    "바뀐 환경 상태를 다시 관측해 다음 행동 또는 종료를 결정한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 논문과 대조한 학습 초안. 답안 전체 검증 미완료."
+  ]
+}

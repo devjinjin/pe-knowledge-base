@@ -1,0 +1,104 @@
+{
+  "id": "AI-095",
+  "sourceId": "AI-095",
+  "domain": "AI",
+  "title": "ISO/IEC 29119-11",
+  "english": "ISO/IEC TR 29119-11:2020",
+  "definition": "AI 기반 시스템의 특수한 시험 난점을 설명하고 생명주기 전반의 시험 접근법을 안내하는 기술보고서.",
+  "sourceDefinition": "AI 기반 시스템을 테스트하는 방법에 대한 지침을 제공하는 소프트웨어 테스트 국제표준.",
+  "keywords": [
+    "특성 분석",
+    "오라클",
+    "블랙박스",
+    "화이트박스"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC 29119-11 구성도",
+      "file": "architecture.svg",
+      "alt": "확정된 단일 정답이 없다면 허용 속성이나 평가 기준을 정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "특성 분석",
+      "description": "복잡성·비결정성 등을 파악"
+    },
+    {
+      "category": "02",
+      "element": "오라클",
+      "description": "허용 결과 및 판정 근거 정의"
+    },
+    {
+      "category": "03",
+      "element": "블랙박스",
+      "description": "입력·출력 관측"
+    },
+    {
+      "category": "04",
+      "element": "화이트박스",
+      "description": "신경망 내부 구조 관점에서 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "블랙박스",
+        "신경망 화이트박스"
+      ],
+      "rows": [
+        [
+          "관찰",
+          "외부 입출력",
+          "내부 구조와 동작"
+        ],
+        [
+          "용도",
+          "수용 기준 대조",
+          "구조 관점의 추가 확인"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-095",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "ISO — ISO/IEC TR 29119-11:2020",
+      "url": "https://www.iso.org/standard/79016.html",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "기대 결과를 정하기 어려운 시험 오라클 문제가 중심이다. 블랙박스 접근과 신경망 화이트박스 접근을 다룬다.",
+  "purpose": "AI의 비결정성·복잡성을 고려한 수용 기준 및 시험 설계",
+  "summary": "AI 기반 시스템의 특수한 시험 난점을 설명하고 생명주기 전반의 시험 접근법을 안내하는 기술보고서. 기대 결과를 정하기 어려운 시험 오라클 문제가 중심이다. 블랙박스 접근과 신경망 화이트박스 접근을 다룬다.",
+  "advantages": [
+    "기대값 설정이 어려운 시험에 평가 근거를 보완"
+  ],
+  "limitations": [
+    "단일 시험 관점만으로 시스템 신뢰성을 보증하기 어려움"
+  ],
+  "mnemonic": "특오블화",
+  "mnemonicDetail": [
+    "특성 분석",
+    "오라클",
+    "블랙박스",
+    "화이트박스"
+  ],
+  "drawingSteps": [
+    "AI 시스템 / 오라클 문제 / 블랙박스 / 화이트박스",
+    "확정된 단일 정답이 없다면 허용 속성이나 평가 기준을 정한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 공개 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

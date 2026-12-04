@@ -1,0 +1,24 @@
+{
+  "id": "CA-012",
+  "sourceId": "CA-012",
+  "domain": "CA",
+  "title": "메모리 인터리빙 (Memory Interleaving)",
+  "english": "",
+  "definition": "연속된 주소를 여러 메모리 뱅크에 분산하여 접근 요청을 교차 처리하고, 유효 메모리 대역폭을 높이는 기법.",
+  "sourceDefinition": "연속된 주소를 여러 메모리 뱅크에 분산하여 접근 요청을 교차 처리하고, 유효 메모리 대역폭을 높이는 기법.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-012",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

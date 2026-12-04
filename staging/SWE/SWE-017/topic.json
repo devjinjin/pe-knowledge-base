@@ -1,0 +1,98 @@
+{
+  "id": "SWE-017",
+  "sourceId": "SWE-017",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "MVVM(Model-View-ViewModel)",
+  "english": "Model-View-ViewModel",
+  "definition": "모델·뷰·뷰모델로 기능을 분리하고 데이터 바인딩을 통해 뷰와 뷰모델 간의 통신을 자동화하는 패턴.",
+  "sourceDefinition": "모델·뷰·뷰모델로 기능을 분리하고 데이터 바인딩을 통해 뷰와 뷰모델 간의 통신을 자동화하는 패턴.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "MVVM",
+    "MVC",
+    "View",
+    "ViewModel",
+    "Model"
+  ],
+  "diagrams": [
+    {
+      "title": "MVVM(Model-View-ViewModel) 구성도",
+      "file": "architecture.svg",
+      "alt": "MVVM(Model-View-ViewModel) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "View",
+      "description": "표시와 사용자 입력"
+    },
+    {
+      "category": "02",
+      "element": "ViewModel",
+      "description": "표시 상태 및 명령 제공"
+    },
+    {
+      "category": "03",
+      "element": "Model",
+      "description": "업무 상태와 규칙 처리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "MVVM",
+        "MVC"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "상태 바인딩",
+          "컨트롤러의 입력 처리"
+        ],
+        [
+          "활용·사례",
+          "ViewModel 상태 시험",
+          "컨트롤러 요청 시험"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-017 / Scan_20261121_225734.pdf 4페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "업무 규칙이 화면 코드에 흩어지지 않도록 한다.",
+  "purpose": "업무 상태와 규칙 처리",
+  "summary": "View: 표시와 사용자 입력 / ViewModel: 표시 상태 및 명령 제공 / Model: 업무 상태와 규칙 처리",
+  "advantages": [
+    "검토 초점: MVVM - 상태 바인딩"
+  ],
+  "limitations": [
+    "업무 규칙이 화면 코드에 흩어지지 않도록 한다."
+  ],
+  "drawingSteps": [
+    "View → ViewModel → Model",
+    "업무 규칙이 화면 코드에 흩어지지 않도록 한다."
+  ],
+  "mnemonic": "VVM",
+  "mnemonicDetail": [
+    "View",
+    "ViewModel",
+    "Model"
+  ],
+  "diagramType": "process"
+}

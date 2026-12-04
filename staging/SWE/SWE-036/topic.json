@@ -1,0 +1,99 @@
+{
+  "id": "SWE-036",
+  "sourceId": "SWE-036",
+  "domain": "SWE",
+  "category": "SW 개발방법론",
+  "title": "SDD(Spec Driven Development)",
+  "english": "Spec Driven Development",
+  "definition": "명세를 기준으로 구현·검증·변경의 일관성과 추적성을 확보하는 개발·접근법으로, 명세에 기초해 AI가 구현 테스트·문서 생성 등을 돕는 개발 방식.",
+  "sourceDefinition": "명세를 기준으로 구현·검증·변경의 일관성과 추적성을 확보하는 개발·접근법으로, 명세에 기초해 AI가 구현 테스트·문서 생성 등을 돕는 개발 방식.",
+  "importance": "상",
+  "keywords": [
+    "SW 개발방법론",
+    "명세 주도",
+    "구현 중심",
+    "명세",
+    "구현",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "SDD(Spec Driven Development) 구성도",
+      "file": "architecture.svg",
+      "alt": "SDD(Spec Driven Development) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "명세",
+      "description": "행위와 수용 기준 기록"
+    },
+    {
+      "category": "02",
+      "element": "구현",
+      "description": "명세에 코드 작업 연결"
+    },
+    {
+      "category": "03",
+      "element": "검증",
+      "description": "테스트로 계약을 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "명세 주도",
+        "구현 중심"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "검토된 명세",
+          "코드와 후속 문서"
+        ],
+        [
+          "활용·사례",
+          "수용 조건 추적",
+          "변경 결과 확인"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-036 / Scan_20261121_225734.pdf 7페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "확인 필요: 손글씨 약어는 SDD/SPD로 혼동 가능. 제목과 상세 정의는 재확인 권장",
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "모호한 명세는 구현 전에 수용 예제로 구체화한다.",
+  "purpose": "테스트로 계약을 확인",
+  "summary": "명세: 행위와 수용 기준 기록 / 구현: 명세에 코드 작업 연결 / 검증: 테스트로 계약을 확인",
+  "advantages": [
+    "검토 초점: 명세 주도 - 검토된 명세"
+  ],
+  "limitations": [
+    "모호한 명세는 구현 전에 수용 예제로 구체화한다."
+  ],
+  "drawingSteps": [
+    "명세 → 구현 → 검증",
+    "모호한 명세는 구현 전에 수용 예제로 구체화한다."
+  ],
+  "mnemonic": "명구검",
+  "mnemonicDetail": [
+    "명세",
+    "구현",
+    "검증"
+  ],
+  "diagramType": "process"
+}

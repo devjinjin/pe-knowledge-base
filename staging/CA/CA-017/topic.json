@@ -1,0 +1,24 @@
+{
+  "id": "CA-017",
+  "sourceId": "CA-017",
+  "domain": "CA",
+  "title": "워치독 타이머 (Watchdog Timer)",
+  "english": "",
+  "definition": "프로세스의 동작을 감시하여 비정상 동작이 발견되면 시스템을 리셋하고 복구하기 위해 사용하는 장치.",
+  "sourceDefinition": "프로세스의 동작을 감시하여 비정상 동작이 발견되면 시스템을 리셋하고 복구하기 위해 사용하는 장치.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-017",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

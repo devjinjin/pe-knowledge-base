@@ -1,0 +1,24 @@
+{
+  "id": "CA-005",
+  "sourceId": "CA-005",
+  "domain": "CA",
+  "title": "Pipeline Hazard (파이프라인 해저드)",
+  "english": "",
+  "definition": "구조적 충돌, 데이터 의존성, 분기 불확실성으로 인해 파이프라인 실행이 지연되는 현상.",
+  "sourceDefinition": "구조적 충돌, 데이터 의존성, 분기 불확실성으로 인해 파이프라인 실행이 지연되는 현상.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-005",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

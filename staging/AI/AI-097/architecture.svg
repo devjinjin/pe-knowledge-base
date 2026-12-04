@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" role="img" aria-labelledby="title">
+<title id="title">MCP(Model Context Protocol) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="360" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">MCP(Model Context Protocol) 구성도</text>
+<rect x="20" y="48" width="555" height="236" rx="9" fill="#f0f8f7" stroke="#008f86" stroke-dasharray="6 4"/>
+<path d="M236 139.349L349 110.651" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M236 190.651L349 219.349" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M551 85L804 85" stroke="#64748b" stroke-width="2" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M551 245L804 245" stroke="#64748b" stroke-width="2" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="35" y="135" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="135" y="161" text-anchor="middle" font-size="19">MCP 호스트</text>
+<text x="135" y="183" text-anchor="middle" font-size="14">AI 앱·연결 정책</text>
+<rect x="350" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="450" y="81" text-anchor="middle" font-size="19">클라이언트 A</text>
+<text x="450" y="103" text-anchor="middle" font-size="14">연결 A</text>
+<rect x="350" y="215" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="450" y="241" text-anchor="middle" font-size="19">클라이언트 B</text>
+<text x="450" y="263" text-anchor="middle" font-size="14">연결 B</text>
+<rect x="805" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="905" y="81" text-anchor="middle" font-size="19">서버 A</text>
+<text x="905" y="103" text-anchor="middle" font-size="14">도구·리소스</text>
+<rect x="805" y="215" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="905" y="241" text-anchor="middle" font-size="19">서버 B</text>
+<text x="905" y="263" text-anchor="middle" font-size="14">도구·프롬프트</text>
+<rect x="25" y="310" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="333" text-anchor="middle" font-size="16">클라이언트와 서버가 MCP 메시지를 교환한다. 호스트가 연결 정책을 관리한다.</text>
+</g>
+</svg>

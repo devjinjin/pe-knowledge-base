@@ -1,0 +1,106 @@
+{
+  "id": "AI-031",
+  "domain": "AI",
+  "title": "K-NN 분류",
+  "english": "K-Nearest Neighbors",
+  "definition": "새 표본과 가까운 K개 학습 표본을 거리 기준으로 찾고, 다수결이나 거리 가중 투표로 클래스를 정하는 지도학습 알고리즘.",
+  "background": "K-NN은 예측 시점에 학습 표본과의 거리를 계산하므로 특징별 척도를 맞추는 것이 중요하다.",
+  "purpose": "특징 정규화 ? 거리 계산 ? 이웃 선택 ? 라벨 투표",
+  "diagrams": [
+    {
+      "title": "K-NN 분류 구성도",
+      "file": "architecture.svg",
+      "alt": "K-NN 분류 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "특징 정규화",
+      "description": "거리 계산에 앞서 특징의 척도를 맞춤"
+    },
+    {
+      "category": "02",
+      "element": "거리 계산",
+      "description": "질의 표본과 학습 표본 사이의 거리 계산"
+    },
+    {
+      "category": "03",
+      "element": "이웃 선택",
+      "description": "거리 순으로 K개 이웃 선택"
+    },
+    {
+      "category": "04",
+      "element": "라벨 투표",
+      "description": "이웃 라벨을 투표해 클래스 결정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "K-Nearest Neighbors",
+        "K-Means"
+      ],
+      "rows": [
+        [
+          "학습 유형",
+          "지도학습 분류",
+          "비지도학습 군집화"
+        ],
+        [
+          "K의 의미",
+          "참조하는 이웃 수",
+          "군집 수"
+        ],
+        [
+          "판정 기준",
+          "이웃의 라벨 투표",
+          "가장 가까운 중심에 배정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "복잡한 모델 적합 없이 비선형 경계를 표현할 수 있음"
+  ],
+  "limitations": [
+    "표본 수가 많으면 예측 시 거리 계산 비용이 커짐"
+  ],
+  "summary": "새 표본과 가까운 K개 학습 표본을 거리 기준으로 찾고, 다수결이나 거리 가중 투표로 클래스를 정하는 지도학습 알고리즘.",
+  "keywords": [
+    "특징 정규화",
+    "거리 계산",
+    "이웃 선택",
+    "라벨 투표"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-031",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-031",
+  "category": "AI",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
+  ],
+  "sourceDefinition": "새로운 데이터와 가장 가까운 K개 이웃 데이터의 레이블을 참고하여 분류하는 알고리즘.",
+  "relatedSourceIds": [],
+  "diagramType": "process",
+  "drawingSteps": [
+    "질의 점과 클래스별 학습 표본을 배치한다.",
+    "K번째 이웃까지 원을 그리고 선택된 이웃의 라벨로 판정한다."
+  ],
+  "mnemonic": "정거이투",
+  "mnemonicDetail": [
+    "특징 정규화",
+    "거리 계산",
+    "이웃 선택",
+    "라벨 투표"
+  ]
+}

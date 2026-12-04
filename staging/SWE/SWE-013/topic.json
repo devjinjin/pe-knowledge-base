@@ -1,0 +1,96 @@
+{
+  "id": "SWE-013",
+  "sourceId": "SWE-013",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "소프트웨어 아키텍처 드라이버",
+  "english": "",
+  "definition": "아키텍처 요구사항 항목 분석, 아키텍처 설계에 직간접적으로 영향이 있는 항목을 추출·정제하여 이를 아키텍처 설계 원칙이나 지표로 표현한 항목.",
+  "sourceDefinition": "아키텍처 요구사항 항목 분석, 아키텍처 설계에 직간접적으로 영향이 있는 항목을 추출·정제하여 이를 아키텍처 설계 원칙이나 지표로 표현한 항목.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "품질 요구",
+    "제약",
+    "핵심 기능"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 아키텍처 드라이버 구성도",
+      "file": "architecture.svg",
+      "alt": "소프트웨어 아키텍처 드라이버 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "핵심 기능",
+      "description": "필수 업무 동작 도출"
+    },
+    {
+      "category": "02",
+      "element": "품질 요구",
+      "description": "응답 척도와 환경 지정"
+    },
+    {
+      "category": "03",
+      "element": "제약",
+      "description": "설계 선택의 한계 정의"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "품질 요구",
+        "제약"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "달성 수준",
+          "허용 선택 범위"
+        ],
+        [
+          "활용·사례",
+          "응답시간 상한",
+          "지정 실행 환경"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-013 / Scan_20261121_225734.pdf 3페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "구조를 바꿀 만큼 영향이 큰 요구를 우선한다.",
+  "purpose": "설계 선택의 한계 정의",
+  "summary": "핵심 기능: 필수 업무 동작 도출 / 품질 요구: 응답 척도와 환경 지정 / 제약: 설계 선택의 한계 정의",
+  "advantages": [
+    "검토 초점: 품질 요구 - 달성 수준"
+  ],
+  "limitations": [
+    "구조를 바꿀 만큼 영향이 큰 요구를 우선한다."
+  ],
+  "drawingSteps": [
+    "핵심 기능 → 품질 요구 → 제약",
+    "구조를 바꿀 만큼 영향이 큰 요구를 우선한다."
+  ],
+  "mnemonic": "핵품제",
+  "mnemonicDetail": [
+    "핵심 기능",
+    "품질 요구",
+    "제약"
+  ],
+  "diagramType": "process"
+}

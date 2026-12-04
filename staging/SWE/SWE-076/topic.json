@@ -1,0 +1,98 @@
+{
+  "id": "SWE-076",
+  "sourceId": "SWE-076",
+  "domain": "SWE",
+  "category": "정보시스템 감리",
+  "title": "정보시스템 감리결과보고서",
+  "english": "",
+  "definition": "독립 감리 법인이 제3자적 관점에서 수행한 현장 감리 내용에 대해 결과를 정리하고 제출하는 최종 결과 보고서.",
+  "sourceDefinition": "독립 감리 법인이 제3자적 관점에서 수행한 현장 감리 내용에 대해 결과를 정리하고 제출하는 최종 결과 보고서.",
+  "importance": "상",
+  "keywords": [
+    "정보시스템 감리",
+    "발견 사항",
+    "개선 권고",
+    "기준",
+    "발견",
+    "권고"
+  ],
+  "diagrams": [
+    {
+      "title": "정보시스템 감리결과보고서 구성도",
+      "file": "architecture.svg",
+      "alt": "정보시스템 감리결과보고서 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기준",
+      "description": "대상과 적용 근거 명시"
+    },
+    {
+      "category": "02",
+      "element": "발견",
+      "description": "현황·증거·영향 설명"
+    },
+    {
+      "category": "03",
+      "element": "권고",
+      "description": "조치와 검증 방법 제시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "발견 사항",
+        "개선 권고"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "현재 기준의 격차",
+          "격차 해소 작업"
+        ],
+        [
+          "활용·사례",
+          "관측 증거",
+          "완료 확인 조건"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-076 / Scan_20261121_225734.pdf 15페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "각 권고에 해당하는 이행 확인 자료를 명시한다.",
+  "purpose": "조치와 검증 방법 제시",
+  "summary": "기준: 대상과 적용 근거 명시 / 발견: 현황·증거·영향 설명 / 권고: 조치와 검증 방법 제시",
+  "advantages": [
+    "검토 초점: 발견 사항 - 현재 기준의 격차"
+  ],
+  "limitations": [
+    "각 권고에 해당하는 이행 확인 자료를 명시한다."
+  ],
+  "drawingSteps": [
+    "기준 → 발견 → 권고",
+    "각 권고에 해당하는 이행 확인 자료를 명시한다."
+  ],
+  "mnemonic": "기발권",
+  "mnemonicDetail": [
+    "기준",
+    "발견",
+    "권고"
+  ],
+  "diagramType": "process"
+}

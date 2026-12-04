@@ -1,0 +1,123 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "배치 정규화(Batch Normalization)",
+  "english": "Batch Normalization",
+  "definition": "학습 중 미니배치 통계로 활성값을 정규화하고 학습 가능한 스케일·이동을 적용하는 기법",
+  "background": "보완 학습: 추론에서는 일반적으로 누적 통계 사용",
+  "purpose": "학습 안정성 개선",
+  "diagrams": [
+    {
+      "title": "배치 정규화(Batch Normalization) 개념도",
+      "file": "architecture.svg",
+      "alt": "배치 정규화(Batch Normalization) 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "미니배치",
+      "description": "활성값 묶음"
+    },
+    {
+      "category": "02",
+      "element": "평균·분산",
+      "description": "배치 통계 계산"
+    },
+    {
+      "category": "03",
+      "element": "정규화",
+      "description": "평균 제거 및 분산 보정"
+    },
+    {
+      "category": "04",
+      "element": "γ·β",
+      "description": "스케일과 이동"
+    },
+    {
+      "category": "05",
+      "element": "출력",
+      "description": "후속 계층 입력"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "Batch Normalization",
+        "Layer Normalization"
+      ],
+      "rows": [
+        [
+          "통계 축",
+          "일반적으로 배치 및 공간 축",
+          "개별 표본의 지정 특징 축"
+        ],
+        [
+          "추론",
+          "일반적으로 누적 통계",
+          "표본 자체 통계"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "학습 안정화·수렴 개선 가능"
+  ],
+  "limitations": [
+    "작은 배치·분포 변화 민감"
+  ],
+  "summary": "학습 중 미니배치 통계로 활성값을 정규화하고 학습 가능한 스케일·이동을 적용하는 기법 — 학습 안정성 개선",
+  "keywords": [
+    "미니배치",
+    "평균·분산",
+    "정규화",
+    "γ·β",
+    "출력"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-026",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "PyTorch BatchNorm2d",
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.modules.batchnorm.BatchNorm2d.html",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-026",
+  "category": "AI · 신경망 학습과 데이터 처리",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "추론에서는 일반적으로 누적 통계 사용",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "학습 시 미니배치 단위로 활성값을 정규화하여 학습 안정성과 효율을 높이는 기법.",
+  "relatedSourceIds": [
+    "AI-019",
+    "AI-022",
+    "AI-025"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "미니배치→평균·분산→정규화→γ·β→출력",
+    "미니배치→정규화"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "배통정스출",
+  "mnemonicDetail": [
+    "배치",
+    "통계",
+    "정규화",
+    "스케일",
+    "출력"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

@@ -1,0 +1,99 @@
+{
+  "id": "SWE-058",
+  "sourceId": "SWE-058",
+  "domain": "SWE",
+  "category": "SW 유지보수·프로세스",
+  "title": "ISO/IEC/IEEE 14764",
+  "english": "",
+  "definition": "ISO/IEC 12207 유지보수 프로세스를 6단계로 상세화한 소프트웨어 유지보수의 표준 프로세스.",
+  "sourceDefinition": "ISO/IEC 12207 유지보수 프로세스를 6단계로 상세화한 소프트웨어 유지보수의 표준 프로세스.",
+  "importance": "상",
+  "keywords": [
+    "SW 유지보수·프로세스",
+    "수정 유지보수",
+    "적응 유지보수",
+    "요청",
+    "영향",
+    "전환"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC/IEEE 14764 구성도",
+      "file": "architecture.svg",
+      "alt": "ISO/IEC/IEEE 14764 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요청",
+      "description": "유지보수 항목 접수와 분류"
+    },
+    {
+      "category": "02",
+      "element": "영향",
+      "description": "변경 범위와 위험 검토"
+    },
+    {
+      "category": "03",
+      "element": "전환",
+      "description": "구현·시험·인계 증거 정리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "수정 유지보수",
+        "적응 유지보수"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "결함 수정",
+          "환경 변화 대응"
+        ],
+        [
+          "활용·사례",
+          "계산 오류",
+          "운영 환경 이전"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-058 / Scan_20261121_225734.pdf 11페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "확인 필요: 원문 표준 번호의 현행 여부 및 해당 버전의 범위는 추가 확인 필요",
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "계약과 적용 판본에서 요구하는 기록을 확인한다.",
+  "purpose": "구현·시험·인계 증거 정리",
+  "summary": "요청: 유지보수 항목 접수와 분류 / 영향: 변경 범위와 위험 검토 / 전환: 구현·시험·인계 증거 정리",
+  "advantages": [
+    "검토 초점: 수정 유지보수 - 결함 수정"
+  ],
+  "limitations": [
+    "계약과 적용 판본에서 요구하는 기록을 확인한다."
+  ],
+  "drawingSteps": [
+    "요청 → 영향 → 전환",
+    "계약과 적용 판본에서 요구하는 기록을 확인한다."
+  ],
+  "mnemonic": "요영전",
+  "mnemonicDetail": [
+    "요청",
+    "영향",
+    "전환"
+  ],
+  "diagramType": "process"
+}

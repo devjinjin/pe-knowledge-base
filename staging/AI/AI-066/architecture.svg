@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">MLOps 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">MLOps 구성도</text>
+<path d="M221 155L284 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M486 155L549 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M751 155L849 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M950 186V266H385V186" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="20" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="151" text-anchor="middle" font-size="19">데이터 검증</text>
+<text x="120" y="172" text-anchor="middle" font-size="14">품질·버전</text>
+<rect x="285" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="385" y="151" text-anchor="middle" font-size="19">학습·평가</text>
+<text x="385" y="172" text-anchor="middle" font-size="14">모델 후보 생성</text>
+<rect x="550" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="650" y="151" text-anchor="middle" font-size="19">등록·배포</text>
+<text x="650" y="172" text-anchor="middle" font-size="14">기준 통과 모델</text>
+<rect x="850" y="125" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="950" y="151" text-anchor="middle" font-size="19">운영 관측</text>
+<text x="950" y="172" text-anchor="middle" font-size="14">성능·드리프트</text>
+<rect x="25" y="315" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="338" text-anchor="middle" font-size="16">관측 결과가 기준을 벗어나면 다시 학습하고 검증한 뒤 배포한다.</text>
+</g>
+</svg>

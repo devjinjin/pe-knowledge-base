@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">오픈 웨이트 모델(Open Weight Model) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">오픈 웨이트 모델(Open Weight Model) 구성도</text>
+<path d="M251 134.75L349 110.25" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M251 185.25L349 209.75" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M551 102.022L794 142.978" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M551 217.978L794 177.022" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M50 130h168l32 24v36h-200z" fill="#e8eaed" stroke="#64748b"/>
+<text x="150" y="156" text-anchor="middle" font-size="19">모델 배포물</text>
+<text x="150" y="178" text-anchor="middle" font-size="14">가중치 파일</text>
+<rect x="350" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="450" y="81" text-anchor="middle" font-size="19">실행 가능성</text>
+<text x="450" y="103" text-anchor="middle" font-size="14">구조·토크나이저</text>
+<rect x="350" y="205" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="450" y="231" text-anchor="middle" font-size="19">이용 가능 범위</text>
+<text x="450" y="253" text-anchor="middle" font-size="14">라이선스 확인</text>
+<rect x="795" y="130" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="895" y="156" text-anchor="middle" font-size="19">별도 공개 항목</text>
+<text x="895" y="178" text-anchor="middle" font-size="14">학습 코드·데이터 정보</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">가중치 접근과 오픈소스 AI 정의 충족 여부를 구별한다.</text>
+</g>
+</svg>

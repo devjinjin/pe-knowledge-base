@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">MLPerf 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">MLPerf 구성도</text>
+<path d="M221 143.935L329 116.065" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M221 196.065L329 223.935" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M531 107.191L799 152.809" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M531 232.809L799 187.191" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="20" y="140" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="166" text-anchor="middle" font-size="19">공통 규칙</text>
+<text x="120" y="187" text-anchor="middle" font-size="14">부문·버전·품질 조건</text>
+<rect x="330" y="60" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="430" y="86" text-anchor="middle" font-size="19">Training</text>
+<text x="430" y="107" text-anchor="middle" font-size="14">목표 품질 도달 시간</text>
+<rect x="330" y="220" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="430" y="246" text-anchor="middle" font-size="19">Inference</text>
+<text x="430" y="267" text-anchor="middle" font-size="14">시나리오별 지연·처리량</text>
+<rect x="800" y="140" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="900" y="166" text-anchor="middle" font-size="19">비교</text>
+<text x="900" y="187" text-anchor="middle" font-size="14">같은 조건의 결과만 대조</text>
+<rect x="25" y="315" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="338" text-anchor="middle" font-size="16">학습과 추론의 수치는 단위와 평가 조건이 서로 다르다.</text>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+{
+  "id": "AI-123",
+  "sourceId": "AI-123",
+  "domain": "AI",
+  "title": "인공지능 투명성 확보 가이드라인",
+  "english": "",
+  "definition": "인공지능 활용 사실·생성물 표시·이용자 안내 등 투명성 의무를 이행하도록 설명하는 제도적 지침.",
+  "sourceDefinition": "인공지능 활용 사실·생성물 표시·이용자 안내 등 투명성 의무를 이행하도록 설명하는 제도적 지침.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "인공지능 투명성 확보 가이드라인 구성도",
+      "file": "architecture.svg",
+      "alt": "AI 활용 서비스/이용자 접점 확인 | 활용 사실 고지/서비스 제공 전 안내 | 생성물 표시/생성 콘텐츠 식별 | 이용자 안내/표시의 의미 전달 | 투명성 확보/AI 개입 인지"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-123",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIA — 인공지능 투명성 확보 가이드라인 공개본",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=28987&cbIdx=99835",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "인공지능기본법 제31조의 사전 고지 및 생성물 표시의 적용 범위와 방식은 서비스·결과물 유형에 따라 확인한다."
+  ]
+}

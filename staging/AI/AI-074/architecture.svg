@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" role="img" aria-labelledby="title">
+<title id="title">혼동행렬(Confusion Matrix) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="380" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="34" text-anchor="middle" font-size="24">혼동행렬(Confusion Matrix) 구성도</text>
+<text x="495" y="91" text-anchor="middle" font-size="20">예측 양성</text>
+<text x="740" y="91" text-anchor="middle" font-size="20">예측 음성</text>
+<text x="262" y="151" text-anchor="middle" font-size="20">실제 양성</text>
+<text x="262" y="225" text-anchor="middle" font-size="20">실제 음성</text>
+<rect x="380" y="108" width="230" height="68" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="495" y="150" text-anchor="middle" font-size="24">TP = 8</text>
+<rect x="625" y="108" width="230" height="68" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="740" y="150" text-anchor="middle" font-size="24">FN = 2</text>
+<rect x="380" y="182" width="230" height="68" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="495" y="224" text-anchor="middle" font-size="24">FP = 3</text>
+<rect x="625" y="182" width="230" height="68" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="740" y="224" text-anchor="middle" font-size="24">TN = 87</text>
+<text x="560" y="292" text-anchor="middle" font-size="18">정확도 95% · 정밀도 8/11 · 재현율 8/10</text>
+<rect x="25" y="325" width="1070" height="37" rx="7" fill="#e0efee"/>
+<text x="560" y="349" text-anchor="middle" font-size="16">청록 대각선은 정분류, 회색은 오분류. 실제를 행, 예측을 열로 두었다.</text>
+</g>
+</svg>

@@ -1,0 +1,98 @@
+{
+  "id": "SWE-024",
+  "sourceId": "SWE-024",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "CBAM(Cost Benefit Analysis Method)",
+  "english": "Cost Benefit Analysis Method",
+  "definition": "아키텍처 전략의 비용·편익과 품질 기여도를 분석하여 투자 우선순위를 정하는 방법.",
+  "sourceDefinition": "아키텍처 전략의 비용·편익과 품질 기여도를 분석하여 투자 우선순위를 정하는 방법.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "ATAM",
+    "CBAM",
+    "전략",
+    "편익",
+    "비용"
+  ],
+  "diagrams": [
+    {
+      "title": "CBAM(Cost Benefit Analysis Method) 구성도",
+      "file": "architecture.svg",
+      "alt": "CBAM(Cost Benefit Analysis Method) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "전략",
+      "description": "품질 개선 후보 정리"
+    },
+    {
+      "category": "02",
+      "element": "편익",
+      "description": "응답 개선을 효용으로 비교"
+    },
+    {
+      "category": "03",
+      "element": "비용",
+      "description": "공수·일정 대비 편익 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "ATAM",
+        "CBAM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기술적 상충점",
+          "경제적 비교"
+        ],
+        [
+          "활용·사례",
+          "위험 발견",
+          "투자 우선순위"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-024 / Scan_20261121_225734.pdf 5페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "추정치가 달라질 때 순위가 바뀌는지 검토한다.",
+  "purpose": "공수·일정 대비 편익 평가",
+  "summary": "전략: 품질 개선 후보 정리 / 편익: 응답 개선을 효용으로 비교 / 비용: 공수·일정 대비 편익 평가",
+  "advantages": [
+    "검토 초점: ATAM - 기술적 상충점"
+  ],
+  "limitations": [
+    "추정치가 달라질 때 순위가 바뀌는지 검토한다."
+  ],
+  "drawingSteps": [
+    "전략 → 편익 → 비용",
+    "추정치가 달라질 때 순위가 바뀌는지 검토한다."
+  ],
+  "mnemonic": "전편비",
+  "mnemonicDetail": [
+    "전략",
+    "편익",
+    "비용"
+  ],
+  "diagramType": "process"
+}

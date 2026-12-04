@@ -1,0 +1,104 @@
+{
+  "id": "AI-054",
+  "sourceId": "AI-054",
+  "domain": "AI",
+  "title": "프롬프트 튜닝",
+  "english": "Prompt Tuning",
+  "definition": "기본 언어 모델을 동결하고 입력 앞에 붙이는 연속 벡터인 소프트 프롬프트만 학습하는 적응 기법.",
+  "sourceDefinition": "원문에서는 다양한 프롬프트 조합을 모델에 적용하여 원하는 출력 품질을 개선하는 기법으로 설명 [용어 구분 확인 필요].",
+  "keywords": [
+    "소프트 프롬프트",
+    "입력 결합",
+    "동결 모델",
+    "갱신"
+  ],
+  "diagrams": [
+    {
+      "title": "프롬프트 튜닝 구성도",
+      "file": "architecture.svg",
+      "alt": "프롬프트 튜닝 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "소프트 프롬프트",
+      "description": "학습 가능한 연속 임베딩 벡터 준비"
+    },
+    {
+      "category": "02",
+      "element": "입력 결합",
+      "description": "소프트 프롬프트를 입력 임베딩 앞에 연결"
+    },
+    {
+      "category": "03",
+      "element": "동결 모델",
+      "description": "기본 가중치를 유지한 채 순전파 수행"
+    },
+    {
+      "category": "04",
+      "element": "갱신",
+      "description": "과업 손실의 기울기로 소프트 프롬프트만 업데이트"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "프롬프트 엔지니어링",
+        "프롬프트 튜닝"
+      ],
+      "rows": [
+        [
+          "입력 형태",
+          "사람이 수정하는 텍스트 지시",
+          "학습 가능한 연속 임베딩"
+        ],
+        [
+          "학습",
+          "별도 파라미터 학습 없이 실행",
+          "과업 데이터로 벡터 학습"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-054",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Lester et al. — The Power of Scale for Parameter-Efficient Prompt Tuning",
+      "url": "https://aclanthology.org/2021.emnlp-main.243/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "학습 손실의 기울기가 모델 계산을 거쳐 소프트 프롬프트에 전달되지만 기본 모델 가중치는 갱신하지 않는다.",
+  "purpose": "과업마다 작은 학습 파라미터만 별도로 저장해 모델을 재사용",
+  "summary": "기본 언어 모델을 동결하고 입력 앞에 붙이는 연속 벡터인 소프트 프롬프트만 학습하는 적응 기법. 학습 손실의 기울기가 모델 계산을 거쳐 소프트 프롬프트에 전달되지만 기본 모델 가중치는 갱신하지 않는다.",
+  "advantages": [
+    "기본 모델을 공유하고 과업별 벡터 저장 비용 절감"
+  ],
+  "limitations": [
+    "학습된 벡터의 의미를 사람이 해석하기 어렵고 과업별 성능 확인 필요"
+  ],
+  "mnemonic": "소결동갱",
+  "mnemonicDetail": [
+    "소프트 프롬프트",
+    "입력 결합",
+    "동결 모델",
+    "갱신"
+  ],
+  "drawingSteps": [
+    "소프트 프롬프트 / 입력 임베딩 / 연결 / 동결 모델 / 과업 손실",
+    "손실의 기울기는 소프트 프롬프트에만 파라미터 갱신으로 반영한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 논문 또는 공식 문서와 대조한 학습 초안. 답안 전체 검증 미완료."
+  ]
+}

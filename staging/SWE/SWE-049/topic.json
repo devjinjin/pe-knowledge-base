@@ -1,0 +1,98 @@
+{
+  "id": "SWE-049",
+  "sourceId": "SWE-049",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "경험 기반 테스트(Experience-based Testing)",
+  "english": "Experience-based Testing",
+  "definition": "테스터의 경험과 직관·도메인 지식을 활용하여 결함을 찾아내는 테스트 기법.",
+  "sourceDefinition": "테스터의 경험과 직관·도메인 지식을 활용하여 결함을 찾아내는 테스트 기법.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "오류 추정",
+    "체크리스트",
+    "경험",
+    "가설",
+    "기록"
+  ],
+  "diagrams": [
+    {
+      "title": "경험 기반 테스트(Experience-based Testing) 구성도",
+      "file": "architecture.svg",
+      "alt": "경험 기반 테스트(Experience-based Testing) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "경험",
+      "description": "과거 오류와 업무 특성 확인"
+    },
+    {
+      "category": "02",
+      "element": "가설",
+      "description": "오류 추정 또는 점검 항목 도출"
+    },
+    {
+      "category": "03",
+      "element": "기록",
+      "description": "발견 사실과 재현 조건 보존"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "오류 추정",
+        "체크리스트"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "결함 가설",
+          "항목 목록"
+        ],
+        [
+          "활용·사례",
+          "특이 상황 탐색",
+          "반복 점검"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-049 / Scan_20261121_225734.pdf 9페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "경험 기반 발견을 구조·명세 기반 시험 결과와 함께 본다.",
+  "purpose": "발견 사실과 재현 조건 보존",
+  "summary": "경험: 과거 오류와 업무 특성 확인 / 가설: 오류 추정 또는 점검 항목 도출 / 기록: 발견 사실과 재현 조건 보존",
+  "advantages": [
+    "검토 초점: 오류 추정 - 결함 가설"
+  ],
+  "limitations": [
+    "경험 기반 발견을 구조·명세 기반 시험 결과와 함께 본다."
+  ],
+  "drawingSteps": [
+    "경험 → 가설 → 기록",
+    "경험 기반 발견을 구조·명세 기반 시험 결과와 함께 본다."
+  ],
+  "mnemonic": "경가기",
+  "mnemonicDetail": [
+    "경험",
+    "가설",
+    "기록"
+  ],
+  "diagramType": "process"
+}

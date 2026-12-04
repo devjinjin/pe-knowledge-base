@@ -1,0 +1,121 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "피지컬 AI",
+  "english": "Physical AI",
+  "definition": "물리 환경을 인식하고 행동을 계획·제어하는 AI",
+  "background": "보완 학습: 물리적 실행에는 안전 제어와 검증 필요",
+  "purpose": "물리 세계 작업 수행",
+  "diagrams": [
+    {
+      "title": "피지컬 AI 개념도",
+      "file": "architecture.svg",
+      "alt": "피지컬 AI 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "센서",
+      "description": "환경 관측"
+    },
+    {
+      "category": "02",
+      "element": "인지·계획",
+      "description": "상태 추정과 행동 결정"
+    },
+    {
+      "category": "03",
+      "element": "제어기",
+      "description": "제어 신호 생성"
+    },
+    {
+      "category": "04",
+      "element": "구동기",
+      "description": "물리 행동 수행"
+    },
+    {
+      "category": "05",
+      "element": "환경",
+      "description": "행동 결과 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "Physical AI",
+        "디지털 AI 적용"
+      ],
+      "rows": [
+        [
+          "작용 대상",
+          "물리 환경",
+          "디지털 정보·시스템"
+        ],
+        [
+          "제약",
+          "물리 안전·제어",
+          "정보 정확성·권한"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "물리 작업 자동화"
+  ],
+  "limitations": [
+    "안전·실시간성·환경 변화"
+  ],
+  "summary": "물리 환경을 인식하고 행동을 계획·제어하는 AI — 물리 세계 작업 수행",
+  "keywords": [
+    "센서",
+    "인지·계획",
+    "제어기",
+    "구동기",
+    "환경"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-012",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NVIDIA Cosmos (구현 사례)",
+      "url": "https://www.nvidia.com/en-us/ai/cosmos/",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-012",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "물리적 실행에는 안전 제어와 검증 필요",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "센서로 환경을 인식하고 행동을 계획·제어하여 로봇과 차량 등의 실제 동작을 수행하는 인공지능.",
+  "relatedSourceIds": [
+    "AI-013",
+    "AI-014"
+  ],
+  "diagramType": "cycle",
+  "drawingSteps": [
+    "환경→센서→인지·계획→제어기→구동기→환경"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "센인제구환",
+  "mnemonicDetail": [
+    "센서",
+    "인지·계획",
+    "제어기",
+    "구동기",
+    "환경"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

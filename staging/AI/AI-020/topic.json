@@ -1,0 +1,115 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "손실 함수",
+  "english": "Loss Function",
+  "definition": "예측값과 목표값 간 차이 등을 수치화하여 학습 목적을 제공하는 함수",
+  "background": "보완 학습: 손실과 평가 지표는 동일하지 않을 수 있음",
+  "purpose": "모델 최적화 기준 제공",
+  "diagrams": [
+    {
+      "title": "손실 함수 개념도",
+      "file": "architecture.svg",
+      "alt": "손실 함수 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "예측 ŷ",
+      "description": "모델 출력"
+    },
+    {
+      "category": "02",
+      "element": "정답 y",
+      "description": "목표값"
+    },
+    {
+      "category": "03",
+      "element": "손실 L",
+      "description": "차이 또는 불일치 계산"
+    },
+    {
+      "category": "04",
+      "element": "최적화",
+      "description": "손실 최소화 방향 탐색"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "MSE",
+        "교차 엔트로피"
+      ],
+      "rows": [
+        [
+          "대표 적용",
+          "회귀",
+          "분류"
+        ],
+        [
+          "계산",
+          "제곱 오차 평균",
+          "정답 분포와 예측 분포의 불일치"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "학습 목표 정량화"
+  ],
+  "limitations": [
+    "목적과 실제 평가 지표 불일치"
+  ],
+  "summary": "예측값과 목표값 간 차이 등을 수치화하여 학습 목적을 제공하는 함수 — 모델 최적화 기준 제공",
+  "keywords": [
+    "예측 ŷ",
+    "정답 y",
+    "손실 L",
+    "최적화"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-020",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google ML Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-020",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "손실과 평가 지표는 동일하지 않을 수 있음",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "모델의 예측값과 실제 목표값의 차이를 계산하여 학습 시 최소화할 목적값을 제공하는 함수.",
+  "relatedSourceIds": [
+    "AI-021",
+    "AI-023"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "예측 ŷ→손실 L",
+    "정답 y→손실 L→최적화"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "예정손최",
+  "mnemonicDetail": [
+    "예측",
+    "정답",
+    "손실",
+    "최적화"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

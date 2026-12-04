@@ -1,0 +1,104 @@
+{
+  "id": "AI-110",
+  "sourceId": "AI-110",
+  "domain": "AI",
+  "title": "ACP(Agentic Commerce Protocol)",
+  "english": "Agentic Commerce Protocol",
+  "definition": "구매자와 AI 에이전트, 판매자가 체크아웃 상태와 구매자 선택 및 결제에 필요한 정보를 교환해 구매를 완료하는 공개 규약.",
+  "sourceDefinition": "AI 에이전트의 안전한 결제와 거래를 지원하는 개방형 결제 프로토콜.",
+  "keywords": [
+    "세션 생성",
+    "갱신",
+    "구매 확인",
+    "완료·동기화"
+  ],
+  "diagrams": [
+    {
+      "title": "ACP(Agentic Commerce Protocol) 구성도",
+      "file": "architecture.svg",
+      "alt": "에이전트와 판매자가 세션 상태를 교환하며, 최종 주문 결과는 판매자가 관리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "세션 생성",
+      "description": "선택한 상품으로 판매자 체크아웃 시작"
+    },
+    {
+      "category": "02",
+      "element": "갱신",
+      "description": "수량·배송·구매자 선택을 반영하고 확정 금액 확인"
+    },
+    {
+      "category": "03",
+      "element": "구매 확인",
+      "description": "사용자 의사와 지원 결제 방식 확인"
+    },
+    {
+      "category": "04",
+      "element": "완료·동기화",
+      "description": "판매자가 결제 결과와 주문 상태를 반환"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "에이전트",
+        "판매자"
+      ],
+      "rows": [
+        [
+          "주요 역할",
+          "구매자 선택 수집, 체크아웃 표시",
+          "가격·재고·배송과 구매 상태 관리"
+        ],
+        [
+          "결과",
+          "승인된 요청 전달",
+          "결제 처리 결과와 주문 반환"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-110",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "ACP — Checkout",
+      "url": "https://www.agenticcommerce.dev/docs/reference/checkout",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "판매자가 체크아웃 세션의 가격·세금·배송·재고 상태를 관리한다. 결제 위임은 지원되는 방식과 사용자의 승인 범위에 따른다.",
+  "purpose": "판매자의 체크아웃을 AI 대화에서 일관된 방식으로 연결",
+  "summary": "구매자와 AI 에이전트, 판매자가 체크아웃 상태와 구매자 선택 및 결제에 필요한 정보를 교환해 구매를 완료하는 공개 규약. 판매자가 체크아웃 세션의 가격·세금·배송·재고 상태를 관리한다. 결제 위임은 지원되는 방식과 사용자의 승인 범위에 따른다.",
+  "advantages": [
+    "기존 판매자 백엔드에서 거래 상태를 유지하면서 에이전트 채널을 연결"
+  ],
+  "limitations": [
+    "지원 버전·결제 방식·판매자 개입 요구를 확인해야 함"
+  ],
+  "mnemonic": "세갱확완",
+  "mnemonicDetail": [
+    "세션 생성",
+    "갱신",
+    "구매 확인",
+    "완료·동기화"
+  ],
+  "drawingSteps": [
+    "구매자 / AI 에이전트 / 판매자 / 결제 제공자",
+    "에이전트와 판매자가 세션 상태를 교환하며, 최종 주문 결과는 판매자가 관리한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

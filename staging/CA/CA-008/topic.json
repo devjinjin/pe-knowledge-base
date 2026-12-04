@@ -1,0 +1,24 @@
+{
+  "id": "CA-008",
+  "sourceId": "CA-008",
+  "domain": "CA",
+  "title": "캐시 일관성 (Cache Coherence)",
+  "english": "",
+  "definition": "공유 메모리 시스템에서 각 클라이언트 또는 프로세서가 가진 로컬 캐시 간의 데이터 일관성을 유지하는 특성.",
+  "sourceDefinition": "공유 메모리 시스템에서 각 클라이언트 또는 프로세서가 가진 로컬 캐시 간의 데이터 일관성을 유지하는 특성.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-008",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

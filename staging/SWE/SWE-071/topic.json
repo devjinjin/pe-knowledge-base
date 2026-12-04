@@ -1,0 +1,98 @@
+{
+  "id": "SWE-071",
+  "sourceId": "SWE-071",
+  "domain": "SWE",
+  "category": "SW 규모·사업비",
+  "title": "소프트웨어 규모 산정",
+  "english": "",
+  "definition": "소프트웨어 규모파악을 통한 소요 공수와 투입자원 및 소요 기간을 파악하여 실행 가능한 계획 수립을 위한 비용 산정 과정.",
+  "sourceDefinition": "소프트웨어 규모파악을 통한 소요 공수와 투입자원 및 소요 기간을 파악하여 실행 가능한 계획 수립을 위한 비용 산정 과정.",
+  "importance": "상",
+  "keywords": [
+    "SW 규모·사업비",
+    "기능점수",
+    "코드 줄 수",
+    "경계",
+    "단위",
+    "추정"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 규모 산정 구성도",
+      "file": "architecture.svg",
+      "alt": "소프트웨어 규모 산정 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "경계",
+      "description": "규모 측정 범위 정의"
+    },
+    {
+      "category": "02",
+      "element": "단위",
+      "description": "측정 목적에 맞는 방법 선정"
+    },
+    {
+      "category": "03",
+      "element": "추정",
+      "description": "가정과 산정 근거 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "기능점수",
+        "코드 줄 수"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "사용자 기능",
+          "구현 크기"
+        ],
+        [
+          "활용·사례",
+          "요구가 식별된 시점",
+          "구현 후 측정"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-071 / Scan_20261121_225734.pdf 14페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "규모와 소요 공수 및 비용을 구분한다.",
+  "purpose": "가정과 산정 근거 기록",
+  "summary": "경계: 규모 측정 범위 정의 / 단위: 측정 목적에 맞는 방법 선정 / 추정: 가정과 산정 근거 기록",
+  "advantages": [
+    "검토 초점: 기능점수 - 사용자 기능"
+  ],
+  "limitations": [
+    "규모와 소요 공수 및 비용을 구분한다."
+  ],
+  "drawingSteps": [
+    "경계 → 단위 → 추정",
+    "규모와 소요 공수 및 비용을 구분한다."
+  ],
+  "mnemonic": "경단추",
+  "mnemonicDetail": [
+    "경계",
+    "단위",
+    "추정"
+  ],
+  "diagramType": "process"
+}

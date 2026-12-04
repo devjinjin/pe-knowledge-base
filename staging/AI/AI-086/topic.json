@@ -1,0 +1,104 @@
+{
+  "id": "AI-086",
+  "sourceId": "AI-086",
+  "domain": "AI",
+  "title": "프롬프트 인젝션",
+  "english": "Prompt Injection",
+  "definition": "사용자 입력 또는 외부 콘텐츠가 LLM의 지시 해석에 영향을 주어 애플리케이션이 의도하지 않은 출력이나 동작을 유발하는 위험.",
+  "sourceDefinition": "공격자가 조작된 지시문을 입력하거나 외부 콘텐츠에 삽입하여 모델의 정상 동작을 유도·변경하는 공격.",
+  "keywords": [
+    "출처 구분",
+    "입력 처리",
+    "권한 검증",
+    "실행 통제"
+  ],
+  "diagrams": [
+    {
+      "title": "프롬프트 인젝션 구성도",
+      "file": "architecture.svg",
+      "alt": "모델의 행동 제안은 실행 권한이 아니다. 실행 여부는 앱 정책이 결정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "출처 구분",
+      "description": "시스템 정책과 사용자·외부 데이터를 구별"
+    },
+    {
+      "category": "02",
+      "element": "입력 처리",
+      "description": "참조 자료를 데이터로 표시하고 출처를 추적"
+    },
+    {
+      "category": "03",
+      "element": "권한 검증",
+      "description": "허용된 행동과 인자 및 사용자 권한을 앱이 검증"
+    },
+    {
+      "category": "04",
+      "element": "실행 통제",
+      "description": "부작용이 큰 작업은 정책 심사와 승인·감사 적용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "직접 인젝션",
+        "간접 인젝션"
+      ],
+      "rows": [
+        [
+          "유입 경로",
+          "사용자가 모델에 전달한 입력",
+          "검색 문서·도구 응답 등 참조 자료"
+        ],
+        [
+          "주요 방어 관점",
+          "요청 검증과 모델로부터 실행 정책 분리",
+          "외부 출처 통제와 승인·최소 권한"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-086",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "OWASP GenAI — Prompt Injection",
+      "url": "https://genai.owasp.org/glossary/prompt-injection/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "직접형과 간접형은 지시가 유입되는 경로가 다르다. 검색 문서와 도구 응답도 신뢰할 수 없는 데이터로 취급하고, 도구 실행 허용 여부는 별도 정책이 결정해야 한다.",
+  "purpose": "외부 입력이 앱의 권한과 행동을 임의로 바꾸는 위험을 줄임",
+  "summary": "사용자 입력 또는 외부 콘텐츠가 LLM의 지시 해석에 영향을 주어 애플리케이션이 의도하지 않은 출력이나 동작을 유발하는 위험. 직접형과 간접형은 지시가 유입되는 경로가 다르다. 검색 문서와 도구 응답도 신뢰할 수 없는 데이터로 취급하고, 도구 실행 허용 여부는 별도 정책이 결정해야 한다.",
+  "advantages": [
+    "입력 출처와 실행 권한을 독립적으로 관리해 피해 범위를 줄일 수 있음"
+  ],
+  "limitations": [
+    "지시와 데이터가 함께 해석되는 특성상 입력 필터만으로 완전 방지하기 어려움"
+  ],
+  "mnemonic": "출입권실",
+  "mnemonicDetail": [
+    "출처 구분",
+    "입력 처리",
+    "권한 검증",
+    "실행 통제"
+  ],
+  "drawingSteps": [
+    "사용자 입력 / 문서·도구 응답 / LLM / 앱 정책 경계 / 허용된 실행",
+    "모델의 행동 제안은 실행 권한이 아니다. 실행 여부는 앱 정책이 결정한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 공개 연구 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

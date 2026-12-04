@@ -1,0 +1,98 @@
+{
+  "id": "SWE-055",
+  "sourceId": "SWE-055",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "리그레션 테스트(Regression Testing)",
+  "english": "Regression Testing",
+  "definition": "프로그램 수정·확장 후 변경 부분만 테스트하는 것이 아니라 기존 기능도 같이 테스트하여 오류를 검증하는 테스트.",
+  "sourceDefinition": "프로그램 수정·확장 후 변경 부분만 테스트하는 것이 아니라 기존 기능도 같이 테스트하여 오류를 검증하는 테스트.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "재테스트",
+    "회귀",
+    "영향 분석",
+    "케이스 선정",
+    "재실행"
+  ],
+  "diagrams": [
+    {
+      "title": "리그레션 테스트(Regression Testing) 구성도",
+      "file": "architecture.svg",
+      "alt": "리그레션 테스트(Regression Testing) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "영향 분석",
+      "description": "변경의 파급 범위 식별"
+    },
+    {
+      "category": "02",
+      "element": "케이스 선정",
+      "description": "정상 기능과 통합 경로 선택"
+    },
+    {
+      "category": "03",
+      "element": "재실행",
+      "description": "기존 동작 유지 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "재테스트",
+        "회귀"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "수정 결함",
+          "변경 부작용"
+        ],
+        [
+          "활용·사례",
+          "원 실패 재현 조건",
+          "연관 기능"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-055 / Scan_20261121_225734.pdf 10페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "변경 위험에 따라 핵심 회귀 범위를 조정한다.",
+  "purpose": "기존 동작 유지 확인",
+  "summary": "영향 분석: 변경의 파급 범위 식별 / 케이스 선정: 정상 기능과 통합 경로 선택 / 재실행: 기존 동작 유지 확인",
+  "advantages": [
+    "검토 초점: 재테스트 - 수정 결함"
+  ],
+  "limitations": [
+    "변경 위험에 따라 핵심 회귀 범위를 조정한다."
+  ],
+  "drawingSteps": [
+    "영향 분석 → 케이스 선정 → 재실행",
+    "변경 위험에 따라 핵심 회귀 범위를 조정한다."
+  ],
+  "mnemonic": "영케재",
+  "mnemonicDetail": [
+    "영향 분석",
+    "케이스 선정",
+    "재실행"
+  ],
+  "diagramType": "process"
+}

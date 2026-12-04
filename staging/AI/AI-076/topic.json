@@ -1,0 +1,96 @@
+{
+  "id": "AI-076",
+  "sourceId": "AI-076",
+  "domain": "AI",
+  "title": "정밀도(Precision)",
+  "english": "Precision",
+  "definition": "양성으로 예측한 표본 중 실제 양성인 표본의 비율.",
+  "sourceDefinition": "모델이 정답이라고 예측한 결과 중 실제 정답인 비율.",
+  "keywords": [
+    "분자",
+    "분모",
+    "활용"
+  ],
+  "diagrams": [
+    {
+      "title": "정밀도(Precision) 구성도",
+      "file": "architecture.svg",
+      "alt": "분모는 예측 양성 열의 TP + FP다. FP가 늘면 다른 조건이 같을 때 정밀도가 낮아진다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분자",
+      "description": "실제로도 양성인 TP"
+    },
+    {
+      "category": "02",
+      "element": "분모",
+      "description": "모델이 양성으로 예측한 TP + FP"
+    },
+    {
+      "category": "03",
+      "element": "활용",
+      "description": "오탐 비용이 높은 과업에서 FP와 함께 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "정밀도",
+        "재현율"
+      ],
+      "rows": [
+        [
+          "분모",
+          "예측 양성 TP + FP",
+          "실제 양성 TP + FN"
+        ],
+        [
+          "놓치는 오류",
+          "FN은 직접 반영되지 않음",
+          "FP는 직접 반영되지 않음"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-076",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google ML Crash Course — Classification metrics",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "TP=8, FP=3이면 정밀도는 8/(8+3) ≈ 72.7%다. 예측 양성이 0개이면 분모가 0이므로 지표 처리 규칙을 명시한다.",
+  "purpose": "양성 판정의 신뢰도와 거짓 양성 부담 평가",
+  "summary": "양성으로 예측한 표본 중 실제 양성인 표본의 비율. TP=8, FP=3이면 정밀도는 8/(8+3) ≈ 72.7%다. 예측 양성이 0개이면 분모가 0이므로 지표 처리 규칙을 명시한다.",
+  "advantages": [
+    "양성 경보 가운데 실제 적중 비중을 정량화"
+  ],
+  "limitations": [
+    "양성 예측을 과도하게 줄이면 높은 정밀도에도 실제 양성을 놓칠 수 있음"
+  ],
+  "mnemonic": "적예오",
+  "mnemonicDetail": [
+    "분자",
+    "분모",
+    "활용"
+  ],
+  "drawingSteps": [
+    "분모는 예측 양성 열의 TP + FP다. FP가 늘면 다른 조건이 같을 때 정밀도가 낮아진다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 참고 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

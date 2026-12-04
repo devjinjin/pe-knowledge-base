@@ -1,0 +1,104 @@
+{
+  "id": "AI-103",
+  "sourceId": "AI-103",
+  "domain": "AI",
+  "title": "AI 슈퍼컴퓨팅 플랫폼",
+  "english": "AI Supercomputing Platform",
+  "definition": "여러 가속기 노드, 고속 통신망, 공유 스토리지와 운영 소프트웨어를 통합해 대규모 AI 학습과 추론을 병렬 처리하는 플랫폼.",
+  "sourceDefinition": "GPU·NPU 등의 가속기와 고속 네트워크·스토리지를 결합하여 대규모 AI 학습·추론을 병렬 처리하는 고성능 컴퓨팅 플랫폼.",
+  "keywords": [
+    "가속 노드",
+    "컴퓨트 패브릭",
+    "스토리지",
+    "관리 계층"
+  ],
+  "diagrams": [
+    {
+      "title": "AI 슈퍼컴퓨팅 플랫폼 구성도",
+      "file": "architecture.svg",
+      "alt": "노드 간 통신과 스토리지 I/O가 연산 활용률을 좌우할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "가속 노드",
+      "description": "GPU·NPU 등으로 행렬 연산을 병렬 처리"
+    },
+    {
+      "category": "02",
+      "element": "컴퓨트 패브릭",
+      "description": "노드 간 집단 통신과 상태 교환 지원"
+    },
+    {
+      "category": "03",
+      "element": "스토리지",
+      "description": "데이터 공급과 체크포인트 읽기·쓰기"
+    },
+    {
+      "category": "04",
+      "element": "관리 계층",
+      "description": "작업 스케줄링·장애 처리·텔레메트리 수행"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "컴퓨트 패브릭",
+        "스토리지 경로"
+      ],
+      "rows": [
+        [
+          "주요 데이터",
+          "가속기 간 학습 상태 등",
+          "학습 자료와 체크포인트"
+        ],
+        [
+          "핵심 지표",
+          "노드 간 지연·대역폭",
+          "I/O 처리량과 동시 접근"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-103",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NVIDIA DGX SuperPOD Reference Architecture",
+      "url": "https://docs.nvidia.com/dgx-superpod/reference-architecture-scalable-infrastructure-b200/latest/dgx-superpod-architecture.html",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "분산 학습은 연산뿐 아니라 노드 간 통신과 데이터 읽기 및 체크포인트 저장에도 제약을 받는다.",
+  "purpose": "대규모 워크로드에서 연산 자원과 데이터 이동의 병목 완화",
+  "summary": "여러 가속기 노드, 고속 통신망, 공유 스토리지와 운영 소프트웨어를 통합해 대규모 AI 학습과 추론을 병렬 처리하는 플랫폼. 분산 학습은 연산뿐 아니라 노드 간 통신과 데이터 읽기 및 체크포인트 저장에도 제약을 받는다.",
+  "advantages": [
+    "여러 노드로 모델 학습과 추론의 처리 규모 확장"
+  ],
+  "limitations": [
+    "노드 수 증가에 따라 통신·전력·장애 관리 비용도 늘어날 수 있음"
+  ],
+  "mnemonic": "가컴스관",
+  "mnemonicDetail": [
+    "가속 노드",
+    "컴퓨트 패브릭",
+    "스토리지",
+    "관리 계층"
+  ],
+  "drawingSteps": [
+    "가속 노드 A / 가속 노드 B / 컴퓨트 패브릭 / 공유 스토리지 / 운영 관리",
+    "노드 간 통신과 스토리지 I/O가 연산 활용률을 좌우할 수 있다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "CA-004",
+  "sourceId": "CA-004",
+  "domain": "CA",
+  "title": "Pipeline (파이프라인)",
+  "english": "",
+  "definition": "CPU의 명령어 처리를 여러 작업 단계로 나누고 중첩 수행하여 단위 시간당 처리하는 명령어 수를 높이는 CPU 처리 기술.",
+  "sourceDefinition": "CPU의 명령어 처리를 여러 작업 단계로 나누고 중첩 수행하여 단위 시간당 처리하는 명령어 수를 높이는 CPU 처리 기술.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-004",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

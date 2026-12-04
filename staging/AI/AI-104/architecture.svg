@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">AI 네이티브 개발 플랫폼 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">AI 네이티브 개발 플랫폼 구성도</text>
+<path d="M221 80L304 80" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M506 80L594 80" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M796 80L879 80" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M207.697 111L462.303 201" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M434.572 111L520.428 201" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M665.428 111L579.572 201" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M892.303 111L637.697 201" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="20" y="50" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="76" text-anchor="middle" font-size="19">요구·설계</text>
+<text x="120" y="98" text-anchor="middle" font-size="14">목표·수용 기준</text>
+<rect x="305" y="50" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="405" y="76" text-anchor="middle" font-size="19">구현 지원</text>
+<text x="405" y="98" text-anchor="middle" font-size="14">변경과 테스트 작성</text>
+<rect x="595" y="50" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="695" y="76" text-anchor="middle" font-size="19">검증 게이트</text>
+<text x="695" y="98" text-anchor="middle" font-size="14">자동 시험·사람 검토</text>
+<rect x="880" y="50" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="980" y="76" text-anchor="middle" font-size="19">배포·운영</text>
+<text x="980" y="98" text-anchor="middle" font-size="14">승인과 관측</text>
+<rect x="450" y="202" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="550" y="228" text-anchor="middle" font-size="19">공유 개발 문맥</text>
+<text x="550" y="250" text-anchor="middle" font-size="14">저장소·이슈·검증 기록</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">공유 문맥을 생명주기 각 단계에 재사용하고 운영 결과를 다시 기록한다.</text>
+</g>
+</svg>

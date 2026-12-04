@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 348" role="img" aria-labelledby="title">
+<title id="title">인공지능 적대적 공격 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="348" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="24">인공지능 적대적 공격 구성도</text>
+<path d="M256 82L429 82" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M256 228L429 228" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M631 99.1465L859 137.853" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M631 210.853L859 172.147" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="55" y="52" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="155" y="78" text-anchor="middle" font-size="19">학습 시점</text>
+<text x="155" y="99" text-anchor="middle" font-size="14">데이터 무결성 위험</text>
+<rect x="55" y="198" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="155" y="224" text-anchor="middle" font-size="19">추론 시점</text>
+<text x="155" y="245" text-anchor="middle" font-size="14">입력 처리 무결성 위험</text>
+<rect x="430" y="52" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="530" y="78" text-anchor="middle" font-size="19">공급망 통제</text>
+<text x="530" y="99" text-anchor="middle" font-size="14">출처·승인·식별</text>
+<rect x="430" y="198" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="530" y="224" text-anchor="middle" font-size="19">실행 경계 통제</text>
+<text x="530" y="245" text-anchor="middle" font-size="14">권한·관측</text>
+<rect x="860" y="125" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="960" y="151" text-anchor="middle" font-size="19">관측·복구</text>
+<text x="960" y="172" text-anchor="middle" font-size="14">기준 모델 검증</text>
+<rect x="25" y="293" width="1070" height="38" rx="7" fill="#e0efee"/>
+<text x="560" y="318" text-anchor="middle" font-size="16">학습 데이터와 추론 환경은 서로 다른 방어 지점이다.</text>
+</g>
+</svg>

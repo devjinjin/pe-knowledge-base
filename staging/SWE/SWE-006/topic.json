@@ -1,0 +1,103 @@
+{
+  "id": "SWE-006",
+  "sourceId": "SWE-006",
+  "domain": "SWE",
+  "category": "객체지향 설계",
+  "title": "다형성(Polymorphism)",
+  "english": "Polymorphism",
+  "definition": "공통 타입으로 호출해도 실행 시 구체 객체에 맞는 동작을 선택할 수 있는 성질.",
+  "sourceDefinition": "동일 인터페이스 호출에 객체의 실제 타입별로 서로 다른 동작을 수행하는 객체지향 특성이며, 같은 함수 이름으로 여러 메시지를 만들 수 있는 개념.",
+  "importance": "상",
+  "keywords": [
+    "객체지향 설계",
+    "공통 계약",
+    "구체 구현",
+    "객체 제공",
+    "동적 호출"
+  ],
+  "diagrams": [
+    {
+      "title": "다형성(Polymorphism) 구성도",
+      "file": "architecture.svg",
+      "alt": "다형성(Polymorphism) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "공통 계약",
+      "description": "인터페이스에 호출 규약 명시"
+    },
+    {
+      "category": "02",
+      "element": "구체 구현",
+      "description": "타입별 동작을 구현"
+    },
+    {
+      "category": "03",
+      "element": "객체 제공",
+      "description": "호출자가 공통 타입으로 참조"
+    },
+    {
+      "category": "04",
+      "element": "동적 호출",
+      "description": "수신 객체에 맞는 메서드 실행"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "오버라이딩",
+        "오버로딩"
+      ],
+      "rows": [
+        [
+          "선택 근거",
+          "실행 시 수신 객체의 실제 타입",
+          "호출 인자의 형식과 메서드 시그니처"
+        ],
+        [
+          "구현 관계",
+          "상속 또는 인터페이스 구현",
+          "같은 이름의 여러 시그니처"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-006 / Scan_20261121_225734.pdf 2페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의를 유지한 학습용 상세 답안 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "purpose": "호출자의 조건 분기 없이 구현별 동작 적용",
+  "background": "구현이 달라도 공통 계약의 사전·사후 조건을 지킨다",
+  "summary": "공통 타입으로 호출해도 실행 시 구체 객체에 맞는 동작을 선택할 수 있는 성질.",
+  "advantages": [
+    "새 타입을 기존 호출부와 연결하기 쉬움"
+  ],
+  "limitations": [
+    "실제 수신 타입을 추적해야 할 수 있음"
+  ],
+  "drawingSteps": [
+    "공통 계약 → 구체 구현 → 객체 제공 → 동적 호출",
+    "구현이 달라도 공통 계약의 사전·사후 조건을 지킨다"
+  ],
+  "mnemonic": "계구객호",
+  "mnemonicDetail": [
+    "공통 계약",
+    "구체 구현",
+    "객체 제공",
+    "동적 호출"
+  ],
+  "diagramType": "process"
+}

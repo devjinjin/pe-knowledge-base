@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">MAS(Multi-Agent System) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="33" text-anchor="middle" font-size="23">MAS(Multi-Agent System) 구성도</text>
+<path d="M223 165L284 165" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M486 137.138L574 112.862" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M486 194.255L574 219.745" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M776 111.667L877 138.333" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M776 221L877 193" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="22" y="135" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="122" y="161" text-anchor="middle" font-size="19">공동 과업</text>
+<text x="122" y="183" text-anchor="middle" font-size="14">목표·제약</text>
+<rect x="285" y="135" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="385" y="161" text-anchor="middle" font-size="19">조정 에이전트</text>
+<text x="385" y="183" text-anchor="middle" font-size="14">역할과 입력 분배</text>
+<rect x="575" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="675" y="81" text-anchor="middle" font-size="19">분석 에이전트</text>
+<text x="675" y="103" text-anchor="middle" font-size="14">자료 해석</text>
+<rect x="575" y="219" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="675" y="245" text-anchor="middle" font-size="19">검토 에이전트</text>
+<text x="675" y="267" text-anchor="middle" font-size="14">별도 품질 검토</text>
+<rect x="878" y="135" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="978" y="161" text-anchor="middle" font-size="19">결과 통합</text>
+<text x="978" y="183" text-anchor="middle" font-size="14">충돌·완료 확인</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">중앙 조정 방식의 예시. 여러 에이전트가 역할·중간 결과를 나눈다.</text>
+</g>
+</svg>

@@ -1,0 +1,99 @@
+{
+  "id": "AI-045",
+  "sourceId": "AI-045",
+  "domain": "AI",
+  "title": "어텐션 메커니즘",
+  "english": "Attention Mechanism",
+  "definition": "질의와 키의 관련도를 가중치로 바꾸어 값 벡터를 선택적으로 집계하는 기법.",
+  "sourceDefinition": "Query와 Key의 연관도를 계산하고 Value를 가중합하여 중요한 정보에 집중하도록 하는 신경망 연산.",
+  "keywords": [
+    "Q·K·V 준비",
+    "점수 계산",
+    "가중치 정규화",
+    "값 집계"
+  ],
+  "diagrams": [
+    {
+      "title": "어텐션 메커니즘 구성도",
+      "file": "architecture.svg",
+      "alt": "어텐션 메커니즘 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "Q·K·V 준비",
+      "description": "질의·키·값 벡터 준비"
+    },
+    {
+      "category": "02",
+      "element": "점수 계산",
+      "description": "스케일 내적으로 관련도 계산"
+    },
+    {
+      "category": "03",
+      "element": "가중치 정규화",
+      "description": "필요한 마스크와 소프트맥스 적용"
+    },
+    {
+      "category": "04",
+      "element": "값 집계",
+      "description": "값 벡터의 가중합 산출"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "자기 어텐션",
+        "교차 어텐션"
+      ],
+      "rows": [
+        [
+          "질의 출처",
+          "현재 시퀀스",
+          "현재 시퀀스"
+        ],
+        [
+          "키·값 출처",
+          "질의와 동일한 시퀀스",
+          "별도 시퀀스 또는 표현"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-045",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "스케일 내적으로 관련도 계산 / 값 벡터의 가중합 산출",
+  "purpose": "관련 정보에 높은 가중치 부여",
+  "summary": "질의와 키의 관련도를 가중치로 바꾸어 값 벡터를 선택적으로 집계하는 기법.",
+  "advantages": [
+    "입력에 따라 참조 정보 선택"
+  ],
+  "limitations": [
+    "긴 입력에서 메모리 및 연산 부담"
+  ],
+  "mnemonic": "준점정집",
+  "mnemonicDetail": [
+    "Q·K·V 준비",
+    "점수 계산",
+    "가중치 정규화",
+    "값 집계"
+  ],
+  "drawingSteps": [
+    "Q·K·V 준비 → 점수 계산 → 가중치 정규화 → 값 집계"
+  ],
+  "verificationNotes": [
+    "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
+  ],
+  "diagramType": "process"
+}

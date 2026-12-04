@@ -1,0 +1,24 @@
+{
+  "id": "CA-016",
+  "sourceId": "CA-016",
+  "domain": "CA",
+  "title": "결함 허용 시스템 (FTS, Fault Tolerant System)",
+  "english": "",
+  "definition": "하드웨어 또는 소프트웨어에 결함이나 고장이 발생하더라도 정상 또는 부분적인 기능을 수행할 수 있는 시스템.",
+  "sourceDefinition": "하드웨어 또는 소프트웨어에 결함이나 고장이 발생하더라도 정상 또는 부분적인 기능을 수행할 수 있는 시스템.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-016",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

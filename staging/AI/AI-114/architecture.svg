@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">소버린 AI(Sovereign AI) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="33" text-anchor="middle" font-size="23">소버린 AI(Sovereign AI) 구성도</text>
+<rect x="12" y="48" width="560" height="237" rx="8" fill="#f0f8f7" stroke="#008f86" stroke-dasharray="6 4"/>
+<path d="M120 55V49H665V116L829 164" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M120 272V286H665V212L829 164" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M559 102.691L829 147.309" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M559 224.523L829 180.477" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="20" y="56" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="82" text-anchor="middle" font-size="19">데이터</text>
+<text x="120" y="104" text-anchor="middle" font-size="14">저장·접근·이전</text>
+<rect x="20" y="211" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="237" text-anchor="middle" font-size="19">모델</text>
+<text x="120" y="259" text-anchor="middle" font-size="14">이용권·교체</text>
+<rect x="358" y="56" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="458" y="82" text-anchor="middle" font-size="19">컴퓨팅</text>
+<text x="458" y="104" text-anchor="middle" font-size="14">배치·복구 권한</text>
+<rect x="358" y="211" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="458" y="237" text-anchor="middle" font-size="19">인력·정책</text>
+<text x="458" y="259" text-anchor="middle" font-size="14">현지 역량과 책임</text>
+<ellipse cx="930" cy="164" rx="100" ry="31" fill="#e0efee" stroke="#009b91"/>
+<text x="930" y="160" text-anchor="middle" font-size="19">AI 운영 결정권</text>
+<text x="930" y="182" text-anchor="middle" font-size="14">자국 요구에 맞는 통제</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">물리적 위치뿐 아니라 접근, 운영, 변경, 이전에 관한 결정권을 확인한다.</text>
+</g>
+</svg>

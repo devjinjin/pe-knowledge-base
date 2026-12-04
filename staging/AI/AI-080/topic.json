@@ -1,0 +1,103 @@
+{
+  "id": "AI-080",
+  "sourceId": "AI-080",
+  "domain": "AI",
+  "title": "편향(Bias)",
+  "english": "AI Bias",
+  "definition": "데이터·모델·운영 환경 및 사람의 판단에 의해 AI의 결과가 특정 방향이나 집단에 체계적으로 치우치는 현상.",
+  "sourceDefinition": "개인이나 집단의 사전적인 관점·선입견 또는 데이터·모델의 구조적 영향으로 판단이 특정 방향으로 치우치는 경향.",
+  "keywords": [
+    "원인 파악",
+    "분해 평가",
+    "완화",
+    "재평가"
+  ],
+  "diagrams": [
+    {
+      "title": "편향(Bias) 구성도",
+      "file": "architecture.svg",
+      "alt": "전체 성능과 집단별 성능을 같이 평가하고 완화 후 다시 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "원인 파악",
+      "description": "표본 수집·레이블·목표함수·운영 맥락 검토"
+    },
+    {
+      "category": "02",
+      "element": "분해 평가",
+      "description": "전체 지표와 집단별 표본 수·오류율 비교"
+    },
+    {
+      "category": "03",
+      "element": "완화",
+      "description": "대표성 보강·레이블 검토·결정 규칙 조정 등 선택"
+    },
+    {
+      "category": "04",
+      "element": "재평가",
+      "description": "개선 전후 품질과 집단별 영향 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "시스템적 편향",
+        "계산·통계적 편향"
+      ],
+      "rows": [
+        [
+          "발생 예",
+          "제도와 업무 관행으로 일부 집단의 경험이 데이터에 덜 기록됨",
+          "대표성이 낮은 표본이나 부적합한 목표로 집단별 오류가 달라짐"
+        ],
+        [
+          "점검 대상",
+          "수집·배치 환경과 업무 절차",
+          "표본 분포·레이블·평가 지표"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-080",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIST SP 1270 — Identifying and Managing Bias in AI",
+      "url": "https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "NIST SP 1270은 시스템적 편향, 계산·통계적 편향, 인간 인지 편향을 구분한다. 실제 관리에서는 데이터 수집부터 시스템 운영까지 영향을 살펴야 한다.",
+  "purpose": "집단별 오류와 불리한 영향을 발견하고 원인에 맞는 완화책 적용",
+  "summary": "데이터·모델·운영 환경 및 사람의 판단에 의해 AI의 결과가 특정 방향이나 집단에 체계적으로 치우치는 현상. NIST SP 1270은 시스템적 편향, 계산·통계적 편향, 인간 인지 편향을 구분한다. 실제 관리에서는 데이터 수집부터 시스템 운영까지 영향을 살펴야 한다.",
+  "advantages": [
+    "전체 평균이 가리는 집단별 영향을 드러냄"
+  ],
+  "limitations": [
+    "표본 수가 작거나 공정성 기준이 충돌할 수 있어 업무 맥락과 불확실성 검토 필요"
+  ],
+  "mnemonic": "원분완재",
+  "mnemonicDetail": [
+    "원인 파악",
+    "분해 평가",
+    "완화",
+    "재평가"
+  ],
+  "drawingSteps": [
+    "전체 성능과 집단별 성능을 같이 평가하고 완화 후 다시 확인한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 참고 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

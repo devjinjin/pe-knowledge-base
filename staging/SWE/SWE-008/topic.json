@@ -1,0 +1,103 @@
+{
+  "id": "SWE-008",
+  "sourceId": "SWE-008",
+  "domain": "SWE",
+  "category": "SW 개발방법론",
+  "title": "테일러링(Tailoring)",
+  "english": "Tailoring",
+  "definition": "표준 개발 프로세스의 활동과 산출물을 프로젝트 규모·위험·계약 조건에 맞게 선택하고 조정하는 활동.",
+  "sourceDefinition": "조직의 표준 프로세스를 커스터마이징하여 프로젝트 요건에 맞게 적합한 프로세스를 얻는 과정으로, 프로젝트 규모·특성·위험에 맞춰 표준 방법론과 산출물을 조정하는 활동.",
+  "importance": "상",
+  "keywords": [
+    "SW 개발방법론",
+    "표준 확인",
+    "조건 분석",
+    "조정 설계",
+    "승인 관리"
+  ],
+  "diagrams": [
+    {
+      "title": "테일러링(Tailoring) 구성도",
+      "file": "architecture.svg",
+      "alt": "테일러링(Tailoring) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "표준 확인",
+      "description": "의무 절차와 재량 항목 구분"
+    },
+    {
+      "category": "02",
+      "element": "조건 분석",
+      "description": "규모·위험·계약 영향 평가"
+    },
+    {
+      "category": "03",
+      "element": "조정 설계",
+      "description": "활동·산출물·심사 수준 결정"
+    },
+    {
+      "category": "04",
+      "element": "승인 관리",
+      "description": "근거를 기록하고 변경을 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "표준 프로세스",
+        "테일러링 결과"
+      ],
+      "rows": [
+        [
+          "적용 범위",
+          "조직의 공통 기준",
+          "특정 프로젝트의 수행 기준"
+        ],
+        [
+          "변경 관리",
+          "조직 수준으로 승인",
+          "제외·대체 근거를 프로젝트에 기록"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-008 / Scan_20261121_225734.pdf 3페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의를 유지한 학습용 상세 답안 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "purpose": "필수 통제를 유지하면서 불필요한 절차 비용을 줄임",
+  "background": "법령·계약상 필수 항목은 조정 여부를 별도로 확인",
+  "summary": "표준 개발 프로세스의 활동과 산출물을 프로젝트 규모·위험·계약 조건에 맞게 선택하고 조정하는 활동.",
+  "advantages": [
+    "프로젝트 위험에 맞는 관리 수준 확보"
+  ],
+  "limitations": [
+    "조정 근거가 약하면 필수 통제를 누락할 수 있음"
+  ],
+  "drawingSteps": [
+    "표준 확인 → 조건 분석 → 조정 설계 → 승인 관리",
+    "법령·계약상 필수 항목은 조정 여부를 별도로 확인"
+  ],
+  "mnemonic": "확분조승",
+  "mnemonicDetail": [
+    "표준 확인",
+    "조건 분석",
+    "조정 설계",
+    "승인 관리"
+  ],
+  "diagramType": "process"
+}

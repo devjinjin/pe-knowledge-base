@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 370" role="img" aria-labelledby="title">
+<title id="title">튜링 테스트 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="370" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">튜링 테스트 구성도</text>
+<path d="M231 167L334 167" stroke="#64748b" stroke-width="2" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M536 140.879L624 118.121" stroke="#64748b" stroke-width="2" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M536 192.772L624 215.228" stroke="#64748b" stroke-width="2" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M826 120.477L890 138.523" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 212.902L890 195.098" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="30" y="137" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="130" y="163" text-anchor="middle" font-size="19">평가자</text>
+<text x="130" y="185" text-anchor="middle" font-size="14">상대의 정체를 모름</text>
+<rect x="335" y="137" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="435" y="163" text-anchor="middle" font-size="19">문자 채널</text>
+<text x="435" y="185" text-anchor="middle" font-size="14">질문과 응답</text>
+<ellipse cx="725" cy="92" rx="100" ry="32" fill="#e8eaed" stroke="#64748b"/>
+<text x="725" y="88" text-anchor="middle" font-size="19">응답자 A</text>
+<text x="725" y="110" text-anchor="middle" font-size="14">사람 또는 기계</text>
+<ellipse cx="725" cy="241" rx="100" ry="32" fill="#e8eaed" stroke="#64748b"/>
+<text x="725" y="237" text-anchor="middle" font-size="19">응답자 B</text>
+<text x="725" y="259" text-anchor="middle" font-size="14">나머지 한쪽</text>
+<rect x="891" y="137" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="991" y="163" text-anchor="middle" font-size="19">판정</text>
+<text x="991" y="185" text-anchor="middle" font-size="14">누가 기계인지 추정</text>
+<rect x="25" y="318" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="341" text-anchor="middle" font-size="16">판정은 주어진 대화 조건에서의 구별 가능성을 평가한다.</text>
+</g>
+</svg>

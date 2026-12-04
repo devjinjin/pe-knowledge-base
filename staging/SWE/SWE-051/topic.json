@@ -1,0 +1,98 @@
+{
+  "id": "SWE-051",
+  "sourceId": "SWE-051",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "테스트 오라클(Test Oracle)",
+  "english": "Test Oracle",
+  "definition": "실제 테스트 결과가 기대했던 결과인가를 판단하거나 분석하는 메커니즘으로, 결과의 옳고 그름을 판단하기 위한 기대값·규칙·참조 모델.",
+  "sourceDefinition": "실제 테스트 결과가 기대했던 결과인가를 판단하거나 분석하는 메커니즘으로, 결과의 옳고 그름을 판단하기 위한 기대값·규칙·참조 모델.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "명세 오라클",
+    "참조 구현",
+    "근거",
+    "관찰",
+    "판정"
+  ],
+  "diagrams": [
+    {
+      "title": "테스트 오라클(Test Oracle) 구성도",
+      "file": "architecture.svg",
+      "alt": "테스트 오라클(Test Oracle) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "근거",
+      "description": "기대값을 얻을 방법 선택"
+    },
+    {
+      "category": "02",
+      "element": "관찰",
+      "description": "출력과 상태 수집"
+    },
+    {
+      "category": "03",
+      "element": "판정",
+      "description": "허용 오차를 반영해 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "명세 오라클",
+        "참조 구현"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "요구·공식",
+          "독립 시스템 결과"
+        ],
+        [
+          "활용·사례",
+          "명세 모호성",
+          "공통 결함 가능성"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-051 / Scan_20261121_225734.pdf 10페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "비결정적 결과에는 허용 조건이나 통계적 기준을 둔다.",
+  "purpose": "허용 오차를 반영해 비교",
+  "summary": "근거: 기대값을 얻을 방법 선택 / 관찰: 출력과 상태 수집 / 판정: 허용 오차를 반영해 비교",
+  "advantages": [
+    "검토 초점: 명세 오라클 - 요구·공식"
+  ],
+  "limitations": [
+    "비결정적 결과에는 허용 조건이나 통계적 기준을 둔다."
+  ],
+  "drawingSteps": [
+    "근거 → 관찰 → 판정",
+    "비결정적 결과에는 허용 조건이나 통계적 기준을 둔다."
+  ],
+  "mnemonic": "근관판",
+  "mnemonicDetail": [
+    "근거",
+    "관찰",
+    "판정"
+  ],
+  "diagramType": "process"
+}

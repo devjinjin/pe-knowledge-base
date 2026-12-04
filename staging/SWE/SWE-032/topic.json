@@ -1,0 +1,101 @@
+{
+  "id": "SWE-032",
+  "sourceId": "SWE-032",
+  "domain": "SWE",
+  "category": "디자인 패턴·모델링",
+  "title": "상태 다이어그램(State Diagram)",
+  "english": "State Diagram",
+  "definition": "하나의 객체가 가질 수 있는 상태와 특정 객체와 사건 발생에 따른 상태 전이 과정을 묘사한 동적 다이어그램.",
+  "sourceDefinition": "하나의 객체가 가질 수 있는 상태와 특정 객체와 사건 발생에 따른 상태 전이 과정을 묘사한 동적 다이어그램.",
+  "importance": "상",
+  "keywords": [
+    "디자인 패턴·모델링",
+    "상태",
+    "전이",
+    "종료"
+  ],
+  "diagrams": [
+    {
+      "title": "상태 다이어그램(State Diagram) 구성도",
+      "file": "architecture.svg",
+      "alt": "상태 다이어그램(State Diagram) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "상태",
+      "description": "객체가 머무는 조건 정의"
+    },
+    {
+      "category": "02",
+      "element": "전이",
+      "description": "이벤트와 가드 및 효과 표시"
+    },
+    {
+      "category": "03",
+      "element": "종료",
+      "description": "더 진행되지 않는 상태 구분"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "상태",
+        "전이"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "지속 조건",
+          "상태 변화"
+        ],
+        [
+          "활용·사례",
+          "노드",
+          "화살표"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-032 / Scan_20261121_225734.pdf 6페이지",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "OMG UML 2.5.1",
+      "url": "https://www.omg.org/spec/UML/",
+      "type": "external-reference"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "같은 이벤트의 가드가 겹치지 않는지 검토한다.",
+  "purpose": "더 진행되지 않는 상태 구분",
+  "summary": "상태: 객체가 머무는 조건 정의 / 전이: 이벤트와 가드 및 효과 표시 / 종료: 더 진행되지 않는 상태 구분",
+  "advantages": [
+    "검토 초점: 상태 - 지속 조건"
+  ],
+  "limitations": [
+    "같은 이벤트의 가드가 겹치지 않는지 검토한다."
+  ],
+  "drawingSteps": [
+    "초기점과 상태를 먼저 그린다.",
+    "전이에 이벤트·가드·효과를 표시하고 종료점까지 잇는다."
+  ],
+  "mnemonic": "상전종",
+  "mnemonicDetail": [
+    "상태",
+    "전이",
+    "종료"
+  ],
+  "diagramType": "process"
+}

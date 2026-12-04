@@ -1,0 +1,121 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "지식 증류(Knowledge Distillation)",
+  "english": "Knowledge Distillation",
+  "definition": "교사 모델의 예측 분포 등 지식을 학생 모델의 학습 목표로 전달하는 기법",
+  "background": "보완 학습: 학생이 반드시 작아야 하는 것은 아니며 정답 손실 병행 가능",
+  "purpose": "모델 경량화 및 지식 전달",
+  "diagrams": [
+    {
+      "title": "지식 증류(Knowledge Distillation) 개념도",
+      "file": "architecture.svg",
+      "alt": "지식 증류(Knowledge Distillation) 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력 데이터",
+      "description": "교사·학생 공통 입력"
+    },
+    {
+      "category": "02",
+      "element": "교사 모델",
+      "description": "소프트 목표 제공"
+    },
+    {
+      "category": "03",
+      "element": "학생 모델",
+      "description": "예측 분포 산출"
+    },
+    {
+      "category": "04",
+      "element": "증류 손실",
+      "description": "교사와 학생 비교"
+    },
+    {
+      "category": "05",
+      "element": "학생 갱신",
+      "description": "손실 기반 학습"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "지식 증류",
+        "일반 지도학습"
+      ],
+      "rows": [
+        [
+          "목표",
+          "교사 출력 등 + 선택적 정답",
+          "외부 정답"
+        ],
+        [
+          "의존성",
+          "교사 모델",
+          "라벨 데이터"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "작은 모델 성능 개선 가능"
+  ],
+  "limitations": [
+    "교사 오류 전이·학습 비용"
+  ],
+  "summary": "교사 모델의 예측 분포 등 지식을 학생 모델의 학습 목표로 전달하는 기법 — 모델 경량화 및 지식 전달",
+  "keywords": [
+    "입력 데이터",
+    "교사 모델",
+    "학생 모델",
+    "증류 손실",
+    "학생 갱신"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-027",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Hinton et al. 2015, Distilling the Knowledge in a Neural Network",
+      "url": "https://arxiv.org/abs/1503.02531",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-027",
+  "category": "AI · 신경망 학습과 데이터 처리",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "학생이 반드시 작아야 하는 것은 아니며 정답 손실 병행 가능",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "대규모 교사 모델의 출력 분포와 지식을 작은 학생 모델에 전달하여 학습시키는 기법.",
+  "relatedSourceIds": [
+    "AI-006",
+    "AI-015"
+  ],
+  "diagramType": "cycle",
+  "drawingSteps": [
+    "입력 데이터→교사 모델→증류 손실",
+    "입력 데이터→학생 모델→증류 손실→학생 갱신→학생 모델"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "교학손갱",
+  "mnemonicDetail": [
+    "교사",
+    "학생",
+    "손실",
+    "갱신"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

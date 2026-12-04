@@ -1,0 +1,24 @@
+{
+  "id": "CA-009",
+  "sourceId": "CA-009",
+  "domain": "CA",
+  "title": "캐시 플러시 (Cache Flush)",
+  "english": "",
+  "definition": "캐시 메모리 전체 또는 일부를 비우거나 무효화하여 캐시 데이터를 정리하는 동작.",
+  "sourceDefinition": "캐시 메모리 전체 또는 일부를 비우거나 무효화하여 캐시 데이터를 정리하는 동작.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-009",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

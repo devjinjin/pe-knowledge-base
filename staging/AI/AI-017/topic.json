@@ -1,0 +1,122 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "옴니모달",
+  "english": "Omnimodal AI",
+  "definition": "다양한 모달리티의 이해와 생성을 통합적으로 지원하는 AI 접근",
+  "background": "보완 학습: 옴니모달은 엄밀히 통일된 기술 분류가 아니며 제품별 의미 차이",
+  "purpose": "통합 모달 상호작용",
+  "diagrams": [
+    {
+      "title": "옴니모달 개념도",
+      "file": "architecture.svg",
+      "alt": "옴니모달 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "텍스트·영상",
+      "description": "입력 양식"
+    },
+    {
+      "category": "02",
+      "element": "음성·행동",
+      "description": "입력 양식 예시"
+    },
+    {
+      "category": "03",
+      "element": "통합 모델",
+      "description": "공통 표현 및 처리"
+    },
+    {
+      "category": "04",
+      "element": "텍스트·영상 출력",
+      "description": "생성 양식"
+    },
+    {
+      "category": "05",
+      "element": "음성·행동 출력",
+      "description": "생성 양식 예시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "옴니모달(통상 용례)",
+        "멀티모달(일반 개념)"
+      ],
+      "rows": [
+        [
+          "범위",
+          "폭넓은 양식 통합 지향",
+          "둘 이상 양식 처리"
+        ],
+        [
+          "주의",
+          "제품별 의미 상이",
+          "통합 수준 다양"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "양식 간 상호작용 통합"
+  ],
+  "limitations": [
+    "지원 범위·용어 비표준화"
+  ],
+  "summary": "다양한 모달리티의 이해와 생성을 통합적으로 지원하는 AI 접근 — 통합 모달 상호작용",
+  "keywords": [
+    "텍스트·영상",
+    "음성·행동",
+    "통합 모델",
+    "텍스트·영상 출력",
+    "음성·행동 출력"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-017",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NVIDIA Cosmos (구현 사례)",
+      "url": "https://www.nvidia.com/en-us/ai/cosmos/",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-017",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "옴니모달은 엄밀히 통일된 기술 분류가 아니며 제품별 의미 차이",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "텍스트·이미지·음성·영상·행동 등 여러 모달리티를 하나의 통합 모델에서 이해하고 생성하는 AI 기술.",
+  "relatedSourceIds": [
+    "AI-016",
+    "AI-014"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "텍스트·영상→통합 모델",
+    "음성·행동→통합 모델",
+    "통합 모델→텍스트·영상 출력",
+    "통합 모델→음성·행동 출력"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "입통출",
+  "mnemonicDetail": [
+    "입력",
+    "통합 모델",
+    "출력"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

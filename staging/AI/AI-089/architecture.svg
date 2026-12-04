@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 370" role="img" aria-labelledby="title">
+<title id="title">범용 인공지능 위험관리 프레임워크 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="370" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">범용 인공지능 위험관리 프레임워크 구성도</text>
+<path d="M246 160L339 160" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M541 133.421L624 111.579" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M541 187.288L624 209.712" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 113.585L889 131.415" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 207.653L889 189.347" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="45" y="130" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="145" y="156" text-anchor="middle" font-size="19">모델 제공자</text>
+<text x="145" y="178" text-anchor="middle" font-size="14">공통 위험·한계 평가</text>
+<rect x="340" y="130" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="440" y="156" text-anchor="middle" font-size="19">인수 증거</text>
+<text x="440" y="178" text-anchor="middle" font-size="14">평가와 제한 사항 공유</text>
+<rect x="625" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="725" y="81" text-anchor="middle" font-size="19">사용처 A</text>
+<text x="725" y="103" text-anchor="middle" font-size="14">업무·권한·영향 검토</text>
+<rect x="625" y="207" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="725" y="233" text-anchor="middle" font-size="19">사용처 B</text>
+<text x="725" y="255" text-anchor="middle" font-size="14">업무·권한·영향 검토</text>
+<rect x="890" y="130" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="990" y="156" text-anchor="middle" font-size="19">운영 대응</text>
+<text x="990" y="178" text-anchor="middle" font-size="14">사고·변경 재평가</text>
+<rect x="25" y="318" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="341" text-anchor="middle" font-size="16">공통 모델 위험과 배치 시 새로 생기는 위험을 분리해 관리한다.</text>
+</g>
+</svg>

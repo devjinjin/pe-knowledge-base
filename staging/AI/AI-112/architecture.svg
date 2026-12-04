@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">공공 AX 전략 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="33" text-anchor="middle" font-size="23">공공 AX 전략 구성도</text>
+<path d="M226 141.839L329 115.161" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M226 193.167L329 218.833" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M531 106.346L789 150.654" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M531 227.313L789 184.687" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="25" y="138" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="125" y="164" text-anchor="middle" font-size="19">공공서비스</text>
+<text x="125" y="186" text-anchor="middle" font-size="14">민원·행정 과업</text>
+<rect x="330" y="59" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="430" y="85" text-anchor="middle" font-size="19">성과 증거</text>
+<text x="430" y="107" text-anchor="middle" font-size="14">처리·접근성·이용 경험</text>
+<rect x="330" y="214" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="430" y="240" text-anchor="middle" font-size="19">공공 통제</text>
+<text x="430" y="262" text-anchor="middle" font-size="14">보호·이의제기·상담</text>
+<rect x="790" y="138" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="890" y="164" text-anchor="middle" font-size="19">실증 후 확산</text>
+<text x="890" y="186" text-anchor="middle" font-size="14">성과와 운영 요건 충족</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">효율뿐 아니라 국민이 결과를 검토받고 도움을 요청할 경로를 검증한다.</text>
+</g>
+</svg>

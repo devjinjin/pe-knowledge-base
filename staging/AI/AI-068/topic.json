@@ -1,0 +1,104 @@
+{
+  "id": "AI-068",
+  "sourceId": "AI-068",
+  "domain": "AI",
+  "title": "AutoML",
+  "english": "Automated Machine Learning",
+  "definition": "과업과 평가지표 및 실행 예산을 정한 뒤 모델·하이퍼파라미터 등의 후보를 자동으로 탐색하고 검증 결과에 따라 선택하는 기법.",
+  "sourceDefinition": "특징 선택·알고리즘 선택·하이퍼파라미터 탐색 등 머신러닝 개발 절차를 자동화하는 기술.",
+  "keywords": [
+    "범위 정의",
+    "후보 실행",
+    "검증·갱신",
+    "선택·최종평가"
+  ],
+  "diagrams": [
+    {
+      "title": "AutoML 구성도",
+      "file": "architecture.svg",
+      "alt": "AutoML 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위 정의",
+      "description": "과업·지표·후보 공간·탐색 예산 설정"
+    },
+    {
+      "category": "02",
+      "element": "후보 실행",
+      "description": "알고리즘과 설정 조합으로 학습"
+    },
+    {
+      "category": "03",
+      "element": "검증·갱신",
+      "description": "검증 점수와 비용으로 후보 순위 및 다음 탐색 조정"
+    },
+    {
+      "category": "04",
+      "element": "선택·최종평가",
+      "description": "선정 후보를 별도 테스트 세트로 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "하이퍼파라미터 튜닝",
+        "AutoML"
+      ],
+      "rows": [
+        [
+          "탐색 범위",
+          "보통 정해진 알고리즘의 설정",
+          "알고리즘과 설정을 함께 포함할 수 있음"
+        ],
+        [
+          "공통 조건",
+          "과업별 평가지표·검증",
+          "검증에 더해 탐색 공간과 예산 정의"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-068",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Wang et al. — FLAML: A Fast and Lightweight AutoML Library",
+      "url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/1ccc3bfa05cb37b917068778f3c4523a-Abstract.html",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "탐색에 사용한 검증 세트와 최종 평가 세트를 분리한다. 시간순 데이터나 동일 개체의 반복 기록은 분할 기준도 고려한다.",
+  "purpose": "동일한 평가 기준에서 모델 선택의 반복 작업을 줄임",
+  "summary": "과업과 평가지표 및 실행 예산을 정한 뒤 모델·하이퍼파라미터 등의 후보를 자동으로 탐색하고 검증 결과에 따라 선택하는 기법. 탐색에 사용한 검증 세트와 최종 평가 세트를 분리한다. 시간순 데이터나 동일 개체의 반복 기록은 분할 기준도 고려한다.",
+  "advantages": [
+    "반복 후보 비교를 일관되게 자동화"
+  ],
+  "limitations": [
+    "탐색 편향·데이터 누수·연산 비용을 별도로 관리해야 함"
+  ],
+  "mnemonic": "범후검선",
+  "mnemonicDetail": [
+    "범위 정의",
+    "후보 실행",
+    "검증·갱신",
+    "선택·최종평가"
+  ],
+  "drawingSteps": [
+    "탐색 조건 / 후보 학습 / 검증 점수 / 최종 평가",
+    "검증 결과로 다음 후보를 고른다. 최종 테스트 세트는 탐색에 쓰지 않는다."
+  ],
+  "verificationNotes": [
+    "공식 자료로 핵심 개념을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

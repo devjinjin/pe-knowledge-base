@@ -1,0 +1,24 @@
+{
+  "id": "CA-001",
+  "sourceId": "CA-001",
+  "domain": "CA",
+  "title": "CPU 처리 과정",
+  "english": "",
+  "definition": "CPU가 하나의 명령어를 실행하는 데 필요한 과정으로, 명령어 실행부터 종료까지 반복되는 처리 과정.",
+  "sourceDefinition": "CPU가 하나의 명령어를 실행하는 데 필요한 과정으로, 명령어 실행부터 종료까지 반복되는 처리 과정.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-001",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

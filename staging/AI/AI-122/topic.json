@@ -1,0 +1,38 @@
+{
+  "id": "AI-122",
+  "sourceId": "AI-122",
+  "domain": "AI",
+  "title": "AI 기본법",
+  "english": "",
+  "definition": "인공지능의 건전한 발전과 신뢰 기반 조성에 필요한 기본 사항을 규정하기 위한 법률.",
+  "sourceDefinition": "인공지능의 건전한 발전과 신뢰 기반 조성에 필요한 기본 사항을 규정하기 위한 법률.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "AI 기본법 구성도",
+      "file": "architecture.svg",
+      "alt": "AI 기본법/발전과 신뢰 기반 | 건전한 발전/기술·산업 발전 기반 | 신뢰 기반 조성/안전·투명성 확보"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-122",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "국가법령정보센터 — 인공지능기본법 제3조",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1034285233",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "제3조는 안전성과 신뢰성을 높이는 방향으로 기술과 산업이 발전해야 한다는 기본원칙을 규정한다."
+  ]
+}

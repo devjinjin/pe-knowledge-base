@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 348" role="img" aria-labelledby="title">
+<title id="title">데이터 드리프트 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="348" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="24">데이터 드리프트 구성도</text>
+<path d="M251 101.623L399 130.377" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M251 206.914L399 173.086" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M601 150L774 150" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="50" y="52" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="150" y="78" text-anchor="middle" font-size="19">학습·기준 입력</text>
+<text x="150" y="99" text-anchor="middle" font-size="14">P₀(X)</text>
+<ellipse cx="150" cy="230" rx="100" ry="31" fill="#e8eaed" stroke="#64748b"/>
+<text x="150" y="226" text-anchor="middle" font-size="19">최근 운영 입력</text>
+<text x="150" y="247" text-anchor="middle" font-size="14">P₁(X)</text>
+<rect x="400" y="120" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="500" y="146" text-anchor="middle" font-size="19">분포 차이 평가</text>
+<text x="500" y="167" text-anchor="middle" font-size="14">빈도·범위·결측</text>
+<rect x="775" y="120" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="875" y="146" text-anchor="middle" font-size="19">영향 분석</text>
+<text x="875" y="167" text-anchor="middle" font-size="14">수집·계절성·품질 확인</text>
+<rect x="25" y="293" width="1070" height="38" rx="7" fill="#e0efee"/>
+<text x="560" y="318" text-anchor="middle" font-size="16">입력 분포 변화는 경보 신호다. 곧바로 성능 저하를 뜻하지 않는다.</text>
+</g>
+</svg>

@@ -1,0 +1,98 @@
+{
+  "id": "SWE-062",
+  "sourceId": "SWE-062",
+  "domain": "SWE",
+  "category": "SW 유지보수·프로세스",
+  "title": "오픈소스 거버넌스(Open Source Governance)",
+  "english": "Open Source Governance",
+  "definition": "오픈소스의 도입·라이선스·취약점·기여·폐기 등을 정책적으로 관리하는 체계로, 오픈소스를 안전하게 사용·적용하기 위한 필요사항을 소프트웨어 라이프사이클 단계별로 제시한 절차 및 체계.",
+  "sourceDefinition": "오픈소스의 도입·라이선스·취약점·기여·폐기 등을 정책적으로 관리하는 체계로, 오픈소스를 안전하게 사용·적용하기 위한 필요사항을 소프트웨어 라이프사이클 단계별로 제시한 절차 및 체계.",
+  "importance": "상",
+  "keywords": [
+    "SW 유지보수·프로세스",
+    "라이선스 준수",
+    "공급망 보안",
+    "정책",
+    "자산",
+    "후속"
+  ],
+  "diagrams": [
+    {
+      "title": "오픈소스 거버넌스(Open Source Governance) 구성도",
+      "file": "architecture.svg",
+      "alt": "오픈소스 거버넌스(Open Source Governance) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정책",
+      "description": "라이선스와 승인 기준 정리"
+    },
+    {
+      "category": "02",
+      "element": "자산",
+      "description": "직접·전이 의존성 식별"
+    },
+    {
+      "category": "03",
+      "element": "후속",
+      "description": "의무 사항과 변경 통제"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "라이선스 준수",
+        "공급망 보안"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "이용 조건",
+          "출처와 보안 상태"
+        ],
+        [
+          "활용·사례",
+          "고지 문서",
+          "구성 목록과 검토 기록"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-062 / Scan_20261121_225734.pdf 12페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "배포하기 전에 목록과 의무 이행 증거를 대조한다.",
+  "purpose": "의무 사항과 변경 통제",
+  "summary": "정책: 라이선스와 승인 기준 정리 / 자산: 직접·전이 의존성 식별 / 후속: 의무 사항과 변경 통제",
+  "advantages": [
+    "검토 초점: 라이선스 준수 - 이용 조건"
+  ],
+  "limitations": [
+    "배포하기 전에 목록과 의무 이행 증거를 대조한다."
+  ],
+  "drawingSteps": [
+    "정책 → 자산 → 후속",
+    "배포하기 전에 목록과 의무 이행 증거를 대조한다."
+  ],
+  "mnemonic": "정자후",
+  "mnemonicDetail": [
+    "정책",
+    "자산",
+    "후속"
+  ],
+  "diagramType": "process"
+}

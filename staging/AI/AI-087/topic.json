@@ -1,0 +1,104 @@
+{
+  "id": "AI-087",
+  "sourceId": "AI-087",
+  "domain": "AI",
+  "title": "딥페이크(Deepfake)",
+  "english": "Deepfake",
+  "definition": "딥러닝을 이용해 사람의 얼굴·음성·행동 등을 실제처럼 합성하거나 변조한 미디어 또는 그 기술.",
+  "sourceDefinition": "딥러닝을 활용하여 사람의 얼굴·음성·행동 등을 실제처럼 변조하거나 합성하는 미디어 생성 기술.",
+  "keywords": [
+    "합성·변조",
+    "출처 검증",
+    "콘텐츠 탐지",
+    "종합 판단"
+  ],
+  "diagrams": [
+    {
+      "title": "딥페이크(Deepfake) 구성도",
+      "file": "architecture.svg",
+      "alt": "출처와 탐지 결과는 서로 보완하는 증거다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "합성·변조",
+      "description": "원본 미디어의 일부가 바뀌거나 새 미디어가 생성됨"
+    },
+    {
+      "category": "02",
+      "element": "출처 검증",
+      "description": "제작·편집 이력과 표시의 유효성 확인"
+    },
+    {
+      "category": "03",
+      "element": "콘텐츠 탐지",
+      "description": "이미지·영상·음성에서 합성 가능성의 신호 평가"
+    },
+    {
+      "category": "04",
+      "element": "종합 판단",
+      "description": "독립 출처·원본 대조 후 불확실성 표시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "출처 검증",
+        "콘텐츠 탐지"
+      ],
+      "rows": [
+        [
+          "주요 근거",
+          "서명·제작 이력 및 표시",
+          "콘텐츠 내부의 분석 신호"
+        ],
+        [
+          "한계",
+          "기록이 없거나 신뢰성이 부족할 수 있음",
+          "오탐·미탐이 발생할 수 있음"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-087",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIST AI 100-4 — Synthetic Content Transparency",
+      "url": "https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "탐지 도구의 점수와 출처 정보는 서로 다른 증거다. 출처 표시가 없다는 이유만으로 합성 여부를 확정할 수 없다.",
+  "purpose": "사칭과 허위 정보 위험을 파악하고 미디어의 진위 판단에 필요한 증거 확보",
+  "summary": "딥러닝을 이용해 사람의 얼굴·음성·행동 등을 실제처럼 합성하거나 변조한 미디어 또는 그 기술. 탐지 도구의 점수와 출처 정보는 서로 다른 증거다. 출처 표시가 없다는 이유만으로 합성 여부를 확정할 수 없다.",
+  "advantages": [
+    "서로 다른 증거를 조합해 잘못된 단정 가능성을 줄임"
+  ],
+  "limitations": [
+    "재압축·편집이나 새로운 생성 방식에 따라 탐지 성능이 달라질 수 있음"
+  ],
+  "mnemonic": "합출탐판",
+  "mnemonicDetail": [
+    "합성·변조",
+    "출처 검증",
+    "콘텐츠 탐지",
+    "종합 판단"
+  ],
+  "drawingSteps": [
+    "의심 미디어 / 출처 검증 / 콘텐츠 탐지 / 종합 판단",
+    "출처와 탐지 결과는 서로 보완하는 증거다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

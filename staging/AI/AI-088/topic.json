@@ -1,0 +1,104 @@
+{
+  "id": "AI-088",
+  "sourceId": "AI-088",
+  "domain": "AI",
+  "title": "AI TRiSM",
+  "english": "AI Trust, Risk and Security Management",
+  "definition": "AI의 신뢰성·위험·보안 요구를 조직의 거버넌스 정책과 기술 통제로 연결해 개발·배포·운영에 적용하는 접근.",
+  "sourceDefinition": "AI 모델의 신뢰성·위험·보안·개인정보보호 등을 개발부터 운영까지 관리하는 거버넌스 접근 방식.",
+  "keywords": [
+    "신뢰성 검증",
+    "위험 관리",
+    "보안·데이터 보호",
+    "운영 집행"
+  ],
+  "diagrams": [
+    {
+      "title": "AI TRiSM 구성도",
+      "file": "architecture.svg",
+      "alt": "정책을 검증, 관측, 접근 통제 같은 실제 운영 활동으로 연결한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "신뢰성 검증",
+      "description": "성능·공정성·설명의 적절성 확인"
+    },
+    {
+      "category": "02",
+      "element": "위험 관리",
+      "description": "사용 사례·영향·허용 기준과 책임자 관리"
+    },
+    {
+      "category": "03",
+      "element": "보안·데이터 보호",
+      "description": "접근 제어와 민감 정보 취급 정책 적용"
+    },
+    {
+      "category": "04",
+      "element": "운영 집행",
+      "description": "평가 결과와 운영 지표를 바탕으로 배포·예외·개선을 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "거버넌스 정책",
+        "운영 통제"
+      ],
+      "rows": [
+        [
+          "역할",
+          "누가 무엇을 책임지는지와 기준 정의",
+          "정의된 정책을 서비스에 적용하고 준수 여부 확인"
+        ],
+        [
+          "예시",
+          "민감 데이터의 사용 기준과 책임자",
+          "접근 승인, 로그 검토, 위반 시 차단"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-088",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Gartner — AI Governance Needs More Than Policies",
+      "url": "https://www.gartner.com/en/articles/ai-governance-trism",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "AI TRiSM은 Gartner가 사용하는 개념이다. 정책에서 책임과 기준을 정하고 운영 환경에서 이를 검증·감시·집행한다.",
+  "purpose": "AI 활용에서 신뢰성 확보와 위험·보안 통제를 함께 수행",
+  "summary": "AI의 신뢰성·위험·보안 요구를 조직의 거버넌스 정책과 기술 통제로 연결해 개발·배포·운영에 적용하는 접근. AI TRiSM은 Gartner가 사용하는 개념이다. 정책에서 책임과 기준을 정하고 운영 환경에서 이를 검증·감시·집행한다.",
+  "advantages": [
+    "신뢰성 지표와 실제 보호 정책 집행을 연결"
+  ],
+  "limitations": [
+    "조직·사용 사례별로 위험과 평가 기준을 구체화해야 함"
+  ],
+  "mnemonic": "신위보운",
+  "mnemonicDetail": [
+    "신뢰성 검증",
+    "위험 관리",
+    "보안·데이터 보호",
+    "운영 집행"
+  ],
+  "drawingSteps": [
+    "AI 거버넌스 / 신뢰성 / 위험 / 보안 / 운영 집행",
+    "정책을 검증, 관측, 접근 통제 같은 실제 운영 활동으로 연결한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

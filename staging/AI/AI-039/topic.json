@@ -1,0 +1,106 @@
+{
+  "id": "AI-039",
+  "domain": "AI",
+  "title": "LDA(선형 판별 분석)",
+  "english": "Linear Discriminant Analysis",
+  "definition": "클래스 간 산포를 크게 하고 클래스 내 산포를 작게 하는 선형 판별 방향을 찾는 지도학습 기법.",
+  "background": "LDA는 레이블을 사용해 클래스 간 산포를 높이고 클래스 내 산포를 줄이는 방향을 찾는다.",
+  "purpose": "클래스를 구분하는 저차원 표현 생성",
+  "diagrams": [
+    {
+      "title": "LDA(선형 판별 분석) 구성도",
+      "file": "architecture.svg",
+      "alt": "LDA(선형 판별 분석) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "클래스 요약",
+      "description": "레이블별 평균과 표본 수 계산"
+    },
+    {
+      "category": "02",
+      "element": "산포 계산",
+      "description": "클래스 내·클래스 간 산포 산출"
+    },
+    {
+      "category": "03",
+      "element": "판별축 탐색",
+      "description": "클래스 분리를 높이는 축 선택"
+    },
+    {
+      "category": "04",
+      "element": "저차원 투영",
+      "description": "판별축으로 표본을 변환"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "LDA",
+        "PCA"
+      ],
+      "rows": [
+        [
+          "레이블",
+          "필요",
+          "불필요"
+        ],
+        [
+          "목적",
+          "클래스 간 분리",
+          "전체 데이터 분산 보존"
+        ],
+        [
+          "상한",
+          "클래스 수 − 1",
+          "중심화 데이터 랭크"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "레이블을 반영해 판별에 유용한 특징을 얻을 수 있음"
+  ],
+  "limitations": [
+    "차원이 높고 표본이 적으면 클래스 내 산포 행렬이 특이할 수 있음"
+  ],
+  "summary": "클래스 간 산포를 크게 하고 클래스 내 산포를 작게 하는 선형 판별 방향을 찾는 지도학습 기법.",
+  "keywords": [
+    "클래스 요약",
+    "산포 계산",
+    "판별축 탐색",
+    "저차원 투영"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-039",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-039",
+  "category": "AI",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
+  ],
+  "sourceDefinition": "클래스 간 분산과 클래스 내 분산의 비율을 최대화하여 데이터를 판별하는 차원 축소 알고리즘.",
+  "relatedSourceIds": [],
+  "diagramType": "process",
+  "drawingSteps": [
+    "클래스 요약 ? 산포 계산 ? 판별축 탐색 ? 저차원 투영",
+    "클래스 내 산포가 특이면 정규화 또는 사전 차원 축소를 검토"
+  ],
+  "mnemonic": "요산축투",
+  "mnemonicDetail": [
+    "클래스 요약",
+    "산포 계산",
+    "판별축 탐색",
+    "저차원 투영"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "SWE-070",
+  "sourceId": "SWE-070",
+  "domain": "SWE",
+  "category": "안전·위험 분석",
+  "title": "STPA(System-Theoretic Process Analysis)",
+  "english": "System-Theoretic Process Analysis",
+  "definition": "시스템의 각 요소 간 상호작용이 시스템의 안전성을 위협하는지를 분석하는 기법으로, 제어구조와 부적절한 제어행동을 분석해 위험과 안전 제약을 도출하는 방법.",
+  "sourceDefinition": "시스템의 각 요소 간 상호작용이 시스템의 안전성을 위협하는지를 분석하는 기법으로, 제어구조와 부적절한 제어행동을 분석해 위험과 안전 제약을 도출하는 방법.",
+  "importance": "상",
+  "keywords": [
+    "안전·위험 분석",
+    "STPA",
+    "부품 고장 분석",
+    "손실·위험",
+    "제어 구조",
+    "안전 제약"
+  ],
+  "diagrams": [
+    {
+      "title": "STPA(System-Theoretic Process Analysis) 구성도",
+      "file": "architecture.svg",
+      "alt": "STPA(System-Theoretic Process Analysis) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "손실·위험",
+      "description": "방지할 결과와 위험 상태 정의"
+    },
+    {
+      "category": "02",
+      "element": "제어 구조",
+      "description": "제어와 피드백 관계 모델링"
+    },
+    {
+      "category": "03",
+      "element": "안전 제약",
+      "description": "위험한 제어 행동과 조건 식별"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "STPA",
+        "부품 고장 분석"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "제어 관계의 위험",
+          "기능 고장"
+        ],
+        [
+          "활용·사례",
+          "안전 제약",
+          "고장 영향"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-070 / Scan_20261121_225734.pdf 14페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "부품이 정상이어도 제어 시점과 순서가 잘못되면 위험해질 수 있다.",
+  "purpose": "위험한 제어 행동과 조건 식별",
+  "summary": "손실·위험: 방지할 결과와 위험 상태 정의 / 제어 구조: 제어와 피드백 관계 모델링 / 안전 제약: 위험한 제어 행동과 조건 식별",
+  "advantages": [
+    "검토 초점: STPA - 제어 관계의 위험"
+  ],
+  "limitations": [
+    "부품이 정상이어도 제어 시점과 순서가 잘못되면 위험해질 수 있다."
+  ],
+  "drawingSteps": [
+    "손실·위험 → 제어 구조 → 안전 제약",
+    "부품이 정상이어도 제어 시점과 순서가 잘못되면 위험해질 수 있다."
+  ],
+  "mnemonic": "손제안",
+  "mnemonicDetail": [
+    "손실·위험",
+    "제어 구조",
+    "안전 제약"
+  ],
+  "diagramType": "process"
+}

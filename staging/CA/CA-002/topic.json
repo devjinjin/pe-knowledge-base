@@ -1,0 +1,24 @@
+{
+  "id": "CA-002",
+  "sourceId": "CA-002",
+  "domain": "CA",
+  "title": "CISC (Complex Instruction Set Computer)",
+  "english": "",
+  "definition": "단순한 명령 처리부터 복잡한 명령 수행까지 다양한 명령어를 하나의 명령어 집합으로 실행할 수 있도록 하는 복합 명령어 구조.",
+  "sourceDefinition": "단순한 명령 처리부터 복잡한 명령 수행까지 다양한 명령어를 하나의 명령어 집합으로 실행할 수 있도록 하는 복합 명령어 구조.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-002",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 395" role="img" aria-labelledby="title">
+<title id="title">MVVM(Model-View-ViewModel) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="32" text-anchor="middle" font-size="23">MVVM(Model-View-ViewModel)</text>
+<path d="M265 144L475 144" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="370.0" y="136.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">입력·명령</text>
+<path d="M475 188L265 188" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="370.0" y="180.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">데이터 바인딩</text>
+<path d="M635 144L870 144" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="752.5" y="136.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">업무 동작 요청</text>
+<path d="M870 188L635 188" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="752.5" y="180.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">결과·상태 전달</text>
+<rect x="55" y="126" width="210" height="76" rx="7" fill="#e0efee" stroke="#009b91" stroke-width="2"/>
+<text x="160" y="161" text-anchor="middle" font-size="17">View</text>
+<text x="160" y="182" text-anchor="middle" font-size="13">입력·화면 표시</text>
+<rect x="475" y="126" width="160" height="76" rx="7" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<text x="555" y="161" text-anchor="middle" font-size="17">ViewModel</text>
+<text x="555" y="182" text-anchor="middle" font-size="13">화면 상태·명령</text>
+<ellipse cx="950" cy="164" rx="80" ry="37" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<text x="950" y="161" text-anchor="middle" font-size="17">Model</text>
+<text x="950" y="182" text-anchor="middle" font-size="13">업무 규칙·데이터</text>
+<rect x="20" y="345" width="1110" height="36" rx="6" fill="#e0efee"/>
+<text x="575" y="368" text-anchor="middle" font-size="17">View와 ViewModel의 상태 전달을 바인딩으로 연결하고 업무 규칙은 Model에 둔다.</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "id": "CA-018",
+  "sourceId": "CA-018",
+  "domain": "CA",
+  "title": "RAID (Redundant Array of Independent Disks)",
+  "english": "",
+  "definition": "디스크의 가용성과 성능 향상을 위해 스트라이핑 및 미러링 기술을 이용하는 디스크 고가용성 기술.",
+  "sourceDefinition": "디스크의 가용성과 성능 향상을 위해 스트라이핑 및 미러링 기술을 이용하는 디스크 고가용성 기술.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-018",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

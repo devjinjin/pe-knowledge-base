@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" role="img" aria-labelledby="title">
+<title id="title">멀티모달 데이터 품질 검증 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="380" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="34" text-anchor="middle" font-size="24">멀티모달 데이터 품질 검증 구성도</text>
+<path d="M216 111.363L309 135.637" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M216 213.295L309 188.705" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M511 143.701L734 103.299" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M511 180.536L734 221.464" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M835 272V299H410V194" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="15" y="55" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="115" y="81" text-anchor="middle" font-size="19">이미지</text>
+<text x="115" y="102" text-anchor="middle" font-size="14">파일·해상도 검사</text>
+<rect x="15" y="210" width="200" height="60" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="115" y="236" text-anchor="middle" font-size="19">캡션·자막</text>
+<text x="115" y="257" text-anchor="middle" font-size="14">결측·형식 검사</text>
+<rect x="310" y="132" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="410" y="158" text-anchor="middle" font-size="19">쌍 검사</text>
+<text x="410" y="179" text-anchor="middle" font-size="14">ID·의미·시간 대조</text>
+<rect x="735" y="55" width="200" height="60" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="835" y="81" text-anchor="middle" font-size="19">합격</text>
+<text x="835" y="102" text-anchor="middle" font-size="14">버전 기록·등록</text>
+<rect x="735" y="210" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="835" y="236" text-anchor="middle" font-size="19">불합격</text>
+<text x="835" y="257" text-anchor="middle" font-size="14">격리·수정·재검증</text>
+<rect x="25" y="325" width="1070" height="37" rx="7" fill="#e0efee"/>
+<text x="560" y="349" text-anchor="middle" font-size="16">각 파일이 정상이어도 둘 사이 연결이 틀리면 불합격이다.</text>
+</g>
+</svg>

@@ -1,0 +1,104 @@
+{
+  "id": "AI-062",
+  "sourceId": "AI-062",
+  "domain": "AI",
+  "title": "MoE(Mixture of Experts)",
+  "english": "Mixture of Experts",
+  "definition": "입력에 따라 라우터가 전문가를 선택하고, 선택된 전문가의 출력을 조합하는 모델 구조. 희소 MoE는 일부 전문가만 활성화한다.",
+  "sourceDefinition": "여러 전문가 모델 중 입력에 적합한 일부 모델을 선택해 연산을 수행하는 모델 아키텍처.",
+  "keywords": [
+    "입력 표현",
+    "라우터",
+    "전문가 계산",
+    "출력 결합"
+  ],
+  "diagrams": [
+    {
+      "title": "MoE(Mixture of Experts) 구성도",
+      "file": "architecture.svg",
+      "alt": "MoE(Mixture of Experts) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력 표현",
+      "description": "토큰이나 예제의 특징 벡터 생성"
+    },
+    {
+      "category": "02",
+      "element": "라우터",
+      "description": "전문가 점수를 구해 Top-k 후보 선택"
+    },
+    {
+      "category": "03",
+      "element": "전문가 계산",
+      "description": "선택된 전문가만 입력 처리"
+    },
+    {
+      "category": "04",
+      "element": "출력 결합",
+      "description": "라우팅 가중치로 선택된 출력을 합산"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "밀집 신경망 층",
+        "희소 MoE 층"
+      ],
+      "rows": [
+        [
+          "활성 경로",
+          "입력마다 같은 층 파라미터 사용",
+          "입력에 따라 일부 전문가 사용"
+        ],
+        [
+          "운영 고려",
+          "고정 연산 경로",
+          "부하 균형·전문가 배치·통신"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-062",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Fedus et al. — Switch Transformers",
+      "url": "https://jmlr.org/papers/v23/21-0998.html",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "Top-k 희소 MoE의 k는 라우팅 정책에 따라 다르다. Switch Transformer는 top-1 라우팅 사례다.",
+  "purpose": "입력당 일부 전문가만 실행하면서 총 모델 용량을 확장",
+  "summary": "입력에 따라 라우터가 전문가를 선택하고, 선택된 전문가의 출력을 조합하는 모델 구조. 희소 MoE는 일부 전문가만 활성화한다. Top-k 희소 MoE의 k는 라우팅 정책에 따라 다르다. Switch Transformer는 top-1 라우팅 사례다.",
+  "advantages": [
+    "활성 연산을 제한하며 전체 파라미터 용량을 늘릴 수 있음"
+  ],
+  "limitations": [
+    "특정 전문가에 입력이 몰리면 병목과 통신 비용이 생길 수 있음"
+  ],
+  "mnemonic": "입라우결",
+  "mnemonicDetail": [
+    "입력 표현",
+    "라우터",
+    "전문가 계산",
+    "출력 결합"
+  ],
+  "drawingSteps": [
+    "입력 토큰 / 라우터 / 전문가 A / 전문가 B / 전문가 C / 출력 결합",
+    "Top-2의 예시다. 선택되지 않은 전문가 B는 이 토큰의 계산에 참여하지 않는다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 논문과 대조한 학습 초안. 답안 전체 검증 미완료."
+  ]
+}

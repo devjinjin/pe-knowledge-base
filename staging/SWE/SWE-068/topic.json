@@ -1,0 +1,98 @@
+{
+  "id": "SWE-068",
+  "sourceId": "SWE-068",
+  "domain": "SWE",
+  "category": "안전·위험 분석",
+  "title": "HAZOP(Hazard and Operability Study)",
+  "english": "Hazard and Operability Study",
+  "definition": "대상 공정 전문가들이 모여 공정변수와 가이드워드 조합을 통해 이탈의 원인과 영향을 분석하는 위험성 분석 기법.",
+  "sourceDefinition": "대상 공정 전문가들이 모여 공정변수와 가이드워드 조합을 통해 이탈의 원인과 영향을 분석하는 위험성 분석 기법.",
+  "importance": "상",
+  "keywords": [
+    "안전·위험 분석",
+    "HAZOP",
+    "FMEA",
+    "노드",
+    "편차",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "HAZOP(Hazard and Operability Study) 구성도",
+      "file": "architecture.svg",
+      "alt": "HAZOP(Hazard and Operability Study) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "노드",
+      "description": "공정 구간과 설계 의도 지정"
+    },
+    {
+      "category": "02",
+      "element": "편차",
+      "description": "가이드워드로 이탈 조건 도출"
+    },
+    {
+      "category": "03",
+      "element": "대응",
+      "description": "원인과 결과 및 보호장치 점검"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "HAZOP",
+        "FMEA"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "공정 변수의 편차",
+          "기능의 실패 형태"
+        ],
+        [
+          "활용·사례",
+          "유량 없음",
+          "밸브 고착"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-068 / Scan_20261121_225734.pdf 14페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "보호장치의 감지와 완화 기능을 확인한다.",
+  "purpose": "원인과 결과 및 보호장치 점검",
+  "summary": "노드: 공정 구간과 설계 의도 지정 / 편차: 가이드워드로 이탈 조건 도출 / 대응: 원인과 결과 및 보호장치 점검",
+  "advantages": [
+    "검토 초점: HAZOP - 공정 변수의 편차"
+  ],
+  "limitations": [
+    "보호장치의 감지와 완화 기능을 확인한다."
+  ],
+  "drawingSteps": [
+    "노드 → 편차 → 대응",
+    "보호장치의 감지와 완화 기능을 확인한다."
+  ],
+  "mnemonic": "노편대",
+  "mnemonicDetail": [
+    "노드",
+    "편차",
+    "대응"
+  ],
+  "diagramType": "process"
+}

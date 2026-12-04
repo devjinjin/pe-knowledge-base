@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" role="img" aria-labelledby="title">
+<title id="title">MCP 보안 취약점 및 대응 방안 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="360" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">MCP 보안 취약점 및 대응 방안 구성도</text>
+<path d="M231 160L306 160" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M508 160L585 160" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M787 160L869 160" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M970 192V260H130V192" stroke="#64748b" fill="none" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="30" y="130" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="130" y="156" text-anchor="middle" font-size="19">호스트</text>
+<text x="130" y="178" text-anchor="middle" font-size="14">승인된 서버만 사용</text>
+<rect x="307" y="130" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="407" y="156" text-anchor="middle" font-size="19">호출 경계</text>
+<text x="407" y="178" text-anchor="middle" font-size="14">사용자·도구·인자</text>
+<rect x="586" y="130" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="686" y="156" text-anchor="middle" font-size="19">서버 인가</text>
+<text x="686" y="178" text-anchor="middle" font-size="14">토큰·대상 자원</text>
+<rect x="870" y="130" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="970" y="156" text-anchor="middle" font-size="19">외부 자원</text>
+<text x="970" y="178" text-anchor="middle" font-size="14">별도 권한 검증</text>
+<rect x="25" y="310" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="333" text-anchor="middle" font-size="16">서버 반환값은 참조 데이터다. 반환값으로 실행 권한을 부여하지 않는다.</text>
+</g>
+</svg>

@@ -1,0 +1,119 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "온디바이스 AI",
+  "english": "On-device AI",
+  "definition": "단말 내부에서 AI 추론 또는 학습을 수행하는 기술",
+  "background": "보완 학습: 클라우드 연계가 병행될 수 있음",
+  "purpose": "지연·외부 전송 감소",
+  "diagrams": [
+    {
+      "title": "온디바이스 AI 개념도",
+      "file": "architecture.svg",
+      "alt": "온디바이스 AI 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "센서·입력",
+      "description": "단말 데이터"
+    },
+    {
+      "category": "02",
+      "element": "경량 모델",
+      "description": "단말용 AI 모델"
+    },
+    {
+      "category": "03",
+      "element": "CPU·GPU·NPU",
+      "description": "로컬 연산"
+    },
+    {
+      "category": "04",
+      "element": "출력",
+      "description": "단말 내 결과"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "온디바이스",
+        "클라우드"
+      ],
+      "rows": [
+        [
+          "연산 위치",
+          "단말",
+          "서버"
+        ],
+        [
+          "네트워크",
+          "오프라인 가능",
+          "연결 의존 가능"
+        ],
+        [
+          "제약",
+          "전력·메모리",
+          "전송 지연·비용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "오프라인 처리·응답성"
+  ],
+  "limitations": [
+    "메모리·전력·연산 한계"
+  ],
+  "summary": "단말 내부에서 AI 추론 또는 학습을 수행하는 기술 — 지연·외부 전송 감소",
+  "keywords": [
+    "센서·입력",
+    "경량 모델",
+    "CPU·GPU·NPU",
+    "출력"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-015",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google DeepMind On-device model card (구현 사례)",
+      "url": "https://deepmind.google/models/model-cards/gemini-robotics-on-device-2/",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-015",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "클라우드 연계가 병행될 수 있음",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "클라우드 서버가 아닌 단말기 내부에서 인공지능 모델의 추론 및 연산을 수행하는 기술.",
+  "relatedSourceIds": [
+    "AI-012",
+    "AI-027"
+  ],
+  "diagramType": "flow",
+  "drawingSteps": [
+    "센서·입력→경량 모델→CPU·GPU·NPU→출력"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "입경연출",
+  "mnemonicDetail": [
+    "입력",
+    "경량 모델",
+    "연산",
+    "출력"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

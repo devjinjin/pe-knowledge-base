@@ -1,0 +1,49 @@
+<svg role="img" width="402pt" height="127pt"
+ viewBox="0.00 0.00 401.68 126.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 110.84)">
+<title>G</title>
+<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-110.84 385.84,-110.84 385.84,15.84 -15.84,15.84"/>
+
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M108,-65C108,-65 12,-65 12,-65 6,-65 0,-59 0,-53 0,-53 0,-41 0,-41 0,-35 6,-29 12,-29 12,-29 108,-29 108,-29 114,-29 120,-35 120,-41 120,-41 120,-53 120,-53 120,-59 114,-65 108,-65"/>
+<text text-anchor="middle" x="60" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">비라벨 데이터</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M233,-65C233,-65 167,-65 167,-65 161,-65 155,-59 155,-53 155,-53 155,-41 155,-41 155,-35 161,-29 167,-29 167,-29 233,-29 233,-29 239,-29 245,-35 245,-41 245,-41 245,-53 245,-53 245,-59 239,-65 233,-65"/>
+<text text-anchor="middle" x="200" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">구조 학습</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M120.33,-47C129.25,-47 138.4,-47 147.15,-47"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="147.23,-49.63 154.73,-47 147.23,-44.38 147.23,-49.63"/>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M341.5,-95C341.5,-95 308.5,-95 308.5,-95 302.5,-95 296.5,-89 296.5,-83 296.5,-83 296.5,-71 296.5,-71 296.5,-65 302.5,-59 308.5,-59 308.5,-59 341.5,-59 341.5,-59 347.5,-59 353.5,-65 353.5,-71 353.5,-71 353.5,-83 353.5,-83 353.5,-89 347.5,-95 341.5,-95"/>
+<text text-anchor="middle" x="325" y="-73.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">군집</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M245.06,-57.75C259.48,-61.26 275.3,-65.12 288.97,-68.46"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="288.41,-71.02 296.31,-70.25 289.65,-65.92 288.41,-71.02"/>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M358,-36C358,-36 292,-36 292,-36 286,-36 280,-30 280,-24 280,-24 280,-12 280,-12 280,-6 286,0 292,0 292,0 358,0 358,0 364,0 370,-6 370,-12 370,-12 370,-24 370,-24 370,-30 364,-36 358,-36"/>
+<text text-anchor="middle" x="325" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">잠재 표현</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M245.06,-36.61C253.89,-34.53 263.25,-32.32 272.31,-30.19"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="273.14,-32.69 279.84,-28.41 271.93,-27.58 273.14,-32.69"/>
+</g>
+</g>
+</svg>

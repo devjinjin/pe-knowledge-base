@@ -1,0 +1,109 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "버티컬 AI",
+  "english": "Vertical AI",
+  "definition": "특정 산업의 데이터·지식·업무 요구에 특화된 AI",
+  "background": "보완 학습: 반드시 별도 모델을 학습하는 것은 아님",
+  "purpose": "산업 전문 문제 해결",
+  "diagrams": [
+    {
+      "title": "버티컬 AI 개념도",
+      "file": "architecture.svg",
+      "alt": "버티컬 AI 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "산업 데이터",
+      "description": "업무 문서·사례"
+    },
+    {
+      "category": "02",
+      "element": "도메인 지식",
+      "description": "전문 규칙·용어"
+    },
+    {
+      "category": "03",
+      "element": "특화 AI",
+      "description": "모델 적응 또는 검색 연계"
+    },
+    {
+      "category": "04",
+      "element": "업무 서비스",
+      "description": "산업별 문제 해결"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "버티컬 AI",
+        "범용 AI"
+      ],
+      "rows": [
+        [
+          "범위",
+          "특정 산업",
+          "다양한 산업·과업"
+        ],
+        [
+          "고려사항",
+          "전문 규칙·업무",
+          "폭넓은 일반화"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "업무 적합성 향상"
+  ],
+  "limitations": [
+    "데이터 확보·규제·범용성 제약"
+  ],
+  "summary": "특정 산업의 데이터·지식·업무 요구에 특화된 AI — 산업 전문 문제 해결",
+  "keywords": [
+    "산업 데이터",
+    "도메인 지식",
+    "특화 AI",
+    "업무 서비스"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-010",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-010",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "반드시 별도 모델을 학습하는 것은 아님",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "특정 산업에 특화된 데이터와 지식을 활용하여 해당 분야의 문제를 해결하는 인공지능.",
+  "relatedSourceIds": [
+    "AI-011",
+    "AI-049"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "산업 데이터→특화 AI",
+    "도메인 지식→특화 AI→업무 서비스"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "산지도업",
+  "mnemonicDetail": [
+    "산업 데이터",
+    "지식",
+    "도메인 특화 AI",
+    "업무 서비스"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

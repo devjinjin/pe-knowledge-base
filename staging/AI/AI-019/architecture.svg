@@ -1,0 +1,49 @@
+<svg role="img" width="439pt" height="68pt"
+ viewBox="0.00 0.00 438.68 67.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 51.84)">
+<title>G</title>
+<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-51.84 422.84,-51.84 422.84,15.84 -15.84,15.84"/>
+
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M57,-36C57,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 57,0 57,0 63,0 69,-6 69,-12 69,-12 69,-24 69,-24 69,-30 63,-36 57,-36"/>
+<text text-anchor="middle" x="34.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">입력 x</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M175,-36C175,-36 116,-36 116,-36 110,-36 104,-30 104,-24 104,-24 104,-12 104,-12 104,-6 110,0 116,0 116,0 175,0 175,0 181,0 187,-6 187,-12 187,-12 187,-24 187,-24 187,-30 181,-36 175,-36"/>
+<text text-anchor="middle" x="145.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">가중합 z</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M69.09,-18C77.69,-18 87.11,-18 96.29,-18"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="96.42,-20.63 103.92,-18 96.42,-15.38 96.42,-20.63"/>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M291,-36C291,-36 234,-36 234,-36 228,-36 222,-30 222,-24 222,-24 222,-12 222,-12 222,-6 228,0 234,0 234,0 291,0 291,0 297,0 303,-6 303,-12 303,-12 303,-24 303,-24 303,-30 297,-36 291,-36"/>
+<text text-anchor="middle" x="262.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">활성화 f</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M187.04,-18C195.75,-18 205.02,-18 213.96,-18"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="214.21,-20.63 221.71,-18 214.21,-15.38 214.21,-20.63"/>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M395,-36C395,-36 350,-36 350,-36 344,-36 338,-30 338,-24 338,-24 338,-12 338,-12 338,-6 344,0 350,0 350,0 395,0 395,0 401,0 407,-6 407,-12 407,-12 407,-24 407,-24 407,-30 401,-36 395,-36"/>
+<text text-anchor="middle" x="372.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">출력 a</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M303.1,-18C311.95,-18 321.35,-18 330.26,-18"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="330.44,-20.63 337.94,-18 330.44,-15.38 330.44,-20.63"/>
+</g>
+</g>
+</svg>

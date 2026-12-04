@@ -1,0 +1,98 @@
+{
+  "id": "SWE-061",
+  "sourceId": "SWE-061",
+  "domain": "SWE",
+  "category": "SW 유지보수·프로세스",
+  "title": "소프트웨어 리팩토링(Refactoring)",
+  "english": "Refactoring",
+  "definition": "소프트웨어 모듈의 외부적 기능을 수정하지 않고 내부적인 구조·관계 등을 단순화하여 소프트웨어 유지보수성을 향상시키는 기법.",
+  "sourceDefinition": "소프트웨어 모듈의 외부적 기능을 수정하지 않고 내부적인 구조·관계 등을 단순화하여 소프트웨어 유지보수성을 향상시키는 기법.",
+  "importance": "상",
+  "keywords": [
+    "SW 유지보수·프로세스",
+    "리팩토링",
+    "기능 변경",
+    "보호 테스트",
+    "구조 개선",
+    "회귀 확인"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 리팩토링(Refactoring) 구성도",
+      "file": "architecture.svg",
+      "alt": "소프트웨어 리팩토링(Refactoring) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "보호 테스트",
+      "description": "동작의 기준선 확보"
+    },
+    {
+      "category": "02",
+      "element": "구조 개선",
+      "description": "작은 단계로 책임과 이름 정리"
+    },
+    {
+      "category": "03",
+      "element": "회귀 확인",
+      "description": "기존 외부 동작 유지 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "리팩토링",
+        "기능 변경"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "동작 유지",
+          "의도된 동작 변경"
+        ],
+        [
+          "활용·사례",
+          "구조 품질",
+          "수용 기준"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-061 / Scan_20261121_225734.pdf 12페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "구조 변경과 기능 변경을 구분해 결함 분석을 쉽게 한다.",
+  "purpose": "기존 외부 동작 유지 검증",
+  "summary": "보호 테스트: 동작의 기준선 확보 / 구조 개선: 작은 단계로 책임과 이름 정리 / 회귀 확인: 기존 외부 동작 유지 검증",
+  "advantages": [
+    "검토 초점: 리팩토링 - 동작 유지"
+  ],
+  "limitations": [
+    "구조 변경과 기능 변경을 구분해 결함 분석을 쉽게 한다."
+  ],
+  "drawingSteps": [
+    "보호 테스트 → 구조 개선 → 회귀 확인",
+    "구조 변경과 기능 변경을 구분해 결함 분석을 쉽게 한다."
+  ],
+  "mnemonic": "보구회",
+  "mnemonicDetail": [
+    "보호 테스트",
+    "구조 개선",
+    "회귀 확인"
+  ],
+  "diagramType": "process"
+}

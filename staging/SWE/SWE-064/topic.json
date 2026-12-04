@@ -1,0 +1,98 @@
+{
+  "id": "SWE-064",
+  "sourceId": "SWE-064",
+  "domain": "SWE",
+  "category": "SW 인증·평가",
+  "title": "GS 인증(Good Software)",
+  "english": "Good Software",
+  "definition": "국산 소프트웨어 제품의 품질 향상을 통한 국내 소프트웨어 산업 활성화 정책으로, 소프트웨어 시험 인증센터가 국제표준 기반으로 개발한 한국형 소프트웨어 품질 인증제도.",
+  "sourceDefinition": "국산 소프트웨어 제품의 품질 향상을 통한 국내 소프트웨어 산업 활성화 정책으로, 소프트웨어 시험 인증센터가 국제표준 기반으로 개발한 한국형 소프트웨어 품질 인증제도.",
+  "importance": "상",
+  "keywords": [
+    "SW 인증·평가",
+    "GS 인증",
+    "SP 인증",
+    "신청 범위",
+    "품질 시험",
+    "결과 관리"
+  ],
+  "diagrams": [
+    {
+      "title": "GS 인증(Good Software) 구성도",
+      "file": "architecture.svg",
+      "alt": "GS 인증(Good Software) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "신청 범위",
+      "description": "대상 제품과 버전 지정"
+    },
+    {
+      "category": "02",
+      "element": "품질 시험",
+      "description": "적용 특성과 평가 기준 확인"
+    },
+    {
+      "category": "03",
+      "element": "결과 관리",
+      "description": "시험 근거와 버전 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "GS 인증",
+        "SP 인증"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "제품 품질",
+          "개발 조직의 프로세스 역량"
+        ],
+        [
+          "활용·사례",
+          "제품 시험",
+          "수행 증거"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-064 / Scan_20261121_225734.pdf 13페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "등급과 제출 자료는 신청 시점의 인증기관 기준을 확인한다.",
+  "purpose": "시험 근거와 버전 관리",
+  "summary": "신청 범위: 대상 제품과 버전 지정 / 품질 시험: 적용 특성과 평가 기준 확인 / 결과 관리: 시험 근거와 버전 관리",
+  "advantages": [
+    "검토 초점: GS 인증 - 제품 품질"
+  ],
+  "limitations": [
+    "등급과 제출 자료는 신청 시점의 인증기관 기준을 확인한다."
+  ],
+  "drawingSteps": [
+    "신청 범위 → 품질 시험 → 결과 관리",
+    "등급과 제출 자료는 신청 시점의 인증기관 기준을 확인한다."
+  ],
+  "mnemonic": "신품결",
+  "mnemonicDetail": [
+    "신청 범위",
+    "품질 시험",
+    "결과 관리"
+  ],
+  "diagramType": "process"
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 370" role="img" aria-labelledby="title">
+<title id="title">딥페이크(Deepfake) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="370" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">딥페이크(Deepfake) 구성도</text>
+<path d="M221 142.314L344 114.686" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M221 188.308L344 216.692" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M546 109.983L754 147.017" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M546 221.524L754 183.476" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="20" y="135" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="161" text-anchor="middle" font-size="19">의심 미디어</text>
+<text x="120" y="183" text-anchor="middle" font-size="14">얼굴·음성·행동</text>
+<rect x="345" y="62" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="445" y="88" text-anchor="middle" font-size="19">출처 검증</text>
+<text x="445" y="110" text-anchor="middle" font-size="14">서명과 편집 이력</text>
+<rect x="345" y="210" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="445" y="236" text-anchor="middle" font-size="19">콘텐츠 탐지</text>
+<text x="445" y="258" text-anchor="middle" font-size="14">합성 가능성 신호</text>
+<rect x="755" y="135" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="855" y="161" text-anchor="middle" font-size="19">종합 판단</text>
+<text x="855" y="183" text-anchor="middle" font-size="14">원본·독립 출처 대조</text>
+<rect x="25" y="318" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="341" text-anchor="middle" font-size="16">출처와 탐지 결과는 서로 보완하는 증거다.</text>
+</g>
+</svg>

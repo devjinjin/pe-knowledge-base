@@ -1,0 +1,98 @@
+{
+  "id": "SWE-082",
+  "sourceId": "SWE-082",
+  "domain": "SWE",
+  "category": "SW 정책·공급망",
+  "title": "SBOM(Software Bill of Materials)",
+  "english": "Software Bill of Materials",
+  "definition": "소프트웨어 컴포넌트 및 구성요소, 식별할 수 있는 메타데이터와 저작권 및 라이선스 등 소프트웨어 콘텐츠에 대한 정보를 포함하는 소프트웨어 자재 명세서.",
+  "sourceDefinition": "소프트웨어 컴포넌트 및 구성요소, 식별할 수 있는 메타데이터와 저작권 및 라이선스 등 소프트웨어 콘텐츠에 대한 정보를 포함하는 소프트웨어 자재 명세서.",
+  "importance": "상",
+  "keywords": [
+    "SW 정책·공급망",
+    "SBOM",
+    "취약점 보고서",
+    "식별",
+    "관계",
+    "유지"
+  ],
+  "diagrams": [
+    {
+      "title": "SBOM(Software Bill of Materials) 구성도",
+      "file": "architecture.svg",
+      "alt": "SBOM(Software Bill of Materials) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "식별",
+      "description": "컴포넌트·버전·공급자 수집"
+    },
+    {
+      "category": "02",
+      "element": "관계",
+      "description": "직접·전이 의존성 기록"
+    },
+    {
+      "category": "03",
+      "element": "유지",
+      "description": "제품 릴리스별 명세 공유와 갱신"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "SBOM",
+        "취약점 보고서"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "현재 구성 정보",
+          "알려진 보안 영향"
+        ],
+        [
+          "활용·사례",
+          "빌드 구성 변경",
+          "취약점 판단 변화"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-082 / Scan_20261121_225734.pdf 16페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "구성 목록을 활용해 별도의 영향 분석을 수행한다.",
+  "purpose": "제품 릴리스별 명세 공유와 갱신",
+  "summary": "식별: 컴포넌트·버전·공급자 수집 / 관계: 직접·전이 의존성 기록 / 유지: 제품 릴리스별 명세 공유와 갱신",
+  "advantages": [
+    "검토 초점: SBOM - 현재 구성 정보"
+  ],
+  "limitations": [
+    "구성 목록을 활용해 별도의 영향 분석을 수행한다."
+  ],
+  "drawingSteps": [
+    "식별 → 관계 → 유지",
+    "구성 목록을 활용해 별도의 영향 분석을 수행한다."
+  ],
+  "mnemonic": "식관유",
+  "mnemonicDetail": [
+    "식별",
+    "관계",
+    "유지"
+  ],
+  "diagramType": "process"
+}

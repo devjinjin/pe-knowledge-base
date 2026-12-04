@@ -1,0 +1,104 @@
+{
+  "id": "AI-092",
+  "sourceId": "AI-092",
+  "domain": "AI",
+  "title": "튜링 테스트",
+  "english": "Turing Test",
+  "definition": "평가자가 상대의 정체를 모른 채 문자로 대화하고 응답을 바탕으로 사람과 기계를 구분할 수 있는지 보는 행동 평가 방식.",
+  "sourceDefinition": "평가자가 문자 기반 상호작용을 통해 기계와 인간을 구별할 수 있는지 판단하는 인공지능 평가 방식.",
+  "keywords": [
+    "평가자",
+    "참여자",
+    "조건 통제",
+    "판정"
+  ],
+  "diagrams": [
+    {
+      "title": "튜링 테스트 구성도",
+      "file": "architecture.svg",
+      "alt": "판정은 주어진 대화 조건에서의 구별 가능성을 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "평가자",
+      "description": "정체를 모르는 두 상대에게 질문"
+    },
+    {
+      "category": "02",
+      "element": "참여자",
+      "description": "사람과 기계가 문자 채널로 답변"
+    },
+    {
+      "category": "03",
+      "element": "조건 통제",
+      "description": "시각·음성 단서를 제외하고 대화 조건을 통일"
+    },
+    {
+      "category": "04",
+      "element": "판정",
+      "description": "응답만 보고 각 상대의 정체 추정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "튜링 테스트",
+        "과업 중심 벤치마크"
+      ],
+      "rows": [
+        [
+          "판정 기준",
+          "문자 대화에서 인간과 구별 가능성",
+          "정해진 과업의 정확도·성공률"
+        ],
+        [
+          "제약",
+          "평가자와 대화 조건에 민감",
+          "벤치마크 범위 밖 역량을 설명하기 어려움"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-092",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Alan Turing — Computing Machinery and Intelligence",
+      "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "시험 결과는 질문·대화 시간·판정 규칙에 영향을 받는다. 인간처럼 보이는 응답과 사실 정확성이나 범용 역량은 별도의 평가 대상이다.",
+  "purpose": "기계가 주어진 대화 조건에서 인간과 구별되는지 관찰",
+  "summary": "평가자가 상대의 정체를 모른 채 문자로 대화하고 응답을 바탕으로 사람과 기계를 구분할 수 있는지 보는 행동 평가 방식. 시험 결과는 질문·대화 시간·판정 규칙에 영향을 받는다. 인간처럼 보이는 응답과 사실 정확성이나 범용 역량은 별도의 평가 대상이다.",
+  "advantages": [
+    "외관이나 내부 구조를 보지 않고 대화 행동을 평가"
+  ],
+  "limitations": [
+    "단일 판정으로 사실성·안전성·이해 수준을 입증할 수 없음"
+  ],
+  "mnemonic": "평참통판",
+  "mnemonicDetail": [
+    "평가자",
+    "참여자",
+    "조건 통제",
+    "판정"
+  ],
+  "drawingSteps": [
+    "평가자 / 문자 채널 / 응답자 A / 응답자 B / 판정",
+    "판정은 주어진 대화 조건에서의 구별 가능성을 평가한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "batch": "AI-001~028",
+  "topics": 28,
+  "jsonParsed": 28,
+  "svgXmlParsed": 28,
+  "uniqueSvgSha256": 28,
+  "sourceDefinitionMatchesDocx": 28,
+  "comparisonTablesThreeColumns": 28,
+  "uniqueSourceIds": 28,
+  "productionIdsAssigned": 0,
+  "partialExternalReferenceTopics": 20,
+  "internalReviewOnly": 8,
+  "fullOfficialVerification": 0,
+  "jsSyntax": "pass",
+  "browserExecution": "not-run",
+  "allSvgVisualInspection": "not-run",
+  "localRepositoryIntegration": "not-run",
+  "transferLearning": "candidate only; existing answer must be preserved",
+  "notes": "SVG 구조·문법 검증은 시각/기술 정확성의 완전한 검증이 아님. 구성도 목표 시간 40초는 실측이 아님."
+}

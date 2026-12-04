@@ -1,0 +1,99 @@
+{
+  "id": "AI-041",
+  "sourceId": "AI-041",
+  "domain": "AI",
+  "title": "GAN(생성적 적대 신경망)",
+  "english": "Generative Adversarial Network",
+  "definition": "생성자와 판별자가 경쟁적으로 학습해 실제 데이터와 유사한 표본을 생성하는 모델.",
+  "sourceDefinition": "생성 모델과 판별 모델을 적대적으로 학습시켜 실제와 유사한 데이터를 생성하는 모델.",
+  "keywords": [
+    "잠재 벡터",
+    "표본 생성",
+    "진위 판별",
+    "교대 갱신"
+  ],
+  "diagrams": [
+    {
+      "title": "GAN(생성적 적대 신경망) 구성도",
+      "file": "architecture.svg",
+      "alt": "GAN(생성적 적대 신경망) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "잠재 벡터",
+      "description": "잡음 z 표본 추출"
+    },
+    {
+      "category": "02",
+      "element": "표본 생성",
+      "description": "G(z)로 가짜 표본 생성"
+    },
+    {
+      "category": "03",
+      "element": "진위 판별",
+      "description": "실제 표본과 생성 표본 비교"
+    },
+    {
+      "category": "04",
+      "element": "교대 갱신",
+      "description": "두 네트워크를 번갈아 최적화"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "GAN",
+        "VAE"
+      ],
+      "rows": [
+        [
+          "학습 신호",
+          "판별 점수",
+          "복원 오차와 KL 규제"
+        ],
+        [
+          "잠재 공간",
+          "생성 품질을 간접 학습",
+          "확률 분포를 명시적으로 학습"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-041",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "G(z)로 가짜 표본 생성 / 두 네트워크를 번갈아 최적화",
+  "purpose": "데이터 분포를 학습해 새 표본 생성",
+  "summary": "생성자와 판별자가 경쟁적으로 학습해 실제 데이터와 유사한 표본을 생성하는 모델.",
+  "advantages": [
+    "실제와 유사한 표본 생성 가능"
+  ],
+  "limitations": [
+    "모드 붕괴 가능"
+  ],
+  "mnemonic": "잠생판갱",
+  "mnemonicDetail": [
+    "잠재 벡터",
+    "표본 생성",
+    "진위 판별",
+    "교대 갱신"
+  ],
+  "drawingSteps": [
+    "잠재 벡터 → 표본 생성 → 진위 판별 → 교대 갱신"
+  ],
+  "verificationNotes": [
+    "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
+  ],
+  "diagramType": "cycle"
+}

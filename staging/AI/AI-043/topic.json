@@ -1,0 +1,99 @@
+{
+  "id": "AI-043",
+  "sourceId": "AI-043",
+  "domain": "AI",
+  "title": "자연어 처리(NLP)",
+  "english": "Natural Language Processing",
+  "definition": "사람이 사용하는 언어를 컴퓨터로 분석하고 생성하는 기술 분야.",
+  "sourceDefinition": "인간의 언어를 기계가 분석하고 이해·생성할 수 있는 형태로 처리하는 인공지능 기술.",
+  "keywords": [
+    "입력 준비",
+    "토큰화",
+    "문맥 처리",
+    "결과 산출"
+  ],
+  "diagrams": [
+    {
+      "title": "자연어 처리(NLP) 구성도",
+      "file": "architecture.svg",
+      "alt": "자연어 처리(NLP) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력 준비",
+      "description": "텍스트 정리"
+    },
+    {
+      "category": "02",
+      "element": "토큰화",
+      "description": "입력 단위로 분할"
+    },
+    {
+      "category": "03",
+      "element": "문맥 처리",
+      "description": "과업에 맞는 문맥 표현 계산"
+    },
+    {
+      "category": "04",
+      "element": "결과 산출",
+      "description": "분류·번역·요약 결과 반환"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "언어 이해",
+        "언어 생성"
+      ],
+      "rows": [
+        [
+          "목적",
+          "의미·범주 추정",
+          "과업에 맞는 언어 출력"
+        ],
+        [
+          "출력 예",
+          "의도·개체명",
+          "요약문·번역문"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-043",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "입력 단위로 분할 / 분류·번역·요약 결과 반환",
+  "purpose": "언어 처리 과업을 자동화",
+  "summary": "사람이 사용하는 언어를 컴퓨터로 분석하고 생성하는 기술 분야.",
+  "advantages": [
+    "언어 자료의 자동 처리"
+  ],
+  "limitations": [
+    "언어·도메인 편차와 표현의 모호성"
+  ],
+  "mnemonic": "입토문결",
+  "mnemonicDetail": [
+    "입력 준비",
+    "토큰화",
+    "문맥 처리",
+    "결과 산출"
+  ],
+  "drawingSteps": [
+    "입력 준비 → 토큰화 → 문맥 처리 → 결과 산출"
+  ],
+  "verificationNotes": [
+    "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
+  ],
+  "diagramType": "process"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "CA-010",
+  "sourceId": "CA-010",
+  "domain": "CA",
+  "title": "캐시 메모리의 쓰기 정책",
+  "english": "",
+  "definition": "캐시 데이터 변경 시 주기억장치에 즉시 반영하는 Write Through 방식과 캐시에 먼저 반영하고 이후 주기억장치에 기록하는 Write Back 방식.",
+  "sourceDefinition": "캐시 데이터 변경 시 주기억장치에 즉시 반영하는 Write Through 방식과 캐시에 먼저 반영하고 이후 주기억장치에 기록하는 Write Back 방식.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-010",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

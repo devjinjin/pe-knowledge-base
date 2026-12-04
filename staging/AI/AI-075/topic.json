@@ -1,0 +1,96 @@
+{
+  "id": "AI-075",
+  "sourceId": "AI-075",
+  "domain": "AI",
+  "title": "정확도(Accuracy)",
+  "english": "Accuracy",
+  "definition": "분류 결과 전체에서 실제와 예측 레이블이 일치한 비율.",
+  "sourceDefinition": "전체 데이터 중 올바르게 예측한 비율.",
+  "keywords": [
+    "분자",
+    "분모",
+    "해석"
+  ],
+  "diagrams": [
+    {
+      "title": "정확도(Accuracy) 구성도",
+      "file": "architecture.svg",
+      "alt": "분모는 평가 표본 100건, 분자는 대각선 TP + TN이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분자",
+      "description": "정분류 TP와 TN의 합"
+    },
+    {
+      "category": "02",
+      "element": "분모",
+      "description": "평가한 전체 표본 수"
+    },
+    {
+      "category": "03",
+      "element": "해석",
+      "description": "클래스 분포를 확인하고 클래스별 지표를 함께 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "정확도",
+        "정밀도"
+      ],
+      "rows": [
+        [
+          "분자",
+          "TP + TN",
+          "TP"
+        ],
+        [
+          "분모",
+          "전체 표본",
+          "예측 양성 TP + FP"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-075",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google ML Crash Course — Classification metrics",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "TP=8, FN=2, FP=3, TN=87이면 정확도는 (8+87)/100 = 95%다. 클래스 불균형에서는 다수 클래스가 수치를 지배할 수 있다.",
+  "purpose": "모델이 전체 검증 표본을 얼마나 잘 분류했는지 요약",
+  "summary": "분류 결과 전체에서 실제와 예측 레이블이 일치한 비율. TP=8, FN=2, FP=3, TN=87이면 정확도는 (8+87)/100 = 95%다. 클래스 불균형에서는 다수 클래스가 수치를 지배할 수 있다.",
+  "advantages": [
+    "전체 예측 성능의 직관적인 기준"
+  ],
+  "limitations": [
+    "불균형 데이터에서 소수 클래스의 미탐을 감출 수 있음"
+  ],
+  "mnemonic": "정전분",
+  "mnemonicDetail": [
+    "분자",
+    "분모",
+    "해석"
+  ],
+  "drawingSteps": [
+    "분모는 평가 표본 100건, 분자는 대각선 TP + TN이다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 참고 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

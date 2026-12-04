@@ -1,0 +1,110 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "강화학습",
+  "english": "Reinforcement Learning",
+  "definition": "환경과 상호작용하며 기대 누적 보상을 최대화하는 정책을 학습하는 방법",
+  "background": "보완 학습: 즉시 보상보다 기대 누적 보상이 핵심",
+  "purpose": "순차 의사결정 최적화",
+  "diagrams": [
+    {
+      "title": "강화학습 개념도",
+      "file": "architecture.svg",
+      "alt": "강화학습 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "에이전트",
+      "description": "행동 선택"
+    },
+    {
+      "category": "02",
+      "element": "환경",
+      "description": "상태 변화"
+    },
+    {
+      "category": "03",
+      "element": "상태·보상",
+      "description": "관측 및 학습 신호"
+    },
+    {
+      "category": "04",
+      "element": "정책",
+      "description": "상태에 따른 행동 규칙"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "강화학습",
+        "지도학습"
+      ],
+      "rows": [
+        [
+          "신호",
+          "환경 보상",
+          "정답 레이블"
+        ],
+        [
+          "목표",
+          "기대 누적 보상",
+          "예측 오차 감소"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "장기 목표 최적화"
+  ],
+  "limitations": [
+    "탐색 비용·보상 설계"
+  ],
+  "summary": "환경과 상호작용하며 기대 누적 보상을 최대화하는 정책을 학습하는 방법 — 순차 의사결정 최적화",
+  "keywords": [
+    "에이전트",
+    "환경",
+    "상태·보상",
+    "정책"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-004",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-004",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "즉시 보상보다 기대 누적 보상이 핵심",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "선택 가능한 행동 중 보상을 최대화하는 행동이나 행동 순서를 선택하는 기계학습 방법.",
+  "relatedSourceIds": [
+    "AI-001",
+    "AI-009"
+  ],
+  "diagramType": "cycle",
+  "drawingSteps": [
+    "정책→에이전트→환경 (행동)",
+    "환경→상태·보상→에이전트",
+    "상태·보상→정책 (학습)"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "정행환보",
+  "mnemonicDetail": [
+    "정책",
+    "행동(에이전트)",
+    "환경",
+    "보상(상태·보상)"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

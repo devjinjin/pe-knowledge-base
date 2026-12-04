@@ -1,0 +1,56 @@
+<svg role="img" width="449pt" height="92pt"
+ viewBox="0.00 0.00 448.68 91.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 75.84)">
+<title>G</title>
+<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-75.84 432.84,-75.84 432.84,15.84 -15.84,15.84"/>
+
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M60,-60C60,-60 12,-60 12,-60 6,-60 0,-54 0,-48 0,-48 0,-36 0,-36 0,-30 6,-24 12,-24 12,-24 60,-24 60,-24 66,-24 72,-30 72,-36 72,-36 72,-48 72,-48 72,-54 66,-60 60,-60"/>
+<text text-anchor="middle" x="36" y="-38.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">데이터</text>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M217,-60C217,-60 121,-60 121,-60 115,-60 109,-54 109,-48 109,-48 109,-36 109,-36 109,-30 115,-24 121,-24 121,-24 217,-24 217,-24 223,-24 229,-30 229,-36 229,-36 229,-48 229,-48 229,-54 223,-60 217,-60"/>
+<text text-anchor="middle" x="169" y="-38.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">학습 알고리즘</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n1</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M72.11,-42C81.1,-42 91.09,-42 101.11,-42"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="101.27,-44.63 108.77,-42 101.27,-39.38 101.27,-44.63"/>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M311,-60C311,-60 278,-60 278,-60 272,-60 266,-54 266,-48 266,-48 266,-36 266,-36 266,-30 272,-24 278,-24 278,-24 311,-24 311,-24 317,-24 323,-30 323,-36 323,-36 323,-48 323,-48 323,-54 317,-60 311,-60"/>
+<text text-anchor="middle" x="294.5" y="-38.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">모델</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M229.22,-42C239.08,-42 249.03,-42 258.06,-42"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="258.23,-44.63 265.73,-42 258.23,-39.38 258.23,-44.63"/>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M405,-60C405,-60 372,-60 372,-60 366,-60 360,-54 360,-48 360,-48 360,-36 360,-36 360,-30 366,-24 372,-24 372,-24 405,-24 405,-24 411,-24 417,-30 417,-36 417,-36 417,-48 417,-48 417,-54 411,-60 405,-60"/>
+<text text-anchor="middle" x="388.5" y="-38.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">평가</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M323.1,-42C332.29,-42 342.65,-42 352.33,-42"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="352.42,-44.63 359.92,-42 352.42,-39.38 352.42,-44.63"/>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n1</title>
+<path fill="none" stroke="#008f86" stroke-width="1.4" stroke-dasharray="5,2" d="M359.77,-23.94C342.29,-12.56 323,0 323,0 323,0 266,0 266,0 266,0 242.22,-10.41 218.33,-20.86"/>
+<polygon fill="#008f86" stroke="#008f86" stroke-width="1.4" points="217.09,-18.53 211.27,-23.94 219.19,-23.34 217.09,-18.53"/>
+<text text-anchor="middle" x="294.5" y="-3.4" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="12.00" fill="#475569">개선</text>
+</g>
+</g>
+</svg>

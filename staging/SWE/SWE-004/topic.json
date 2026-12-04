@@ -1,0 +1,103 @@
+{
+  "id": "SWE-004",
+  "sourceId": "SWE-004",
+  "domain": "SWE",
+  "category": "객체지향 설계",
+  "title": "객체지향 설계 원리",
+  "english": "",
+  "definition": "SOLID 원리를 활용해 클래스의 책임, 확장 방식, 계약과 의존 방향을 정하는 객체지향 설계 원칙.",
+  "sourceDefinition": "소프트웨어 개발 및 유지보수성 향상을 위한 설계 관점상의 기본 원칙.",
+  "importance": "상",
+  "keywords": [
+    "객체지향 설계",
+    "SRP",
+    "OCP",
+    "LSP·ISP",
+    "DIP"
+  ],
+  "diagrams": [
+    {
+      "title": "객체지향 설계 원리 구성도",
+      "file": "architecture.svg",
+      "alt": "객체지향 설계 원리 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "SRP",
+      "description": "변경 이유를 책임별로 분리"
+    },
+    {
+      "category": "02",
+      "element": "OCP",
+      "description": "기존 코드 수정을 줄이고 확장점 제공"
+    },
+    {
+      "category": "03",
+      "element": "LSP·ISP",
+      "description": "계약 준수와 인터페이스 분리"
+    },
+    {
+      "category": "04",
+      "element": "DIP",
+      "description": "상위 정책은 구체 구현 대신 추상에 의존"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "OCP",
+        "DIP"
+      ],
+      "rows": [
+        [
+          "초점",
+          "기존 코드를 유지하며 동작 확장",
+          "의존성의 방향"
+        ],
+        [
+          "적용 예",
+          "새 전략 구현을 추가",
+          "정책이 구현 대신 인터페이스 참조"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-004 / Scan_20261121_225734.pdf 2페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의를 유지한 학습용 상세 답안 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "purpose": "동작 계약을 보존하면서 변경 범위를 줄임",
+  "background": "하위 타입을 교체했을 때 호출자 계약이 유지되는지 확인",
+  "summary": "SOLID 원리를 활용해 클래스의 책임, 확장 방식, 계약과 의존 방향을 정하는 객체지향 설계 원칙.",
+  "advantages": [
+    "변경 영향과 구현 교체 비용 감소"
+  ],
+  "limitations": [
+    "변화 가능성이 낮은 코드에 과도한 추상화가 생길 수 있음"
+  ],
+  "drawingSteps": [
+    "SRP → OCP → LSP·ISP → DIP",
+    "하위 타입을 교체했을 때 호출자 계약이 유지되는지 확인"
+  ],
+  "mnemonic": "책확계의",
+  "mnemonicDetail": [
+    "SRP",
+    "OCP",
+    "LSP·ISP",
+    "DIP"
+  ],
+  "diagramType": "process"
+}

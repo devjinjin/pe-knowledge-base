@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">AI Ready Data 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="33" text-anchor="middle" font-size="23">AI Ready Data 구성도</text>
+<path d="M221 155L304 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M506 128.637L599 104.363" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M506 155L599 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M506 181.363L599 205.637" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M801 107.683L861 125.317" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M801 155L861 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M801 202.317L861 184.683" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="20" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="151" text-anchor="middle" font-size="19">원천 데이터</text>
+<text x="120" y="173" text-anchor="middle" font-size="14">출처와 사용권</text>
+<rect x="305" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="405" y="151" text-anchor="middle" font-size="19">준비 검증</text>
+<text x="405" y="173" text-anchor="middle" font-size="14">정합성·대표성</text>
+<rect x="600" y="48" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="700" y="74" text-anchor="middle" font-size="19">학습 세트</text>
+<text x="700" y="96" text-anchor="middle" font-size="14">학습용 표본</text>
+<rect x="600" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="700" y="151" text-anchor="middle" font-size="19">검증 세트</text>
+<text x="700" y="173" text-anchor="middle" font-size="14">설정·모델 선택</text>
+<rect x="600" y="202" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="700" y="228" text-anchor="middle" font-size="19">테스트 세트</text>
+<text x="700" y="250" text-anchor="middle" font-size="14">최종 평가</text>
+<rect x="862" y="125" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="962" y="151" text-anchor="middle" font-size="19">계보 관리</text>
+<text x="962" y="173" text-anchor="middle" font-size="14">버전·분할 규칙</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">서로 겹치지 않는 분할과 출처·변환 기록이 재현과 평가에 필요하다.</text>
+</g>
+</svg>

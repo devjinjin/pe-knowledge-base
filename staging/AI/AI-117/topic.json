@@ -1,0 +1,38 @@
+{
+  "id": "AI-117",
+  "sourceId": "AI-117",
+  "domain": "AI",
+  "title": "AI 신뢰성 인증",
+  "english": "",
+  "definition": "정해진 평가체계에 따라 인공지능 시스템의 신뢰성과 안전성 및 위험관리 수준을 확인하는 인증제도.",
+  "sourceDefinition": "정해진 평가체계에 따라 인공지능 시스템의 신뢰성과 안전성 및 위험관리 수준을 확인하는 인증제도.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "AI 신뢰성 인증 구성도",
+      "file": "architecture.svg",
+      "alt": "평가 대상/시스템·사용 맥락 | 신뢰성/요구 기준 충족 | 안전성/위해 가능성 | 위험관리/식별·완화 기록 | 인증 판단/평가 결과 종합"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-117",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "국가법령정보센터 — 인공지능기본법 제30조",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031810703",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "제30조는 자율 검증·인증 활동에 대한 지원 근거를 설명한다. 구체적인 심사 기준은 인증 제도별로 확인한다."
+  ]
+}

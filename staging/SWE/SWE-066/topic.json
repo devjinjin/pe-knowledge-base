@@ -1,0 +1,98 @@
+{
+  "id": "SWE-066",
+  "sourceId": "SWE-066",
+  "domain": "SWE",
+  "category": "안전·위험 분석",
+  "title": "FTA(Fault Tree Analysis)",
+  "english": "Fault Tree Analysis",
+  "definition": "위험의 원인을 트리 다이어그램을 통해 찾아내는 연역적·정성/정량적 분석기법으로, 최상위 고장 사건을 논리 게이트로 분해하여 원인 조합을 추적한다.",
+  "sourceDefinition": "위험의 원인을 트리 다이어그램을 통해 찾아내는 연역적·정성/정량적 분석기법으로, 최상위 고장 사건을 논리 게이트로 분해하여 원인 조합을 추적한다.",
+  "importance": "상",
+  "keywords": [
+    "안전·위험 분석",
+    "FTA",
+    "FMEA",
+    "최상위 사건",
+    "논리 분해",
+    "분석"
+  ],
+  "diagrams": [
+    {
+      "title": "FTA(Fault Tree Analysis) 구성도",
+      "file": "architecture.svg",
+      "alt": "FTA(Fault Tree Analysis) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "최상위 사건",
+      "description": "방지할 장애 결과 정의"
+    },
+    {
+      "category": "02",
+      "element": "논리 분해",
+      "description": "AND·OR로 원인 조합 표시"
+    },
+    {
+      "category": "03",
+      "element": "분석",
+      "description": "최소 절단 집합과 통제 식별"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "FTA",
+        "FMEA"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "결과에서 원인",
+          "고장 형태에서 영향"
+        ],
+        [
+          "활용·사례",
+          "트리",
+          "고장 분석표"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-066 / Scan_20261121_225734.pdf 13페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "공통 원인과 의존성이 있으면 확률을 단순 곱하지 않는다.",
+  "purpose": "최소 절단 집합과 통제 식별",
+  "summary": "최상위 사건: 방지할 장애 결과 정의 / 논리 분해: AND·OR로 원인 조합 표시 / 분석: 최소 절단 집합과 통제 식별",
+  "advantages": [
+    "검토 초점: FTA - 결과에서 원인"
+  ],
+  "limitations": [
+    "공통 원인과 의존성이 있으면 확률을 단순 곱하지 않는다."
+  ],
+  "drawingSteps": [
+    "최상위 사건 → 논리 분해 → 분석",
+    "공통 원인과 의존성이 있으면 확률을 단순 곱하지 않는다."
+  ],
+  "mnemonic": "최논분",
+  "mnemonicDetail": [
+    "최상위 사건",
+    "논리 분해",
+    "분석"
+  ],
+  "diagramType": "process"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "SWE-014",
+  "sourceId": "SWE-014",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "유틸리티 트리(Utility Tree)",
+  "english": "Utility Tree",
+  "definition": "품질 속성을 시나리오로 분해하고 중요도·난이도 등을 평가하는 계층적 분석 구조.",
+  "sourceDefinition": "품질 속성을 시나리오로 분해하고 중요도·난이도 등을 평가하는 계층적 분석 구조.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "속성",
+    "시나리오",
+    "품질 속성",
+    "우선순위"
+  ],
+  "diagrams": [
+    {
+      "title": "유틸리티 트리(Utility Tree) 구성도",
+      "file": "architecture.svg",
+      "alt": "유틸리티 트리(Utility Tree) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "품질 속성",
+      "description": "상위 관심사 분류"
+    },
+    {
+      "category": "02",
+      "element": "시나리오",
+      "description": "자극과 측정 응답 작성"
+    },
+    {
+      "category": "03",
+      "element": "우선순위",
+      "description": "중요도와 구현 난이도 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "속성",
+        "시나리오"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "평가 영역",
+          "측정 사례"
+        ],
+        [
+          "활용·사례",
+          "가용성",
+          "노드 장애 후 복구"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-014 / Scan_20261121_225734.pdf 4페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "중요도와 난이도가 모두 높은 항목부터 검토한다.",
+  "purpose": "중요도와 구현 난이도 평가",
+  "summary": "품질 속성: 상위 관심사 분류 / 시나리오: 자극과 측정 응답 작성 / 우선순위: 중요도와 구현 난이도 평가",
+  "advantages": [
+    "검토 초점: 속성 - 평가 영역"
+  ],
+  "limitations": [
+    "중요도와 난이도가 모두 높은 항목부터 검토한다."
+  ],
+  "drawingSteps": [
+    "품질 속성 → 시나리오 → 우선순위",
+    "중요도와 난이도가 모두 높은 항목부터 검토한다."
+  ],
+  "mnemonic": "품시우",
+  "mnemonicDetail": [
+    "품질 속성",
+    "시나리오",
+    "우선순위"
+  ],
+  "diagramType": "process"
+}

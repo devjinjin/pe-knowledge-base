@@ -1,0 +1,98 @@
+{
+  "id": "SWE-048",
+  "sourceId": "SWE-048",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "코드 커버리지(Code Coverage)",
+  "english": "Code Coverage",
+  "definition": "전체 소스코드 중 테스트 케이스가 실행한 코드의 비율을 나타내는 화이트박스 테스트 지표.",
+  "sourceDefinition": "전체 소스코드 중 테스트 케이스가 실행한 코드의 비율을 나타내는 화이트박스 테스트 지표.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "문장",
+    "조건",
+    "계측 대상",
+    "실행 기록",
+    "비율"
+  ],
+  "diagrams": [
+    {
+      "title": "코드 커버리지(Code Coverage) 구성도",
+      "file": "architecture.svg",
+      "alt": "코드 커버리지(Code Coverage) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "계측 대상",
+      "description": "문장·분기·조건 단위 명시"
+    },
+    {
+      "category": "02",
+      "element": "실행 기록",
+      "description": "도달한 단위 수집"
+    },
+    {
+      "category": "03",
+      "element": "비율",
+      "description": "실행 단위를 전체 단위와 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "문장",
+        "조건"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "문장 실행",
+          "조건의 참·거짓"
+        ],
+        [
+          "활용·사례",
+          "미실행 코드",
+          "복합 조건 검토"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-048 / Scan_20261121_225734.pdf 9페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "계측 제외 기준과 범위를 명시한다.",
+  "purpose": "실행 단위를 전체 단위와 비교",
+  "summary": "계측 대상: 문장·분기·조건 단위 명시 / 실행 기록: 도달한 단위 수집 / 비율: 실행 단위를 전체 단위와 비교",
+  "advantages": [
+    "검토 초점: 문장 - 문장 실행"
+  ],
+  "limitations": [
+    "계측 제외 기준과 범위를 명시한다."
+  ],
+  "drawingSteps": [
+    "계측 대상 → 실행 기록 → 비율",
+    "계측 제외 기준과 범위를 명시한다."
+  ],
+  "mnemonic": "계실비",
+  "mnemonicDetail": [
+    "계측 대상",
+    "실행 기록",
+    "비율"
+  ],
+  "diagramType": "process"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "AI-064",
+  "sourceId": "AI-064",
+  "domain": "AI",
+  "title": "TTS(Test-Time Scaling)",
+  "english": "Test-Time Scaling",
+  "definition": "추론 단계에서 연산 예산을 늘리거나 입력별로 재배분해 성능을 개선하는 전략과 그 경험적 관계.",
+  "sourceDefinition": "모델 추론 단계에서 더 높은 성능을 얻기 위해 추론 시간과 연산 자원을 확장하는 기법.",
+  "keywords": [
+    "난도 추정",
+    "예산 배정",
+    "중단 판단",
+    "효과 평가"
+  ],
+  "diagrams": [
+    {
+      "title": "TTS(Test-Time Scaling) 구성도",
+      "file": "architecture.svg",
+      "alt": "TTS(Test-Time Scaling) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "난도 추정",
+      "description": "입력별 추가 연산의 필요성을 판단"
+    },
+    {
+      "category": "02",
+      "element": "예산 배정",
+      "description": "후보 수·검증 횟수 등을 선택"
+    },
+    {
+      "category": "03",
+      "element": "중단 판단",
+      "description": "충분한 근거 또는 비용 한도에서 멈춤"
+    },
+    {
+      "category": "04",
+      "element": "효과 평가",
+      "description": "예산 수준별 품질·비용·지연을 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "고정 예산",
+        "적응 예산"
+      ],
+      "rows": [
+        [
+          "배정",
+          "모든 입력에 동일 한도",
+          "입력과 중간 평가에 따라 다름"
+        ],
+        [
+          "장단점",
+          "운영과 비교가 단순",
+          "절약 가능하나 난도 추정이 필요"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-064",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Snell et al. — Scaling LLM Test-Time Compute Optimally",
+      "url": "https://arxiv.org/abs/2408.03314",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "Test-Time Compute는 사용 연산량에, Test-Time Scaling은 예산을 바꿨을 때의 배분 전략과 품질 변화에 초점을 둔다. 실제 용례는 겹친다.",
+  "purpose": "주어진 지연·비용 한도에서 적합한 추론 예산 배분",
+  "summary": "추론 단계에서 연산 예산을 늘리거나 입력별로 재배분해 성능을 개선하는 전략과 그 경험적 관계. Test-Time Compute는 사용 연산량에, Test-Time Scaling은 예산을 바꿨을 때의 배분 전략과 품질 변화에 초점을 둔다. 실제 용례는 겹친다.",
+  "advantages": [
+    "쉬운 입력의 과잉 계산을 줄일 수 있음"
+  ],
+  "limitations": [
+    "난도 추정 오류와 품질 개선의 한계 수익을 고려해야 함"
+  ],
+  "mnemonic": "난예중평",
+  "mnemonicDetail": [
+    "난도 추정",
+    "예산 배정",
+    "중단 판단",
+    "효과 평가"
+  ],
+  "drawingSteps": [
+    "입력 / 예산 정책 / 낮은 예산 / 높은 예산 / 효과 비교",
+    "동일 모델의 추론 예산을 바꾸고 입력별 효과를 비교한다."
+  ],
+  "verificationNotes": [
+    "공식 자료로 핵심 개념을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

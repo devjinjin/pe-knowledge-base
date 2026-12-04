@@ -1,0 +1,98 @@
+{
+  "id": "SWE-045",
+  "sourceId": "SWE-045",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "리뷰(Review)",
+  "english": "Review",
+  "definition": "요구사항·설계·코드 등 산출물을 실행 없이 검토하여 결함을 발견하는 정적 시험 기법.",
+  "sourceDefinition": "요구사항·설계·코드 등 산출물을 실행 없이 검토하여 결함을 발견하는 정적 시험 기법.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "정적 리뷰",
+    "동적 테스트",
+    "준비",
+    "검토",
+    "후속"
+  ],
+  "diagrams": [
+    {
+      "title": "리뷰(Review) 구성도",
+      "file": "architecture.svg",
+      "alt": "리뷰(Review) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "준비",
+      "description": "대상과 관점 설정"
+    },
+    {
+      "category": "02",
+      "element": "검토",
+      "description": "결함과 변경 의견 제기"
+    },
+    {
+      "category": "03",
+      "element": "후속",
+      "description": "조치 검증과 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "정적 리뷰",
+        "동적 테스트"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "실행 없이 검토",
+          "실행 결과 관측"
+        ],
+        [
+          "활용·사례",
+          "요구서",
+          "실행 빌드"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-045 / Scan_20261121_225734.pdf 9페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "지적 사항에 담당자와 조치 완료 기준을 연결한다.",
+  "purpose": "조치 검증과 기록",
+  "summary": "준비: 대상과 관점 설정 / 검토: 결함과 변경 의견 제기 / 후속: 조치 검증과 기록",
+  "advantages": [
+    "검토 초점: 정적 리뷰 - 실행 없이 검토"
+  ],
+  "limitations": [
+    "지적 사항에 담당자와 조치 완료 기준을 연결한다."
+  ],
+  "drawingSteps": [
+    "준비 → 검토 → 후속",
+    "지적 사항에 담당자와 조치 완료 기준을 연결한다."
+  ],
+  "mnemonic": "준검후",
+  "mnemonicDetail": [
+    "준비",
+    "검토",
+    "후속"
+  ],
+  "diagramType": "process"
+}

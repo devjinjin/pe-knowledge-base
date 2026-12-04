@@ -1,0 +1,96 @@
+{
+  "id": "AI-077",
+  "sourceId": "AI-077",
+  "domain": "AI",
+  "title": "재현율(Recall)",
+  "english": "Recall",
+  "definition": "실제 양성 표본 중 모델이 양성으로 찾은 비율. 민감도 또는 진양성률이라고도 한다.",
+  "sourceDefinition": "실제 정답 전체 중 모델이 올바르게 찾아낸 비율.",
+  "keywords": [
+    "분자",
+    "분모",
+    "활용"
+  ],
+  "diagrams": [
+    {
+      "title": "재현율(Recall) 구성도",
+      "file": "architecture.svg",
+      "alt": "분모는 실제 양성 행의 TP + FN이다. FN이 늘면 다른 조건이 같을 때 재현율이 낮아진다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분자",
+      "description": "실제로 찾아낸 양성 TP"
+    },
+    {
+      "category": "02",
+      "element": "분모",
+      "description": "실제 양성 TP + FN"
+    },
+    {
+      "category": "03",
+      "element": "활용",
+      "description": "미탐 비용이 높은 과업에서 FN과 함께 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "재현율",
+        "정밀도"
+      ],
+      "rows": [
+        [
+          "분모",
+          "실제 양성 TP + FN",
+          "예측 양성 TP + FP"
+        ],
+        [
+          "주된 질문",
+          "실제 양성을 얼마나 찾았나",
+          "양성 판정 중 얼마나 맞았나"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-077",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google ML Crash Course — Classification metrics",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "TP=8, FN=2이면 재현율은 8/(8+2) = 80%다. 실제 양성이 없으면 분모가 0이므로 지표 처리 규칙을 명시한다.",
+  "purpose": "실제 양성의 누락 정도를 평가",
+  "summary": "실제 양성 표본 중 모델이 양성으로 찾은 비율. 민감도 또는 진양성률이라고도 한다. TP=8, FN=2이면 재현율은 8/(8+2) = 80%다. 실제 양성이 없으면 분모가 0이므로 지표 처리 규칙을 명시한다.",
+  "advantages": [
+    "미탐을 줄이는지 판단 가능"
+  ],
+  "limitations": [
+    "전부 양성으로 예측해도 재현율은 높을 수 있어 오탐 지표가 필요함"
+  ],
+  "mnemonic": "적실미",
+  "mnemonicDetail": [
+    "분자",
+    "분모",
+    "활용"
+  ],
+  "drawingSteps": [
+    "분모는 실제 양성 행의 TP + FN이다. FN이 늘면 다른 조건이 같을 때 재현율이 낮아진다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 참고 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

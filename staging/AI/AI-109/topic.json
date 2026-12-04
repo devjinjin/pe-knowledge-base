@@ -1,0 +1,104 @@
+{
+  "id": "AI-109",
+  "sourceId": "AI-109",
+  "domain": "AI",
+  "title": "UCP(Universal Commerce Protocol)",
+  "english": "Universal Commerce Protocol",
+  "definition": "에이전트·플랫폼과 판매자가 상품 탐색부터 장바구니·체크아웃·주문 관리까지 상거래 기능을 연결하는 공개 규약.",
+  "sourceDefinition": "AI 에이전트의 상품 탐색부터 주문까지 지원하는 개방형 상거래 프로토콜.",
+  "keywords": [
+    "기능 확인",
+    "탐색·장바구니",
+    "체크아웃",
+    "주문 관리"
+  ],
+  "diagrams": [
+    {
+      "title": "UCP(Universal Commerce Protocol) 구성도",
+      "file": "architecture.svg",
+      "alt": "탐색·카트·체크아웃·주문은 서로 다른 상거래 기능이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기능 확인",
+      "description": "판매자와 플랫폼의 지원 기능을 확인"
+    },
+    {
+      "category": "02",
+      "element": "탐색·장바구니",
+      "description": "카탈로그 검색과 상품 선택"
+    },
+    {
+      "category": "03",
+      "element": "체크아웃",
+      "description": "배송·금액과 구매 조건 대조"
+    },
+    {
+      "category": "04",
+      "element": "주문 관리",
+      "description": "완료된 주문과 후속 상태 조회"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "카탈로그·장바구니",
+        "체크아웃·주문"
+      ],
+      "rows": [
+        [
+          "대상",
+          "상품 정보와 선택 상태",
+          "구매 검토 및 주문 결과"
+        ],
+        [
+          "시점",
+          "구매 결정 전",
+          "주문 완료 전후"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-109",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "UCP — Universal Commerce Protocol",
+      "url": "https://ucp.dev/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "참여자가 제공하고 공통으로 지원하는 기능을 확인해 사용한다. 판매자는 가격·재고·주문 정보와 구매 조건을 관리한다.",
+  "purpose": "다양한 상거래 단계에서 판매자별 맞춤 연동 부담 감소",
+  "summary": "에이전트·플랫폼과 판매자가 상품 탐색부터 장바구니·체크아웃·주문 관리까지 상거래 기능을 연결하는 공개 규약. 참여자가 제공하고 공통으로 지원하는 기능을 확인해 사용한다. 판매자는 가격·재고·주문 정보와 구매 조건을 관리한다.",
+  "advantages": [
+    "탐색에서 구매 후 조회까지 공통 인터페이스 활용"
+  ],
+  "limitations": [
+    "참여자가 구현한 기능·버전에 따라 실제 지원 범위가 달라짐"
+  ],
+  "mnemonic": "기탐체주",
+  "mnemonicDetail": [
+    "기능 확인",
+    "탐색·장바구니",
+    "체크아웃",
+    "주문 관리"
+  ],
+  "drawingSteps": [
+    "플랫폼·판매자 / 카탈로그·카트 / 체크아웃 / 주문 관리",
+    "탐색·카트·체크아웃·주문은 서로 다른 상거래 기능이다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "MGMT",
+    "name": "IT경영",
+    "order": 1
+  },
+  {
+    "id": "PM",
+    "name": "프로젝트관리",
+    "order": 2
+  },
+  {
+    "id": "SWE",
+    "name": "SW공학",
+    "order": 3
+  },
+  {
+    "id": "DS",
+    "name": "디지털서비스",
+    "order": 4
+  },
+  {
+    "id": "DB",
+    "name": "데이터베이스",
+    "order": 5
+  },
+  {
+    "id": "SEC",
+    "name": "보안",
+    "order": 6
+  },
+  {
+    "id": "NET",
+    "name": "네트워크",
+    "order": 7
+  },
+  {
+    "id": "STAT",
+    "name": "확률통계",
+    "order": 8
+  },
+  {
+    "id": "AI",
+    "name": "AI",
+    "order": 9
+  },
+  {
+    "id": "DSCT",
+    "name": "자료구조",
+    "order": 10
+  },
+  {
+    "id": "ALG",
+    "name": "알고리즘",
+    "order": 11
+  },
+  {
+    "id": "CA",
+    "name": "CA",
+    "order": 12
+  },
+  {
+    "id": "OS",
+    "name": "OS",
+    "order": 13
+  }
+]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">TTC(Test-Time Compute) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">TTC(Test-Time Compute) 구성도</text>
+<path d="M205.706 139L269.294 116" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M221 170L254 170" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M205.706 201L269.294 224" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M456 114.603L544 140.397" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M456 170L544 170" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M456 225.397L544 199.603" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M746 170L854 170" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="20" y="140" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="166" text-anchor="middle" font-size="19">입력</text>
+<text x="120" y="187" text-anchor="middle" font-size="14">같은 요청</text>
+<rect x="255" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="355" y="81" text-anchor="middle" font-size="19">후보 A</text>
+<text x="355" y="102" text-anchor="middle" font-size="14">생성 경로 1</text>
+<rect x="255" y="140" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="355" y="166" text-anchor="middle" font-size="19">후보 B</text>
+<text x="355" y="187" text-anchor="middle" font-size="14">생성 경로 2</text>
+<rect x="255" y="225" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="355" y="251" text-anchor="middle" font-size="19">후보 C</text>
+<text x="355" y="272" text-anchor="middle" font-size="14">생성 경로 3</text>
+<rect x="545" y="140" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="645" y="166" text-anchor="middle" font-size="19">검증·순위</text>
+<text x="645" y="187" text-anchor="middle" font-size="14">정답·근거 기준 대조</text>
+<rect x="855" y="140" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="955" y="166" text-anchor="middle" font-size="19">최종 답</text>
+<text x="955" y="187" text-anchor="middle" font-size="14">예산 내 선택</text>
+<rect x="25" y="315" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="338" text-anchor="middle" font-size="16">복수 후보 생성과 검증에 사용한 연산이 추론 예산에 포함된다.</text>
+</g>
+</svg>

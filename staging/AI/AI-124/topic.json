@@ -1,0 +1,38 @@
+{
+  "id": "AI-124",
+  "sourceId": "AI-124",
+  "domain": "AI",
+  "title": "고영향 인공지능 판단 가이드라인",
+  "english": "",
+  "definition": "사람의 생명·신체 안전 및 기본권에 중대한 영향을 미치거나 위험을 초래할 우려가 있는 AI의 고영향 해당 여부를 판단하도록 돕는 지침.",
+  "sourceDefinition": "사람의 생명·신체 안전 및 기본권에 중대한 영향을 미치거나 위험을 초래할 우려가 있는 AI의 고영향 해당 여부를 판단하도록 돕는 지침.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "고영향 인공지능 판단 가이드라인 구성도",
+      "file": "architecture.svg",
+      "alt": "AI 활용 맥락/사용 맥락·법정 영역 확인 | 법정 기준 충족?/생명·신체 안전·기본권 | 고영향 해당 판단/판단 근거 기록 | 고영향 비해당 판단/판단 근거 기록"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-124",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIA — 고영향 인공지능 판단 가이드라인 공개본",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=28987&cbIdx=99835",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "판단 시 법정 적용 영역과 생명·신체 안전 또는 기본권에 대한 영향·위험을 함께 검토한다."
+  ]
+}

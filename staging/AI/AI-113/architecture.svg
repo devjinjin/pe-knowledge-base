@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">인공지능 경영시스템(ISO/IEC 42001:2023) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="33" text-anchor="middle" font-size="23">인공지능 경영시스템(ISO/IEC 42001:2023) 구성도</text>
+<path d="M231 158L304 158" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M506 158L574 158" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M776 158L869 158" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M970 190V270H130V190" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="30" y="128" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="130" y="154" text-anchor="middle" font-size="19">정책·목표</text>
+<text x="130" y="176" text-anchor="middle" font-size="14">범위와 책임</text>
+<rect x="305" y="128" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="405" y="154" text-anchor="middle" font-size="19">기획·지원</text>
+<text x="405" y="176" text-anchor="middle" font-size="14">위험·자원</text>
+<rect x="575" y="128" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="675" y="154" text-anchor="middle" font-size="19">운영</text>
+<text x="675" y="176" text-anchor="middle" font-size="14">위험·영향 평가와 통제</text>
+<rect x="870" y="128" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="970" y="154" text-anchor="middle" font-size="19">평가·개선</text>
+<text x="970" y="176" text-anchor="middle" font-size="14">내부심사·시정</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">성과 평가와 개선을 정책 및 운영 계획에 반영한다.</text>
+</g>
+</svg>

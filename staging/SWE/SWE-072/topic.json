@@ -1,0 +1,98 @@
+{
+  "id": "SWE-072",
+  "sourceId": "SWE-072",
+  "domain": "SWE",
+  "category": "SW 규모·사업비",
+  "title": "기능점수(Function Point)",
+  "english": "Function Point",
+  "definition": "정보처리 규모와 기능의 복잡도 요인에 의거한 소프트웨어 규모 산정 방식.",
+  "sourceDefinition": "정보처리 규모와 기능의 복잡도 요인에 의거한 소프트웨어 규모 산정 방식.",
+  "importance": "상",
+  "keywords": [
+    "SW 규모·사업비",
+    "데이터 기능",
+    "트랜잭션 기능",
+    "경계 설정",
+    "기능 식별",
+    "점수 산정"
+  ],
+  "diagrams": [
+    {
+      "title": "기능점수(Function Point) 구성도",
+      "file": "architecture.svg",
+      "alt": "기능점수(Function Point) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "경계 설정",
+      "description": "애플리케이션과 외부 구획"
+    },
+    {
+      "category": "02",
+      "element": "기능 식별",
+      "description": "데이터와 트랜잭션 구분"
+    },
+    {
+      "category": "03",
+      "element": "점수 산정",
+      "description": "선택한 방식의 가중치 합산"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "데이터 기능",
+        "트랜잭션 기능"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "논리 데이터 그룹",
+          "입력·출력·조회"
+        ],
+        [
+          "활용·사례",
+          "ILF·EIF",
+          "EI·EO·EQ"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-072 / Scan_20261121_225734.pdf 15페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "측정 경계와 사용자가 인식하는 처리 단위를 합의한다.",
+  "purpose": "선택한 방식의 가중치 합산",
+  "summary": "경계 설정: 애플리케이션과 외부 구획 / 기능 식별: 데이터와 트랜잭션 구분 / 점수 산정: 선택한 방식의 가중치 합산",
+  "advantages": [
+    "검토 초점: 데이터 기능 - 논리 데이터 그룹"
+  ],
+  "limitations": [
+    "측정 경계와 사용자가 인식하는 처리 단위를 합의한다."
+  ],
+  "drawingSteps": [
+    "경계 설정 → 기능 식별 → 점수 산정",
+    "측정 경계와 사용자가 인식하는 처리 단위를 합의한다."
+  ],
+  "mnemonic": "경기점",
+  "mnemonicDetail": [
+    "경계 설정",
+    "기능 식별",
+    "점수 산정"
+  ],
+  "diagramType": "process"
+}

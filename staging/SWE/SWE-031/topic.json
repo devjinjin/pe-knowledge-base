@@ -1,0 +1,103 @@
+{
+  "id": "SWE-031",
+  "sourceId": "SWE-031",
+  "domain": "SWE",
+  "category": "디자인 패턴·모델링",
+  "title": "유스케이스 다이어그램(Use Case Diagram)",
+  "english": "Use Case Diagram",
+  "definition": "액터와 시스템 기능 및 상호작용 범위를 표현하는 UML 행위 다이어그램.",
+  "sourceDefinition": "액터와 시스템 기능 및 상호작용 범위를 표현하는 UML 행위 다이어그램.",
+  "importance": "상",
+  "keywords": [
+    "디자인 패턴·모델링",
+    "포함",
+    "확장",
+    "행위자",
+    "목표",
+    "관계"
+  ],
+  "diagrams": [
+    {
+      "title": "유스케이스 다이어그램(Use Case Diagram) 구성도",
+      "file": "architecture.svg",
+      "alt": "유스케이스 다이어그램(Use Case Diagram) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "행위자",
+      "description": "시스템 밖 역할 식별"
+    },
+    {
+      "category": "02",
+      "element": "목표",
+      "description": "외부에 가치 있는 기능 표현"
+    },
+    {
+      "category": "03",
+      "element": "관계",
+      "description": "시스템 경계와 포함·확장 표시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "포함",
+        "확장"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "공통 동작 포함",
+          "조건부 동작 부가"
+        ],
+        [
+          "활용·사례",
+          "필수 검증",
+          "선택 할인"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-031 / Scan_20261121_225734.pdf 6페이지",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "OMG UML 2.5.1",
+      "url": "https://www.omg.org/spec/UML/",
+      "type": "external-reference"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "상세 예외 경로는 시나리오 서술에 남긴다.",
+  "purpose": "시스템 경계와 포함·확장 표시",
+  "summary": "행위자: 시스템 밖 역할 식별 / 목표: 외부에 가치 있는 기능 표현 / 관계: 시스템 경계와 포함·확장 표시",
+  "advantages": [
+    "검토 초점: 포함 - 공통 동작 포함"
+  ],
+  "limitations": [
+    "상세 예외 경로는 시나리오 서술에 남긴다."
+  ],
+  "drawingSteps": [
+    "시스템 경계 밖에 고객, 안에 유스케이스를 배치한다.",
+    "포함과 확장의 화살표 방향을 구별한다."
+  ],
+  "mnemonic": "행목관",
+  "mnemonicDetail": [
+    "행위자",
+    "목표",
+    "관계"
+  ],
+  "diagramType": "process"
+}

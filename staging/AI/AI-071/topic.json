@@ -1,0 +1,104 @@
+{
+  "id": "AI-071",
+  "sourceId": "AI-071",
+  "domain": "AI",
+  "title": "파운데이션 모델(Foundation Model)",
+  "english": "Foundation Model",
+  "definition": "폭넓은 데이터로 학습되어 여러 다운스트림 과업에 적응해 활용될 수 있는 기반 모델.",
+  "sourceDefinition": "대규모 데이터를 학습하여 다양한 하위 과제에 전이·적응할 수 있는 범용 기반 모델.",
+  "keywords": [
+    "광범위 사전학습",
+    "공통 기반",
+    "과업 적응",
+    "과업 검증"
+  ],
+  "diagrams": [
+    {
+      "title": "파운데이션 모델(Foundation Model) 구성도",
+      "file": "architecture.svg",
+      "alt": "파운데이션 모델(Foundation Model) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "광범위 사전학습",
+      "description": "다양한 범위의 데이터로 일반 표현 습득"
+    },
+    {
+      "category": "02",
+      "element": "공통 기반",
+      "description": "과업에 공통인 파라미터 또는 표현 제공"
+    },
+    {
+      "category": "03",
+      "element": "과업 적응",
+      "description": "프롬프트·미세조정·헤드 등 선택"
+    },
+    {
+      "category": "04",
+      "element": "과업 검증",
+      "description": "적용 분야별 품질·위험·한계를 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "기반 모델",
+        "과업 전용 모델"
+      ],
+      "rows": [
+        [
+          "학습 범위",
+          "넓은 데이터와 적응 목적",
+          "특정 과업의 데이터와 목표 중심"
+        ],
+        [
+          "활용",
+          "여러 과업에 적응",
+          "정해진 과업에 직접 적용"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-071",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Bommasani et al. — On the Opportunities and Risks of Foundation Models",
+      "url": "https://arxiv.org/abs/2108.07258",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "기반 모델은 공통 능력을 제공하고 과업별 요구는 프롬프트, 미세조정, 별도 헤드 등으로 반영한다.",
+  "purpose": "하나의 사전학습 기반을 여러 업무와 제품에 재사용",
+  "summary": "폭넓은 데이터로 학습되어 여러 다운스트림 과업에 적응해 활용될 수 있는 기반 모델. 기반 모델은 공통 능력을 제공하고 과업별 요구는 프롬프트, 미세조정, 별도 헤드 등으로 반영한다.",
+  "advantages": [
+    "사전학습 성과를 여러 과업에 전달"
+  ],
+  "limitations": [
+    "공통 기반의 편향이나 취약점이 여러 응용에 전파될 수 있음"
+  ],
+  "mnemonic": "사기적검",
+  "mnemonicDetail": [
+    "광범위 사전학습",
+    "공통 기반",
+    "과업 적응",
+    "과업 검증"
+  ],
+  "drawingSteps": [
+    "폭넓은 데이터 / 기반 모델 / 요약 / 분류 / 도메인 QA",
+    "기반은 공유하되 배포 전에 과업별 품질과 공통 기반의 위험을 확인한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 원 논문 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

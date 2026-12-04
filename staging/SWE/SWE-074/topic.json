@@ -1,0 +1,98 @@
+{
+  "id": "SWE-074",
+  "sourceId": "SWE-074",
+  "domain": "SWE",
+  "category": "정보시스템 감리",
+  "title": "정보시스템 감리 업무 대상과 관점별 점검기준",
+  "english": "",
+  "definition": "정보시스템 효율성 향상과 안정성 확보를 위해 제3자적 관점에서 구축사업을 종합적으로 점검·개선하는 활동.",
+  "sourceDefinition": "정보시스템 효율성 향상과 안정성 확보를 위해 제3자적 관점에서 구축사업을 종합적으로 점검·개선하는 활동.",
+  "importance": "상",
+  "keywords": [
+    "정보시스템 감리",
+    "문서 점검",
+    "실행 증거 점검",
+    "대상",
+    "관점",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "정보시스템 감리 업무 대상과 관점별 점검기준 구성도",
+      "file": "architecture.svg",
+      "alt": "정보시스템 감리 업무 대상과 관점별 점검기준 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "계약과 감리 범위 대조"
+    },
+    {
+      "category": "02",
+      "element": "관점",
+      "description": "품질과 기준 준수 증거 정의"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "산출물과 실증 자료 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "문서 점검",
+        "실행 증거 점검"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "계획·설계 자료",
+          "시험·운영 기록"
+        ],
+        [
+          "활용·사례",
+          "기준과 절차 확인",
+          "실행 여부 확인"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-074 / Scan_20261121_225734.pdf 15페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "발견 사항을 적용 기준과 증거 위치에 연결한다.",
+  "purpose": "산출물과 실증 자료 대조",
+  "summary": "대상: 계약과 감리 범위 대조 / 관점: 품질과 기준 준수 증거 정의 / 평가: 산출물과 실증 자료 대조",
+  "advantages": [
+    "검토 초점: 문서 점검 - 계획·설계 자료"
+  ],
+  "limitations": [
+    "발견 사항을 적용 기준과 증거 위치에 연결한다."
+  ],
+  "drawingSteps": [
+    "대상 → 관점 → 평가",
+    "발견 사항을 적용 기준과 증거 위치에 연결한다."
+  ],
+  "mnemonic": "대관평",
+  "mnemonicDetail": [
+    "대상",
+    "관점",
+    "평가"
+  ],
+  "diagramType": "process"
+}

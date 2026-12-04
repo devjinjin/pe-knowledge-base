@@ -1,0 +1,104 @@
+{
+  "id": "AI-091",
+  "sourceId": "AI-091",
+  "domain": "AI",
+  "title": "AI RMF(AI Risk Management Framework)",
+  "english": "NIST AI Risk Management Framework",
+  "definition": "AI 시스템의 개발·배포·사용에서 위험을 관리하고 신뢰성을 높이기 위한 NIST의 자발적 프레임워크.",
+  "sourceDefinition": "AI 시스템의 신뢰성과 안전성을 확보하기 위해 전 생명주기의 위험을 식별·측정·관리하는 NIST의 위험관리 프레임워크.",
+  "keywords": [
+    "GOVERN",
+    "MAP",
+    "MEASURE",
+    "MANAGE"
+  ],
+  "diagrams": [
+    {
+      "title": "AI RMF(AI Risk Management Framework) 구성도",
+      "file": "architecture.svg",
+      "alt": "GOVERN은 전 과정에 적용되며 나머지 기능은 지속적으로 반복된다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "GOVERN",
+      "description": "정책·책임·위험관리 문화와 절차 마련"
+    },
+    {
+      "category": "02",
+      "element": "MAP",
+      "description": "사용 맥락·이해관계자·잠재 영향 파악"
+    },
+    {
+      "category": "03",
+      "element": "MEASURE",
+      "description": "시험과 지표를 통해 위험과 결과 평가"
+    },
+    {
+      "category": "04",
+      "element": "MANAGE",
+      "description": "위험을 우선순위화하고 대응·회복·모니터링"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "MAP",
+        "MEASURE"
+      ],
+      "rows": [
+        [
+          "질문",
+          "어디에서 누구에게 어떤 위험이 생기는가",
+          "어떤 근거로 위험 수준을 판단하는가"
+        ],
+        [
+          "산출 예",
+          "맥락·위험 시나리오",
+          "평가 결과와 지표"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-091",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIST — AI RMF 1.0",
+      "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "GOVERN은 조직의 책임과 정책을 수립하는 횡단 기능이다. MAP·MEASURE·MANAGE는 상황에 따라 반복적으로 적용한다.",
+  "purpose": "AI 위험관리를 조직 책임과 사용 사례의 실무 활동에 연결",
+  "summary": "AI 시스템의 개발·배포·사용에서 위험을 관리하고 신뢰성을 높이기 위한 NIST의 자발적 프레임워크. GOVERN은 조직의 책임과 정책을 수립하는 횡단 기능이다. MAP·MEASURE·MANAGE는 상황에 따라 반복적으로 적용한다.",
+  "advantages": [
+    "거버넌스와 실제 위험 평가·대응을 연결"
+  ],
+  "limitations": [
+    "신뢰성 지표와 허용 기준은 적용 목적에 맞게 설계해야 함"
+  ],
+  "mnemonic": "거맵측관",
+  "mnemonicDetail": [
+    "GOVERN",
+    "MAP",
+    "MEASURE",
+    "MANAGE"
+  ],
+  "drawingSteps": [
+    "GOVERN / MAP / MEASURE / MANAGE",
+    "GOVERN은 전 과정에 적용되며 나머지 기능은 지속적으로 반복된다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

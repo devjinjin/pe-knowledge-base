@@ -1,0 +1,104 @@
+{
+  "id": "AI-099",
+  "sourceId": "AI-099",
+  "domain": "AI",
+  "title": "바이브 코딩(Vibe Coding)",
+  "english": "Vibe Coding",
+  "definition": "자연어로 동작을 요청하고 AI가 생성한 코드를 실행해 결과를 확인하면서 후속 지시로 수정하는 개발 방식.",
+  "sourceDefinition": "LLM을 활용해 사용자의 자연어 지시를 기반으로 코드를 생성하고 개발 작업을 수행하는 코딩 기법.",
+  "keywords": [
+    "의도 전달",
+    "코드 생성",
+    "실행 확인",
+    "수정·인수"
+  ],
+  "diagrams": [
+    {
+      "title": "바이브 코딩(Vibe Coding) 구성도",
+      "file": "architecture.svg",
+      "alt": "실행 결과를 보고 요청을 다시 구체화한다. 실제 사용 전에 검토와 시험을 거친다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "의도 전달",
+      "description": "기대 동작과 제약을 자연어로 제시"
+    },
+    {
+      "category": "02",
+      "element": "코드 생성",
+      "description": "AI가 코드와 변경안을 작성"
+    },
+    {
+      "category": "03",
+      "element": "실행 확인",
+      "description": "예시 입력으로 결과 관찰"
+    },
+    {
+      "category": "04",
+      "element": "수정·인수",
+      "description": "결과를 전달해 반복하고 실제 사용 전 코드·테스트를 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "바이브 코딩",
+        "검토 중심 AI 보조 개발"
+      ],
+      "rows": [
+        [
+          "반복 기준",
+          "실행 결과와 사용자 피드백",
+          "코드 차이·테스트·설계 근거"
+        ],
+        [
+          "적합 예",
+          "아이디어 시제품",
+          "장기 유지보수 대상 기능"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-099",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Andrej Karpathy — Software Is Changing (Again)",
+      "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=1746s",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "원문은 넓은 의미의 AI 코딩으로 설명한다. 이 답안에서는 세부 구현의 직접 검토보다 실행 결과를 보고 반복하는 사용 방식에 초점을 둔다.",
+  "purpose": "아이디어를 빠르게 실행 가능한 시제품으로 확인",
+  "summary": "자연어로 동작을 요청하고 AI가 생성한 코드를 실행해 결과를 확인하면서 후속 지시로 수정하는 개발 방식. 원문은 넓은 의미의 AI 코딩으로 설명한다. 이 답안에서는 세부 구현의 직접 검토보다 실행 결과를 보고 반복하는 사용 방식에 초점을 둔다.",
+  "advantages": [
+    "아이디어를 빠르게 구현해 방향을 확인"
+  ],
+  "limitations": [
+    "겉으로 동작해도 보안·오류 처리·유지보수 문제가 남을 수 있음"
+  ],
+  "mnemonic": "의생실수",
+  "mnemonicDetail": [
+    "의도 전달",
+    "코드 생성",
+    "실행 확인",
+    "수정·인수"
+  ],
+  "drawingSteps": [
+    "자연어 요청 / AI 코드 생성 / 실행·관찰 / 인수 검토",
+    "실행 결과를 보고 요청을 다시 구체화한다. 실제 사용 전에 검토와 시험을 거친다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

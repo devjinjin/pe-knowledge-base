@@ -1,0 +1,38 @@
+{
+  "id": "AI-121",
+  "sourceId": "AI-121",
+  "domain": "AI",
+  "title": "인공지능(AI) 도입 사업비 산정 절차",
+  "english": "",
+  "definition": "AI 서비스 도입 사업비를 서비스 가격표 또는 견적서에 제시된 사용료와 추가 구축·개발 비용 등을 고려하여 산정하는 방식.",
+  "sourceDefinition": "AI 서비스 도입 사업비를 서비스 가격표 또는 견적서에 제시된 사용료와 추가 구축·개발 비용 등을 고려하여 산정하는 방식.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "인공지능(AI) 도입 사업비 산정 절차 구성도",
+      "file": "architecture.svg",
+      "alt": "도입 범위/사용량·기간 산정 | 서비스 사용료/가격표 또는 견적 | 추가 비용/구축·개발 비용 | 사업비 산정/사용료 + 추가 비용"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-121",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "2025년 개정판 SW사업 대가산정 가이드 — 표 3-26",
+      "url": "https://www.kisia.or.kr/bucket/uploads/2026/01/23/%282025%EB%85%84_%EA%B0%9C%EC%A0%95%ED%8C%90%29_sw%EC%82%AC%EC%97%85_%EB%8C%80%EA%B0%80%EC%82%B0%EC%A0%95_%EA%B0%80%EC%9D%B4%EB%93%9C.pdf#page=178",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "표 3-26에서 서비스 이용료 계산과 커스터마이징 작업비용 산정 단계를 확인했다."
+  ]
+}

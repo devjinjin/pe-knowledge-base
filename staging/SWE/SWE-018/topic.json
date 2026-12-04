@@ -1,0 +1,98 @@
+{
+  "id": "SWE-018",
+  "sourceId": "SWE-018",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "MSA(Microservice Architecture)",
+  "english": "Microservice Architecture",
+  "definition": "업무 기능을 독립 배포 가능한 서비스로 분리하고 API·메시지로 연계하는 아키텍처.",
+  "sourceDefinition": "업무 기능을 독립 배포 가능한 서비스로 분리하고 API·메시지로 연계하는 아키텍처.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "모놀리스",
+    "마이크로서비스",
+    "경계",
+    "계약",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "MSA(Microservice Architecture) 구성도",
+      "file": "architecture.svg",
+      "alt": "MSA(Microservice Architecture) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "경계",
+      "description": "업무 능력으로 서비스 분리"
+    },
+    {
+      "category": "02",
+      "element": "계약",
+      "description": "API와 이벤트 형식 정의"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "독립 배포와 장애 관측"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "모놀리스",
+        "마이크로서비스"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "단일 배포 단위",
+          "서비스별 배포"
+        ],
+        [
+          "활용·사례",
+          "공유 상태 관리",
+          "분산 일관성 조정"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-018 / Scan_20261121_225734.pdf 4페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "분산 호출과 운영 비용도 분리 판단에 포함한다.",
+  "purpose": "독립 배포와 장애 관측",
+  "summary": "경계: 업무 능력으로 서비스 분리 / 계약: API와 이벤트 형식 정의 / 운영: 독립 배포와 장애 관측",
+  "advantages": [
+    "검토 초점: 모놀리스 - 단일 배포 단위"
+  ],
+  "limitations": [
+    "분산 호출과 운영 비용도 분리 판단에 포함한다."
+  ],
+  "drawingSteps": [
+    "경계 → 계약 → 운영",
+    "분산 호출과 운영 비용도 분리 판단에 포함한다."
+  ],
+  "mnemonic": "경계운",
+  "mnemonicDetail": [
+    "경계",
+    "계약",
+    "운영"
+  ],
+  "diagramType": "process"
+}

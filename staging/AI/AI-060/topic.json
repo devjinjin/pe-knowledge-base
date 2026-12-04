@@ -1,0 +1,104 @@
+{
+  "id": "AI-060",
+  "sourceId": "AI-060",
+  "domain": "AI",
+  "title": "PEFT(매개변수 효율적 미세조정)",
+  "english": "Parameter-Efficient Fine-Tuning",
+  "definition": "기본 모델 전체를 갱신하는 대신 일부 기존 파라미터 또는 작은 추가 파라미터만 학습해 모델을 과업에 적응시키는 기법군.",
+  "sourceDefinition": "사전학습된 모델의 전체 매개변수를 업데이트하지 않고 일부만 조정하여 적은 자원으로 파인튜닝하는 기법.",
+  "keywords": [
+    "기본 모델",
+    "갱신 범위",
+    "과업 적응",
+    "배포 관리"
+  ],
+  "diagrams": [
+    {
+      "title": "PEFT(매개변수 효율적 미세조정) 구성도",
+      "file": "architecture.svg",
+      "alt": "PEFT(매개변수 효율적 미세조정) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기본 모델",
+      "description": "사전학습 가중치를 재사용"
+    },
+    {
+      "category": "02",
+      "element": "갱신 범위",
+      "description": "일부 기존 파라미터만 선택하거나 추가 모듈 배치"
+    },
+    {
+      "category": "03",
+      "element": "과업 적응",
+      "description": "선택된 파라미터만 학습"
+    },
+    {
+      "category": "04",
+      "element": "배포 관리",
+      "description": "기본 모델과 과업별 적응 설정을 함께 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "전체 파인튜닝",
+        "PEFT"
+      ],
+      "rows": [
+        [
+          "갱신 범위",
+          "기본 모델 전체",
+          "선택된 일부 또는 추가 파라미터"
+        ],
+        [
+          "저장",
+          "과업마다 전체 사본이 필요할 수 있음",
+          "기본 모델과 적응 가중치를 분리할 수 있음"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-060",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Lester et al. — Parameter-Efficient Prompt Tuning",
+      "url": "https://aclanthology.org/2021.emnlp-main.243/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "LoRA, 어댑터, 소프트 프롬프트처럼 학습 파라미터의 위치와 형태가 다른 방법들이 포함된다.",
+  "purpose": "과업 적응에 필요한 학습·저장 비용을 낮춤",
+  "summary": "기본 모델 전체를 갱신하는 대신 일부 기존 파라미터 또는 작은 추가 파라미터만 학습해 모델을 과업에 적응시키는 기법군. LoRA, 어댑터, 소프트 프롬프트처럼 학습 파라미터의 위치와 형태가 다른 방법들이 포함된다.",
+  "advantages": [
+    "과업별 적응 모델의 저장 비용을 줄일 수 있음"
+  ],
+  "limitations": [
+    "방법과 과업에 따라 전체 파인튜닝과 성능 차이가 날 수 있음"
+  ],
+  "mnemonic": "기범적배",
+  "mnemonicDetail": [
+    "기본 모델",
+    "갱신 범위",
+    "과업 적응",
+    "배포 관리"
+  ],
+  "drawingSteps": [
+    "기본 모델 / LoRA / 어댑터 / 프롬프트 튜닝 / 과업별 적응",
+    "세 가지는 선택 가능한 사례다. 기본 가중치 전체를 학습하지 않는다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 논문과 대조한 학습 초안. 답안 전체 검증 미완료."
+  ]
+}

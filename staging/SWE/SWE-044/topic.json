@@ -1,0 +1,98 @@
+{
+  "id": "SWE-044",
+  "sourceId": "SWE-044",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "테스트 종료 기준(Test Exit Criteria)",
+  "english": "Test Exit Criteria",
+  "definition": "하나의 테스트 레벨 또는 특정 목적의 테스트에 대한 종료 시점 결정에 필요한 테스트 완료 조건.",
+  "sourceDefinition": "하나의 테스트 레벨 또는 특정 목적의 테스트에 대한 종료 시점 결정에 필요한 테스트 완료 조건.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "진입",
+    "종료",
+    "기준",
+    "대조",
+    "결정"
+  ],
+  "diagrams": [
+    {
+      "title": "테스트 종료 기준(Test Exit Criteria) 구성도",
+      "file": "architecture.svg",
+      "alt": "테스트 종료 기준(Test Exit Criteria) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기준",
+      "description": "필수 시험과 결함 한도 합의"
+    },
+    {
+      "category": "02",
+      "element": "대조",
+      "description": "실행 증거와 미해결 결함 비교"
+    },
+    {
+      "category": "03",
+      "element": "결정",
+      "description": "승인과 잔여 위험 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "진입",
+        "종료"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "시작 전",
+          "종료 전"
+        ],
+        [
+          "활용·사례",
+          "환경 준비",
+          "중대 결함 조치"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-044 / Scan_20261121_225734.pdf 9페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "기준을 미충족한 채 종료할 경우 승인 근거를 기록한다.",
+  "purpose": "승인과 잔여 위험 기록",
+  "summary": "기준: 필수 시험과 결함 한도 합의 / 대조: 실행 증거와 미해결 결함 비교 / 결정: 승인과 잔여 위험 기록",
+  "advantages": [
+    "검토 초점: 진입 - 시작 전"
+  ],
+  "limitations": [
+    "기준을 미충족한 채 종료할 경우 승인 근거를 기록한다."
+  ],
+  "drawingSteps": [
+    "기준 → 대조 → 결정",
+    "기준을 미충족한 채 종료할 경우 승인 근거를 기록한다."
+  ],
+  "mnemonic": "기대결",
+  "mnemonicDetail": [
+    "기준",
+    "대조",
+    "결정"
+  ],
+  "diagramType": "process"
+}

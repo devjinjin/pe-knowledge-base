@@ -1,0 +1,104 @@
+{
+  "id": "AI-069",
+  "sourceId": "AI-069",
+  "domain": "AI",
+  "title": "확산 모델(Diffusion Model)",
+  "english": "Diffusion Model",
+  "definition": "데이터에 점진적으로 잡음을 더하는 순방향 과정을 정의하고, 역방향 잡음 제거를 학습해 잡음에서 새 표본을 생성하는 모델.",
+  "sourceDefinition": "데이터에 노이즈를 추가하고 이를 제거하는 역과정을 학습하여 새로운 데이터를 생성하는 모델.",
+  "keywords": [
+    "순방향 확산",
+    "잡음 예측 학습",
+    "역확산",
+    "표본 출력"
+  ],
+  "diagrams": [
+    {
+      "title": "확산 모델(Diffusion Model) 구성도",
+      "file": "architecture.svg",
+      "alt": "확산 모델(Diffusion Model) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "순방향 확산",
+      "description": "깨끗한 표본에 정해진 스케줄로 잡음 부가"
+    },
+    {
+      "category": "02",
+      "element": "잡음 예측 학습",
+      "description": "시점 t와 잡음 섞인 표본으로 잡음 추정"
+    },
+    {
+      "category": "03",
+      "element": "역확산",
+      "description": "초기 잡음에서 학습된 모델로 역전이 반복"
+    },
+    {
+      "category": "04",
+      "element": "표본 출력",
+      "description": "최종 역전이에서 생성 표본 획득"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "순방향 확산",
+        "역방향 생성"
+      ],
+      "rows": [
+        [
+          "시작점",
+          "실제 데이터 x₀",
+          "잡음 x_T"
+        ],
+        [
+          "역할",
+          "잡음 섞인 학습 사례 구성",
+          "학습한 역과정으로 새 표본 생성"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-069",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Ho et al. — Denoising Diffusion Probabilistic Models",
+      "url": "https://arxiv.org/abs/2006.11239",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "대표 DDPM은 임의 시점 t의 잡음 섞인 표본에서 추가된 잡음을 예측하도록 학습한다.",
+  "purpose": "데이터 분포를 학습해 새 표본을 생성",
+  "summary": "데이터에 점진적으로 잡음을 더하는 순방향 과정을 정의하고, 역방향 잡음 제거를 학습해 잡음에서 새 표본을 생성하는 모델. 대표 DDPM은 임의 시점 t의 잡음 섞인 표본에서 추가된 잡음을 예측하도록 학습한다.",
+  "advantages": [
+    "안정적인 생성 품질을 얻을 수 있음"
+  ],
+  "limitations": [
+    "반복 샘플링은 추론 시간을 늘릴 수 있음"
+  ],
+  "mnemonic": "순학역출",
+  "mnemonicDetail": [
+    "순방향 확산",
+    "잡음 예측 학습",
+    "역확산",
+    "표본 출력"
+  ],
+  "drawingSteps": [
+    "깨끗한 데이터 / 잡음 추가 / 잡음 표본 / 학습 / 초기 잡음 / 역전이 반복 / 새 표본",
+    "순방향은 학습 사례를 만든다. 생성은 별도로 뽑은 잡음에서 역방향으로 시작한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 원 논문 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

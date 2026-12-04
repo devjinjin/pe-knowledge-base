@@ -1,0 +1,106 @@
+{
+  "id": "AI-038",
+  "domain": "AI",
+  "title": "PCA(주성분 분석)",
+  "english": "Principal Component Analysis",
+  "definition": "중심화한 데이터의 분산을 큰 순서로 설명하는 직교축을 구하고 상위 축에 투영하는 비지도 선형 차원 축소 기법.",
+  "background": "PCA는 레이블 없이 분산이 큰 방향을 찾으며, 특징 단위가 다르면 표준화 여부가 결과에 영향을 준다.",
+  "purpose": "적은 축으로 변동성을 보존",
+  "diagrams": [
+    {
+      "title": "PCA(주성분 분석) 구성도",
+      "file": "architecture.svg",
+      "alt": "PCA(주성분 분석) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "중심화",
+      "description": "특징별 학습 평균을 빼기"
+    },
+    {
+      "category": "02",
+      "element": "축 추정",
+      "description": "공분산 고유분해 또는 SVD"
+    },
+    {
+      "category": "03",
+      "element": "성분 선택",
+      "description": "누적 설명 분산과 검증 성능 확인"
+    },
+    {
+      "category": "04",
+      "element": "저차원 투영",
+      "description": "상위 k개 축으로 점수 계산"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "PCA",
+        "LDA"
+      ],
+      "rows": [
+        [
+          "레이블",
+          "불필요",
+          "필요"
+        ],
+        [
+          "축 선택",
+          "분산 보존",
+          "클래스 분리"
+        ],
+        [
+          "출력 차원",
+          "데이터 랭크 이하의 유효 성분",
+          "클래스 수 − 1 이하"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "상관성이 높은 특징을 압축할 수 있음"
+  ],
+  "limitations": [
+    "큰 분산이 분류에 유용하다는 보장은 없음"
+  ],
+  "summary": "중심화한 데이터의 분산을 큰 순서로 설명하는 직교축을 구하고 상위 축에 투영하는 비지도 선형 차원 축소 기법.",
+  "keywords": [
+    "중심화",
+    "축 추정",
+    "성분 선택",
+    "저차원 투영"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-038",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-038",
+  "category": "AI",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
+  ],
+  "sourceDefinition": "고차원 공간의 데이터 분산을 최대한 보존하는 새로운 직교 축으로 변환하는 차원 축소 알고리즘.",
+  "relatedSourceIds": [],
+  "diagramType": "process",
+  "drawingSteps": [
+    "중심화 ? 축 추정 ? 성분 선택 ? 저차원 투영",
+    "누적 설명 분산 비율을 참고해 k를 선택하고 같은 변환을 새 데이터에 적용"
+  ],
+  "mnemonic": "중축성투",
+  "mnemonicDetail": [
+    "중심화",
+    "축 추정",
+    "성분 선택",
+    "저차원 투영"
+  ]
+}

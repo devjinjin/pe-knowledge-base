@@ -1,0 +1,104 @@
+{
+  "id": "AI-100",
+  "sourceId": "AI-100",
+  "domain": "AI",
+  "title": "하네스 엔지니어링(Harness Engineering)",
+  "english": "Harness Engineering",
+  "definition": "모델을 둘러싼 실행 환경에 초기 문맥, 도구·권한, 작업 상태, 검증과 피드백을 설계해 에이전트를 통제하는 접근.",
+  "sourceDefinition": "AI 에이전트의 일관성과 품질을 높이기 위해 컨텍스트·제약·도구·피드백 루프를 설계하고 운영하는 기법.",
+  "keywords": [
+    "작업 계약",
+    "실행 통제",
+    "상태 유지",
+    "검증·재개"
+  ],
+  "diagrams": [
+    {
+      "title": "하네스 엔지니어링(Harness Engineering) 구성도",
+      "file": "architecture.svg",
+      "alt": "모델 바깥의 하네스가 권한, 관측, 상태와 재시도를 관리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "작업 계약",
+      "description": "목표·완료 기준·실행 범위 정의"
+    },
+    {
+      "category": "02",
+      "element": "실행 통제",
+      "description": "허용된 도구와 작업 권한 검증"
+    },
+    {
+      "category": "03",
+      "element": "상태 유지",
+      "description": "진척·테스트 결과·다음 작업을 기록"
+    },
+    {
+      "category": "04",
+      "element": "검증·재개",
+      "description": "실패 시 증거를 전달하고 기준 충족 여부 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "프롬프트 설계",
+        "하네스 설계"
+      ],
+      "rows": [
+        [
+          "대상",
+          "모델에 주는 지시와 입력",
+          "모델 외부의 실행·검증 환경"
+        ],
+        [
+          "예",
+          "출력 형식 지정",
+          "작업 상태 저장·테스트·도구 승인"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-100",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Anthropic — Effective harnesses for long-running agents",
+      "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "긴 작업은 세션마다 목표와 완료 상태를 일관되게 넘겨야 한다. 모델이 도구 호출을 제안해도 실행 권한은 하네스에서 검증한다.",
+  "purpose": "작업을 재현·검증하고 실패 이후에도 맥락을 이어갈 수 있게 함",
+  "summary": "모델을 둘러싼 실행 환경에 초기 문맥, 도구·권한, 작업 상태, 검증과 피드백을 설계해 에이전트를 통제하는 접근. 긴 작업은 세션마다 목표와 완료 상태를 일관되게 넘겨야 한다. 모델이 도구 호출을 제안해도 실행 권한은 하네스에서 검증한다.",
+  "advantages": [
+    "모델 응답이 달라져도 실행 환경의 제약과 검증을 일관되게 적용"
+  ],
+  "limitations": [
+    "테스트와 권한 기준이 기존 업무 맥락과 맞아야 함"
+  ],
+  "mnemonic": "계실상검",
+  "mnemonicDetail": [
+    "작업 계약",
+    "실행 통제",
+    "상태 유지",
+    "검증·재개"
+  ],
+  "drawingSteps": [
+    "작업 요청 / 모델 / 실행 통제 / 외부 도구 / 검증 / 작업 상태",
+    "모델 바깥의 하네스가 권한, 관측, 상태와 재시도를 관리한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

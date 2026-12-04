@@ -1,0 +1,61 @@
+<svg role="img" width="375pt" height="186pt"
+ viewBox="0.00 0.00 374.68 185.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 169.84)">
+<title>G</title>
+<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-169.84 358.84,-169.84 358.84,15.84 -15.84,15.84"/>
+
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M60,-154C60,-154 12,-154 12,-154 6,-154 0,-148 0,-142 0,-142 0,-130 0,-130 0,-124 6,-118 12,-118 12,-118 60,-118 60,-118 66,-118 72,-124 72,-130 72,-130 72,-142 72,-142 72,-148 66,-154 60,-154"/>
+<text text-anchor="middle" x="36" y="-132.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">텍스트</text>
+</g>
+
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M206,-95C206,-95 119,-95 119,-95 113,-95 107,-89 107,-83 107,-83 107,-71 107,-71 107,-65 113,-59 119,-59 119,-59 206,-59 206,-59 212,-59 218,-65 218,-71 218,-71 218,-83 218,-83 218,-89 212,-95 206,-95"/>
+<text text-anchor="middle" x="162.5" y="-73.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">인코딩·융합</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>n0&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M72.01,-119.41C85.73,-112.91 101.65,-105.36 116.23,-98.45"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="117.61,-100.71 123.26,-95.12 115.36,-95.96 117.61,-100.71"/>
+</g>
+
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M52.5,-95C52.5,-95 19.5,-95 19.5,-95 13.5,-95 7.5,-89 7.5,-83 7.5,-83 7.5,-71 7.5,-71 7.5,-65 13.5,-59 19.5,-59 19.5,-59 52.5,-59 52.5,-59 58.5,-59 64.5,-65 64.5,-71 64.5,-71 64.5,-83 64.5,-83 64.5,-89 58.5,-95 52.5,-95"/>
+<text text-anchor="middle" x="36" y="-73.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">영상</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>n1&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M64.63,-77C74.95,-77 87.14,-77 99.32,-77"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="99.39,-79.63 106.89,-77 99.39,-74.38 99.39,-79.63"/>
+</g>
+
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M52.5,-36C52.5,-36 19.5,-36 19.5,-36 13.5,-36 7.5,-30 7.5,-24 7.5,-24 7.5,-12 7.5,-12 7.5,-6 13.5,0 19.5,0 19.5,0 52.5,0 52.5,0 58.5,0 64.5,-6 64.5,-12 64.5,-12 64.5,-24 64.5,-24 64.5,-30 58.5,-36 52.5,-36"/>
+<text text-anchor="middle" x="36" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">음성</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M64.63,-31.09C79.67,-38.22 98.67,-47.23 115.85,-55.37"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="115.19,-57.96 123.09,-58.8 117.43,-53.21 115.19,-57.96"/>
+</g>
+
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M331,-95C331,-95 265,-95 265,-95 259,-95 253,-89 253,-83 253,-83 253,-71 253,-71 253,-65 259,-59 265,-59 265,-59 331,-59 331,-59 337,-59 343,-65 343,-71 343,-71 343,-83 343,-83 343,-89 337,-95 331,-95"/>
+<text text-anchor="middle" x="298" y="-73.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">과업 출력</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#64748b" stroke-width="1.4" d="M218.18,-77C227.1,-77 236.3,-77 245.14,-77"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="245.3,-79.63 252.8,-77 245.3,-74.38 245.3,-79.63"/>
+</g>
+</g>
+</svg>

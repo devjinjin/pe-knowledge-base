@@ -1,0 +1,98 @@
+{
+  "id": "SWE-021",
+  "sourceId": "SWE-021",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "이벤트 스토밍(Event Storming)",
+  "english": "Event Storming",
+  "definition": "이벤트와 브레인스토밍의 합성어로, 도메인 전문가와 개발자 등의 이해관계자가 도메인 이벤트를 통해 서비스 간 의존관계를 식별하는 활동.",
+  "sourceDefinition": "이벤트와 브레인스토밍의 합성어로, 도메인 전문가와 개발자 등의 이해관계자가 도메인 이벤트를 통해 서비스 간 의존관계를 식별하는 활동.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "이벤트 스토밍",
+    "유스케이스",
+    "사건",
+    "명령",
+    "문맥"
+  ],
+  "diagrams": [
+    {
+      "title": "이벤트 스토밍(Event Storming) 구성도",
+      "file": "architecture.svg",
+      "alt": "이벤트 스토밍(Event Storming) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사건",
+      "description": "일어난 업무 사실을 시간순 배치"
+    },
+    {
+      "category": "02",
+      "element": "명령",
+      "description": "사건을 일으킨 역할과 행동 연결"
+    },
+    {
+      "category": "03",
+      "element": "문맥",
+      "description": "정책과 경계 후보 도출"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "이벤트 스토밍",
+        "유스케이스"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "업무 사건",
+          "행위자의 목표"
+        ],
+        [
+          "활용·사례",
+          "정책·사건 흐름",
+          "행위자와 시스템 상호작용"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-021 / Scan_20261121_225734.pdf 5페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "이견이 남은 경계를 표시하고 업무 담당자와 재확인한다.",
+  "purpose": "정책과 경계 후보 도출",
+  "summary": "사건: 일어난 업무 사실을 시간순 배치 / 명령: 사건을 일으킨 역할과 행동 연결 / 문맥: 정책과 경계 후보 도출",
+  "advantages": [
+    "검토 초점: 이벤트 스토밍 - 업무 사건"
+  ],
+  "limitations": [
+    "이견이 남은 경계를 표시하고 업무 담당자와 재확인한다."
+  ],
+  "drawingSteps": [
+    "사건 → 명령 → 문맥",
+    "이견이 남은 경계를 표시하고 업무 담당자와 재확인한다."
+  ],
+  "mnemonic": "사명문",
+  "mnemonicDetail": [
+    "사건",
+    "명령",
+    "문맥"
+  ],
+  "diagramType": "process"
+}

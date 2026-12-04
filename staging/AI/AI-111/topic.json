@@ -1,0 +1,104 @@
+{
+  "id": "AI-111",
+  "sourceId": "AI-111",
+  "domain": "AI",
+  "title": "AX(AI Transformation)",
+  "english": "AI Transformation",
+  "definition": "AI를 활용해 조직의 업무 흐름, 의사결정, 역할과 운영 방식을 재설계하고 성과를 검증하는 전환.",
+  "sourceDefinition": "AI 도입을 넘어 업무 프로세스·의사결정·역량·운영 방식을 재설계하여 성과를 창출하는 전환.",
+  "keywords": [
+    "과업 진단",
+    "업무 재설계",
+    "시범 적용",
+    "정착·확산"
+  ],
+  "diagrams": [
+    {
+      "title": "AX(AI Transformation) 구성도",
+      "file": "architecture.svg",
+      "alt": "시범 결과를 바탕으로 업무와 역할을 다시 조정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "과업 진단",
+      "description": "병목과 가치가 큰 업무 파악"
+    },
+    {
+      "category": "02",
+      "element": "업무 재설계",
+      "description": "사람과 AI의 책임 및 예외 경로 정리"
+    },
+    {
+      "category": "03",
+      "element": "시범 적용",
+      "description": "기준선을 두고 효과 및 위험 검증"
+    },
+    {
+      "category": "04",
+      "element": "정착·확산",
+      "description": "교육과 운영 책임을 정하고 성과 재검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "AI 도구 도입",
+        "AI 전환"
+      ],
+      "rows": [
+        [
+          "변화 범위",
+          "특정 작업에 기능 추가",
+          "업무 과정과 책임 구조 재설계"
+        ],
+        [
+          "평가",
+          "기능 사용 가능 여부",
+          "시간·품질·비용 등 업무 성과"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-111",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIA — AX 추진 전략",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=28771&cbIdx=99835&parentSeq=28771",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "도구 도입은 수단이다. 적용 전 기준선과 적용 후 성과를 같은 조건에서 비교해야 업무의 변화가 드러난다.",
+  "purpose": "처리 시간·품질·비용 등 조직 성과 개선",
+  "summary": "AI를 활용해 조직의 업무 흐름, 의사결정, 역할과 운영 방식을 재설계하고 성과를 검증하는 전환. 도구 도입은 수단이다. 적용 전 기준선과 적용 후 성과를 같은 조건에서 비교해야 업무의 변화가 드러난다.",
+  "advantages": [
+    "기술 투자를 실제 업무 성과와 연결"
+  ],
+  "limitations": [
+    "업무와 책임이 바뀌므로 조직의 변화 관리가 필요"
+  ],
+  "mnemonic": "진재시정",
+  "mnemonicDetail": [
+    "과업 진단",
+    "업무 재설계",
+    "시범 적용",
+    "정착·확산"
+  ],
+  "drawingSteps": [
+    "기존 업무 / 업무 재설계 / 시범 검증 / 정착·확산",
+    "시범 결과를 바탕으로 업무와 역할을 다시 조정한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

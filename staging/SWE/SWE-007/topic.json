@@ -1,0 +1,103 @@
+{
+  "id": "SWE-007",
+  "sourceId": "SWE-007",
+  "domain": "SWE",
+  "category": "SW 개발방법론",
+  "title": "프로덕트 라인(Product Line)",
+  "english": "Product Line",
+  "definition": "제품군의 공통 기능과 가변 기능을 모델링하고 핵심 자산을 재사용해 제품별 구성을 만드는 개발 방식.",
+  "sourceDefinition": "도메인 기반의 핵심 자산과 가변 기능을 관리하여 재사용성과 생산성을 극대화시키는 생산체계.",
+  "importance": "상",
+  "keywords": [
+    "SW 개발방법론",
+    "제품군 분석",
+    "특징 모델",
+    "자산 구축",
+    "제품 도출"
+  ],
+  "diagrams": [
+    {
+      "title": "프로덕트 라인(Product Line) 구성도",
+      "file": "architecture.svg",
+      "alt": "프로덕트 라인(Product Line) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "제품군 분석",
+      "description": "공통점과 제품별 차이 수집"
+    },
+    {
+      "category": "02",
+      "element": "특징 모델",
+      "description": "필수·선택 기능과 제약 표현"
+    },
+    {
+      "category": "03",
+      "element": "자산 구축",
+      "description": "공통 설계·코드·테스트 정비"
+    },
+    {
+      "category": "04",
+      "element": "제품 도출",
+      "description": "기능 조합을 구성하고 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "프로덕트 라인",
+        "개별 제품 개발"
+      ],
+      "rows": [
+        [
+          "재사용 범위",
+          "제품군 관점에서 사전 구축",
+          "제품 요구에 따라 개별 적용"
+        ],
+        [
+          "병행 변경",
+          "공통 자산과 변형점 관리",
+          "제품별 기준선 관리"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-007 / Scan_20261121_225734.pdf 3페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의를 유지한 학습용 상세 답안 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "purpose": "유사 제품의 중복 구현을 줄임",
+  "background": "특징 조합의 상호 배제와 의존 제약을 제품 도출 전에 검사",
+  "summary": "제품군의 공통 기능과 가변 기능을 모델링하고 핵심 자산을 재사용해 제품별 구성을 만드는 개발 방식.",
+  "advantages": [
+    "여러 제품에 동일 개선을 적용 가능"
+  ],
+  "limitations": [
+    "가변성 관리와 공통 자산에 초기 비용 발생"
+  ],
+  "drawingSteps": [
+    "제품군 분석 → 특징 모델 → 자산 구축 → 제품 도출",
+    "특징 조합의 상호 배제와 의존 제약을 제품 도출 전에 검사"
+  ],
+  "mnemonic": "분모자도",
+  "mnemonicDetail": [
+    "제품군 분석",
+    "특징 모델",
+    "자산 구축",
+    "제품 도출"
+  ],
+  "diagramType": "process"
+}

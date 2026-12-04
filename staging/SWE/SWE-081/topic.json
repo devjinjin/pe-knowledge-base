@@ -1,0 +1,98 @@
+{
+  "id": "SWE-081",
+  "sourceId": "SWE-081",
+  "domain": "SWE",
+  "category": "SW 정책·공급망",
+  "title": "상용 소프트웨어 직접구매 제도",
+  "english": "",
+  "definition": "공공 소프트웨어 사업에서 대상 상용 소프트웨어를 구축 용역과 분리해 직접 구매하도록 정한 발주 제도.",
+  "sourceDefinition": "공공 소프트웨어 사업에서 대상 상용 소프트웨어를 구축 용역과 분리해 직접 구매하도록 정한 발주 제도.",
+  "importance": "상",
+  "keywords": [
+    "SW 정책·공급망",
+    "직접구매",
+    "일괄 구매",
+    "대상",
+    "적용 검토",
+    "발주"
+  ],
+  "diagrams": [
+    {
+      "title": "상용 소프트웨어 직접구매 제도 구성도",
+      "file": "architecture.svg",
+      "alt": "상용 소프트웨어 직접구매 제도 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "상용 제품과 구축 과업 분리"
+    },
+    {
+      "category": "02",
+      "element": "적용 검토",
+      "description": "대상 요건과 예외 근거 확인"
+    },
+    {
+      "category": "03",
+      "element": "발주",
+      "description": "납품·연계 책임을 계약에 명시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "직접구매",
+        "일괄 구매"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "제품 별도 조달",
+          "구축 계약에 제품 포함"
+        ],
+        [
+          "활용·사례",
+          "통합 책임 분담",
+          "단일 계약 내 통합 수행"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-081 / Scan_20261121_225734.pdf 16페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "적용 요건과 예외는 발주 시점의 공식 자료에서 확인한다.",
+  "purpose": "납품·연계 책임을 계약에 명시",
+  "summary": "대상: 상용 제품과 구축 과업 분리 / 적용 검토: 대상 요건과 예외 근거 확인 / 발주: 납품·연계 책임을 계약에 명시",
+  "advantages": [
+    "검토 초점: 직접구매 - 제품 별도 조달"
+  ],
+  "limitations": [
+    "적용 요건과 예외는 발주 시점의 공식 자료에서 확인한다."
+  ],
+  "drawingSteps": [
+    "대상 → 적용 검토 → 발주",
+    "적용 요건과 예외는 발주 시점의 공식 자료에서 확인한다."
+  ],
+  "mnemonic": "대적발",
+  "mnemonicDetail": [
+    "대상",
+    "적용 검토",
+    "발주"
+  ],
+  "diagramType": "process"
+}

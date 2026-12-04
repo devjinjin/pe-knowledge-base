@@ -1,0 +1,103 @@
+{
+  "id": "AI-049",
+  "sourceId": "AI-049",
+  "domain": "AI",
+  "title": "검색 증강 생성(RAG)",
+  "english": "Retrieval-Augmented Generation",
+  "definition": "질문에 관련된 외부 자료를 검색해 생성 모델의 입력 문맥에 제공하고 해당 자료에 근거한 답변을 생성하는 기법.",
+  "sourceDefinition": "사용자 질의와 관련된 외부 데이터를 검색하고 이를 생성 모델에 제공하여 답변의 정확성과 신뢰성을 높이는 기술.",
+  "keywords": [
+    "자료 준비",
+    "검색·선별",
+    "문맥 결합",
+    "생성·검증"
+  ],
+  "diagrams": [
+    {
+      "title": "검색 증강 생성(RAG) - 인덱싱·검색·생성",
+      "file": "architecture.svg",
+      "alt": "검색 증강 생성(RAG) - 인덱싱·검색·생성"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "자료 준비",
+      "description": "문서를 적절한 단위로 분할하고 출처와 함께 인덱싱"
+    },
+    {
+      "category": "02",
+      "element": "검색·선별",
+      "description": "질문과 관련된 후보를 검색하고 필요 시 재정렬"
+    },
+    {
+      "category": "03",
+      "element": "문맥 결합",
+      "description": "채택한 근거와 사용자 질문을 생성 모델에 제공"
+    },
+    {
+      "category": "04",
+      "element": "생성·검증",
+      "description": "답변과 출처 관계를 확인하고 근거가 부족하면 추가 검색 또는 답변 보류"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "RAG",
+        "파인튜닝"
+      ],
+      "rows": [
+        [
+          "지식 활용",
+          "추론 중 외부 문서를 입력",
+          "학습 데이터로 일부 또는 전체 파라미터 갱신"
+        ],
+        [
+          "갱신 대상",
+          "검색 자료 또는 인덱스",
+          "학습 데이터와 모델 가중치"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-049",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Lewis et al. — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "인덱스 구축과 질의 시 검색·생성을 구분한다. 문서 검색이 성공해도 모델이 실제로 근거를 사용했는지 확인해야 한다.",
+  "purpose": "모델의 파라미터 밖에 있는 지식을 답변에 활용",
+  "summary": "질문에 관련된 외부 자료를 검색해 생성 모델의 입력 문맥에 제공하고 해당 자료에 근거한 답변을 생성하는 기법. 인덱스 구축과 질의 시 검색·생성을 구분한다. 문서 검색이 성공해도 모델이 실제로 근거를 사용했는지 확인해야 한다.",
+  "advantages": [
+    "문서 갱신으로 새로운 참고 자료를 답변에 반영 가능"
+  ],
+  "limitations": [
+    "검색 누락·부정확한 문서·근거 무시로 오류가 남을 수 있음"
+  ],
+  "mnemonic": "자검결생",
+  "mnemonicDetail": [
+    "자료 준비",
+    "검색·선별",
+    "문맥 결합",
+    "생성·검증"
+  ],
+  "drawingSteps": [
+    "자료 준비와 질의 시 실행을 두 줄로 나누고, 근거가 생성 모델로 들어가는 위치를 표시한다."
+  ],
+  "verificationNotes": [
+    "관련 1차 자료에서 핵심 개념을 대조한 학습용 초안. 답안 전체 공식 검증 미완료."
+  ]
+}

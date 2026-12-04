@@ -1,0 +1,96 @@
+{
+  "id": "SWE-038",
+  "sourceId": "SWE-038",
+  "domain": "SWE",
+  "category": "개발·운영 자동화",
+  "title": "SRE(Site Reliability Engineering)",
+  "english": "Site Reliability Engineering",
+  "definition": "대규모 시스템의 안정성 확보를 위해 인프라의 자동화와 자가치유 기능을 제공하는 소프트웨어 엔지니어링 기술.",
+  "sourceDefinition": "대규모 시스템의 안정성 확보를 위해 인프라의 자동화와 자가치유 기능을 제공하는 소프트웨어 엔지니어링 기술.",
+  "importance": "상",
+  "keywords": [
+    "개발·운영 자동화",
+    "SLI",
+    "SLO",
+    "오류 예산"
+  ],
+  "diagrams": [
+    {
+      "title": "SRE(Site Reliability Engineering) 구성도",
+      "file": "architecture.svg",
+      "alt": "SRE(Site Reliability Engineering) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "SLI",
+      "description": "사용자 경험 지표 실측"
+    },
+    {
+      "category": "02",
+      "element": "SLO",
+      "description": "목표값과 평가 기간 정의"
+    },
+    {
+      "category": "03",
+      "element": "오류 예산",
+      "description": "허용 실패량으로 변경 판단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "SLI",
+        "SLO"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "실제 측정치",
+          "목표 수준"
+        ],
+        [
+          "활용·사례",
+          "요청 성공률",
+          "30일 성공률 목표"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-038 / Scan_20261121_225734.pdf 8페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "오류 예산 소진 시 안정성 개선과 변경 속도를 재검토한다.",
+  "purpose": "허용 실패량으로 변경 판단",
+  "summary": "SLI: 사용자 경험 지표 실측 / SLO: 목표값과 평가 기간 정의 / 오류 예산: 허용 실패량으로 변경 판단",
+  "advantages": [
+    "검토 초점: SLI - 실제 측정치"
+  ],
+  "limitations": [
+    "오류 예산 소진 시 안정성 개선과 변경 속도를 재검토한다."
+  ],
+  "drawingSteps": [
+    "SLI → SLO → 오류 예산",
+    "오류 예산 소진 시 안정성 개선과 변경 속도를 재검토한다."
+  ],
+  "mnemonic": "SS오",
+  "mnemonicDetail": [
+    "SLI",
+    "SLO",
+    "오류 예산"
+  ],
+  "diagramType": "process"
+}

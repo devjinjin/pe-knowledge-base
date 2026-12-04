@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">AutoML 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">AutoML 구성도</text>
+<path d="M221 155L297 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M499 155L579 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M781 155L869 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M680 186V264H398V186" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="20" y="125" width="200" height="60" rx="24" fill="#e8eaed" stroke="#64748b"/>
+<text x="120" y="151" text-anchor="middle" font-size="19">탐색 조건</text>
+<text x="120" y="172" text-anchor="middle" font-size="14">과업·예산·평가지표</text>
+<rect x="298" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="398" y="151" text-anchor="middle" font-size="19">후보 학습</text>
+<text x="398" y="172" text-anchor="middle" font-size="14">모델·설정 선택</text>
+<rect x="580" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="680" y="151" text-anchor="middle" font-size="19">검증 점수</text>
+<text x="680" y="172" text-anchor="middle" font-size="14">후보 순위와 비용</text>
+<rect x="870" y="125" width="200" height="60" rx="24" fill="#e0efee" stroke="#64748b"/>
+<text x="970" y="151" text-anchor="middle" font-size="19">최종 평가</text>
+<text x="970" y="172" text-anchor="middle" font-size="14">별도 테스트 세트</text>
+<rect x="25" y="315" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="338" text-anchor="middle" font-size="16">검증 결과로 다음 후보를 고른다. 최종 테스트 세트는 탐색에 쓰지 않는다.</text>
+</g>
+</svg>

@@ -1,0 +1,106 @@
+{
+  "id": "CA-006",
+  "sourceId": "CA-006",
+  "domain": "OS",
+  "title": "MMU (Memory Management Unit)",
+  "english": "Memory Management Unit",
+  "definition": "CPU가 낸 가상주소를 물리주소로 변환하고 메모리 접근 권한을 검사하는 하드웨어 장치.",
+  "sourceDefinition": "CPU가 생성한 가상주소를 페이지 테이블을 이용하여 물리주소로 변환하고, 메모리 접근 권한을 검사하는 장치.",
+  "keywords": [
+    "주소 분해",
+    "TLB·페이지 테이블",
+    "권한·유효성 검사",
+    "페이지 폴트 처리"
+  ],
+  "diagrams": [
+    {
+      "title": "MMU (Memory Management Unit) 구성도",
+      "file": "architecture.svg",
+      "alt": "MMU (Memory Management Unit) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "주소 분해",
+      "description": "가상 페이지 번호(VPN)로 매핑을 조회하고 페이지 오프셋은 유지"
+    },
+    {
+      "category": "02",
+      "element": "TLB·페이지 테이블",
+      "description": "TLB 적중 시 캐시된 매핑을 사용하고 미스 시 테이블을 조회"
+    },
+    {
+      "category": "03",
+      "element": "권한·유효성 검사",
+      "description": "매핑이 유효하고 접근이 허용되면 PFN과 오프셋으로 물리주소를 구성"
+    },
+    {
+      "category": "04",
+      "element": "페이지 폴트 처리",
+      "description": "부재 또는 보호 위반 시 예외를 전달하고 OS가 원인에 따라 처리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "TLB 미스",
+        "페이지 폴트"
+      ],
+      "rows": [
+        [
+          "의미",
+          "변환 캐시에 매핑이 없음",
+          "주소 변환·접근 검사에서 예외 발생"
+        ],
+        [
+          "후속 처리",
+          "테이블 조회 등으로 매핑을 확인",
+          "OS가 매핑을 복구하거나 접근을 거부"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-006",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Linux Kernel documentation: Page Tables",
+      "url": "https://www.kernel.org/doc/html/next/mm/page_tables.html",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "TLB는 주소 변환의 캐시다. 미스가 발생해도 페이지 테이블에 유효한 매핑이 있으면 변환을 완료할 수 있다.",
+  "purpose": "가상 메모리 접근에서 주소 변환과 프로세스 간 메모리 보호를 지원",
+  "advantages": [
+    "가상주소 공간과 접근 보호를 하드웨어로 지원"
+  ],
+  "limitations": [
+    "TLB 미스와 다단계 테이블 조회가 메모리 접근 지연을 늘릴 수 있음"
+  ],
+  "mnemonic": "분조검예",
+  "summary": "CPU가 낸 가상주소를 물리주소로 변환하고 메모리 접근 권한을 검사하는 하드웨어 장치.",
+  "mnemonicDetail": [
+    "주소 분해",
+    "TLB·페이지 테이블",
+    "권한·유효성 검사",
+    "페이지 폴트 처리"
+  ],
+  "verificationNotes": [
+    "공식 자료에서 핵심 원리를 대조한 학습 초안. 답안 전체의 공식 검증 상태는 미완료."
+  ],
+  "diagramType": "branch",
+  "drawingSteps": [
+    "가상주소를 VPN과 오프셋으로 나눈다.",
+    "TLB 적중·미스를 분기해 미스 시 페이지 테이블을 조회한다.",
+    "권한과 유효성을 확인한 뒤 PFN에 같은 오프셋을 붙이거나 예외를 발생시킨다."
+  ]
+}

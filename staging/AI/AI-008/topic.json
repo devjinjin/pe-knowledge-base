@@ -1,0 +1,127 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "연합학습",
+  "english": "Federated Learning",
+  "definition": "원본 데이터를 중앙에 모으지 않고 로컬 학습 결과를 집계해 공동 모델을 학습하는 방법",
+  "background": "보완 학습: FedAvg는 대표 중앙집계 방식이며 개인정보 보호를 자동 보장하지 않음",
+  "purpose": "분산 데이터 활용",
+  "diagrams": [
+    {
+      "title": "연합학습 개념도",
+      "file": "architecture.svg",
+      "alt": "연합학습 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "중앙 모델",
+      "description": "공통 모델 배포"
+    },
+    {
+      "category": "02",
+      "element": "참여자 A",
+      "description": "로컬 데이터 학습"
+    },
+    {
+      "category": "03",
+      "element": "참여자 B",
+      "description": "로컬 데이터 학습"
+    },
+    {
+      "category": "04",
+      "element": "참여자 C",
+      "description": "로컬 데이터 학습"
+    },
+    {
+      "category": "05",
+      "element": "집계",
+      "description": "갱신값 통합"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "연합학습",
+        "중앙집중 학습"
+      ],
+      "rows": [
+        [
+          "데이터 위치",
+          "참여자 내부",
+          "중앙 저장소"
+        ],
+        [
+          "공유",
+          "갱신값 등",
+          "원본 데이터"
+        ],
+        [
+          "비용",
+          "통신·동기화",
+          "데이터 이동·저장"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "원본 데이터 이동 최소화"
+  ],
+  "limitations": [
+    "통신 비용·갱신값 유출 위험"
+  ],
+  "summary": "원본 데이터를 중앙에 모으지 않고 로컬 학습 결과를 집계해 공동 모델을 학습하는 방법 — 분산 데이터 활용",
+  "keywords": [
+    "중앙 모델",
+    "참여자 A",
+    "참여자 B",
+    "참여자 C",
+    "집계"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-008",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "McMahan et al. 2017, Federated Learning",
+      "url": "https://proceedings.mlr.press/v54/mcmahan17a.html",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-008",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "FedAvg는 대표 중앙집계 방식이며 개인정보 보호를 자동 보장하지 않음",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "원본 데이터를 직접 공유하지 않고 다수 참여자와 중앙서버가 협력하여 모델을 학습하는 분산학습 기법.",
+  "relatedSourceIds": [
+    "AI-006",
+    "AI-027"
+  ],
+  "diagramType": "cycle",
+  "drawingSteps": [
+    "중앙 모델→참여자 A→집계",
+    "중앙 모델→참여자 B→집계",
+    "중앙 모델→참여자 C→집계",
+    "집계→중앙 모델"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "배학집",
+  "mnemonicDetail": [
+    "배포",
+    "학습",
+    "집계"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

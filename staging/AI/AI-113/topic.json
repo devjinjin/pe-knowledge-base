@@ -1,0 +1,104 @@
+{
+  "id": "AI-113",
+  "sourceId": "AI-113",
+  "domain": "AI",
+  "title": "인공지능 경영시스템(ISO/IEC 42001:2023)",
+  "english": "AI Management System",
+  "definition": "AI의 책임 있는 개발·제공·사용을 위해 조직이 정책과 목표·프로세스를 수립하고 운영·유지·지속 개선하도록 요구하는 경영시스템 표준.",
+  "sourceDefinition": "조직의 인공지능 경영시스템 수립·구현·유지·개선을 위한 요구사항을 정의한 국제표준.",
+  "keywords": [
+    "맥락·리더십",
+    "기획·지원",
+    "운영",
+    "평가·개선"
+  ],
+  "diagrams": [
+    {
+      "title": "인공지능 경영시스템(ISO/IEC 42001:2023) 구성도",
+      "file": "architecture.svg",
+      "alt": "성과 평가와 개선을 정책 및 운영 계획에 반영한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "맥락·리더십",
+      "description": "조직 범위와 정책·역할 결정"
+    },
+    {
+      "category": "02",
+      "element": "기획·지원",
+      "description": "위험·기회와 목표, 자원 및 역량 마련"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "AI 활동을 통제하고 위험·영향 평가 적용"
+    },
+    {
+      "category": "04",
+      "element": "평가·개선",
+      "description": "성과 평가와 내부심사, 시정조치·개선"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "ISO/IEC 42001",
+        "ISO/IEC 23894"
+      ],
+      "rows": [
+        [
+          "문서 성격",
+          "AI 경영시스템 요구사항",
+          "AI 위험관리 지침"
+        ],
+        [
+          "중점",
+          "조직 정책·운영·개선",
+          "위험 식별·평가·대응의 통합"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-113",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "ISO — ISO/IEC 42001:2023",
+      "url": "https://www.iso.org/standard/42001",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "ISO/IEC 42001:2023은 조직의 AI 경영시스템을 대상으로 한다. 개별 모델의 성능이나 안전성은 별도의 증거로 평가한다.",
+  "purpose": "AI 정책과 책임을 업무 프로세스 및 지속적 검토에 연결",
+  "summary": "AI의 책임 있는 개발·제공·사용을 위해 조직이 정책과 목표·프로세스를 수립하고 운영·유지·지속 개선하도록 요구하는 경영시스템 표준. ISO/IEC 42001:2023은 조직의 AI 경영시스템을 대상으로 한다. 개별 모델의 성능이나 안전성은 별도의 증거로 평가한다.",
+  "advantages": [
+    "조직의 AI 관리 책임과 실행 증거를 체계화"
+  ],
+  "limitations": [
+    "표준 준수와 개별 서비스의 안전성에는 서로 다른 증거가 필요"
+  ],
+  "mnemonic": "맥기운평",
+  "mnemonicDetail": [
+    "맥락·리더십",
+    "기획·지원",
+    "운영",
+    "평가·개선"
+  ],
+  "drawingSteps": [
+    "정책·목표 / 기획·지원 / 운영 / 평가·개선",
+    "성과 평가와 개선을 정책 및 운영 계획에 반영한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">A2A 프로토콜(Agent to Agent) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="33" text-anchor="middle" font-size="23">A2A 프로토콜(Agent to Agent) 구성도</text>
+<path d="M874 143.032L676 99.9675" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M474 98.2L241 144.8" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M241 165L474 165" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M676 165L874 165" stroke="#64748b" stroke-width="2" fill="none" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M874 187.22L676 230.78" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M474 232.568L241 185.432" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<ellipse cx="140" cy="165" rx="100" ry="31" fill="#e8eaed" stroke="#64748b"/>
+<text x="140" y="161" text-anchor="middle" font-size="19">호출자 에이전트</text>
+<text x="140" y="183" text-anchor="middle" font-size="14">업무 요청</text>
+<rect x="475" y="48" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="575" y="74" text-anchor="middle" font-size="19">Agent Card</text>
+<text x="575" y="96" text-anchor="middle" font-size="14">기능과 접점 정보</text>
+<rect x="475" y="135" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="575" y="161" text-anchor="middle" font-size="19">A2A 작업</text>
+<text x="575" y="183" text-anchor="middle" font-size="14">요청·진행 상태</text>
+<rect x="475" y="223" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="575" y="249" text-anchor="middle" font-size="19">산출물</text>
+<text x="575" y="271" text-anchor="middle" font-size="14">결과 수신</text>
+<ellipse cx="975" cy="165" rx="100" ry="31" fill="#e0efee" stroke="#64748b"/>
+<text x="975" y="161" text-anchor="middle" font-size="19">상대 에이전트</text>
+<text x="975" y="183" text-anchor="middle" font-size="14">독립 서비스</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">카드로 상대의 기능을 확인하고, 작업과 진행 상태 및 결과를 교환한다.</text>
+</g>
+</svg>

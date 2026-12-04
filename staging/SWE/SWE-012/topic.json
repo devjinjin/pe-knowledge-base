@@ -1,0 +1,96 @@
+{
+  "id": "SWE-012",
+  "sourceId": "SWE-012",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "SW 아키텍처 구축 절차",
+  "english": "",
+  "definition": "요구사항 분석에서 아키텍처 분석·아키텍처 설계·검증 및 통합으로 이어지는 소프트웨어 아키텍처 구축 절차.",
+  "sourceDefinition": "요구사항 분석에서 아키텍처 분석·아키텍처 설계·검증 및 통합으로 이어지는 소프트웨어 아키텍처 구축 절차.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "설계",
+    "평가",
+    "드라이버"
+  ],
+  "diagrams": [
+    {
+      "title": "SW 아키텍처 구축 절차 구성도",
+      "file": "architecture.svg",
+      "alt": "SW 아키텍처 구축 절차 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "드라이버",
+      "description": "핵심 기능·품질·제약 선정"
+    },
+    {
+      "category": "02",
+      "element": "설계",
+      "description": "책임과 연결 구조 배치"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "품질 시나리오로 위험 판단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "설계",
+        "평가"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "구조와 결정 제시",
+          "위험과 개선 과제 도출"
+        ],
+        [
+          "활용·사례",
+          "요구와 제약",
+          "시나리오와 설계"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-012 / Scan_20261121_225734.pdf 3페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "위험이 큰 가정은 시제품으로 확인한다.",
+  "purpose": "품질 시나리오로 위험 판단",
+  "summary": "드라이버: 핵심 기능·품질·제약 선정 / 설계: 책임과 연결 구조 배치 / 평가: 품질 시나리오로 위험 판단",
+  "advantages": [
+    "검토 초점: 설계 - 구조와 결정 제시"
+  ],
+  "limitations": [
+    "위험이 큰 가정은 시제품으로 확인한다."
+  ],
+  "drawingSteps": [
+    "드라이버 → 설계 → 평가",
+    "위험이 큰 가정은 시제품으로 확인한다."
+  ],
+  "mnemonic": "드설평",
+  "mnemonicDetail": [
+    "드라이버",
+    "설계",
+    "평가"
+  ],
+  "diagramType": "process"
+}

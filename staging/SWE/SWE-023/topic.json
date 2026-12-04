@@ -1,0 +1,98 @@
+{
+  "id": "SWE-023",
+  "sourceId": "SWE-023",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "소프트웨어 아키텍처 평가",
+  "english": "",
+  "definition": "제시된 소프트웨어 아키텍처가 개발될 소프트웨어에서 요구되는 품질 특성을 충족시킬 수 있는지 아키텍처 수준에서 평가하는 절차.",
+  "sourceDefinition": "제시된 소프트웨어 아키텍처가 개발될 소프트웨어에서 요구되는 품질 특성을 충족시킬 수 있는지 아키텍처 수준에서 평가하는 절차.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "설계 리뷰",
+    "시제품",
+    "시나리오",
+    "대조",
+    "위험"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 아키텍처 평가 구성도",
+      "file": "architecture.svg",
+      "alt": "소프트웨어 아키텍처 평가 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "시나리오",
+      "description": "중요 품질 요구 선정"
+    },
+    {
+      "category": "02",
+      "element": "대조",
+      "description": "설계 결정과 품질 응답 분석"
+    },
+    {
+      "category": "03",
+      "element": "위험",
+      "description": "민감점과 상충점 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "설계 리뷰",
+        "시제품"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "문서와 시나리오 분석",
+          "일부를 구현해 검증"
+        ],
+        [
+          "활용·사례",
+          "설계 위험 탐색",
+          "불확실한 성능 실측"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-023 / Scan_20261121_225734.pdf 5페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "품질 속성 간 타협 근거를 남긴다.",
+  "purpose": "민감점과 상충점 기록",
+  "summary": "시나리오: 중요 품질 요구 선정 / 대조: 설계 결정과 품질 응답 분석 / 위험: 민감점과 상충점 기록",
+  "advantages": [
+    "검토 초점: 설계 리뷰 - 문서와 시나리오 분석"
+  ],
+  "limitations": [
+    "품질 속성 간 타협 근거를 남긴다."
+  ],
+  "drawingSteps": [
+    "시나리오 → 대조 → 위험",
+    "품질 속성 간 타협 근거를 남긴다."
+  ],
+  "mnemonic": "시대위",
+  "mnemonicDetail": [
+    "시나리오",
+    "대조",
+    "위험"
+  ],
+  "diagramType": "process"
+}

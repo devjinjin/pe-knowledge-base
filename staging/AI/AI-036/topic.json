@@ -1,0 +1,102 @@
+{
+  "id": "AI-036",
+  "domain": "AI",
+  "title": "유전 알고리즘",
+  "english": "Genetic Algorithm",
+  "definition": "후보 해 집단을 적합도로 평가하고 선택·교차·변이로 세대를 갱신하는 확률적 최적화 기법.",
+  "background": "선택으로 부모 후보를 고르고 교차와 변이로 새 후보를 생성해 다음 세대를 평가한다.",
+  "purpose": "후보 해 집단을 갱신하며 해 탐색",
+  "diagrams": [
+    {
+      "title": "유전 알고리즘 구성도",
+      "file": "architecture.svg",
+      "alt": "유전 알고리즘 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "집단 초기화",
+      "description": "후보 해를 염색체로 표현"
+    },
+    {
+      "category": "02",
+      "element": "적합도 평가",
+      "description": "목적함수로 후보의 품질 평가"
+    },
+    {
+      "category": "03",
+      "element": "세대 갱신",
+      "description": "부모 선택 → 교차 → 변이"
+    },
+    {
+      "category": "04",
+      "element": "종료 판정",
+      "description": "목표 적합도 또는 세대 한도 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "교차",
+        "변이"
+      ],
+      "rows": [
+        [
+          "입력",
+          "복수의 부모 해",
+          "개별 후보 해"
+        ],
+        [
+          "역할",
+          "부모의 일부를 재조합",
+          "일부 유전자를 변경"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "여러 후보가 탐색 공간의 다른 영역을 탐색"
+  ],
+  "limitations": [
+    "평가 비용이 클 수 있고 전역 최적해를 보장하지 않음"
+  ],
+  "summary": "후보 해 집단을 적합도로 평가하고 선택·교차·변이로 세대를 갱신하는 확률적 최적화 기법.",
+  "keywords": [
+    "집단 초기화",
+    "적합도 평가",
+    "세대 갱신",
+    "종료 판정"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-036",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-036",
+  "category": "AI",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
+  ],
+  "sourceDefinition": "유전학의 원리를 적용하여 선택·교차·변이 등의 과정을 통해 최적해를 탐색하는 알고리즘.",
+  "relatedSourceIds": [],
+  "diagramType": "cycle",
+  "drawingSteps": [
+    "집단 초기화 ? 적합도 평가 ? 세대 갱신 ? 종료 판정",
+    "계속 → 새 세대의 적합도를 평가",
+    "종료 → 발견한 최선의 후보 반환"
+  ],
+  "mnemonic": "초평갱종",
+  "mnemonicDetail": [
+    "집단 초기화",
+    "적합도 평가",
+    "세대 갱신",
+    "종료 판정"
+  ]
+}

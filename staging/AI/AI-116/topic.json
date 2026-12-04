@@ -1,0 +1,104 @@
+{
+  "id": "AI-116",
+  "sourceId": "AI-116",
+  "domain": "AI",
+  "title": "AI Ready Data",
+  "english": "AI-Ready Data",
+  "definition": "특정 AI 활용 목적에 맞게 품질, 문서화, 접근 권한, 출처와 학습·평가 분리 조건을 갖춘 데이터.",
+  "sourceDefinition": "인공지능 및 머신러닝 모델의 훈련·검증·테스트에 바로 사용할 수 있도록 준비·가공·정제된 데이터.",
+  "keywords": [
+    "목적·표본",
+    "정제·정합성",
+    "분할·평가",
+    "계보·등록"
+  ],
+  "diagrams": [
+    {
+      "title": "AI Ready Data 구성도",
+      "file": "architecture.svg",
+      "alt": "서로 겹치지 않는 분할과 출처·변환 기록이 재현과 평가에 필요하다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "목적·표본",
+      "description": "대상 문제와 필요한 모집단·레이블 요건 결정"
+    },
+    {
+      "category": "02",
+      "element": "정제·정합성",
+      "description": "결측·중복·형식·레이블 오류 점검"
+    },
+    {
+      "category": "03",
+      "element": "분할·평가",
+      "description": "개체 또는 시간 기준으로 누수 없이 데이터 분리"
+    },
+    {
+      "category": "04",
+      "element": "계보·등록",
+      "description": "출처·버전·이용 권한과 전처리 기록 보존"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "일반 정제 데이터",
+        "AI Ready Data"
+      ],
+      "rows": [
+        [
+          "중점",
+          "형식·결측 등 기본 오류 정리",
+          "과업 적합성·권리·대표성·분할까지 확인"
+        ],
+        [
+          "증거",
+          "정제 작업 기록",
+          "학습·평가 분할과 데이터 계보 및 권한"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-116",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "OECD — Due Diligence Guidance for Responsible AI",
+      "url": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-ai_41671712-en.html",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "준비 상태는 과업별로 평가한다. 깨끗한 데이터라도 의도한 집단의 대표성이 부족하거나 이용 권한이 불명확하면 준비가 부족하다.",
+  "purpose": "학습·검증·시험을 재현하고 데이터 누수와 권리 문제 예방",
+  "summary": "특정 AI 활용 목적에 맞게 품질, 문서화, 접근 권한, 출처와 학습·평가 분리 조건을 갖춘 데이터. 준비 상태는 과업별로 평가한다. 깨끗한 데이터라도 의도한 집단의 대표성이 부족하거나 이용 권한이 불명확하면 준비가 부족하다.",
+  "advantages": [
+    "실험 재현과 평가 신뢰성 확보에 도움"
+  ],
+  "limitations": [
+    "데이터가 갱신되거나 과업이 바뀌면 준비 상태를 다시 확인해야 함"
+  ],
+  "mnemonic": "목정분계",
+  "mnemonicDetail": [
+    "목적·표본",
+    "정제·정합성",
+    "분할·평가",
+    "계보·등록"
+  ],
+  "drawingSteps": [
+    "원천 데이터 / 준비 검증 / 학습 세트 / 검증 세트 / 테스트 세트 / 계보 관리",
+    "서로 겹치지 않는 분할과 출처·변환 기록이 재현과 평가에 필요하다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

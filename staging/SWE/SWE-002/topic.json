@@ -1,0 +1,109 @@
+{
+  "id": "SWE-002",
+  "sourceId": "SWE-002",
+  "domain": "SWE",
+  "category": "SW 개발방법론",
+  "title": "AI DLC(AI Driven SDLC)",
+  "english": "AI Driven SDLC",
+  "definition": "AI가 요구 분석·구현·운영 활동을 제안하거나 수행하고 사람이 판단과 검증을 맡는 AI 중심 개발 생명주기.",
+  "sourceDefinition": "소프트웨어 개발 생명주기를 AI 에이전트 중심 협업 프로세스로 재작성한 방법으로, AI가 주도하고 사람이 검증하는 방법론.",
+  "importance": "상",
+  "keywords": [
+    "SW 개발방법론",
+    "구상",
+    "구축",
+    "운영",
+    "문맥 관리"
+  ],
+  "diagrams": [
+    {
+      "title": "AI DLC(AI Driven SDLC) 구성도",
+      "file": "architecture.svg",
+      "alt": "AI DLC(AI Driven SDLC) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "구상",
+      "description": "사업 의도를 요구와 작업 단위로 구체화"
+    },
+    {
+      "category": "02",
+      "element": "구축",
+      "description": "설계·코드·테스트 생성 및 검토"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "배포 계획과 운영 변경 검토"
+    },
+    {
+      "category": "04",
+      "element": "문맥 관리",
+      "description": "결정과 산출물을 저장소에 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "AI-DLC",
+        "일반적인 개발 절차"
+      ],
+      "rows": [
+        [
+          "AI 역할",
+          "여러 단계의 계획과 산출물 제안",
+          "도구 적용 범위는 팀의 절차에 따름"
+        ],
+        [
+          "판단",
+          "사람이 주요 결정과 산출물 검증",
+          "정의된 역할의 책임자가 검토"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-002 / Scan_20261121_225734.pdf 2페이지",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "AWS - AI-Driven Development Life Cycle",
+      "url": "https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/",
+      "type": "external-reference"
+    }
+  ],
+  "verificationNotes": [
+    "확인 필요: 원문 영문 약어 표기를 보존함. 공식 명칭·적용 범위는 추가 확인 필요",
+    "원문 정의를 유지한 학습용 상세 답안 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "purpose": "단계별 산출물의 추적성을 유지하며 개발 활동을 지원",
+  "background": "사람이 검토하고 승인한 산출물을 다음 단계의 입력으로 사용",
+  "summary": "AI가 요구 분석·구현·운영 활동을 제안하거나 수행하고 사람이 판단과 검증을 맡는 AI 중심 개발 생명주기.",
+  "advantages": [
+    "앞 단계의 문맥을 다음 활동에 전달"
+  ],
+  "limitations": [
+    "검토가 부실하면 잘못된 가정이 후속 단계에 전파"
+  ],
+  "drawingSteps": [
+    "구상 → 구축 → 운영 → 문맥 관리",
+    "사람이 검토하고 승인한 산출물을 다음 단계의 입력으로 사용"
+  ],
+  "mnemonic": "구구운문",
+  "mnemonicDetail": [
+    "구상",
+    "구축",
+    "운영",
+    "문맥 관리"
+  ],
+  "diagramType": "process"
+}

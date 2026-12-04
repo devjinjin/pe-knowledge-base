@@ -1,0 +1,104 @@
+{
+  "id": "AI-072",
+  "sourceId": "AI-072",
+  "domain": "AI",
+  "title": "클래스 불균형(Class Imbalance)",
+  "english": "Class Imbalance",
+  "definition": "클래스별 표본 빈도가 크게 달라 학습과 평가가 다수 클래스에 치우칠 수 있는 상태.",
+  "sourceDefinition": "분류 데이터에서 특정 클래스의 표본 수가 다른 클래스보다 과도하게 많거나 적은 데이터 상태.",
+  "keywords": [
+    "분포 진단",
+    "표본 조정",
+    "비용 조정",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "클래스 불균형(Class Imbalance) 구성도",
+      "file": "architecture.svg",
+      "alt": "클래스 불균형(Class Imbalance) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분포 진단",
+      "description": "클래스별 빈도와 오류 비용 확인"
+    },
+    {
+      "category": "02",
+      "element": "표본 조정",
+      "description": "훈련 부분에만 재표집을 적용"
+    },
+    {
+      "category": "03",
+      "element": "비용 조정",
+      "description": "학습 손실에 클래스 가중치를 적용할 수 있음"
+    },
+    {
+      "category": "04",
+      "element": "평가",
+      "description": "실제 분포를 반영한 검증에서 클래스별 지표 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "재표집",
+        "클래스 가중치"
+      ],
+      "rows": [
+        [
+          "개입 대상",
+          "학습 표본 구성",
+          "학습 손실의 상대 비용"
+        ],
+        [
+          "주의점",
+          "분할 전 적용하면 누수 위험",
+          "가중치에 따라 정밀도·재현율이 달라짐"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-072",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Chawla et al. — SMOTE",
+      "url": "https://arxiv.org/abs/1106.1813",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "예를 들어 정상 990건·이상 10건에서 모두 정상으로 예측하면 정확도는 99%지만 이상 재현율은 0%다.",
+  "purpose": "소수 클래스의 탐지 품질을 따로 확인하고 오류 비용에 맞게 개선",
+  "summary": "클래스별 표본 빈도가 크게 달라 학습과 평가가 다수 클래스에 치우칠 수 있는 상태. 예를 들어 정상 990건·이상 10건에서 모두 정상으로 예측하면 정확도는 99%지만 이상 재현율은 0%다.",
+  "advantages": [
+    "다수 클래스만 맞히는 높은 정확도의 함정을 드러냄"
+  ],
+  "limitations": [
+    "재표집이나 가중치가 오탐·과적합을 늘릴 수 있음"
+  ],
+  "mnemonic": "분표비평",
+  "mnemonicDetail": [
+    "분포 진단",
+    "표본 조정",
+    "비용 조정",
+    "평가"
+  ],
+  "drawingSteps": [
+    "편중된 분포 / 표본 조정 / 비용 조정 / 클래스별 평가",
+    "모두 정상으로 예측하면 정확도 99%지만 이상 재현율은 0%다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 원 논문 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

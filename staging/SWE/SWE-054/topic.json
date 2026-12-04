@@ -1,0 +1,98 @@
+{
+  "id": "SWE-054",
+  "sourceId": "SWE-054",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "퍼징 테스트(Fuzzing Test)",
+  "english": "Fuzzing Test",
+  "definition": "무작위·변형 입력값을 자동 주입하여 충돌이나 보안 취약점을 탐색하는 테스트.",
+  "sourceDefinition": "무작위·변형 입력값을 자동 주입하여 충돌이나 보안 취약점을 탐색하는 테스트.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "퍼징",
+    "고정 케이스",
+    "범위",
+    "입력",
+    "수정"
+  ],
+  "diagrams": [
+    {
+      "title": "퍼징 테스트(Fuzzing Test) 구성도",
+      "file": "architecture.svg",
+      "alt": "퍼징 테스트(Fuzzing Test) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "자체 구성요소와 입력 규격 지정"
+    },
+    {
+      "category": "02",
+      "element": "입력",
+      "description": "다양한 입력으로 안정성 점검"
+    },
+    {
+      "category": "03",
+      "element": "수정",
+      "description": "처리 오류와 자원 사용 분석"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "퍼징",
+        "고정 케이스"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "입력 범위 다양화",
+          "정해진 대표값"
+        ],
+        [
+          "활용·사례",
+          "안정성 결함 발견",
+          "기대 동작 재검증"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-054 / Scan_20261121_225734.pdf 10페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "승인된 환경에서 입력 처리 결함을 발견하고 수정하는 데 사용한다.",
+  "purpose": "처리 오류와 자원 사용 분석",
+  "summary": "범위: 자체 구성요소와 입력 규격 지정 / 입력: 다양한 입력으로 안정성 점검 / 수정: 처리 오류와 자원 사용 분석",
+  "advantages": [
+    "검토 초점: 퍼징 - 입력 범위 다양화"
+  ],
+  "limitations": [
+    "승인된 환경에서 입력 처리 결함을 발견하고 수정하는 데 사용한다."
+  ],
+  "drawingSteps": [
+    "범위 → 입력 → 수정",
+    "승인된 환경에서 입력 처리 결함을 발견하고 수정하는 데 사용한다."
+  ],
+  "mnemonic": "범입수",
+  "mnemonicDetail": [
+    "범위",
+    "입력",
+    "수정"
+  ],
+  "diagramType": "process"
+}

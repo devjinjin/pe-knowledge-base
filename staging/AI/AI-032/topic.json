@@ -1,0 +1,106 @@
+{
+  "id": "AI-032",
+  "domain": "AI",
+  "title": "DBSCAN",
+  "english": "Density-Based Spatial Clustering of Applications with Noise",
+  "definition": "반경 ε 이웃에 최소 표본 수 이상이 있는 핵심점을 기준으로 밀도가 연결된 군집을 확장하고, 어느 군집에도 속하지 않는 표본을 잡음으로 분류하는 알고리즘.",
+  "background": "DBSCAN은 핵심점을 통해 군집을 확장하고 밀도가 충분하지 않은 표본은 잡음으로 분류할 수 있다.",
+  "purpose": "반경 이웃 ? 핵심점 판정 ? 군집 확장 ? 잡음 구분",
+  "diagrams": [
+    {
+      "title": "DBSCAN 구성도",
+      "file": "architecture.svg",
+      "alt": "DBSCAN 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "반경 이웃",
+      "description": "거리 기준으로 ε 반경 안의 이웃 탐색"
+    },
+    {
+      "category": "02",
+      "element": "핵심점 판정",
+      "description": "이웃 수가 최소 표본 수 이상인지 확인"
+    },
+    {
+      "category": "03",
+      "element": "군집 확장",
+      "description": "밀도 도달 가능한 표본을 군집에 포함"
+    },
+    {
+      "category": "04",
+      "element": "잡음 구분",
+      "description": "군집에 포함되지 않는 표본을 잡음으로 표시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "Density-Based Spatial Clustering of Applications with Noise",
+        "K-Means"
+      ],
+      "rows": [
+        [
+          "군집 수",
+          "사전 지정 없이 데이터에서 결정",
+          "K로 사전 지정"
+        ],
+        [
+          "군집 구조",
+          "밀도로 연결된 영역",
+          "중심과의 거리로 구분"
+        ],
+        [
+          "잡음 처리",
+          "군집 밖 표본을 잡음으로 표시",
+          "원칙적으로 모든 표본 할당"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "불규칙한 형태의 군집과 잡음 식별 가능"
+  ],
+  "limitations": [
+    "군집 간 밀도 차이가 크면 공통 반경 선정이 어려움"
+  ],
+  "summary": "반경 ε 이웃에 최소 표본 수 이상이 있는 핵심점을 기준으로 밀도가 연결된 군집을 확장하고, 어느 군집에도 속하지 않는 표본을 잡음으로 분류하는 알고리즘.",
+  "keywords": [
+    "반경 이웃",
+    "핵심점 판정",
+    "군집 확장",
+    "잡음 구분"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-032",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-032",
+  "category": "AI",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
+  ],
+  "sourceDefinition": "반경 내 일정 수 이상의 데이터가 밀집한 영역을 찾아 군집을 형성하는 밀도 기반 군집화 알고리즘.",
+  "relatedSourceIds": [],
+  "diagramType": "process",
+  "drawingSteps": [
+    "핵심점의 ε 반경을 그리고 MinPts 기준을 표기한다.",
+    "경계점과 잡음점의 차이를 보이고 확장 조건을 적는다."
+  ],
+  "mnemonic": "반핵확잡",
+  "mnemonicDetail": [
+    "반경 이웃",
+    "핵심점 판정",
+    "군집 확장",
+    "잡음 구분"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "월드 파운데이션 모델",
+  "english": "World Foundation Model",
+  "definition": "대규모 환경 데이터를 학습해 세계 상태와 상태 변화를 표현·생성·예측하는 기반 모델",
+  "background": "보완 학습: 행동 조건은 대표적 설계이며 모든 모델에 필수는 아님",
+  "purpose": "환경 예측·시뮬레이션",
+  "diagrams": [
+    {
+      "title": "월드 파운데이션 모델 개념도",
+      "file": "architecture.svg",
+      "alt": "월드 파운데이션 모델 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "환경 관측",
+      "description": "영상·센서 상태"
+    },
+    {
+      "category": "02",
+      "element": "행동 조건",
+      "description": "예측 조건 예시"
+    },
+    {
+      "category": "03",
+      "element": "세계 모델",
+      "description": "환경 동역학 표현"
+    },
+    {
+      "category": "04",
+      "element": "미래 상태",
+      "description": "예측 또는 생성 결과"
+    },
+    {
+      "category": "05",
+      "element": "검증",
+      "description": "실제 관측과 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "세계 모델",
+        "행동 정책"
+      ],
+      "rows": [
+        [
+          "목적",
+          "환경 상태·변화 표현",
+          "행동 선택"
+        ],
+        [
+          "출력 예",
+          "미래 상태",
+          "행동 명령"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "시뮬레이션·합성 데이터 활용"
+  ],
+  "limitations": [
+    "물리 현실과 예측 간 오차"
+  ],
+  "summary": "대규모 환경 데이터를 학습해 세계 상태와 상태 변화를 표현·생성·예측하는 기반 모델 — 환경 예측·시뮬레이션",
+  "keywords": [
+    "환경 관측",
+    "행동 조건",
+    "세계 모델",
+    "미래 상태",
+    "검증"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-014",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NVIDIA Cosmos (구현 사례)",
+      "url": "https://www.nvidia.com/en-us/ai/cosmos/",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-014",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "행동 조건은 대표적 설계이며 모든 모델에 필수는 아님",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "영상·센서·행동 데이터를 학습하여 환경의 상태 변화와 행동 결과를 생성·예측하는 기반 모델.",
+  "relatedSourceIds": [
+    "AI-012",
+    "AI-013",
+    "AI-071"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "환경 관측→세계 모델",
+    "행동 조건→세계 모델→미래 상태→검증"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "환행세미검",
+  "mnemonicDetail": [
+    "환경 관측",
+    "행동 조건",
+    "세계 모델",
+    "미래 상태",
+    "검증"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

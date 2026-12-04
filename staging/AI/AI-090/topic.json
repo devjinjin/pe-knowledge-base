@@ -1,0 +1,104 @@
+{
+  "id": "AI-090",
+  "sourceId": "AI-090",
+  "domain": "AI",
+  "title": "ISO/IEC 23894",
+  "english": "ISO/IEC 23894",
+  "definition": "AI 관련 활동과 조직 기능에 위험관리를 통합하는 데 필요한 지침을 제공하는 국제표준.",
+  "sourceDefinition": "AI 시스템의 개발·분석·평가·처리·모니터링 과정에서 위험을 관리하기 위한 국제표준.",
+  "keywords": [
+    "맥락·기준 설정",
+    "위험 평가",
+    "위험 처리",
+    "모니터링·검토"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC 23894 구성도",
+      "file": "architecture.svg",
+      "alt": "운영 증거에 따라 위험 평가와 처리 계획을 갱신한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "맥락·기준 설정",
+      "description": "대상 시스템과 이해관계자 및 위험 허용 기준 정의"
+    },
+    {
+      "category": "02",
+      "element": "위험 평가",
+      "description": "위험을 식별·분석하고 기준과 비교해 우선순위 판단"
+    },
+    {
+      "category": "03",
+      "element": "위험 처리",
+      "description": "대응책과 담당자 및 잔여 위험 관리"
+    },
+    {
+      "category": "04",
+      "element": "모니터링·검토",
+      "description": "운영 증거에 따라 평가와 처리 계획 갱신"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "위험 평가",
+        "위험 처리"
+      ],
+      "rows": [
+        [
+          "역할",
+          "위험 특성과 우선순위 판단",
+          "위험 변경 또는 수용 방안 결정"
+        ],
+        [
+          "산출 예",
+          "위험 목록과 평가 결과",
+          "대응 계획과 잔여 위험 기록"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-090",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "ISO — ISO/IEC 23894:2023, Guidance on risk management",
+      "url": "https://www.iso.org/standard/77304.html",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "조직의 목적과 이해관계자, 사용 환경에 맞춰 적용 범위와 위험 기준을 정한다. 위험 평가는 식별·분석·평가로 구분해 이해할 수 있다.",
+  "purpose": "AI 생명주기의 위험을 조직의 관리 활동에 통합",
+  "summary": "AI 관련 활동과 조직 기능에 위험관리를 통합하는 데 필요한 지침을 제공하는 국제표준. 조직의 목적과 이해관계자, 사용 환경에 맞춰 적용 범위와 위험 기준을 정한다. 위험 평가는 식별·분석·평가로 구분해 이해할 수 있다.",
+  "advantages": [
+    "기존 조직 위험관리와 AI 활동을 연결"
+  ],
+  "limitations": [
+    "실제 허용 기준과 책임은 조직이 적용 맥락에 맞춰 정해야 함"
+  ],
+  "mnemonic": "맥평처검",
+  "mnemonicDetail": [
+    "맥락·기준 설정",
+    "위험 평가",
+    "위험 처리",
+    "모니터링·검토"
+  ],
+  "drawingSteps": [
+    "맥락·기준 / 위험 평가 / 위험 처리 / 검토",
+    "운영 증거에 따라 위험 평가와 처리 계획을 갱신한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

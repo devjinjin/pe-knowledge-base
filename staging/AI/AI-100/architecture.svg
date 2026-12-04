@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">하네스 엔지니어링(Harness Engineering) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">하네스 엔지니어링(Harness Engineering) 구성도</text>
+<rect x="306" y="45" width="530" height="225" rx="9" fill="#f0f8f7" stroke="#008f86" stroke-dasharray="6 4"/>
+<path d="M226 135.565L334 109.435" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M536 85L614 85" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M816 85L844 85" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M895.828 116L764.172 199" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M614 230L536 230" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M435 199L435 116" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="25" y="130" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="125" y="156" text-anchor="middle" font-size="19">작업 요청</text>
+<text x="125" y="178" text-anchor="middle" font-size="14">목표·완료 기준</text>
+<rect x="335" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="435" y="81" text-anchor="middle" font-size="19">모델</text>
+<text x="435" y="103" text-anchor="middle" font-size="14">행동을 제안</text>
+<rect x="615" y="55" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="715" y="81" text-anchor="middle" font-size="19">실행 통제</text>
+<text x="715" y="103" text-anchor="middle" font-size="14">도구·권한 확인</text>
+<rect x="845" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="945" y="81" text-anchor="middle" font-size="19">외부 도구</text>
+<text x="945" y="103" text-anchor="middle" font-size="14">허용된 실행</text>
+<rect x="615" y="200" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="715" y="226" text-anchor="middle" font-size="19">검증</text>
+<text x="715" y="248" text-anchor="middle" font-size="14">테스트와 증거</text>
+<rect x="335" y="200" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="435" y="226" text-anchor="middle" font-size="19">작업 상태</text>
+<text x="435" y="248" text-anchor="middle" font-size="14">저장·재개</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">모델 바깥의 하네스가 권한, 관측, 상태와 재시도를 관리한다.</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" role="img" aria-labelledby="title">
+<title id="title">VLM(Vision Language Model) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="380" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="34" text-anchor="middle" font-size="24">VLM(Vision Language Model) 구성도</text>
+<path d="M216 95L279 95" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M216 235L279 235" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M481 119.379L569 140.621" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M481 210.621L569 189.379" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M771 142.194L879 117.806" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M771 187.806L879 212.194" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<rect x="15" y="65" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="115" y="91" text-anchor="middle" font-size="19">이미지·영상</text>
+<text x="115" y="112" text-anchor="middle" font-size="14">시각 입력</text>
+<rect x="15" y="205" width="200" height="60" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="115" y="231" text-anchor="middle" font-size="19">텍스트</text>
+<text x="115" y="252" text-anchor="middle" font-size="14">문장·질문</text>
+<rect x="280" y="65" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="380" y="91" text-anchor="middle" font-size="19">시각 인코더</text>
+<text x="380" y="112" text-anchor="middle" font-size="14">시각 임베딩</text>
+<rect x="280" y="205" width="200" height="60" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="380" y="231" text-anchor="middle" font-size="19">언어 처리</text>
+<text x="380" y="252" text-anchor="middle" font-size="14">텍스트 임베딩·토큰</text>
+<rect x="570" y="135" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="670" y="161" text-anchor="middle" font-size="19">모달 연결</text>
+<text x="670" y="182" text-anchor="middle" font-size="14">정렬 또는 조건화</text>
+<rect x="880" y="65" width="200" height="60" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="980" y="91" text-anchor="middle" font-size="19">정렬형 출력</text>
+<text x="980" y="112" text-anchor="middle" font-size="14">매칭 점수·분류</text>
+<rect x="880" y="205" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="980" y="231" text-anchor="middle" font-size="19">생성형 출력</text>
+<text x="980" y="252" text-anchor="middle" font-size="14">캡션·질문 답변</text>
+<rect x="25" y="325" width="1070" height="37" rx="7" fill="#e0efee"/>
+<text x="560" y="349" text-anchor="middle" font-size="16">두 출력은 가능한 구조의 예시다. 모든 VLM이 문장을 생성하지는 않는다.</text>
+</g>
+</svg>

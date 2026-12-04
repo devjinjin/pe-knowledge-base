@@ -1,0 +1,103 @@
+{
+  "id": "AI-048",
+  "sourceId": "AI-048",
+  "domain": "AI",
+  "title": "할루시네이션(Hallucination)",
+  "english": "Hallucination",
+  "definition": "언어 모델이 실제 사실과 어긋나거나 주어진 근거로 뒷받침되지 않는 내용을 사실처럼 생성하는 현상.",
+  "sourceDefinition": "인공지능 모델이 사실이 아니거나 근거가 부족한 정보를 사실처럼 생성하는 현상.",
+  "keywords": [
+    "주장 분리",
+    "근거 확보",
+    "판정",
+    "후속 처리"
+  ],
+  "diagrams": [
+    {
+      "title": "할루시네이션(Hallucination) - 근거 판정",
+      "file": "architecture.svg",
+      "alt": "할루시네이션(Hallucination) - 근거 판정"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "주장 분리",
+      "description": "답변에서 검증 가능한 사실 단위를 추출"
+    },
+    {
+      "category": "02",
+      "element": "근거 확보",
+      "description": "제공 문서와 신뢰할 수 있는 출처에서 관련 증거를 확인"
+    },
+    {
+      "category": "03",
+      "element": "판정",
+      "description": "주장을 근거가 지지하는지, 모순되는지, 판단에 부족한지 구분"
+    },
+    {
+      "category": "04",
+      "element": "후속 처리",
+      "description": "모순은 수정하고 근거 부족은 추가 확인하거나 불확실성을 표시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "사실성 오류",
+        "근거 충실성 오류"
+      ],
+      "rows": [
+        [
+          "비교 기준",
+          "신뢰할 수 있는 외부 사실",
+          "입력이나 인용 문서"
+        ],
+        [
+          "예시",
+          "존재하지 않는 법 조항 제시",
+          "문서에 없는 결론을 문서의 주장으로 서술"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-048",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Guan et al. — Language Models Hallucinate, but May Excel at Fact Verification",
+      "url": "https://aclanthology.org/2024.naacl-long.62/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "근거가 부족한 주장과 근거에 명시적으로 모순되는 주장을 구분하면 검증과 후속 처리를 달리할 수 있다.",
+  "purpose": "생성 답변의 주장 단위 검증을 통해 잘못된 정보 전달을 줄임",
+  "summary": "언어 모델이 실제 사실과 어긋나거나 주어진 근거로 뒷받침되지 않는 내용을 사실처럼 생성하는 현상. 근거가 부족한 주장과 근거에 명시적으로 모순되는 주장을 구분하면 검증과 후속 처리를 달리할 수 있다.",
+  "advantages": [
+    "주장과 근거를 연결하면 검증 대상과 수정 범위를 좁힐 수 있음"
+  ],
+  "limitations": [
+    "출처가 틀리거나 부족하면 자동 검증도 잘못 판단할 수 있음"
+  ],
+  "mnemonic": "주근판후",
+  "mnemonicDetail": [
+    "주장 분리",
+    "근거 확보",
+    "판정",
+    "후속 처리"
+  ],
+  "drawingSteps": [
+    "답변의 주장과 근거를 연결하고 지지·모순·부족 세 갈래를 표시한다."
+  ],
+  "verificationNotes": [
+    "관련 1차 자료에서 핵심 개념을 대조한 학습용 초안. 답안 전체 공식 검증 미완료."
+  ]
+}

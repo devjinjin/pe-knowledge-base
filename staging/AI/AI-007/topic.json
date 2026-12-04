@@ -1,0 +1,117 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "자기지도학습",
+  "english": "Self-supervised Learning",
+  "definition": "데이터 자체에서 학습 목표를 구성하여 표현을 학습하는 방법",
+  "background": "보완 학습: 마스킹은 대표 사례이며 대조학습 등도 존재",
+  "purpose": "수작업 라벨 의존 감소",
+  "diagrams": [
+    {
+      "title": "자기지도학습 개념도",
+      "file": "architecture.svg",
+      "alt": "자기지도학습 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "원본 데이터",
+      "description": "비라벨 입력"
+    },
+    {
+      "category": "02",
+      "element": "마스킹·변형",
+      "description": "자체 학습 신호 생성"
+    },
+    {
+      "category": "03",
+      "element": "모델",
+      "description": "표현 및 예측 학습"
+    },
+    {
+      "category": "04",
+      "element": "자체 목표",
+      "description": "가려진 토큰 등 정답"
+    },
+    {
+      "category": "05",
+      "element": "손실",
+      "description": "예측과 자체 목표 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "자기지도",
+        "지도학습"
+      ],
+      "rows": [
+        [
+          "목표 생성",
+          "데이터 자체",
+          "외부 정답"
+        ],
+        [
+          "예시",
+          "마스크 예측",
+          "레이블 분류"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "대규모 비라벨 데이터 활용"
+  ],
+  "limitations": [
+    "목표 설계·연산 비용"
+  ],
+  "summary": "데이터 자체에서 학습 목표를 구성하여 표현을 학습하는 방법 — 수작업 라벨 의존 감소",
+  "keywords": [
+    "원본 데이터",
+    "마스킹·변형",
+    "모델",
+    "자체 목표",
+    "손실"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-007",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-007",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "마스킹은 대표 사례이며 대조학습 등도 존재",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "데이터 자체에서 학습용 레이블을 생성하여 지도학습 형태로 학습하는 방법.",
+  "relatedSourceIds": [
+    "AI-003",
+    "AI-006"
+  ],
+  "diagramType": "cycle",
+  "drawingSteps": [
+    "원본 데이터→마스킹·변형→모델→손실",
+    "원본 데이터→자체 목표→손실",
+    "손실→모델 (학습)"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "원변모목손",
+  "mnemonicDetail": [
+    "원본 데이터",
+    "변형",
+    "모델",
+    "목표",
+    "손실"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

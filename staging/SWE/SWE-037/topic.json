@@ -1,0 +1,98 @@
+{
+  "id": "SWE-037",
+  "sourceId": "SWE-037",
+  "domain": "SWE",
+  "category": "개발·운영 자동화",
+  "title": "데브옵스(DevOps)",
+  "english": "DevOps",
+  "definition": "시스템 개발자와 운영 담당하는 정보기술 전문가 사이의 소통·협업·통합 및 자동화를 강조하는 소프트웨어 개발론.",
+  "sourceDefinition": "시스템 개발자와 운영 담당하는 정보기술 전문가 사이의 소통·협업·통합 및 자동화를 강조하는 소프트웨어 개발론.",
+  "importance": "상",
+  "keywords": [
+    "개발·운영 자동화",
+    "개별 인계",
+    "DevOps",
+    "공동 책임",
+    "자동화",
+    "피드백"
+  ],
+  "diagrams": [
+    {
+      "title": "데브옵스(DevOps) 구성도",
+      "file": "architecture.svg",
+      "alt": "데브옵스(DevOps) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "공동 책임",
+      "description": "개발과 운영의 지표 공유"
+    },
+    {
+      "category": "02",
+      "element": "자동화",
+      "description": "빌드·검증·배포 연결"
+    },
+    {
+      "category": "03",
+      "element": "피드백",
+      "description": "운영 관측을 개선 작업에 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "개별 인계",
+        "DevOps"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "단계별 책임",
+          "팀 간 공동 책임"
+        ],
+        [
+          "활용·사례",
+          "사후 전달",
+          "지속 피드백"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-037 / Scan_20261121_225734.pdf 7페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "도구와 함께 운영 지표와 복구 책임을 합의한다.",
+  "purpose": "운영 관측을 개선 작업에 반영",
+  "summary": "공동 책임: 개발과 운영의 지표 공유 / 자동화: 빌드·검증·배포 연결 / 피드백: 운영 관측을 개선 작업에 반영",
+  "advantages": [
+    "검토 초점: 개별 인계 - 단계별 책임"
+  ],
+  "limitations": [
+    "도구와 함께 운영 지표와 복구 책임을 합의한다."
+  ],
+  "drawingSteps": [
+    "공동 책임 → 자동화 → 피드백",
+    "도구와 함께 운영 지표와 복구 책임을 합의한다."
+  ],
+  "mnemonic": "공자피",
+  "mnemonicDetail": [
+    "공동 책임",
+    "자동화",
+    "피드백"
+  ],
+  "diagramType": "process"
+}

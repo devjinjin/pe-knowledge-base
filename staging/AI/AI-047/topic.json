@@ -1,0 +1,103 @@
+{
+  "id": "AI-047",
+  "sourceId": "AI-047",
+  "domain": "AI",
+  "title": "초거대 언어 모델(LLM)",
+  "english": "Large Language Model",
+  "definition": "대규모 언어 데이터에서 언어 패턴을 학습해 문맥에 따라 자연어 처리와 생성을 수행하는 언어 모델.",
+  "sourceDefinition": "대규모 언어 데이터를 학습하여 자연어를 이해하고 생성하는 인공지능 모델.",
+  "keywords": [
+    "토큰화",
+    "사전학습",
+    "문맥 입력",
+    "자기회귀 생성"
+  ],
+  "diagrams": [
+    {
+      "title": "초거대 언어 모델(LLM) - 학습·추론",
+      "file": "architecture.svg",
+      "alt": "초거대 언어 모델(LLM) - 학습·추론"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "토큰화",
+      "description": "텍스트를 모델의 토큰 ID로 변환"
+    },
+    {
+      "category": "02",
+      "element": "사전학습",
+      "description": "대규모 말뭉치에서 언어 모델의 파라미터를 학습"
+    },
+    {
+      "category": "03",
+      "element": "문맥 입력",
+      "description": "질문·지시·예시를 입력으로 제공"
+    },
+    {
+      "category": "04",
+      "element": "자기회귀 생성",
+      "description": "다음 토큰을 선택해 문맥에 붙이고 종료 조건까지 반복"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "사전학습",
+        "추론 생성"
+      ],
+      "rows": [
+        [
+          "파라미터",
+          "학습으로 갱신",
+          "통상 고정해 사용"
+        ],
+        [
+          "입출력",
+          "말뭉치에서 학습 신호 구성",
+          "입력 문맥에서 응답 토큰 생성"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-047",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Brown et al. — Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/abs/2005.14165",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "대표적인 생성형 LLM은 입력 토큰에 이어질 다음 토큰의 확률을 계산하고, 선택한 토큰을 문맥에 붙여 예측을 반복한다.",
+  "purpose": "하나의 모델을 요약·질의응답·분류 등 여러 언어 과업에 활용",
+  "summary": "대규모 언어 데이터에서 언어 패턴을 학습해 문맥에 따라 자연어 처리와 생성을 수행하는 언어 모델. 대표적인 생성형 LLM은 입력 토큰에 이어질 다음 토큰의 확률을 계산하고, 선택한 토큰을 문맥에 붙여 예측을 반복한다.",
+  "advantages": [
+    "과업별 모델을 처음부터 학습하지 않고 여러 작업에 적용 가능"
+  ],
+  "limitations": [
+    "학습·추론 비용이 크고 유창한 출력이 사실성을 보장하지 않음"
+  ],
+  "mnemonic": "토사문생",
+  "mnemonicDetail": [
+    "토큰화",
+    "사전학습",
+    "문맥 입력",
+    "자기회귀 생성"
+  ],
+  "drawingSteps": [
+    "학습 경로는 가중치 갱신으로, 추론 경로는 토큰 선택과 문맥 환류로 구분한다."
+  ],
+  "verificationNotes": [
+    "관련 1차 자료에서 핵심 개념을 대조한 학습용 초안. 답안 전체 공식 검증 미완료."
+  ]
+}

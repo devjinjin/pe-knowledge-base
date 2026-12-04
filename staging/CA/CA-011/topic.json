@@ -1,0 +1,24 @@
+{
+  "id": "CA-011",
+  "sourceId": "CA-011",
+  "domain": "CA",
+  "title": "MESI 프로토콜",
+  "english": "",
+  "definition": "캐시 일관성을 유지하기 위해 별도의 상태 플래그를 할당한 뒤, 플래그 상태를 확인하여 데이터의 유효성을 판단하는 프로토콜.",
+  "sourceDefinition": "캐시 일관성을 유지하기 위해 별도의 상태 플래그를 할당한 뒤, 플래그 상태를 확인하여 데이터의 유효성을 판단하는 프로토콜.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-011",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

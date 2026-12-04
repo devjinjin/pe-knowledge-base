@@ -1,0 +1,104 @@
+{
+  "id": "AI-067",
+  "sourceId": "AI-067",
+  "domain": "AI",
+  "title": "LLMOps",
+  "english": "LLMOps",
+  "definition": "LLM 기반 애플리케이션의 모델·프롬프트·검색 자료·도구 설정을 버전 관리하고 답변 품질과 운영 지표를 검증·감시하는 체계.",
+  "sourceDefinition": "LLM의 설계·평가·배포·유지관리를 통합하여 운영하는 체계와 파이프라인.",
+  "keywords": [
+    "구성 고정",
+    "평가",
+    "배포",
+    "관측"
+  ],
+  "diagrams": [
+    {
+      "title": "LLMOps 구성도",
+      "file": "architecture.svg",
+      "alt": "LLMOps 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "구성 고정",
+      "description": "모델·프롬프트·검색 인덱스·도구 버전 기록"
+    },
+    {
+      "category": "02",
+      "element": "평가",
+      "description": "대표 질문에서 사실성·근거·형식·안전 기준 검증"
+    },
+    {
+      "category": "03",
+      "element": "배포",
+      "description": "검증 통과한 구성 묶음을 단계적으로 적용"
+    },
+    {
+      "category": "04",
+      "element": "관측",
+      "description": "실제 응답 품질·토큰 비용·지연을 보고 롤백 또는 개선"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "일반 MLOps 관점",
+        "LLMOps에서 더 보는 항목"
+      ],
+      "rows": [
+        [
+          "관리 대상",
+          "데이터·학습 파이프라인·모델",
+          "프롬프트·검색 자료·도구 구성까지"
+        ],
+        [
+          "평가",
+          "예측 지표와 드리프트",
+          "근거 충실성·생성 품질·비용 등"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-067",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "OpenAI — Evaluation best practices",
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "외부 모델 API만 사용하는 앱도 프롬프트나 인덱스 변경으로 응답이 바뀔 수 있다. 모델 버전만 기록하면 같은 조건의 재현이 어렵다.",
+  "purpose": "LLM 앱 변경의 영향 추적과 품질·비용·위험 관리",
+  "summary": "LLM 기반 애플리케이션의 모델·프롬프트·검색 자료·도구 설정을 버전 관리하고 답변 품질과 운영 지표를 검증·감시하는 체계. 외부 모델 API만 사용하는 앱도 프롬프트나 인덱스 변경으로 응답이 바뀔 수 있다. 모델 버전만 기록하면 같은 조건의 재현이 어렵다.",
+  "advantages": [
+    "어떤 변경이 품질 회귀를 일으켰는지 추적 가능"
+  ],
+  "limitations": [
+    "비결정적 출력과 자동 평가 편향을 표본 검토로 보완해야 함"
+  ],
+  "mnemonic": "구평배관",
+  "mnemonicDetail": [
+    "구성 고정",
+    "평가",
+    "배포",
+    "관측"
+  ],
+  "drawingSteps": [
+    "모델 버전 / 프롬프트 / 검색·도구 / 구성 묶음 / 회귀 평가 / 배포·관측",
+    "품질 저하 시 변경된 구성의 기준선을 비교하고 필요하면 롤백한다."
+  ],
+  "verificationNotes": [
+    "공식 자료로 핵심 개념을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

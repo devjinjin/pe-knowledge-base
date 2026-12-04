@@ -1,0 +1,96 @@
+{
+  "id": "AI-078",
+  "sourceId": "AI-078",
+  "domain": "AI",
+  "title": "Hit@K",
+  "english": "Hit@K",
+  "definition": "질의별로 상위 K개 안에 관련 문서가 하나라도 있으면 1, 없으면 0으로 매기고 전체 평가 질의에 대해 평균한 지표.",
+  "sourceDefinition": "검색 결과 상위 K개 안에 정답 문서가 최소 하나 포함되었는지 평가하는 검색 품질 지표.",
+  "keywords": [
+    "컷오프",
+    "질의별 판정",
+    "집계"
+  ],
+  "diagrams": [
+    {
+      "title": "Hit@K 구성도",
+      "file": "architecture.svg",
+      "alt": "K=3 오른쪽은 미포함. 1위와 3위는 모두 1점이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "컷오프",
+      "description": "상위 K개만 평가"
+    },
+    {
+      "category": "02",
+      "element": "질의별 판정",
+      "description": "관련 문서가 있으면 1, 없으면 0"
+    },
+    {
+      "category": "03",
+      "element": "집계",
+      "description": "적중 질의 수를 전체 평가 질의 수로 나눔"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "Hit@K",
+        "Recall@K"
+      ],
+      "rows": [
+        [
+          "의미",
+          "관련 문서가 하나라도 있는 질의 비율",
+          "관련 문서 전체 중 상위 K개에서 찾은 비율을 질의 단위로 계산"
+        ],
+        [
+          "순위 반영",
+          "상위 K 내에서는 동일",
+          "상위 K 내부 순서를 직접 반영하지 않음"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-078",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIST TREC — First Relevant Score / Reciprocal Rank",
+      "url": "https://trec.nist.gov/presentations/TREC8/removed/tsld051.htm",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "예시 K=3에서 첫 관련 문서 순위가 1위·3위·4위인 세 질의의 점수는 1·1·0이므로 Hit@3은 2/3이다.",
+  "purpose": "상위 결과를 몇 개 확인하면 관련 문서를 하나 이상 발견하는지 평가",
+  "summary": "질의별로 상위 K개 안에 관련 문서가 하나라도 있으면 1, 없으면 0으로 매기고 전체 평가 질의에 대해 평균한 지표. 예시 K=3에서 첫 관련 문서 순위가 1위·3위·4위인 세 질의의 점수는 1·1·0이므로 Hit@3은 2/3이다.",
+  "advantages": [
+    "정답 하나면 충분한 과업에서 해석이 쉬움"
+  ],
+  "limitations": [
+    "상위 K 내부 순위와 관련 문서 개수 차이를 반영하지 않음"
+  ],
+  "mnemonic": "컷판집",
+  "mnemonicDetail": [
+    "컷오프",
+    "질의별 판정",
+    "집계"
+  ],
+  "drawingSteps": [
+    "K=3 오른쪽은 미포함. 1위와 3위는 모두 1점이다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 참고 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

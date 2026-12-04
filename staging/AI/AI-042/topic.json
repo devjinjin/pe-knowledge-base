@@ -1,0 +1,99 @@
+{
+  "id": "AI-042",
+  "sourceId": "AI-042",
+  "domain": "AI",
+  "title": "VAE(변분 오토인코더)",
+  "english": "Variational Autoencoder",
+  "definition": "입력의 잠재 분포를 추정하고 그 분포에서 뽑은 표본으로 입력을 복원하도록 학습하는 생성 모델.",
+  "sourceDefinition": "입력 데이터를 잠재 확률분포로 인코딩하고 해당 분포에서 새로운 데이터를 생성하는 확률적 생성 모델.",
+  "keywords": [
+    "입력 인코딩",
+    "분포 추정",
+    "잠재 표본화",
+    "출력 복원"
+  ],
+  "diagrams": [
+    {
+      "title": "VAE(변분 오토인코더) 구성도",
+      "file": "architecture.svg",
+      "alt": "VAE(변분 오토인코더) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력 인코딩",
+      "description": "입력을 인코더에 전달"
+    },
+    {
+      "category": "02",
+      "element": "분포 추정",
+      "description": "평균과 분산 매개변수 추정"
+    },
+    {
+      "category": "03",
+      "element": "잠재 표본화",
+      "description": "재매개변수화로 z 계산"
+    },
+    {
+      "category": "04",
+      "element": "출력 복원",
+      "description": "복원과 KL 항을 함께 최적화"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "VAE",
+        "오토인코더"
+      ],
+      "rows": [
+        [
+          "잠재 표현",
+          "확률분포",
+          "일반적으로 결정론적 벡터"
+        ],
+        [
+          "목적함수",
+          "복원 손실과 KL 규제",
+          "주로 복원 손실"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-042",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "평균과 분산 매개변수 추정 / 복원과 KL 항을 함께 최적화",
+  "purpose": "잠재 공간에서 입력의 확률적 구조 학습",
+  "summary": "입력의 잠재 분포를 추정하고 그 분포에서 뽑은 표본으로 입력을 복원하도록 학습하는 생성 모델.",
+  "advantages": [
+    "잠재 공간에서 표본 생성 가능"
+  ],
+  "limitations": [
+    "복원 품질과 분포 규제 사이 절충 필요"
+  ],
+  "mnemonic": "인분표복",
+  "mnemonicDetail": [
+    "입력 인코딩",
+    "분포 추정",
+    "잠재 표본화",
+    "출력 복원"
+  ],
+  "drawingSteps": [
+    "입력 인코딩 → 분포 추정 → 잠재 표본화 → 출력 복원"
+  ],
+  "verificationNotes": [
+    "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
+  ],
+  "diagramType": "process"
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 380" role="img" aria-labelledby="title">
+<title id="title">확산 모델(Diffusion Model) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="380" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="34" text-anchor="middle" font-size="24">확산 모델(Diffusion Model) 구성도</text>
+<path d="M231 100L299 100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M501 100L589 100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M791 100L869 100" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M869 245L791 245" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M589 245L231 245" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M970 132V181H690V213" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="30" y="70" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="130" y="96" text-anchor="middle" font-size="19">깨끗한 데이터</text>
+<text x="130" y="117" text-anchor="middle" font-size="14">x₀</text>
+<rect x="300" y="70" width="200" height="60" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="400" y="96" text-anchor="middle" font-size="19">잡음 추가</text>
+<text x="400" y="117" text-anchor="middle" font-size="14">순방향 스케줄</text>
+<rect x="590" y="70" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="690" y="96" text-anchor="middle" font-size="19">잡음 표본</text>
+<text x="690" y="117" text-anchor="middle" font-size="14">x_t</text>
+<rect x="870" y="70" width="200" height="60" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="970" y="96" text-anchor="middle" font-size="19">학습</text>
+<text x="970" y="117" text-anchor="middle" font-size="14">시점 t의 잡음 예측</text>
+<rect x="870" y="215" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="970" y="241" text-anchor="middle" font-size="19">초기 잡음</text>
+<text x="970" y="262" text-anchor="middle" font-size="14">x_T ~ N(0,I)</text>
+<rect x="590" y="215" width="200" height="60" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="690" y="241" text-anchor="middle" font-size="19">역전이 반복</text>
+<text x="690" y="262" text-anchor="middle" font-size="14">x_t → x_(t−1)</text>
+<rect x="30" y="215" width="200" height="60" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="130" y="241" text-anchor="middle" font-size="19">새 표본</text>
+<text x="130" y="262" text-anchor="middle" font-size="14">생성 결과</text>
+<rect x="25" y="325" width="1070" height="37" rx="7" fill="#e0efee"/>
+<text x="560" y="349" text-anchor="middle" font-size="16">순방향은 학습 사례를 만든다. 생성은 별도로 뽑은 잡음에서 역방향으로 시작한다.</text>
+</g>
+</svg>

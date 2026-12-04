@@ -1,0 +1,104 @@
+{
+  "id": "AI-115",
+  "sourceId": "AI-115",
+  "domain": "AI",
+  "title": "합성 데이터(Synthetic Data)",
+  "english": "Synthetic Data",
+  "definition": "통계적 모사, 시뮬레이션 또는 생성 모델로 만들어 실제 현상의 일부 특성을 재현하는 데이터.",
+  "sourceDefinition": "통계·시뮬레이션·생성 모델 등으로 실제 데이터의 분포와 구조를 모사하여 만든 학습·시험용 모의 데이터.",
+  "keywords": [
+    "목적 정의",
+    "생성",
+    "품질 검증",
+    "보호 검증"
+  ],
+  "diagrams": [
+    {
+      "title": "합성 데이터(Synthetic Data) 구성도",
+      "file": "architecture.svg",
+      "alt": "쓸모와 개인정보 위험을 별도로 측정한 뒤 활용 여부를 판단한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "목적 정의",
+      "description": "희귀 상황 보강·시험·공유 등 활용 목적 지정"
+    },
+    {
+      "category": "02",
+      "element": "생성",
+      "description": "규칙·시뮬레이터 또는 생성 모델 사용"
+    },
+    {
+      "category": "03",
+      "element": "품질 검증",
+      "description": "분포·업무 제약·실제 데이터 기준 성능 확인"
+    },
+    {
+      "category": "04",
+      "element": "보호 검증",
+      "description": "원본 유사성·개인정보 위험을 검토하고 승인된 범위에서 사용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "실측 데이터",
+        "합성 데이터"
+      ],
+      "rows": [
+        [
+          "출처",
+          "실제 관측·수집",
+          "생성 규칙 또는 모델"
+        ],
+        [
+          "한계",
+          "수집 비용·희귀 사례 부족",
+          "모사 오류·실제 분포와 차이 가능"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-115",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "OECD — Framework for the Classification of AI Systems",
+      "url": "https://www.oecd.org/en/publications/oecd-framework-for-the-classification-of-ai-systems_cb6d9eca-en.html",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "실측값과 비슷한 통계 성질을 갖더라도 드문 사례나 관계가 누락될 수 있다. 합성만으로 개인정보 보호가 보장되지는 않는다.",
+  "purpose": "실측 자료가 부족한 조건에서 학습·시험 데이터를 보완",
+  "summary": "통계적 모사, 시뮬레이션 또는 생성 모델로 만들어 실제 현상의 일부 특성을 재현하는 데이터. 실측값과 비슷한 통계 성질을 갖더라도 드문 사례나 관계가 누락될 수 있다. 합성만으로 개인정보 보호가 보장되지는 않는다.",
+  "advantages": [
+    "특정 상황과 경계 사례를 설계해 데이터를 보완"
+  ],
+  "limitations": [
+    "생성 모델의 편향과 재식별 위험을 확인해야 함"
+  ],
+  "mnemonic": "목생품보",
+  "mnemonicDetail": [
+    "목적 정의",
+    "생성",
+    "품질 검증",
+    "보호 검증"
+  ],
+  "drawingSteps": [
+    "분포 또는 규칙 / 합성 표본 / 유용성 검증 / 보호 검증 / 사용 판단",
+    "쓸모와 개인정보 위험을 별도로 측정한 뒤 활용 여부를 판단한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

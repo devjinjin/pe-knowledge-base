@@ -1,0 +1,98 @@
+{
+  "id": "SWE-022",
+  "sourceId": "SWE-022",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "헥사고날 아키텍처(Hexagonal Architecture)",
+  "english": "Hexagonal Architecture",
+  "definition": "UI나 DB를 비즈니스 로직으로부터 분리하여 비즈니스 로직이 외부요소에 의존하지 않는 아키텍처.",
+  "sourceDefinition": "UI나 DB를 비즈니스 로직으로부터 분리하여 비즈니스 로직이 외부요소에 의존하지 않는 아키텍처.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "입력 포트",
+    "출력 포트",
+    "코어",
+    "포트",
+    "어댑터"
+  ],
+  "diagrams": [
+    {
+      "title": "헥사고날 아키텍처(Hexagonal Architecture) 구성도",
+      "file": "architecture.svg",
+      "alt": "헥사고날 아키텍처(Hexagonal Architecture) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "코어",
+      "description": "기술에 독립적인 업무 규칙"
+    },
+    {
+      "category": "02",
+      "element": "포트",
+      "description": "코어와 외부의 입력·출력 계약"
+    },
+    {
+      "category": "03",
+      "element": "어댑터",
+      "description": "외부 기술을 계약에 연결"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "입력 포트",
+        "출력 포트"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "외부가 애플리케이션 호출",
+          "애플리케이션이 외부 기능 요청"
+        ],
+        [
+          "활용·사례",
+          "주문 등록",
+          "주문 저장"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-022 / Scan_20261121_225734.pdf 5페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "어댑터를 대체해 외부 환경 없이 코어를 검증한다.",
+  "purpose": "외부 기술을 계약에 연결",
+  "summary": "코어: 기술에 독립적인 업무 규칙 / 포트: 코어와 외부의 입력·출력 계약 / 어댑터: 외부 기술을 계약에 연결",
+  "advantages": [
+    "검토 초점: 입력 포트 - 외부가 애플리케이션 호출"
+  ],
+  "limitations": [
+    "어댑터를 대체해 외부 환경 없이 코어를 검증한다."
+  ],
+  "drawingSteps": [
+    "코어 → 포트 → 어댑터",
+    "어댑터를 대체해 외부 환경 없이 코어를 검증한다."
+  ],
+  "mnemonic": "코포어",
+  "mnemonicDetail": [
+    "코어",
+    "포트",
+    "어댑터"
+  ],
+  "diagramType": "process"
+}

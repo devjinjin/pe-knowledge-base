@@ -1,0 +1,103 @@
+{
+  "id": "SWE-001",
+  "sourceId": "SWE-001",
+  "domain": "SWE",
+  "category": "SW 개발방법론",
+  "title": "소프트웨어 개발 방법론",
+  "english": "",
+  "definition": "프로젝트 특성에 따라 개발 활동, 역할과 산출물, 검토 기준을 정해 요구부터 운영까지 수행하는 체계.",
+  "sourceDefinition": "소프트웨어 개발에 관한 계획·분석·설계 및 구축에 관한 정형화된 방법과 절차 등을 공학적 기법 체계로 정리하여 표준화한 이론.",
+  "importance": "상",
+  "keywords": [
+    "SW 개발방법론",
+    "맥락 분석",
+    "방법 선정",
+    "수행 정의",
+    "결과 검토"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 개발 방법론 구성도",
+      "file": "architecture.svg",
+      "alt": "소프트웨어 개발 방법론 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "맥락 분석",
+      "description": "변경 가능성과 위험 파악"
+    },
+    {
+      "category": "02",
+      "element": "방법 선정",
+      "description": "순차 또는 반복형 선택"
+    },
+    {
+      "category": "03",
+      "element": "수행 정의",
+      "description": "역할·활동·산출물 설정"
+    },
+    {
+      "category": "04",
+      "element": "결과 검토",
+      "description": "검수와 운영 피드백"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "순차형",
+        "반복형"
+      ],
+      "rows": [
+        [
+          "계획",
+          "단계별 기준선 수립",
+          "짧은 주기마다 조정"
+        ],
+        [
+          "변경 대응",
+          "변경 승인 절차 사용",
+          "백로그 우선순위 갱신"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-001 / Scan_20261121_225734.pdf 2페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의를 유지한 학습용 상세 답안 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "purpose": "일정과 품질을 예측 가능하게 관리",
+  "background": "변경이 잦으면 짧은 반복 주기로 요구를 확인",
+  "summary": "프로젝트 특성에 따라 개발 활동, 역할과 산출물, 검토 기준을 정해 요구부터 운영까지 수행하는 체계.",
+  "advantages": [
+    "역할과 품질 책임을 명확히 함"
+  ],
+  "limitations": [
+    "프로젝트 특성과 맞지 않으면 절차 비용이 커짐"
+  ],
+  "drawingSteps": [
+    "맥락 분석 → 방법 선정 → 수행 정의 → 결과 검토",
+    "변경이 잦으면 짧은 반복 주기로 요구를 확인"
+  ],
+  "mnemonic": "맥선수검",
+  "mnemonicDetail": [
+    "맥락 분석",
+    "방법 선정",
+    "수행 정의",
+    "결과 검토"
+  ],
+  "diagramType": "process"
+}

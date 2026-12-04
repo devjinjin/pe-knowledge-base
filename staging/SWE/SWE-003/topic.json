@@ -1,0 +1,103 @@
+{
+  "id": "SWE-003",
+  "sourceId": "SWE-003",
+  "domain": "SWE",
+  "category": "객체지향 설계",
+  "title": "소프트웨어 설계의 원리",
+  "english": "",
+  "definition": "요구를 구현 가능한 구조로 바꾸는 과정에서 복잡도와 변경 파급을 줄이는 설계 원리.",
+  "sourceDefinition": "추상화·모듈화·정보은닉·낮은 결합도·높은 응집도 등을 통한 설계 품질 확보 원칙.",
+  "importance": "상",
+  "keywords": [
+    "객체지향 설계",
+    "추상화",
+    "모듈화",
+    "정보 은닉",
+    "의존성 검토"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 설계의 원리 구성도",
+      "file": "architecture.svg",
+      "alt": "소프트웨어 설계의 원리 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "추상화",
+      "description": "핵심 책임과 계약 표현"
+    },
+    {
+      "category": "02",
+      "element": "모듈화",
+      "description": "책임별로 변경 단위를 분리"
+    },
+    {
+      "category": "03",
+      "element": "정보 은닉",
+      "description": "구현 결정은 내부에 감춤"
+    },
+    {
+      "category": "04",
+      "element": "의존성 검토",
+      "description": "응집도와 결합도 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "높은 응집도",
+        "낮은 결합도"
+      ],
+      "rows": [
+        [
+          "관찰 대상",
+          "모듈 내부 책임의 관련성",
+          "모듈 간 의존 관계"
+        ],
+        [
+          "기대 효과",
+          "변경 이유를 한곳에 모음",
+          "변경 파급 범위를 줄임"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-003 / Scan_20261121_225734.pdf 2페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의를 유지한 학습용 상세 답안 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "purpose": "이해하고 변경하기 쉬운 구조 설계",
+  "background": "변경 시 함께 수정되는 구현은 같은 모듈에 둘지 검토",
+  "summary": "요구를 구현 가능한 구조로 바꾸는 과정에서 복잡도와 변경 파급을 줄이는 설계 원리.",
+  "advantages": [
+    "변경과 테스트 범위를 제한"
+  ],
+  "limitations": [
+    "지나친 세분화는 구조 이해를 어렵게 함"
+  ],
+  "drawingSteps": [
+    "추상화 → 모듈화 → 정보 은닉 → 의존성 검토",
+    "변경 시 함께 수정되는 구현은 같은 모듈에 둘지 검토"
+  ],
+  "mnemonic": "추모은의",
+  "mnemonicDetail": [
+    "추상화",
+    "모듈화",
+    "정보 은닉",
+    "의존성 검토"
+  ],
+  "diagramType": "process"
+}

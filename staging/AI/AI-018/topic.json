@@ -1,0 +1,109 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "정서 인공지능",
+  "english": "Affective Computing",
+  "definition": "행동·표현 단서에서 정서 관련 상태를 추정하고 반응하는 컴퓨팅 기술",
+  "background": "보완 학습: 관측 단서로 실제 내면 감정을 확정할 수 없음",
+  "purpose": "상호작용 맥락 반영",
+  "diagrams": [
+    {
+      "title": "정서 인공지능 개념도",
+      "file": "architecture.svg",
+      "alt": "정서 인공지능 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "표정",
+      "description": "시각 단서"
+    },
+    {
+      "category": "02",
+      "element": "음성·문맥",
+      "description": "청각·언어 단서"
+    },
+    {
+      "category": "03",
+      "element": "정서 추정",
+      "description": "불확실한 상태 추론"
+    },
+    {
+      "category": "04",
+      "element": "반응 정책",
+      "description": "상황에 맞는 응답"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "정서 단서 추정",
+        "정답 분류"
+      ],
+      "rows": [
+        [
+          "목표",
+          "불확실한 정서 상태 추정",
+          "정의된 범주 판별"
+        ],
+        [
+          "검증",
+          "맥락·개인차 고려",
+          "라벨 기반 평가"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "상황 맞춤 상호작용"
+  ],
+  "limitations": [
+    "문화 편향·개인정보·추정 오차"
+  ],
+  "summary": "행동·표현 단서에서 정서 관련 상태를 추정하고 반응하는 컴퓨팅 기술 — 상호작용 맥락 반영",
+  "keywords": [
+    "표정",
+    "음성·문맥",
+    "정서 추정",
+    "반응 정책"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-018",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-018",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "관측 단서로 실제 내면 감정을 확정할 수 없음",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "표정·음성·문맥 등의 단서로 감정 상태를 추정하고 상황에 맞게 반응하도록 설계된 인공지능.",
+  "relatedSourceIds": [
+    "AI-016",
+    "AI-080"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "표정→정서 추정",
+    "음성·문맥→정서 추정→반응 정책"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "표음추반",
+  "mnemonicDetail": [
+    "표정",
+    "음성·문맥",
+    "추정",
+    "반응"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

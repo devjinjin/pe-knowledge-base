@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">AI BOM(AI Bill of Materials) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">AI BOM(AI Bill of Materials) 구성도</text>
+<path d="M246 105.456L439 144.544" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M246 165L439 165" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M246 224.544L439 185.456" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M641 165L849 165" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="45" y="55" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="145" y="81" text-anchor="middle" font-size="19">학습 데이터</text>
+<text x="145" y="103" text-anchor="middle" font-size="14">출처·버전</text>
+<rect x="45" y="135" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="145" y="161" text-anchor="middle" font-size="19">모델</text>
+<text x="145" y="183" text-anchor="middle" font-size="14">가중치·모델 카드</text>
+<rect x="45" y="215" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="145" y="241" text-anchor="middle" font-size="19">라이브러리·환경</text>
+<text x="145" y="263" text-anchor="middle" font-size="14">의존성과 구성</text>
+<rect x="440" y="135" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="540" y="161" text-anchor="middle" font-size="19">릴리스 AI BOM</text>
+<text x="540" y="183" text-anchor="middle" font-size="14">식별자와 관계</text>
+<rect x="850" y="135" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="950" y="161" text-anchor="middle" font-size="19">영향 검토</text>
+<text x="950" y="183" text-anchor="middle" font-size="14">공급망·변경·라이선스</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">모델과 자료의 관계까지 릴리스별로 추적한다.</text>
+</g>
+</svg>

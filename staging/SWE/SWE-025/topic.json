@@ -1,0 +1,98 @@
+{
+  "id": "SWE-025",
+  "sourceId": "SWE-025",
+  "domain": "SWE",
+  "category": "디자인 패턴·모델링",
+  "title": "디자인 패턴(Design Pattern)",
+  "english": "Design Pattern",
+  "definition": "소프트웨어 개발 문제 해결 사례를 분류하고 문제 유형별 가장 적합한 설계를 일반화한 패턴.",
+  "sourceDefinition": "소프트웨어 개발 문제 해결 사례를 분류하고 문제 유형별 가장 적합한 설계를 일반화한 패턴.",
+  "importance": "상",
+  "keywords": [
+    "디자인 패턴·모델링",
+    "생성 패턴",
+    "행위 패턴",
+    "문제",
+    "구조",
+    "결과"
+  ],
+  "diagrams": [
+    {
+      "title": "디자인 패턴(Design Pattern) 구성도",
+      "file": "architecture.svg",
+      "alt": "디자인 패턴(Design Pattern) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "문제",
+      "description": "반복되는 맥락과 조건 식별"
+    },
+    {
+      "category": "02",
+      "element": "구조",
+      "description": "역할과 협력 방식 설계"
+    },
+    {
+      "category": "03",
+      "element": "결과",
+      "description": "유연성과 복잡도 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "생성 패턴",
+        "행위 패턴"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "객체 생성",
+          "객체 간 책임"
+        ],
+        [
+          "활용·사례",
+          "팩토리 메서드",
+          "전략"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-025 / Scan_20261121_225734.pdf 5페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "이름보다 해결할 문제와 적용 조건을 기준으로 선정한다.",
+  "purpose": "유연성과 복잡도 평가",
+  "summary": "문제: 반복되는 맥락과 조건 식별 / 구조: 역할과 협력 방식 설계 / 결과: 유연성과 복잡도 평가",
+  "advantages": [
+    "검토 초점: 생성 패턴 - 객체 생성"
+  ],
+  "limitations": [
+    "이름보다 해결할 문제와 적용 조건을 기준으로 선정한다."
+  ],
+  "drawingSteps": [
+    "문제 → 구조 → 결과",
+    "이름보다 해결할 문제와 적용 조건을 기준으로 선정한다."
+  ],
+  "mnemonic": "문구결",
+  "mnemonicDetail": [
+    "문제",
+    "구조",
+    "결과"
+  ],
+  "diagramType": "process"
+}

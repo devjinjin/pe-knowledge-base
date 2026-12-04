@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 395" role="img" aria-labelledby="title">
+<title id="title">헥사고날 아키텍처(Hexagonal Architecture) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="32" text-anchor="middle" font-size="23">헥사고날 아키텍처(Hexagonal Architecture)</text>
+<path d="M185 173L240 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M400 173L455 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M730 173L665 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M890 173L930 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<ellipse cx="105" cy="173" rx="80" ry="37" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<text x="105" y="170" text-anchor="middle" font-size="17">UI</text>
+<text x="105" y="191" text-anchor="middle" font-size="13">외부 입력</text>
+<rect x="240" y="135" width="160" height="76" rx="7" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<text x="320" y="170" text-anchor="middle" font-size="17">입력 어댑터</text>
+<text x="320" y="191" text-anchor="middle" font-size="13">HTTP → 입력 계약</text>
+<rect x="455" y="135" width="210" height="76" rx="7" fill="#e0efee" stroke="#009b91" stroke-width="2"/>
+<text x="560" y="170" text-anchor="middle" font-size="17">업무 코어</text>
+<text x="560" y="191" text-anchor="middle" font-size="13">입력 포트 · 출력 포트</text>
+<rect x="730" y="135" width="160" height="76" rx="7" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<text x="810" y="170" text-anchor="middle" font-size="17">출력 어댑터</text>
+<text x="810" y="191" text-anchor="middle" font-size="13">저장 계약 구현</text>
+<ellipse cx="1010" cy="173" rx="80" ry="37" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<text x="1010" y="170" text-anchor="middle" font-size="17">DB</text>
+<text x="1010" y="191" text-anchor="middle" font-size="13">외부 저장소</text>
+<rect x="20" y="345" width="1110" height="36" rx="6" fill="#e0efee"/>
+<text x="575" y="368" text-anchor="middle" font-size="17">화살표는 의존 방향이다. 입력·출력 어댑터가 코어의 포트를 사용하며 코어는 UI·DB 구현에 의존하지 않는다.</text>
+</g>
+</svg>

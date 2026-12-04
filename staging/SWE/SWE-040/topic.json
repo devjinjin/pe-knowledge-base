@@ -1,0 +1,98 @@
+{
+  "id": "SWE-040",
+  "sourceId": "SWE-040",
+  "domain": "SWE",
+  "category": "개발·운영 자동화",
+  "title": "카오스 엔지니어링(Chaos Engineering)",
+  "english": "Chaos Engineering",
+  "definition": "통제된 장애 실험으로 시스템의 복원력과 장애 대응 가정을 검증하는 방법으로, 복잡한 분산 환경 시스템의 신뢰성을 확인하기 위해 인위적인 장애를 가해 시스템 취약점을 찾고 보강하는 엔지니어링 기법.",
+  "sourceDefinition": "통제된 장애 실험으로 시스템의 복원력과 장애 대응 가정을 검증하는 방법으로, 복잡한 분산 환경 시스템의 신뢰성을 확인하기 위해 인위적인 장애를 가해 시스템 취약점을 찾고 보강하는 엔지니어링 기법.",
+  "importance": "상",
+  "keywords": [
+    "개발·운영 자동화",
+    "카오스 실험",
+    "부하 시험",
+    "정상 상태",
+    "실험",
+    "관측"
+  ],
+  "diagrams": [
+    {
+      "title": "카오스 엔지니어링(Chaos Engineering) 구성도",
+      "file": "architecture.svg",
+      "alt": "카오스 엔지니어링(Chaos Engineering) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정상 상태",
+      "description": "서비스 허용 범위 정의"
+    },
+    {
+      "category": "02",
+      "element": "실험",
+      "description": "통제된 장애와 안전 중단 조건 설정"
+    },
+    {
+      "category": "03",
+      "element": "관측",
+      "description": "복원력 가설과 결과 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "카오스 실험",
+        "부하 시험"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "장애 조건",
+          "요청량 변화"
+        ],
+        [
+          "활용·사례",
+          "복원력",
+          "용량과 지연"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-040 / Scan_20261121_225734.pdf 8페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "격리된 범위에서 중단과 복구 절차를 확인한다.",
+  "purpose": "복원력 가설과 결과 비교",
+  "summary": "정상 상태: 서비스 허용 범위 정의 / 실험: 통제된 장애와 안전 중단 조건 설정 / 관측: 복원력 가설과 결과 비교",
+  "advantages": [
+    "검토 초점: 카오스 실험 - 장애 조건"
+  ],
+  "limitations": [
+    "격리된 범위에서 중단과 복구 절차를 확인한다."
+  ],
+  "drawingSteps": [
+    "정상 상태 → 실험 → 관측",
+    "격리된 범위에서 중단과 복구 절차를 확인한다."
+  ],
+  "mnemonic": "정실관",
+  "mnemonicDetail": [
+    "정상 상태",
+    "실험",
+    "관측"
+  ],
+  "diagramType": "process"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "AI-118",
+  "sourceId": "AI-118",
+  "domain": "AI",
+  "title": "공공부문 초거대 AI 도입·활용 가이드라인 2.0",
+  "english": "",
+  "definition": "공공기관이 초거대 AI를 도입하는 과정에서 필요한 기획·도입·활용 방법을 제시하는 지침.",
+  "sourceDefinition": "공공기관이 초거대 AI를 도입하는 과정에서 필요한 기획·도입·활용 방법을 제시하는 지침.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "공공부문 초거대 AI 도입·활용 가이드라인 2.0 구성도",
+      "file": "architecture.svg",
+      "alt": "기획/공공업무·목표 설정 | 도입/데이터·서비스 선정 | 활용/업무 적용·운영 | 운영 점검/성과·위험 확인"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-118",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIA — 공공부문 초거대 AI 도입·활용 가이드라인(2.0)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=27985&cbIdx=99953",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "NIA 공개본의 문서명과 버전을 확인했다. 구성도는 도입·활용의 학습용 요약이다."
+  ]
+}

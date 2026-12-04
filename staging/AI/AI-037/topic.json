@@ -1,0 +1,106 @@
+{
+  "id": "AI-037",
+  "domain": "AI",
+  "title": "차원 축소",
+  "english": "Dimensionality Reduction",
+  "definition": "고차원 특징에서 일부 변수를 선택하거나 새 특징으로 변환해 더 작은 표현을 만드는 기법.",
+  "background": "특징 선택은 기존 변수를 남기고, 특징 추출은 기존 변수에서 새 표현을 계산한다.",
+  "purpose": "계산량을 줄이고 후속 모델에 필요한 정보를 유지",
+  "diagrams": [
+    {
+      "title": "차원 축소 구성도",
+      "file": "architecture.svg",
+      "alt": "차원 축소 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "특징 점검",
+      "description": "결측값·척도·중복을 확인"
+    },
+    {
+      "category": "02",
+      "element": "방법 선택",
+      "description": "원변수 유지 또는 새 축 생성"
+    },
+    {
+      "category": "03",
+      "element": "차원 결정",
+      "description": "검증 성능과 비용을 비교"
+    },
+    {
+      "category": "04",
+      "element": "변환 및 평가",
+      "description": "학습 데이터에 맞춘 변환을 적용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "특징 선택",
+        "특징 추출"
+      ],
+      "rows": [
+        [
+          "출력",
+          "원래 특징의 일부",
+          "새로 계산한 특징"
+        ],
+        [
+          "변수 해석",
+          "기존 의미 유지",
+          "변환 방식에 따라 어려움"
+        ],
+        [
+          "비교 기준",
+          "선택 기준 또는 모델 성능",
+          "정보 보존 또는 모델 성능"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "메모리와 계산량을 줄일 수 있음"
+  ],
+  "limitations": [
+    "유용한 정보 손실 가능"
+  ],
+  "summary": "고차원 특징에서 일부 변수를 선택하거나 새 특징으로 변환해 더 작은 표현을 만드는 기법.",
+  "keywords": [
+    "특징 점검",
+    "방법 선택",
+    "차원 결정",
+    "변환 및 평가"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-037",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-037",
+  "category": "AI",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
+  ],
+  "sourceDefinition": "고차원의 변수를 더 적은 차원으로 변환·선택하여 계산량과 노이즈를 줄이는 기법.",
+  "relatedSourceIds": [],
+  "diagramType": "process",
+  "drawingSteps": [
+    "특징 점검 ? 방법 선택 ? 차원 결정 ? 변환 및 평가",
+    "해석이 중요하면 특징 선택, 압축 표현이 필요하면 특징 추출을 검토"
+  ],
+  "mnemonic": "점선차평",
+  "mnemonicDetail": [
+    "특징 점검",
+    "방법 선택",
+    "차원 결정",
+    "변환 및 평가"
+  ]
+}

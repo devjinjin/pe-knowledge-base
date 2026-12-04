@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" role="img" aria-labelledby="title">
+<title id="title">PCA(주성분 분석) 구성도</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="550" y="34" font-size="23" text-anchor="middle">PCA(주성분 분석)</text>
+<rect x="20" y="55" width="250" height="83" rx="8" fill="#e8eaed" stroke="#64748b"/>
+<text x="145" y="86" font-size="21" text-anchor="middle">중심화</text>
+<text x="145" y="116" font-size="16" text-anchor="middle">특징별 학습 평균을 빼기</text>
+<path d="M271 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="290" y="55" width="250" height="83" rx="8" fill="#e0efee" stroke="#009b91"/>
+<text x="415" y="86" font-size="21" text-anchor="middle">축 추정</text>
+<text x="415" y="116" font-size="16" text-anchor="middle">공분산 고유분해 또는 SVD</text>
+<path d="M541 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="560" y="55" width="250" height="83" rx="8" fill="#e0efee" stroke="#009b91"/>
+<text x="685" y="86" font-size="21" text-anchor="middle">성분 선택</text>
+<text x="685" y="116" font-size="16" text-anchor="middle">누적 설명 분산과 검증 성능 확인</text>
+<path d="M811 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="830" y="55" width="250" height="83" rx="8" fill="#e8eaed" stroke="#64748b"/>
+<text x="955" y="86" font-size="21" text-anchor="middle">저차원 투영</text>
+<text x="955" y="116" font-size="16" text-anchor="middle">상위 k개 축으로 점수 계산</text>
+<rect x="20" y="163" width="1060" height="47" rx="8" fill="#e0efee" stroke="#009b91"/>
+<text x="550" y="192" font-size="18" text-anchor="middle">누적 설명 분산 비율을 참고해 k를 선택하고 같은 변환을 새 데이터에 적용</text>
+</g>
+</svg>

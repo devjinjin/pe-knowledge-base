@@ -1,0 +1,104 @@
+{
+  "id": "AI-108",
+  "sourceId": "AI-108",
+  "domain": "AI",
+  "title": "에이전틱 AI(Agentic AI)",
+  "english": "Agentic AI",
+  "definition": "AI가 주어진 목표에 맞춰 작업 단계를 선택·실행하고 결과를 점검해 방향을 조정하도록 설계하는 접근.",
+  "sourceDefinition": "목표를 이해하고 외부 도구·환경과 상호작용하며 결과에 따라 자율적으로 작업을 수행·조정하는 AI 시스템 접근 방식.",
+  "keywords": [
+    "목표 위임",
+    "실행 조정",
+    "검증·재계획",
+    "관리 경계"
+  ],
+  "diagrams": [
+    {
+      "title": "에이전틱 AI(Agentic AI) 구성도",
+      "file": "architecture.svg",
+      "alt": "스스로 계획을 바꿀 수 있어도 권한과 중단 조건을 정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "목표 위임",
+      "description": "성공 기준과 권한 범위 지정"
+    },
+    {
+      "category": "02",
+      "element": "실행 조정",
+      "description": "필요한 작업·도구를 상황에 따라 선택"
+    },
+    {
+      "category": "03",
+      "element": "검증·재계획",
+      "description": "증거에 따라 다음 단계 또는 계획 변경"
+    },
+    {
+      "category": "04",
+      "element": "관리 경계",
+      "description": "위험 작업 승인, 예산, 종료 조건을 운영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "고정 워크플로",
+        "에이전틱 접근"
+      ],
+      "rows": [
+        [
+          "경로",
+          "설계자가 미리 정한 분기 조건",
+          "실행 중 상태와 관측에 따라 선택"
+        ],
+        [
+          "관리",
+          "경로별 예외 처리",
+          "권한·검증·중단 통제 중요"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-108",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Anthropic — Workflows and agent architectures",
+      "url": "https://resources.anthropic.com/building-effective-ai-agents",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "AI 에이전트는 실행 주체를, 에이전틱 AI는 자율적 과업 수행을 설계하는 성격과 접근을 가리킨다. 에이전트 수는 설계 선택이다.",
+  "purpose": "예측하기 어려운 경로가 있는 과업에서 단계 선택과 복구를 지원",
+  "summary": "AI가 주어진 목표에 맞춰 작업 단계를 선택·실행하고 결과를 점검해 방향을 조정하도록 설계하는 접근. AI 에이전트는 실행 주체를, 에이전틱 AI는 자율적 과업 수행을 설계하는 성격과 접근을 가리킨다. 에이전트 수는 설계 선택이다.",
+  "advantages": [
+    "경로를 사전에 모두 고정하기 어려운 과업을 지원"
+  ],
+  "limitations": [
+    "비결정성과 실행 비용 때문에 고정 절차에 비해 검증 부담이 커질 수 있음"
+  ],
+  "mnemonic": "목실검관",
+  "mnemonicDetail": [
+    "목표 위임",
+    "실행 조정",
+    "검증·재계획",
+    "관리 경계"
+  ],
+  "drawingSteps": [
+    "목표 위임 / 실행 조정 / 완료 검증 / 계획 수정 / 완료·인계",
+    "스스로 계획을 바꿀 수 있어도 권한과 중단 조건을 정한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

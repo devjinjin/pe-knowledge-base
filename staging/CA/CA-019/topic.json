@@ -1,0 +1,24 @@
+{
+  "id": "CA-019",
+  "sourceId": "CA-019",
+  "domain": "CA",
+  "title": "TPU (Tensor Processing Unit)",
+  "english": "",
+  "definition": "신경망의 대규모 행렬곱과 텐서 연산을 고속으로 수행하도록 구글이 설계한 머신러닝 특화 ASIC 프로세서.",
+  "sourceDefinition": "신경망의 대규모 행렬곱과 텐서 연산을 고속으로 수행하도록 구글이 설계한 머신러닝 특화 ASIC 프로세서.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-019",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

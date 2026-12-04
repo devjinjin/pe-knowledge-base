@@ -1,0 +1,104 @@
+{
+  "id": "AI-066",
+  "sourceId": "AI-066",
+  "domain": "AI",
+  "title": "MLOps",
+  "english": "MLOps",
+  "definition": "ML의 데이터 준비, 학습, 검증, 배포, 운영 관측을 버전 관리와 자동화된 파이프라인으로 연결하는 운영 체계.",
+  "sourceDefinition": "데이터·학습·배포·모니터링·재학습을 파이프라인으로 연결하여 ML 모델 운영을 관리하는 체계.",
+  "keywords": [
+    "데이터 검증",
+    "학습·검증",
+    "등록·배포",
+    "관측·재학습"
+  ],
+  "diagrams": [
+    {
+      "title": "MLOps 구성도",
+      "file": "architecture.svg",
+      "alt": "MLOps 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "데이터 검증",
+      "description": "스키마·품질·버전 확인"
+    },
+    {
+      "category": "02",
+      "element": "학습·검증",
+      "description": "후보 모델을 만들고 배포 기준으로 평가"
+    },
+    {
+      "category": "03",
+      "element": "등록·배포",
+      "description": "검증된 모델과 메타데이터를 관리하고 점진 배포"
+    },
+    {
+      "category": "04",
+      "element": "관측·재학습",
+      "description": "품질·드리프트를 감시하고 필요 시 재학습 후보 생성"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "DevOps",
+        "MLOps"
+      ],
+      "rows": [
+        [
+          "주된 관리 대상",
+          "코드와 실행 서비스",
+          "코드·데이터·모델·학습 파이프라인"
+        ],
+        [
+          "배포 후 관측",
+          "오류·지연·가용성",
+          "운영 지표에 더해 데이터 변화와 모델 품질"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-066",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google Cloud — MLOps automation pipelines",
+      "url": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "CI는 코드·파이프라인 변경 검증, CD는 검증 결과의 배포, CT는 조건에 따라 모델을 다시 학습하는 흐름을 가리킨다.",
+  "purpose": "학습·배포의 재현성을 높이고 운영 환경의 성능 저하에 대응",
+  "summary": "ML의 데이터 준비, 학습, 검증, 배포, 운영 관측을 버전 관리와 자동화된 파이프라인으로 연결하는 운영 체계. CI는 코드·파이프라인 변경 검증, CD는 검증 결과의 배포, CT는 조건에 따라 모델을 다시 학습하는 흐름을 가리킨다.",
+  "advantages": [
+    "모델 변경과 검증 이력을 추적하고 재학습을 체계화"
+  ],
+  "limitations": [
+    "운영 정답 확보 지연과 파이프라인 유지 부담"
+  ],
+  "mnemonic": "데학배관",
+  "mnemonicDetail": [
+    "데이터 검증",
+    "학습·검증",
+    "등록·배포",
+    "관측·재학습"
+  ],
+  "drawingSteps": [
+    "데이터 검증 / 학습·평가 / 등록·배포 / 운영 관측",
+    "관측 결과가 기준을 벗어나면 다시 학습하고 검증한 뒤 배포한다."
+  ],
+  "verificationNotes": [
+    "공식 자료로 핵심 개념을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

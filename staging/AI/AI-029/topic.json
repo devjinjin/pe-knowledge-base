@@ -1,0 +1,106 @@
+{
+  "id": "AI-029",
+  "domain": "AI",
+  "title": "서포트 벡터 머신(SVM)",
+  "english": "Support Vector Machine",
+  "definition": "분류 경계와 가장 가까운 표본 사이의 여백을 최대화하는 지도학습 모델. 소프트 마진으로 일부 위반을 허용하며, 회귀에는 SVR 변형을 사용한다.",
+  "background": "SVM의 결정 경계는 마진에 가까운 서포트 벡터에 의해 결정되며, 소프트 마진은 일부 위반을 허용한다.",
+  "purpose": "특징 벡터 ? 마진 최적화 ? 결정 경계 ? 분류 결과",
+  "diagrams": [
+    {
+      "title": "서포트 벡터 머신(SVM) 구성도",
+      "file": "architecture.svg",
+      "alt": "서포트 벡터 머신(SVM) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "특징 벡터",
+      "description": "학습 표본을 벡터로 표현"
+    },
+    {
+      "category": "02",
+      "element": "마진 최적화",
+      "description": "여백 최대화와 위반 비용을 함께 고려"
+    },
+    {
+      "category": "03",
+      "element": "결정 경계",
+      "description": "서포트 벡터가 경계 결정에 관여"
+    },
+    {
+      "category": "04",
+      "element": "분류 결과",
+      "description": "새 표본이 경계의 어느 쪽인지 판정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "Support Vector Machine",
+        "로지스틱 회귀"
+      ],
+      "rows": [
+        [
+          "학습 기준",
+          "마진 최대화",
+          "로그 손실 최소화"
+        ],
+        [
+          "기본 출력",
+          "결정 점수 또는 클래스",
+          "클래스 확률"
+        ],
+        [
+          "비선형 처리",
+          "커널 사용 가능",
+          "입력 특징을 변환해 적용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "큰 마진으로 일반화를 유도"
+  ],
+  "limitations": [
+    "특징 스케일과 커널·규제 설정에 민감"
+  ],
+  "summary": "분류 경계와 가장 가까운 표본 사이의 여백을 최대화하는 지도학습 모델. 소프트 마진으로 일부 위반을 허용하며, 회귀에는 SVR 변형을 사용한다.",
+  "keywords": [
+    "특징 벡터",
+    "마진 최적화",
+    "결정 경계",
+    "분류 결과"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-029",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-029",
+  "category": "AI",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
+  ],
+  "sourceDefinition": "데이터 사이의 분리 여백을 최대화하는 결정 경계를 학습하여 데이터를 분류하거나 회귀하는 알고리즘.",
+  "relatedSourceIds": [],
+  "diagramType": "process",
+  "drawingSteps": [
+    "두 클래스를 점으로 배치하고 결정 경계와 양쪽 마진을 그린다.",
+    "마진에 놓인 대표 서포트 벡터를 표시한다."
+  ],
+  "mnemonic": "특마결분",
+  "mnemonicDetail": [
+    "특징 벡터",
+    "마진 최적화",
+    "결정 경계",
+    "분류 결과"
+  ]
+}

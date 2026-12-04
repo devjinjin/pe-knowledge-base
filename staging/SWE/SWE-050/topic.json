@@ -1,0 +1,98 @@
+{
+  "id": "SWE-050",
+  "sourceId": "SWE-050",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "탐색적 테스트(Exploratory Testing)",
+  "english": "Exploratory Testing",
+  "definition": "학습과 설계·실행을 동시에 수행하며 발견 사항에 따라 시험을 조정하는 접근법.",
+  "sourceDefinition": "학습과 설계·실행을 동시에 수행하며 발견 사항에 따라 시험을 조정하는 접근법.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "탐색적",
+    "스크립트 기반",
+    "차터",
+    "탐색",
+    "정리"
+  ],
+  "diagrams": [
+    {
+      "title": "탐색적 테스트(Exploratory Testing) 구성도",
+      "file": "architecture.svg",
+      "alt": "탐색적 테스트(Exploratory Testing) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "차터",
+      "description": "세션 목적과 범위 결정"
+    },
+    {
+      "category": "02",
+      "element": "탐색",
+      "description": "관측에 맞춰 설계와 실행 반복"
+    },
+    {
+      "category": "03",
+      "element": "정리",
+      "description": "증거와 추가 질문 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "탐색적",
+        "스크립트 기반"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "관측에 따라 조정",
+          "계획된 절차 반복"
+        ],
+        [
+          "활용·사례",
+          "신규 위험 발견",
+          "일관성 있는 반복"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-050 / Scan_20261121_225734.pdf 10페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "세션 종료 시 검증한 범위와 미해결 위험을 남긴다.",
+  "purpose": "증거와 추가 질문 기록",
+  "summary": "차터: 세션 목적과 범위 결정 / 탐색: 관측에 맞춰 설계와 실행 반복 / 정리: 증거와 추가 질문 기록",
+  "advantages": [
+    "검토 초점: 탐색적 - 관측에 따라 조정"
+  ],
+  "limitations": [
+    "세션 종료 시 검증한 범위와 미해결 위험을 남긴다."
+  ],
+  "drawingSteps": [
+    "차터 → 탐색 → 정리",
+    "세션 종료 시 검증한 범위와 미해결 위험을 남긴다."
+  ],
+  "mnemonic": "차탐정",
+  "mnemonicDetail": [
+    "차터",
+    "탐색",
+    "정리"
+  ],
+  "diagramType": "process"
+}

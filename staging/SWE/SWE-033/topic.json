@@ -1,0 +1,103 @@
+{
+  "id": "SWE-033",
+  "sourceId": "SWE-033",
+  "domain": "SWE",
+  "category": "디자인 패턴·모델링",
+  "title": "시퀀스 다이어그램(Sequence Diagram)",
+  "english": "Sequence Diagram",
+  "definition": "객체를 정의하고 한 유스케이스 내에 포함된 객체 사이의 상호작용을 시간 순서로 표현하는 동적 다이어그램.",
+  "sourceDefinition": "객체를 정의하고 한 유스케이스 내에 포함된 객체 사이의 상호작용을 시간 순서로 표현하는 동적 다이어그램.",
+  "importance": "상",
+  "keywords": [
+    "디자인 패턴·모델링",
+    "동기",
+    "비동기",
+    "생명선",
+    "메시지",
+    "조각"
+  ],
+  "diagrams": [
+    {
+      "title": "시퀀스 다이어그램(Sequence Diagram) 구성도",
+      "file": "architecture.svg",
+      "alt": "시퀀스 다이어그램(Sequence Diagram) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "생명선",
+      "description": "참여자와 시간축 배치"
+    },
+    {
+      "category": "02",
+      "element": "메시지",
+      "description": "호출과 응답 순서 표시"
+    },
+    {
+      "category": "03",
+      "element": "조각",
+      "description": "대안과 반복 표시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "동기",
+        "비동기"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "응답까지 대기",
+          "전송 후 계속"
+        ],
+        [
+          "활용·사례",
+          "대기 상한",
+          "중복과 실패 대응"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-033 / Scan_20261121_225734.pdf 7페이지",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "OMG UML 2.5.1",
+      "url": "https://www.omg.org/spec/UML/",
+      "type": "external-reference"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "정상·예외 흐름은 가드가 붙은 대안 조각으로 구분한다.",
+  "purpose": "대안과 반복 표시",
+  "summary": "생명선: 참여자와 시간축 배치 / 메시지: 호출과 응답 순서 표시 / 조각: 대안과 반복 표시",
+  "advantages": [
+    "검토 초점: 동기 - 응답까지 대기"
+  ],
+  "limitations": [
+    "정상·예외 흐름은 가드가 붙은 대안 조각으로 구분한다."
+  ],
+  "drawingSteps": [
+    "참여자와 점선 생명선을 그리고 시간을 아래로 읽는다.",
+    "호출·응답을 발생 순서에 맞춰 각각 표시한다."
+  ],
+  "mnemonic": "생메조",
+  "mnemonicDetail": [
+    "생명선",
+    "메시지",
+    "조각"
+  ],
+  "diagramType": "process"
+}

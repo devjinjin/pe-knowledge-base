@@ -1,0 +1,102 @@
+{
+  "id": "SWE-010",
+  "sourceId": "SWE-010",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "ISO/IEC/IEEE 42010:2022",
+  "english": "",
+  "definition": "아키텍처의 관심사·관점·뷰 등 아키텍처 기술서의 구성과 표현 요구사항을 규정한 국제표준.",
+  "sourceDefinition": "아키텍처의 관심사·관점·뷰 등 아키텍처 기술서의 구성과 표현 요구사항을 규정한 국제표준.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "관점",
+    "뷰",
+    "이해관계자"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC/IEEE 42010:2022 구성도",
+      "file": "architecture.svg",
+      "alt": "ISO/IEC/IEEE 42010:2022 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "이해관계자",
+      "description": "관심사 식별"
+    },
+    {
+      "category": "02",
+      "element": "관점",
+      "description": "뷰 작성 규약 선택"
+    },
+    {
+      "category": "03",
+      "element": "뷰",
+      "description": "모델과 결정 근거 표현"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "관점",
+        "뷰"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "규약",
+          "표현 결과"
+        ],
+        [
+          "활용·사례",
+          "배포 관점",
+          "실제 배포도"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-010 / Scan_20261121_225734.pdf 3페이지",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "ISO/IEC/IEEE 42010:2022",
+      "url": "https://www.iso.org/standard/74393.html",
+      "type": "external-reference"
+    }
+  ],
+  "verificationNotes": [
+    "확인 필요: 표준 명칭과 연도는 원문 기준이며 현행 판 확인 필요",
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "뷰 사이의 대응 관계를 검토한다.",
+  "purpose": "모델과 결정 근거 표현",
+  "summary": "이해관계자: 관심사 식별 / 관점: 뷰 작성 규약 선택 / 뷰: 모델과 결정 근거 표현",
+  "advantages": [
+    "검토 초점: 관점 - 규약"
+  ],
+  "limitations": [
+    "뷰 사이의 대응 관계를 검토한다."
+  ],
+  "drawingSteps": [
+    "이해관계자 → 관점 → 뷰",
+    "뷰 사이의 대응 관계를 검토한다."
+  ],
+  "mnemonic": "이관뷰",
+  "mnemonicDetail": [
+    "이해관계자",
+    "관점",
+    "뷰"
+  ],
+  "diagramType": "process"
+}

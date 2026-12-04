@@ -1,0 +1,118 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "멀티모달",
+  "english": "Multimodal AI",
+  "definition": "둘 이상의 데이터 양식을 결합해 이해하거나 생성하는 AI",
+  "background": "보완 학습: 모든 멀티모달 모델이 모든 양식을 동시에 지원하지는 않음",
+  "purpose": "상호보완적 정보 활용",
+  "diagrams": [
+    {
+      "title": "멀티모달 개념도",
+      "file": "architecture.svg",
+      "alt": "멀티모달 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "텍스트",
+      "description": "언어 입력"
+    },
+    {
+      "category": "02",
+      "element": "영상",
+      "description": "시각 입력"
+    },
+    {
+      "category": "03",
+      "element": "음성",
+      "description": "청각 입력"
+    },
+    {
+      "category": "04",
+      "element": "인코딩·융합",
+      "description": "모달 표현 결합"
+    },
+    {
+      "category": "05",
+      "element": "과업 출력",
+      "description": "분류·생성 등"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "멀티모달",
+        "단일 모달"
+      ],
+      "rows": [
+        [
+          "입력",
+          "둘 이상 양식",
+          "한 양식"
+        ],
+        [
+          "처리",
+          "양식 간 정렬·융합",
+          "단일 표현"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "복합 문맥 이해"
+  ],
+  "limitations": [
+    "모달 정렬·결측·연산 비용"
+  ],
+  "summary": "둘 이상의 데이터 양식을 결합해 이해하거나 생성하는 AI — 상호보완적 정보 활용",
+  "keywords": [
+    "텍스트",
+    "영상",
+    "음성",
+    "인코딩·융합",
+    "과업 출력"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-016",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-016",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "모든 멀티모달 모델이 모든 양식을 동시에 지원하지는 않음",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "이미지·텍스트·음성·비디오 등 다양한 모달리티를 동시에 받아들이고 처리하는 AI 모델.",
+  "relatedSourceIds": [
+    "AI-013",
+    "AI-017"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "텍스트→인코딩·융합",
+    "영상→인코딩·융합",
+    "음성→인코딩·융합",
+    "인코딩·융합→과업 출력"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "텍영음융출",
+  "mnemonicDetail": [
+    "텍스트",
+    "영상",
+    "음성",
+    "융합",
+    "출력"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

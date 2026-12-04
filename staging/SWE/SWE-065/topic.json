@@ -1,0 +1,98 @@
+{
+  "id": "SWE-065",
+  "sourceId": "SWE-065",
+  "domain": "SWE",
+  "category": "SW 인증·평가",
+  "title": "SP 인증(SW 프로세스 역량인증)",
+  "english": "",
+  "definition": "소프트웨어 개발·관리 프로세스의 수행 역량과 수준을 평가하는 국내 품질 인증이며, 소프트웨어 기업 및 개발 조직의 프로세스 품질 역량을 심사하여 등급을 부여하는 제도.",
+  "sourceDefinition": "소프트웨어 개발·관리 프로세스의 수행 역량과 수준을 평가하는 국내 품질 인증이며, 소프트웨어 기업 및 개발 조직의 프로세스 품질 역량을 심사하여 등급을 부여하는 제도.",
+  "importance": "상",
+  "keywords": [
+    "SW 인증·평가",
+    "SP 인증",
+    "GS 인증",
+    "범위",
+    "실행 증거",
+    "조치"
+  ],
+  "diagrams": [
+    {
+      "title": "SP 인증(SW 프로세스 역량인증) 구성도",
+      "file": "architecture.svg",
+      "alt": "SP 인증(SW 프로세스 역량인증) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "평가 조직과 프로젝트 식별"
+    },
+    {
+      "category": "02",
+      "element": "실행 증거",
+      "description": "프로세스와 실제 기록 비교"
+    },
+    {
+      "category": "03",
+      "element": "조치",
+      "description": "개선 계획과 후속 증거 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "SP 인증",
+        "GS 인증"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "프로세스 역량",
+          "제품 품질"
+        ],
+        [
+          "활용·사례",
+          "수행 증거",
+          "제품 시험"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-065 / Scan_20261121_225734.pdf 13페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "문서의 존재 여부와 실제 적용 여부를 구분한다.",
+  "purpose": "개선 계획과 후속 증거 관리",
+  "summary": "범위: 평가 조직과 프로젝트 식별 / 실행 증거: 프로세스와 실제 기록 비교 / 조치: 개선 계획과 후속 증거 관리",
+  "advantages": [
+    "검토 초점: SP 인증 - 프로세스 역량"
+  ],
+  "limitations": [
+    "문서의 존재 여부와 실제 적용 여부를 구분한다."
+  ],
+  "drawingSteps": [
+    "범위 → 실행 증거 → 조치",
+    "문서의 존재 여부와 실제 적용 여부를 구분한다."
+  ],
+  "mnemonic": "범실조",
+  "mnemonicDetail": [
+    "범위",
+    "실행 증거",
+    "조치"
+  ],
+  "diagramType": "process"
+}

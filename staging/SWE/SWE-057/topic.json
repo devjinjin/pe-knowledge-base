@@ -1,0 +1,98 @@
+{
+  "id": "SWE-057",
+  "sourceId": "SWE-057",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "백투백 테스트(Back-to-Back Testing)",
+  "english": "Back-to-Back Testing",
+  "definition": "동일 입력에 대한 서로 다른 구현·버전의 출력 결과를 비교해 동등성을 검증하는 테스트.",
+  "sourceDefinition": "동일 입력에 대한 서로 다른 구현·버전의 출력 결과를 비교해 동등성을 검증하는 테스트.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "백투백",
+    "기대값 기반",
+    "대상",
+    "조건",
+    "비교"
+  ],
+  "diagrams": [
+    {
+      "title": "백투백 테스트(Back-to-Back Testing) 구성도",
+      "file": "architecture.svg",
+      "alt": "백투백 테스트(Back-to-Back Testing) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "시험 구현과 참조 구현 준비"
+    },
+    {
+      "category": "02",
+      "element": "조건",
+      "description": "양쪽에 같은 입력 적용"
+    },
+    {
+      "category": "03",
+      "element": "비교",
+      "description": "출력 차이와 허용 오차 판단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "백투백",
+        "기대값 기반"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "구현 간 비교",
+          "명세 기대값과 비교"
+        ],
+        [
+          "활용·사례",
+          "공통 결함을 놓칠 수 있음",
+          "기대값 작성 필요"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-057 / Scan_20261121_225734.pdf 11페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "숫자 오차와 비결정적 출력의 비교 조건을 먼저 합의한다.",
+  "purpose": "출력 차이와 허용 오차 판단",
+  "summary": "대상: 시험 구현과 참조 구현 준비 / 조건: 양쪽에 같은 입력 적용 / 비교: 출력 차이와 허용 오차 판단",
+  "advantages": [
+    "검토 초점: 백투백 - 구현 간 비교"
+  ],
+  "limitations": [
+    "숫자 오차와 비결정적 출력의 비교 조건을 먼저 합의한다."
+  ],
+  "drawingSteps": [
+    "대상 → 조건 → 비교",
+    "숫자 오차와 비결정적 출력의 비교 조건을 먼저 합의한다."
+  ],
+  "mnemonic": "대조비",
+  "mnemonicDetail": [
+    "대상",
+    "조건",
+    "비교"
+  ],
+  "diagramType": "process"
+}

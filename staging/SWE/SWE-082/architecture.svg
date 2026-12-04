@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 395" role="img" aria-labelledby="title">
+<title id="title">SBOM(Software Bill of Materials) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="32" text-anchor="middle" font-size="23">SBOM(Software Bill of Materials)</text>
+<path d="M285 140L420 98" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="352.5" y="111.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">포함</text>
+<path d="M285 190L420 244" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="352.5" y="209.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">포함</text>
+<path d="M500 137L500 205" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="500.0" y="163.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">A가 B에 의존</text>
+<path d="M580 98L850 98" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="715.0" y="90.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">컴포넌트별 기록</text>
+<path d="M580 244L850 244" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="715.0" y="236.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">릴리스별 기록</text>
+<path d="M930 137L930 205" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="930.0" y="163.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">수록</text>
+<rect x="75" y="127" width="210" height="76" rx="7" fill="#e0efee" stroke="#009b91" stroke-width="2"/>
+<text x="180" y="162" text-anchor="middle" font-size="17">제품 릴리스</text>
+<text x="180" y="183" text-anchor="middle" font-size="13">예: 주문 서비스 v2</text>
+<path d="M420 60h132l28 25v51h-160z" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<path d="M552 60v25h28" fill="none" stroke="#64748b"/>
+<text x="500" y="95" text-anchor="middle" font-size="17">컴포넌트 A</text>
+<text x="500" y="116" text-anchor="middle" font-size="13">식별자 · 버전 · 공급자</text>
+<path d="M420 206h132l28 25v51h-160z" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<path d="M552 206v25h28" fill="none" stroke="#64748b"/>
+<text x="500" y="241" text-anchor="middle" font-size="17">컴포넌트 B</text>
+<text x="500" y="262" text-anchor="middle" font-size="13">식별자 · 버전 · 공급자</text>
+<rect x="850" y="60" width="160" height="76" rx="17" fill="#e0efee" stroke="#009b91" stroke-width="2"/>
+<text x="930" y="95" text-anchor="middle" font-size="17">권리 정보</text>
+<text x="930" y="116" text-anchor="middle" font-size="13">저작권 · 라이선스</text>
+<path d="M850 206h132l28 25v51h-160z" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
+<path d="M982 206v25h28" fill="none" stroke="#64748b"/>
+<text x="930" y="241" text-anchor="middle" font-size="17">SBOM 산출물</text>
+<text x="930" y="262" text-anchor="middle" font-size="13">구성 및 의존 관계 명세</text>
+<rect x="20" y="345" width="1110" height="36" rx="6" fill="#e0efee"/>
+<text x="575" y="368" text-anchor="middle" font-size="17">제품 버전별로 구성품과 관계를 고정해 두면 라이선스 및 보안 영향 분석의 입력으로 쓸 수 있다.</text>
+</g>
+</svg>

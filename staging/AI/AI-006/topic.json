@@ -1,0 +1,133 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "전이학습",
+  "english": "Transfer Learning",
+  "definition": "기학습 모델의 가중치 또는 특징 표현을 목표 과업에 재사용하는 학습 방법",
+  "background": "보완 학습: 특징 추출과 미세조정은 선택 가능한 전략;기존 완성 답안 우선",
+  "purpose": "학습 데이터·비용 절감",
+  "diagrams": [
+    {
+      "title": "전이학습 개념도",
+      "file": "architecture.svg",
+      "alt": "전이학습 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "원천 데이터",
+      "description": "사전학습 입력"
+    },
+    {
+      "category": "02",
+      "element": "사전학습",
+      "description": "범용 특징 학습"
+    },
+    {
+      "category": "03",
+      "element": "기학습 모델",
+      "description": "전이할 지식"
+    },
+    {
+      "category": "04",
+      "element": "목표 데이터",
+      "description": "목표 과업 표본"
+    },
+    {
+      "category": "05",
+      "element": "특징 추출·미세조정",
+      "description": "동결 또는 가중치 조정"
+    },
+    {
+      "category": "06",
+      "element": "목표 모델",
+      "description": "적응된 모델"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "특징 추출",
+        "미세조정"
+      ],
+      "rows": [
+        [
+          "기반 모델",
+          "보통 동결",
+          "일부 또는 전체 갱신"
+        ],
+        [
+          "학습 대상",
+          "새 예측 헤드",
+          "헤드 및 선택한 기반 파라미터"
+        ],
+        [
+          "고려사항",
+          "표현 적합성",
+          "과적합·학습률"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "데이터 효율 향상 가능"
+  ],
+  "limitations": [
+    "부정적 전이·도메인 차이"
+  ],
+  "summary": "기학습 모델의 가중치 또는 특징 표현을 목표 과업에 재사용하는 학습 방법 — 학습 데이터·비용 절감",
+  "keywords": [
+    "원천 데이터",
+    "사전학습",
+    "기학습 모델",
+    "목표 데이터",
+    "특징 추출·미세조정",
+    "목표 모델"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-006",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "PyTorch Transfer Learning",
+      "url": "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-006",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "특징 추출과 미세조정은 선택 가능한 전략;기존 완성 답안 우선",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "preserve-existing-transfer-learning; insert-only-if-absent-and-approved",
+  "sourceDefinition": "기존 학습 모델의 정보를 재사용하여 부족한 데이터로도 학습 효율을 높이는 방법.",
+  "relatedSourceIds": [
+    "AI-007",
+    "AI-009",
+    "AI-053"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "원천 데이터→사전학습→기학습 모델",
+    "목표 데이터→특징 추출·미세조정→목표 모델",
+    "기학습 모델→특징 추출·미세조정 (지식 전이)"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "사특미",
+  "mnemonicDetail": [
+    "사전학습",
+    "특징 추출",
+    "미세조정"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

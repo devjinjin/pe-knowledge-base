@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">바이브 코딩(Vibe Coding) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="23">바이브 코딩(Vibe Coding) 구성도</text>
+<path d="M231 155L319 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M521 155L609 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M811 155L874 155" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M710 187V266H130V187" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="30" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="130" y="151" text-anchor="middle" font-size="19">자연어 요청</text>
+<text x="130" y="173" text-anchor="middle" font-size="14">동작과 제약</text>
+<rect x="320" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="420" y="151" text-anchor="middle" font-size="19">AI 코드 생성</text>
+<text x="420" y="173" text-anchor="middle" font-size="14">시제품 변경</text>
+<rect x="610" y="125" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="710" y="151" text-anchor="middle" font-size="19">실행·관찰</text>
+<text x="710" y="173" text-anchor="middle" font-size="14">예시 실행</text>
+<rect x="875" y="125" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="975" y="151" text-anchor="middle" font-size="19">인수 검토</text>
+<text x="975" y="173" text-anchor="middle" font-size="14">코드·테스트 점검</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">실행 결과를 보고 요청을 다시 구체화한다. 실제 사용 전에 검토와 시험을 거친다.</text>
+</g>
+</svg>

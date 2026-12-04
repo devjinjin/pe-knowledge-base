@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title">
+<title id="title">에이전틱 AI(Agentic AI) 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="33" text-anchor="middle" font-size="23">에이전틱 AI(Agentic AI) 구성도</text>
+<path d="M231 160L319 160" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M521 132.997L607 110.003" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M521 187.354L607 210.646" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M809 83L877 83" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M708 269V288H420V192" stroke="#64748b" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="30" y="130" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="130" y="156" text-anchor="middle" font-size="19">목표 위임</text>
+<text x="130" y="178" text-anchor="middle" font-size="14">성과 기준과 범위</text>
+<rect x="320" y="130" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="420" y="156" text-anchor="middle" font-size="19">실행 조정</text>
+<text x="420" y="178" text-anchor="middle" font-size="14">상태에 따른 다음 작업</text>
+<rect x="608" y="53" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="708" y="79" text-anchor="middle" font-size="19">완료 검증</text>
+<text x="708" y="101" text-anchor="middle" font-size="14">증거가 충분한 경우</text>
+<rect x="608" y="208" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="708" y="234" text-anchor="middle" font-size="19">계획 수정</text>
+<text x="708" y="256" text-anchor="middle" font-size="14">증거가 부족한 경우</text>
+<rect x="878" y="53" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="978" y="79" text-anchor="middle" font-size="19">완료·인계</text>
+<text x="978" y="101" text-anchor="middle" font-size="14">결과와 기록</text>
+<rect x="25" y="313" width="1070" height="36" rx="6" fill="#e0efee"/>
+<text x="560" y="336" text-anchor="middle" font-size="16">스스로 계획을 바꿀 수 있어도 권한과 중단 조건을 정한다.</text>
+</g>
+</svg>

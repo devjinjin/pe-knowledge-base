@@ -1,0 +1,121 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "역전파(Backpropagation)",
+  "english": "Backpropagation",
+  "definition": "연쇄법칙을 이용해 손실 함수의 파라미터별 기울기를 역방향으로 계산하는 기법",
+  "background": "보완 학습: 역전파 자체는 가중치 갱신을 수행하지 않음",
+  "purpose": "효율적 기울기 계산",
+  "diagrams": [
+    {
+      "title": "역전파(Backpropagation) 개념도",
+      "file": "architecture.svg",
+      "alt": "역전파(Backpropagation) 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력층",
+      "description": "입력 전달"
+    },
+    {
+      "category": "02",
+      "element": "은닉층",
+      "description": "특징 변환"
+    },
+    {
+      "category": "03",
+      "element": "출력층",
+      "description": "예측값 산출"
+    },
+    {
+      "category": "04",
+      "element": "손실",
+      "description": "목표와 비교"
+    },
+    {
+      "category": "05",
+      "element": "기울기",
+      "description": "연쇄법칙으로 역산"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "순전파",
+        "역전파"
+      ],
+      "rows": [
+        [
+          "방향",
+          "입력→출력",
+          "출력 측→이전 계층"
+        ],
+        [
+          "목적",
+          "예측 계산",
+          "기울기 계산"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "다층 모델 학습 가능"
+  ],
+  "limitations": [
+    "기울기 소실·폭주·메모리 비용"
+  ],
+  "summary": "연쇄법칙을 이용해 손실 함수의 파라미터별 기울기를 역방향으로 계산하는 기법 — 효율적 기울기 계산",
+  "keywords": [
+    "입력층",
+    "은닉층",
+    "출력층",
+    "손실",
+    "기울기"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-023",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "PyTorch Optimizing Model Parameters",
+      "url": "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-023",
+  "category": "AI · 신경망 학습과 데이터 처리",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "역전파 자체는 가중치 갱신을 수행하지 않음",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "신경망 출력의 오차를 역방향으로 전파하여 각 가중치에 대한 손실 함수의 기울기를 계산하는 기법.",
+  "relatedSourceIds": [
+    "AI-020",
+    "AI-021",
+    "AI-022"
+  ],
+  "diagramType": "cycle",
+  "drawingSteps": [
+    "입력층→은닉층→출력층→손실",
+    "손실→기울기→은닉층 (역방향)"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "순손역",
+  "mnemonicDetail": [
+    "순전파",
+    "손실",
+    "역전파"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

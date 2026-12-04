@@ -1,0 +1,104 @@
+{
+  "id": "AI-105",
+  "sourceId": "AI-105",
+  "domain": "AI",
+  "title": "MAS(Multi-Agent System)",
+  "english": "Multi-Agent System",
+  "definition": "둘 이상의 에이전트가 역할을 나누고 메시지나 공유 상태를 통해 상호작용하며 과업을 수행하는 시스템.",
+  "sourceDefinition": "여러 에이전트가 서로 상호작용하고 협력 또는 경쟁하여 복잡한 문제를 분산적으로 해결하는 시스템.",
+  "keywords": [
+    "역할 분담",
+    "협업",
+    "조정",
+    "통합 검증"
+  ],
+  "diagrams": [
+    {
+      "title": "MAS(Multi-Agent System) 구성도",
+      "file": "architecture.svg",
+      "alt": "중앙 조정 방식의 예시. 여러 에이전트가 역할·중간 결과를 나눈다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "역할 분담",
+      "description": "작업을 나누고 각 에이전트의 범위·책임 지정"
+    },
+    {
+      "category": "02",
+      "element": "협업",
+      "description": "중간 결과와 진행 상태를 교환"
+    },
+    {
+      "category": "03",
+      "element": "조정",
+      "description": "의존성·충돌·실패를 처리"
+    },
+    {
+      "category": "04",
+      "element": "통합 검증",
+      "description": "개별 결과를 합치고 완료 기준 충족 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "단일 에이전트",
+        "다중 에이전트"
+      ],
+      "rows": [
+        [
+          "조정",
+          "하나의 실행 상태 중심",
+          "역할 간 전달·조율 필요"
+        ],
+        [
+          "적합 예",
+          "맥락이 밀접한 단일 과업",
+          "독립 검토 또는 병렬 조사"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-105",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Wu et al. — AutoGen",
+      "url": "https://arxiv.org/abs/2308.08155",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "한 모델을 여러 역할로 사용해도 역할별 상태·도구·결과의 경계를 설계할 수 있다. 조정자는 여러 협업 방식 중 한 예다.",
+  "purpose": "전문 역할 분담과 병렬 작업 및 결과 통합",
+  "summary": "둘 이상의 에이전트가 역할을 나누고 메시지나 공유 상태를 통해 상호작용하며 과업을 수행하는 시스템. 한 모델을 여러 역할로 사용해도 역할별 상태·도구·결과의 경계를 설계할 수 있다. 조정자는 여러 협업 방식 중 한 예다.",
+  "advantages": [
+    "분리된 전문 역할과 독립 검토를 활용할 수 있음"
+  ],
+  "limitations": [
+    "메시지 비용과 결과 충돌, 오류 전파를 관리해야 함"
+  ],
+  "mnemonic": "역협조통",
+  "mnemonicDetail": [
+    "역할 분담",
+    "협업",
+    "조정",
+    "통합 검증"
+  ],
+  "drawingSteps": [
+    "공동 과업 / 조정 에이전트 / 분석 에이전트 / 검토 에이전트 / 결과 통합",
+    "중앙 조정 방식의 예시. 여러 에이전트가 역할·중간 결과를 나눈다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

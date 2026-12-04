@@ -1,0 +1,98 @@
+{
+  "id": "SWE-077",
+  "sourceId": "SWE-077",
+  "domain": "SWE",
+  "category": "정보시스템 감리",
+  "title": "정보시스템 운영·유지보수 감리",
+  "english": "",
+  "definition": "구축 완료 후 인도된 정보시스템에 대한 변경·개선·모니터링 등 정보시스템의 안정적인 운영과 성능을 지속적으로 보장하기 위해 효율적으로 개선하는 과정을 점검하는 활동.",
+  "sourceDefinition": "구축 완료 후 인도된 정보시스템에 대한 변경·개선·모니터링 등 정보시스템의 안정적인 운영과 성능을 지속적으로 보장하기 위해 효율적으로 개선하는 과정을 점검하는 활동.",
+  "importance": "상",
+  "keywords": [
+    "정보시스템 감리",
+    "운영 점검",
+    "유지보수 점검",
+    "운영 관측",
+    "변경 통제",
+    "복구 검증"
+  ],
+  "diagrams": [
+    {
+      "title": "정보시스템 운영·유지보수 감리 구성도",
+      "file": "architecture.svg",
+      "alt": "정보시스템 운영·유지보수 감리 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "운영 관측",
+      "description": "서비스 지표와 장애 추이 확인"
+    },
+    {
+      "category": "02",
+      "element": "변경 통제",
+      "description": "승인과 회귀 검증 확인"
+    },
+    {
+      "category": "03",
+      "element": "복구 검증",
+      "description": "복원·비상 전환의 증거 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "운영 점검",
+        "유지보수 점검"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "가용성·복구",
+          "변경·배포"
+        ],
+        [
+          "활용·사례",
+          "지표와 사고 기록",
+          "승인과 검증 결과"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-077 / Scan_20261121_225734.pdf 15페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "백업 성공과 실제 복원 시험 결과를 따로 확인한다.",
+  "purpose": "복원·비상 전환의 증거 검토",
+  "summary": "운영 관측: 서비스 지표와 장애 추이 확인 / 변경 통제: 승인과 회귀 검증 확인 / 복구 검증: 복원·비상 전환의 증거 검토",
+  "advantages": [
+    "검토 초점: 운영 점검 - 가용성·복구"
+  ],
+  "limitations": [
+    "백업 성공과 실제 복원 시험 결과를 따로 확인한다."
+  ],
+  "drawingSteps": [
+    "운영 관측 → 변경 통제 → 복구 검증",
+    "백업 성공과 실제 복원 시험 결과를 따로 확인한다."
+  ],
+  "mnemonic": "운변복",
+  "mnemonicDetail": [
+    "운영 관측",
+    "변경 통제",
+    "복구 검증"
+  ],
+  "diagramType": "process"
+}

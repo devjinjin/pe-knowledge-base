@@ -1,0 +1,98 @@
+{
+  "id": "SWE-053",
+  "sourceId": "SWE-053",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "성능 테스트(Performance Testing)",
+  "english": "Performance Testing",
+  "definition": "개발된 시스템이 주어진 환경에서 요구사항의 목표치 달성 여부를 확인하는 테스트.",
+  "sourceDefinition": "개발된 시스템이 주어진 환경에서 요구사항의 목표치 달성 여부를 확인하는 테스트.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "부하 시험",
+    "스트레스 시험",
+    "부하 모델",
+    "관측",
+    "분석"
+  ],
+  "diagrams": [
+    {
+      "title": "성능 테스트(Performance Testing) 구성도",
+      "file": "architecture.svg",
+      "alt": "성능 테스트(Performance Testing) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "부하 모델",
+      "description": "동시성·요청량·기간 정의"
+    },
+    {
+      "category": "02",
+      "element": "관측",
+      "description": "지연·처리량·오류율 수집"
+    },
+    {
+      "category": "03",
+      "element": "분석",
+      "description": "병목과 자원 추이를 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "부하 시험",
+        "스트레스 시험"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "예상 운영 부하",
+          "한계 수준 부하"
+        ],
+        [
+          "활용·사례",
+          "목표 확인",
+          "열화와 회복 확인"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-053 / Scan_20261121_225734.pdf 10페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "평균뿐 아니라 지연 백분위와 실패율을 함께 본다.",
+  "purpose": "병목과 자원 추이를 대조",
+  "summary": "부하 모델: 동시성·요청량·기간 정의 / 관측: 지연·처리량·오류율 수집 / 분석: 병목과 자원 추이를 대조",
+  "advantages": [
+    "검토 초점: 부하 시험 - 예상 운영 부하"
+  ],
+  "limitations": [
+    "평균뿐 아니라 지연 백분위와 실패율을 함께 본다."
+  ],
+  "drawingSteps": [
+    "부하 모델 → 관측 → 분석",
+    "평균뿐 아니라 지연 백분위와 실패율을 함께 본다."
+  ],
+  "mnemonic": "부관분",
+  "mnemonicDetail": [
+    "부하 모델",
+    "관측",
+    "분석"
+  ],
+  "diagramType": "process"
+}

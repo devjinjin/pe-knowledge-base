@@ -1,0 +1,104 @@
+{
+  "id": "AI-085",
+  "sourceId": "AI-085",
+  "domain": "AI",
+  "title": "인공지능 적대적 공격",
+  "english": "Adversarial Attack on AI",
+  "definition": "AI의 학습 자료, 입력 또는 시스템 접점을 의도적으로 교란해 예측의 무결성·가용성·기밀성에 피해를 줄 수 있는 활동.",
+  "sourceDefinition": "적대적 입력·학습 데이터 오염·모델 탈취 등을 통해 모델의 예측과 보안을 훼손하는 공격.",
+  "keywords": [
+    "위협 분류",
+    "학습 보호",
+    "추론 보호",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "인공지능 적대적 공격 구성도",
+      "file": "architecture.svg",
+      "alt": "학습 데이터와 추론 환경은 서로 다른 방어 지점이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "위협 분류",
+      "description": "학습·추론·출력 단계별 보호 자산과 위험 식별"
+    },
+    {
+      "category": "02",
+      "element": "학습 보호",
+      "description": "데이터 출처·무결성·승인 이력 관리"
+    },
+    {
+      "category": "03",
+      "element": "추론 보호",
+      "description": "입력 처리 정책·권한 제한·비정상 활동 관측"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "변화 검토와 기준 모델 복구, 승인된 강건성 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "학습 데이터 오염",
+        "추론 회피"
+      ],
+      "rows": [
+        [
+          "주된 시점",
+          "학습 과정 이전 또는 중",
+          "이미 배포된 모델의 추론 시점"
+        ],
+        [
+          "방어 점검",
+          "데이터 계보·변경 승인·검증",
+          "입력 관측·권한 통제·강건성 시험"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-085",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIST AI 100-2 — Adversarial Machine Learning Taxonomy",
+      "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "학습 시점의 오염과 추론 시점의 회피는 영향을 주는 지점이 다르므로 데이터 공급망과 실행 경계를 각각 점검한다.",
+  "purpose": "영향 지점과 위험을 식별해 예방·탐지·복구 통제를 마련",
+  "summary": "AI의 학습 자료, 입력 또는 시스템 접점을 의도적으로 교란해 예측의 무결성·가용성·기밀성에 피해를 줄 수 있는 활동. 학습 시점의 오염과 추론 시점의 회피는 영향을 주는 지점이 다르므로 데이터 공급망과 실행 경계를 각각 점검한다.",
+  "advantages": [
+    "수명주기별 방어 책임과 검증 지점이 명확해짐"
+  ],
+  "limitations": [
+    "단일 방어 수단으로 모든 위협 유형을 제거하기 어려움"
+  ],
+  "mnemonic": "분학추대",
+  "mnemonicDetail": [
+    "위협 분류",
+    "학습 보호",
+    "추론 보호",
+    "대응"
+  ],
+  "drawingSteps": [
+    "학습 시점 / 추론 시점 / 공급망 통제 / 실행 경계 통제 / 관측·복구",
+    "학습 데이터와 추론 환경은 서로 다른 방어 지점이다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 공개 연구 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

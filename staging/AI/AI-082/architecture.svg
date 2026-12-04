@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 348" role="img" aria-labelledby="title">
+<title id="title">모델 드리프트 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="348" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="24">모델 드리프트 구성도</text>
+<path d="M236 150L329 150" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M531 126.034L624 103.966" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M531 175.678L624 199.322" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 107.725L879 122.275" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 195.294L879 179.706" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="35" y="120" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="135" y="146" text-anchor="middle" font-size="19">기준선</text>
+<text x="135" y="167" text-anchor="middle" font-size="14">성능·예측 분포</text>
+<rect x="330" y="120" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="430" y="146" text-anchor="middle" font-size="19">운영 징후</text>
+<text x="430" y="167" text-anchor="middle" font-size="14">품질·분포 변화</text>
+<rect x="625" y="50" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="725" y="76" text-anchor="middle" font-size="19">원인 후보</text>
+<text x="725" y="97" text-anchor="middle" font-size="14">데이터·컨셉 변화</text>
+<rect x="625" y="195" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="725" y="221" text-anchor="middle" font-size="19">원인 후보</text>
+<text x="725" y="242" text-anchor="middle" font-size="14">전처리·서비스 변경</text>
+<rect x="880" y="120" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="980" y="146" text-anchor="middle" font-size="19">대응 검증</text>
+<text x="980" y="167" text-anchor="middle" font-size="14">원인에 맞춘 조치</text>
+<rect x="25" y="293" width="1070" height="38" rx="7" fill="#e0efee"/>
+<text x="560" y="318" text-anchor="middle" font-size="16">같은 징후도 원인이 다르므로 변경 이력과 운영 정답을 확인한다.</text>
+</g>
+</svg>

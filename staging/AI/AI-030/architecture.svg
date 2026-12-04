@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 288" role="img" aria-labelledby="title">
+<title id="title">K-Means 알고리즘 구성도</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif">
+<text x="490" y="34" text-anchor="middle" font-size="23" fill="#334155" font-weight="bold">K-Means 알고리즘</text>
+<rect x="20" y="54" width="220" height="95" rx="8" fill="#e8eaed" stroke="#64748b" stroke-width="1.5"/>
+<text x="130" y="82" text-anchor="middle" font-size="20" fill="#334155" font-weight="bold">초기 중심</text>
+<text x="130" y="110" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">군집 수 K 지정</text>
+<text x="130" y="133" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">초기 중심 K개 선택</text>
+<path d="M241 101h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="260" y="54" width="220" height="95" rx="8" fill="#e0efee" stroke="#009b91" stroke-width="1.5"/>
+<text x="370" y="82" text-anchor="middle" font-size="20" fill="#334155" font-weight="bold">최근접 배정</text>
+<text x="370" y="110" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">각 표본 → 최근접 중심</text>
+<text x="370" y="133" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">제곱 유클리드 거리</text>
+<path d="M481 101h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="500" y="54" width="220" height="95" rx="8" fill="#e0efee" stroke="#009b91" stroke-width="1.5"/>
+<text x="610" y="82" text-anchor="middle" font-size="20" fill="#334155" font-weight="bold">평균 갱신</text>
+<text x="610" y="110" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">군집별 표본의 평균을</text>
+<text x="610" y="133" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">새 중심으로 사용</text>
+<path d="M721 101h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="740" y="54" width="220" height="95" rx="8" fill="#e8eaed" stroke="#64748b" stroke-width="1.5"/>
+<text x="850" y="82" text-anchor="middle" font-size="20" fill="#334155" font-weight="bold">수렴 판정</text>
+<text x="850" y="110" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">중심 이동량 확인</text>
+<text x="850" y="133" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">또는 반복 한도 도달</text>
+<path d="M850 149v34H370v-31" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrow)"/>
+<text x="610" y="175" text-anchor="middle" font-size="16" fill="#008f86" font-weight="bold">계속 → 새 중심으로 재배정</text>
+<path d="M913 149v63" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="650" y="215" width="310" height="57" rx="8" fill="#e0efee" stroke="#009b91" stroke-width="1.5"/>
+<text x="805.0" y="238" text-anchor="middle" font-size="17" fill="#334155" font-weight="bold">종료</text>
+<text x="805.0" y="260" text-anchor="middle" font-size="16" fill="#334155" font-weight="normal">최종 군집과 중심 반환</text>
+</g>
+</svg>

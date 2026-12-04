@@ -1,0 +1,98 @@
+{
+  "id": "SWE-020",
+  "sourceId": "SWE-020",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "이벤트 주도 아키텍처(Event Driven Architecture)",
+  "english": "Event Driven Architecture",
+  "definition": "이벤트 발생·구독을 이용해 구성요소 사이의 느슨한 결합과 비동기 처리를 구현하는 구조.",
+  "sourceDefinition": "이벤트 발생·구독을 이용해 구성요소 사이의 느슨한 결합과 비동기 처리를 구현하는 구조.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "동기 호출",
+    "이벤트 전달",
+    "발행",
+    "전달",
+    "소비"
+  ],
+  "diagrams": [
+    {
+      "title": "이벤트 주도 아키텍처(Event Driven Architecture) 구성도",
+      "file": "architecture.svg",
+      "alt": "이벤트 주도 아키텍처(Event Driven Architecture) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "발행",
+      "description": "업무에서 일어난 사실 기록"
+    },
+    {
+      "category": "02",
+      "element": "전달",
+      "description": "브로커나 로그에서 이벤트 전달"
+    },
+    {
+      "category": "03",
+      "element": "소비",
+      "description": "구독자가 독립적으로 처리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "동기 호출",
+        "이벤트 전달"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "호출자가 응답 대기",
+          "소비 완료와 발행 분리"
+        ],
+        [
+          "활용·사례",
+          "타임아웃",
+          "중복과 재처리"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-020 / Scan_20261121_225734.pdf 4페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "이벤트 재전달을 고려해 멱등성과 스키마 규칙을 정한다.",
+  "purpose": "구독자가 독립적으로 처리",
+  "summary": "발행: 업무에서 일어난 사실 기록 / 전달: 브로커나 로그에서 이벤트 전달 / 소비: 구독자가 독립적으로 처리",
+  "advantages": [
+    "검토 초점: 동기 호출 - 호출자가 응답 대기"
+  ],
+  "limitations": [
+    "이벤트 재전달을 고려해 멱등성과 스키마 규칙을 정한다."
+  ],
+  "drawingSteps": [
+    "발행 → 전달 → 소비",
+    "이벤트 재전달을 고려해 멱등성과 스키마 규칙을 정한다."
+  ],
+  "mnemonic": "발전소",
+  "mnemonicDetail": [
+    "발행",
+    "전달",
+    "소비"
+  ],
+  "diagramType": "process"
+}

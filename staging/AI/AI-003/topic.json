@@ -1,0 +1,116 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "무감독학습(비지도학습)",
+  "english": "Unsupervised Learning",
+  "definition": "외부 정답 없이 데이터 구조와 패턴을 학습하는 방법",
+  "background": "보완 학습: 모든 비지도학습이 군집화인 것은 아님",
+  "purpose": "잠재 구조 발견",
+  "diagrams": [
+    {
+      "title": "무감독학습(비지도학습) 개념도",
+      "file": "architecture.svg",
+      "alt": "무감독학습(비지도학습) 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "비라벨 데이터",
+      "description": "입력 표본"
+    },
+    {
+      "category": "02",
+      "element": "구조 학습",
+      "description": "거리·밀도·분포 등 분석"
+    },
+    {
+      "category": "03",
+      "element": "군집",
+      "description": "유사 표본 묶음"
+    },
+    {
+      "category": "04",
+      "element": "잠재 표현",
+      "description": "차원 축소 결과"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "비지도학습",
+        "지도학습"
+      ],
+      "rows": [
+        [
+          "정답",
+          "외부 정답 없음",
+          "외부 정답 사용"
+        ],
+        [
+          "목적",
+          "구조 발견",
+          "정답 예측"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "라벨 비용 감소"
+  ],
+  "limitations": [
+    "군집 의미 해석·평가 어려움"
+  ],
+  "summary": "외부 정답 없이 데이터 구조와 패턴을 학습하는 방법 — 잠재 구조 발견",
+  "keywords": [
+    "비라벨 데이터",
+    "구조 학습",
+    "군집",
+    "잠재 표현"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-003",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "scikit-learn User Guide",
+      "url": "https://scikit-learn.org/stable/user_guide.html",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-003",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "모든 비지도학습이 군집화인 것은 아님",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "정답값이 주어지지 않은 데이터의 구조와 패턴을 스스로 발견하는 기계학습.",
+  "relatedSourceIds": [
+    "AI-002",
+    "AI-007",
+    "AI-030"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "비라벨 데이터→구조 학습→군집",
+    "구조 학습→잠재 표현"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "비구군잠",
+  "mnemonicDetail": [
+    "비라벨 데이터",
+    "구조 학습",
+    "군집",
+    "잠재 표현"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

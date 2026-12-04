@@ -1,0 +1,128 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "감독학습(지도학습)",
+  "english": "Supervised Learning",
+  "definition": "입력과 정답 쌍으로 예측 함수를 학습하는 방법",
+  "background": "보완 학습: 분류는 범주, 회귀는 연속값 예측",
+  "purpose": "분류·회귀 예측",
+  "diagrams": [
+    {
+      "title": "감독학습(지도학습) 개념도",
+      "file": "architecture.svg",
+      "alt": "감독학습(지도학습) 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력 X",
+      "description": "특징 벡터"
+    },
+    {
+      "category": "02",
+      "element": "정답 y",
+      "description": "학습 목표"
+    },
+    {
+      "category": "03",
+      "element": "모델",
+      "description": "예측값 산출"
+    },
+    {
+      "category": "04",
+      "element": "손실",
+      "description": "예측과 정답 차이"
+    },
+    {
+      "category": "05",
+      "element": "최적화",
+      "description": "손실 기준 파라미터 갱신"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "분류",
+        "회귀"
+      ],
+      "rows": [
+        [
+          "출력",
+          "이산 범주",
+          "연속 수치"
+        ],
+        [
+          "손실 예",
+          "교차 엔트로피",
+          "평균제곱오차"
+        ],
+        [
+          "평가 예",
+          "F1",
+          "MAE"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정량 평가 가능"
+  ],
+  "limitations": [
+    "라벨 비용·분포 변화"
+  ],
+  "summary": "입력과 정답 쌍으로 예측 함수를 학습하는 방법 — 분류·회귀 예측",
+  "keywords": [
+    "입력 X",
+    "정답 y",
+    "모델",
+    "손실",
+    "최적화"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-002",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google ML Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-002",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "분류는 범주, 회귀는 연속값 예측",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "훈련 데이터로부터 입력과 출력 간의 관계를 나타내는 함수를 유추하는 기계학습 방법.",
+  "relatedSourceIds": [
+    "AI-003",
+    "AI-005",
+    "AI-020"
+  ],
+  "diagramType": "cycle",
+  "drawingSteps": [
+    "입력 X→모델→손실→최적화→모델",
+    "정답 y→손실"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "입정모손최",
+  "mnemonicDetail": [
+    "입력 X",
+    "정답 y",
+    "모델",
+    "손실",
+    "최적화"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

@@ -1,0 +1,104 @@
+{
+  "id": "AI-104",
+  "sourceId": "AI-104",
+  "domain": "AI",
+  "title": "AI 네이티브 개발 플랫폼",
+  "english": "AI-Native Development Platform",
+  "definition": "AI 지원을 요구·설계·구현·검증·배포에 걸쳐 저장소와 개발 도구에 통합하는 소프트웨어 개발 플랫폼.",
+  "sourceDefinition": "생성형 AI와 AI 에이전트를 활용하여 코드 생성부터 테스트·배포까지 소프트웨어 개발 전 과정을 지원하거나 자동화하는 AI 기반 개발 플랫폼.",
+  "keywords": [
+    "요구·설계",
+    "구현 지원",
+    "검증 게이트",
+    "배포·운영"
+  ],
+  "diagrams": [
+    {
+      "title": "AI 네이티브 개발 플랫폼 구성도",
+      "file": "architecture.svg",
+      "alt": "공유 문맥을 생명주기 각 단계에 재사용하고 운영 결과를 다시 기록한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구·설계",
+      "description": "목표에서 요구와 작업 계획을 도출"
+    },
+    {
+      "category": "02",
+      "element": "구현 지원",
+      "description": "저장소의 제약과 문맥을 사용해 변경안 제안"
+    },
+    {
+      "category": "03",
+      "element": "검증 게이트",
+      "description": "테스트·정책 확인과 사람의 검토"
+    },
+    {
+      "category": "04",
+      "element": "배포·운영",
+      "description": "승인된 변경을 적용하고 운영 결과를 다음 작업에 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "코드 보조 도구",
+        "생명주기 통합형 플랫폼"
+      ],
+      "rows": [
+        [
+          "중심 범위",
+          "코드 작성·수정 지원",
+          "요구부터 검증·운영까지 연결"
+        ],
+        [
+          "주요 연결",
+          "편집기·코드 문맥",
+          "이슈·저장소·CI/CD·운영 증거"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-104",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "AWS — Building with AI-DLC using Amazon Q Developer",
+      "url": "https://aws.amazon.com/blogs/devops/building-with-ai-dlc-using-amazon-q-developer/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "일회성 코드 생성을 넘어 앞 단계의 결정과 산출물을 다음 단계에서 참조한다. 배포에는 팀의 검증·승인 절차를 적용한다.",
+  "purpose": "생명주기 전체에서 개발 문맥 재사용과 품질 기준 집행",
+  "summary": "AI 지원을 요구·설계·구현·검증·배포에 걸쳐 저장소와 개발 도구에 통합하는 소프트웨어 개발 플랫폼. 일회성 코드 생성을 넘어 앞 단계의 결정과 산출물을 다음 단계에서 참조한다. 배포에는 팀의 검증·승인 절차를 적용한다.",
+  "advantages": [
+    "변경과 검증 이력을 여러 단계에서 연결"
+  ],
+  "limitations": [
+    "권한·산출물 검토 없이 자동화하면 잘못된 결정이 뒤 단계로 전달될 수 있음"
+  ],
+  "mnemonic": "요구검배",
+  "mnemonicDetail": [
+    "요구·설계",
+    "구현 지원",
+    "검증 게이트",
+    "배포·운영"
+  ],
+  "drawingSteps": [
+    "요구·설계 / 구현 지원 / 검증 게이트 / 배포·운영 / 공유 개발 문맥",
+    "공유 문맥을 생명주기 각 단계에 재사용하고 운영 결과를 다시 기록한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

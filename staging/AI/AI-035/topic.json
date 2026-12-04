@@ -1,0 +1,102 @@
+{
+  "id": "AI-035",
+  "domain": "AI",
+  "title": "앙상블 학습",
+  "english": "Ensemble Learning",
+  "definition": "여러 학습기의 예측을 투표, 평균 또는 가중합으로 결합해 일반화 성능을 높이려는 기법.",
+  "background": "배깅은 여러 학습기의 예측을 결합하고, 부스팅은 앞 단계의 결과를 반영해 후속 학습기를 구성한다.",
+  "purpose": "예측 결합으로 일반화 성능 개선",
+  "diagrams": [
+    {
+      "title": "앙상블 학습 구성도",
+      "file": "architecture.svg",
+      "alt": "앙상블 학습 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "학습 자료",
+      "description": "재표집 또는 이전 오차 활용"
+    },
+    {
+      "category": "02",
+      "element": "모델 학습",
+      "description": "기법에 따라 독립적 또는 순차 학습"
+    },
+    {
+      "category": "03",
+      "element": "예측 결합",
+      "description": "분류는 투표, 회귀는 평균 등"
+    },
+    {
+      "category": "04",
+      "element": "최종 예측",
+      "description": "검증 데이터로 일반화 성능 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "배깅",
+        "부스팅"
+      ],
+      "rows": [
+        [
+          "학습 관계",
+          "기본 학습기 간 독립",
+          "이전 학습 결과에 의존"
+        ],
+        [
+          "대표 기법",
+          "랜덤 포리스트",
+          "AdaBoost"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "개별 학습기의 오류를 결합 과정에서 줄일 수 있음"
+  ],
+  "limitations": [
+    "학습·추론 비용이 증가하고 해석이 복잡해질 수 있음"
+  ],
+  "summary": "여러 학습기의 예측을 투표, 평균 또는 가중합으로 결합해 일반화 성능을 높이려는 기법.",
+  "keywords": [
+    "학습 자료",
+    "모델 학습",
+    "예측 결합",
+    "최종 예측"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-035",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-035",
+  "category": "AI",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
+  ],
+  "sourceDefinition": "여러 개의 학습 모델을 생성하고 예측 결과를 결합하여 정확성과 일반화 성능을 높이는 기법.",
+  "relatedSourceIds": [],
+  "diagramType": "process",
+  "drawingSteps": [
+    "학습 자료 ? 모델 학습 ? 예측 결합 ? 최종 예측",
+    "배깅 → 재표집한 자료로 독립 학습",
+    "부스팅 → 앞 모델의 오차를 반영해 순차 학습"
+  ],
+  "mnemonic": "자모결예",
+  "mnemonicDetail": [
+    "학습 자료",
+    "모델 학습",
+    "예측 결합",
+    "최종 예측"
+  ]
+}

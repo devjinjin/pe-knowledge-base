@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 365" role="img" aria-labelledby="title desc">
+<title id="title">LoRA 어댑터 — 동결 선형층에 병렬 결합</title>
+<desc id="desc">기본 선형층을 동결한다. 같은 입력은 병렬 LoRA 어댑터의 A와 B를 통과하며, 스케일한 어댑터 출력을 기본 출력에 더한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="1120" height="365" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155" text-anchor="middle">
+<text x="560" y="34" font-size="24">LoRA 어댑터 — 동결 선형층에 병렬 결합</text>
+<rect x="220" y="174" width="585" height="108" rx="9" fill="#f0f8f7" stroke="#009b91" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="512" y="193" font-size="16" font-weight="bold" fill="#008f86">LoRA 어댑터 · 과업별로 교체 가능</text>
+<g fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)">
+<path d="M147 163H190V97H406"/><path d="M147 163H190V235H237"/>
+<path d="M647 97H814V140"/><path d="M401 235H474"/><path d="M638 235H696"/>
+<path d="M794 235H814V186"/><path d="M838 163H865"/>
+</g>
+<circle cx="190" cy="163" r="4" fill="#64748b"/>
+<rect x="32" y="134" width="115" height="58" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="89" y="160" font-size="19">입력 x</text><text x="89" y="181" font-size="14">d_in 차원</text>
+<rect x="409" y="64" width="238" height="66" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="528" y="89" font-size="21">W₀x</text><text x="528" y="113" font-size="16">W₀ 동결 · d_out × d_in</text>
+<rect x="240" y="201" width="161" height="68" rx="7" fill="#e0efee" stroke="#009b91"/>
+<text x="320" y="227" font-size="20">A: d_in → r</text><text x="320" y="250" font-size="15">A 학습 · r × d_in</text>
+<rect x="477" y="201" width="161" height="68" rx="7" fill="#e0efee" stroke="#009b91"/>
+<text x="557" y="227" font-size="20">B: r → d_out</text><text x="557" y="250" font-size="15">B 학습 · d_out × r</text>
+<rect x="699" y="210" width="95" height="50" rx="6" fill="#e0efee" stroke="#009b91"/>
+<text x="747" y="241" font-size="19">× α/r</text>
+<circle cx="814" cy="163" r="23" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="814" y="171" font-size="24">+</text>
+<text x="979" y="155" font-size="20">출력 h</text><text x="979" y="182" font-size="18">W₀x + (α/r)BAx</text>
+<text x="560" y="303" font-size="17">갱신 행렬 ΔW = (α/r)BA · rank(ΔW) ≤ r · 학습 파라미터 r(d_in + d_out)</text>
+<rect x="25" y="321" width="1070" height="32" rx="5" fill="#e0efee"/>
+<text x="560" y="343" font-size="16">추론 시 같은 선형층에 병합 가능: W_eff = W₀ + (α/r)BA</text>
+</g>
+</svg>

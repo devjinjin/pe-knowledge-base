@@ -1,0 +1,104 @@
+{
+  "id": "AI-107",
+  "sourceId": "AI-107",
+  "domain": "AI",
+  "title": "AI Agent",
+  "english": "AI Agent",
+  "definition": "목표와 관측 정보에 따라 다음 행동을 선택하고 도구 실행 결과를 관측해 후속 행동을 조정하는 AI 시스템.",
+  "sourceDefinition": "환경을 인식하고 목표 달성을 위해 추론·계획·도구 호출·결정을 수행하는 AI 실행 주체.",
+  "keywords": [
+    "목표·상태",
+    "행동 판단",
+    "통제된 실행",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "AI Agent 구성도",
+      "file": "architecture.svg",
+      "alt": "관측 결과를 다음 판단에 반영한다. 완료·중단 조건에서 반복을 종료한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "목표·상태",
+      "description": "요구와 현재 환경 기록"
+    },
+    {
+      "category": "02",
+      "element": "행동 판단",
+      "description": "다음 단계 또는 종료를 결정"
+    },
+    {
+      "category": "03",
+      "element": "통제된 실행",
+      "description": "허용된 도구만 사용하고 결과 확보"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "결과를 상태에 반영해 계속·중단·인계 판단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "일반 단일 응답",
+        "AI 에이전트"
+      ],
+      "rows": [
+        [
+          "처리",
+          "한 번의 요청에서 응답 산출",
+          "결과를 관측하며 행동 반복"
+        ],
+        [
+          "통제",
+          "출력 검사 중심",
+          "도구 권한·중단 조건 포함"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-107",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Anthropic — Building Effective AI Agents",
+      "url": "https://resources.anthropic.com/building-effective-ai-agents",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "에이전트의 행동 범위는 도구와 정책에 의해 제한된다. 성공·실패·예산 한도와 사람에게 넘길 조건을 정의한다.",
+  "purpose": "변화하는 작업 상태에 맞춰 여러 단계에 걸쳐 목표 달성",
+  "summary": "목표와 관측 정보에 따라 다음 행동을 선택하고 도구 실행 결과를 관측해 후속 행동을 조정하는 AI 시스템. 에이전트의 행동 범위는 도구와 정책에 의해 제한된다. 성공·실패·예산 한도와 사람에게 넘길 조건을 정의한다.",
+  "advantages": [
+    "상태 변화에 적응하며 반복 과업 수행"
+  ],
+  "limitations": [
+    "실행 권한과 예산이 과도하면 오류의 영향이 커질 수 있음"
+  ],
+  "mnemonic": "목판실환",
+  "mnemonicDetail": [
+    "목표·상태",
+    "행동 판단",
+    "통제된 실행",
+    "환류"
+  ],
+  "drawingSteps": [
+    "목표·관측 / 다음 행동 / 실행 경계 / 관측 결과",
+    "관측 결과를 다음 판단에 반영한다. 완료·중단 조건에서 반복을 종료한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

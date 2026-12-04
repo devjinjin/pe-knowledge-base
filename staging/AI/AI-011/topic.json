@@ -1,0 +1,121 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "도메인 특화 언어 모델(DSLM)",
+  "english": "Domain-Specific Language Model",
+  "definition": "특정 분야의 언어와 전문 지식에 적응한 언어 모델",
+  "background": "보완 학습: DSLM과 RAG는 구분되며 병행 가능",
+  "purpose": "전문 용어·업무 문맥 처리",
+  "diagrams": [
+    {
+      "title": "도메인 특화 언어 모델(DSLM) 개념도",
+      "file": "architecture.svg",
+      "alt": "도메인 특화 언어 모델(DSLM) 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범용 LM",
+      "description": "기반 언어 모델"
+    },
+    {
+      "category": "02",
+      "element": "도메인 코퍼스",
+      "description": "전문 텍스트"
+    },
+    {
+      "category": "03",
+      "element": "추가 학습",
+      "description": "사전학습 연장 또는 미세조정"
+    },
+    {
+      "category": "04",
+      "element": "DSLM",
+      "description": "도메인 적응 모델"
+    },
+    {
+      "category": "05",
+      "element": "전문 평가",
+      "description": "정확성·일반화 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "DSLM",
+        "RAG"
+      ],
+      "rows": [
+        [
+          "적응",
+          "모델 자체의 전문화",
+          "외부 검색 근거 제공"
+        ],
+        [
+          "지식 갱신",
+          "추가 학습 가능",
+          "검색 자료 갱신"
+        ],
+        [
+          "관계",
+          "RAG 병행 가능",
+          "DSLM 병행 가능"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "전문 문맥 처리 개선 가능"
+  ],
+  "limitations": [
+    "범용 능력 저하·데이터 편향"
+  ],
+  "summary": "특정 분야의 언어와 전문 지식에 적응한 언어 모델 — 전문 용어·업무 문맥 처리",
+  "keywords": [
+    "범용 LM",
+    "도메인 코퍼스",
+    "추가 학습",
+    "DSLM",
+    "전문 평가"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-011",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "sourceId": "AI-011",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "verificationNotes": [
+    "DSLM과 RAG는 구분되며 병행 가능",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "특정 분야의 용어, 문서, 업무 지식에 맞추어 사전학습 또는 미세조정한 언어 모델.",
+  "relatedSourceIds": [
+    "AI-006",
+    "AI-010",
+    "AI-053"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "범용 LM→추가 학습",
+    "도메인 코퍼스→추가 학습→DSLM→전문 평가"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "범도학평",
+  "mnemonicDetail": [
+    "범용 LM",
+    "도메인 코퍼스",
+    "학습",
+    "평가"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

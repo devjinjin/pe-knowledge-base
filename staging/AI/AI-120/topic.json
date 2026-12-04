@@ -1,0 +1,38 @@
+{
+  "id": "AI-120",
+  "sourceId": "AI-120",
+  "domain": "AI",
+  "title": "인공지능 학습용 데이터 품질관리 가이드라인 v3.1",
+  "english": "",
+  "definition": "학습용 데이터의 구축·검수·오류관리·품질기준 등을 체계화한 품질관리 가이드라인.",
+  "sourceDefinition": "학습용 데이터의 구축·검수·오류관리·품질기준 등을 체계화한 품질관리 가이드라인.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "인공지능 학습용 데이터 품질관리 가이드라인 v3.1 구성도",
+      "file": "architecture.svg",
+      "alt": "품질 기준/검수 기준 설정 | 데이터 구축/수집·가공 | 검수/품질 기준 충족? | 검수 완료/품질 결과 기록 | 오류 관리/정정·이력 기록"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-120",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIA — 인공지능 학습용 데이터 품질관리 가이드라인 v3.1",
+      "url": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=26624&cbIdx=26537&parentSeq=26624",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "NIA 공개본의 문서명과 버전을 확인했다. 구성도는 품질 기준, 검수, 오류 정정의 관계를 요약한다."
+  ]
+}

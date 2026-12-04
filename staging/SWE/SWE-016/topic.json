@@ -1,0 +1,98 @@
+{
+  "id": "SWE-016",
+  "sourceId": "SWE-016",
+  "domain": "SWE",
+  "category": "SW 아키텍처",
+  "title": "소프트웨어 아키텍처 스타일",
+  "english": "",
+  "definition": "아키텍처 설계에서 반복적·일반적 방안을 해결하고 아키텍처가 만족시키는 시스템 품질 속성 달성을 위한 베스트 프랙티스를 정형화한 패턴.",
+  "sourceDefinition": "아키텍처 설계에서 반복적·일반적 방안을 해결하고 아키텍처가 만족시키는 시스템 품질 속성 달성을 위한 베스트 프랙티스를 정형화한 패턴.",
+  "importance": "상",
+  "keywords": [
+    "SW 아키텍처",
+    "계층형",
+    "이벤트형",
+    "요소",
+    "연결",
+    "제약"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 아키텍처 스타일 구성도",
+      "file": "architecture.svg",
+      "alt": "소프트웨어 아키텍처 스타일 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요소",
+      "description": "구성요소의 역할 결정"
+    },
+    {
+      "category": "02",
+      "element": "연결",
+      "description": "호출과 메시지 관계 정의"
+    },
+    {
+      "category": "03",
+      "element": "제약",
+      "description": "배치 및 의존 방향 통제"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "계층형",
+        "이벤트형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "계층 간 호출",
+          "발행과 구독"
+        ],
+        [
+          "활용·사례",
+          "경계 우회 관리",
+          "중복 및 순서 관리"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-016 / Scan_20261121_225734.pdf 4페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "시스템의 품질 요구에 따라 스타일을 조합한다.",
+  "purpose": "배치 및 의존 방향 통제",
+  "summary": "요소: 구성요소의 역할 결정 / 연결: 호출과 메시지 관계 정의 / 제약: 배치 및 의존 방향 통제",
+  "advantages": [
+    "검토 초점: 계층형 - 계층 간 호출"
+  ],
+  "limitations": [
+    "시스템의 품질 요구에 따라 스타일을 조합한다."
+  ],
+  "drawingSteps": [
+    "요소 → 연결 → 제약",
+    "시스템의 품질 요구에 따라 스타일을 조합한다."
+  ],
+  "mnemonic": "요연제",
+  "mnemonicDetail": [
+    "요소",
+    "연결",
+    "제약"
+  ],
+  "diagramType": "process"
+}

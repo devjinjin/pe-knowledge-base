@@ -1,0 +1,104 @@
+{
+  "id": "AI-106",
+  "sourceId": "AI-106",
+  "domain": "AI",
+  "title": "A2A 프로토콜(Agent to Agent)",
+  "english": "Agent2Agent Protocol",
+  "definition": "독립적으로 구현된 에이전트가 기능을 발견하고 메시지, 작업 상태, 산출물을 교환하는 상호운용 프로토콜.",
+  "sourceDefinition": "AI 에이전트가 다양한 엔터프라이즈 플랫폼과 애플리케이션에서 상호 통신할 수 있도록 하는 개방형 프로토콜.",
+  "keywords": [
+    "기능 발견",
+    "요청",
+    "상태",
+    "산출물"
+  ],
+  "diagrams": [
+    {
+      "title": "A2A 프로토콜(Agent to Agent) 구성도",
+      "file": "architecture.svg",
+      "alt": "카드로 상대의 기능을 확인하고, 작업과 진행 상태 및 결과를 교환한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기능 발견",
+      "description": "Agent Card를 확인해 접점과 기능 파악"
+    },
+    {
+      "category": "02",
+      "element": "요청",
+      "description": "호출자 에이전트가 업무 메시지를 전송"
+    },
+    {
+      "category": "03",
+      "element": "상태",
+      "description": "작업 진행·추가 입력 필요·완료 등 확인"
+    },
+    {
+      "category": "04",
+      "element": "산출물",
+      "description": "작업 결과를 받아 후속 과업에 사용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "A2A",
+        "MCP"
+      ],
+      "rows": [
+        [
+          "대표 연결",
+          "독립 에이전트 간 업무 요청",
+          "호스트와 외부 도구·문맥 서버 연결"
+        ],
+        [
+          "주요 교환",
+          "메시지·작업·산출물",
+          "도구·리소스·프롬프트"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-106",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "A2A Protocol — Specification",
+      "url": "https://a2a-protocol.org/latest/specification/agent-card/",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "Agent Card는 상대가 제공하는 기능과 접점 정보를 설명한다. 작업이 생성되는 경우 상태를 추적하며 산출물을 받을 수 있다.",
+  "purpose": "서로 다른 플랫폼의 에이전트 사이에서 업무를 요청하고 결과 추적",
+  "summary": "독립적으로 구현된 에이전트가 기능을 발견하고 메시지, 작업 상태, 산출물을 교환하는 상호운용 프로토콜. Agent Card는 상대가 제공하는 기능과 접점 정보를 설명한다. 작업이 생성되는 경우 상태를 추적하며 산출물을 받을 수 있다.",
+  "advantages": [
+    "프레임워크가 달라도 동일한 상호운용 규약으로 협업 가능"
+  ],
+  "limitations": [
+    "연결 규약과 별도로 신원·권한·데이터 공유 범위를 검증해야 함"
+  ],
+  "mnemonic": "기요상산",
+  "mnemonicDetail": [
+    "기능 발견",
+    "요청",
+    "상태",
+    "산출물"
+  ],
+  "drawingSteps": [
+    "호출자 에이전트 / Agent Card / A2A 작업 / 산출물 / 상대 에이전트",
+    "카드로 상대의 기능을 확인하고, 작업과 진행 상태 및 결과를 교환한다."
+  ],
+  "verificationNotes": [
+    "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

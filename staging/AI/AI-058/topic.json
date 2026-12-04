@@ -1,0 +1,104 @@
+{
+  "id": "AI-058",
+  "sourceId": "AI-058",
+  "domain": "AI",
+  "title": "LCM(Large Concept Model)",
+  "english": "Large Concept Model",
+  "definition": "문장 등 의미 단위의 연속 임베딩 공간에서 다음 개념 표현을 예측하고 이를 텍스트 등으로 디코딩하는 모델 접근.",
+  "sourceDefinition": "토큰 단위보다 상위 수준의 개념을 표현·처리하여 의미 중심 추론을 수행하는 모델.",
+  "keywords": [
+    "문장 분할",
+    "인코딩",
+    "개념 예측",
+    "디코딩"
+  ],
+  "diagrams": [
+    {
+      "title": "LCM(Large Concept Model) 구성도",
+      "file": "architecture.svg",
+      "alt": "LCM(Large Concept Model) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "문장 분할",
+      "description": "입력 글을 문장 단위로 나눔"
+    },
+    {
+      "category": "02",
+      "element": "인코딩",
+      "description": "문장을 공통 임베딩 공간의 벡터로 변환"
+    },
+    {
+      "category": "03",
+      "element": "개념 예측",
+      "description": "이전 문장 벡터들에서 다음 문장 벡터 예측"
+    },
+    {
+      "category": "04",
+      "element": "디코딩",
+      "description": "예측한 벡터를 목표 언어의 문장으로 복원"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "토큰 생성형 LLM",
+        "연구 사례의 LCM"
+      ],
+      "rows": [
+        [
+          "예측 단위",
+          "다음 토큰",
+          "다음 문장 임베딩"
+        ],
+        [
+          "출력 방식",
+          "토큰을 연이어 생성",
+          "예측 임베딩을 문장으로 디코딩"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-058",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Large Concept Models: Language Modeling in a Sentence Representation Space",
+      "url": "https://arxiv.org/abs/2412.08821",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "Meta의 LCM 연구에서 개념 단위는 문장에 대응한다. 개념 모델은 토큰이 아닌 문장 표현을 다음 예측 대상으로 삼는다.",
+  "purpose": "표면 언어를 넘어 문장 단위의 의미 표현에서 생성 수행",
+  "summary": "문장 등 의미 단위의 연속 임베딩 공간에서 다음 개념 표현을 예측하고 이를 텍스트 등으로 디코딩하는 모델 접근. Meta의 LCM 연구에서 개념 단위는 문장에 대응한다. 개념 모델은 토큰이 아닌 문장 표현을 다음 예측 대상으로 삼는다.",
+  "advantages": [
+    "공유 의미 공간에서 언어 간 표현을 활용할 수 있음"
+  ],
+  "limitations": [
+    "문장 분할과 임베딩·디코더의 품질에 의존"
+  ],
+  "mnemonic": "분인예디",
+  "mnemonicDetail": [
+    "문장 분할",
+    "인코딩",
+    "개념 예측",
+    "디코딩"
+  ],
+  "drawingSteps": [
+    "입력 문장 / 인코더 / 개념 모델 / 디코더",
+    "다음 예측이 토큰 공간이 아닌 문장 임베딩 공간에서 일어난다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 논문과 대조한 학습 초안. 답안 전체 검증 미완료."
+  ]
+}

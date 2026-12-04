@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" role="img" aria-labelledby="title">
+<title id="title">프롬프트 튜닝 구성도</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
+<rect width="100%" height="100%" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="560" y="32" text-anchor="middle" font-size="24">프롬프트 튜닝 구성도</text>
+<path d="M236 134.807L319 155.193" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M236 225.193L319 204.807" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M521 180L599 180" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M801 180L869 180" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<path d="M970 212V328H135V142" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="35" y="79" width="200" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="135" y="106" text-anchor="middle" font-size="19">소프트 프롬프트</text>
+<text x="135" y="129" text-anchor="middle" font-size="14">학습 가능 임베딩</text>
+<rect x="35" y="219" width="200" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="135" y="246" text-anchor="middle" font-size="19">입력 임베딩</text>
+<text x="135" y="269" text-anchor="middle" font-size="14">과업 입력</text>
+<rect x="320" y="149" width="200" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="420" y="176" text-anchor="middle" font-size="19">연결</text>
+<text x="420" y="199" text-anchor="middle" font-size="14">프롬프트 + 입력</text>
+<rect x="600" y="149" width="200" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="700" y="176" text-anchor="middle" font-size="19">동결 모델</text>
+<text x="700" y="199" text-anchor="middle" font-size="14">가중치 변경 없음</text>
+<rect x="870" y="149" width="200" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="970" y="176" text-anchor="middle" font-size="19">과업 손실</text>
+<text x="970" y="199" text-anchor="middle" font-size="14">정답과 출력 비교</text>
+<rect x="25" y="365" width="1070" height="37" rx="7" fill="#e0efee"/>
+<text x="560" y="389" text-anchor="middle" font-size="16">손실의 기울기는 소프트 프롬프트에만 파라미터 갱신으로 반영한다.</text>
+</g>
+</svg>

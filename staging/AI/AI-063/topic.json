@@ -1,0 +1,104 @@
+{
+  "id": "AI-063",
+  "sourceId": "AI-063",
+  "domain": "AI",
+  "title": "TTC(Test-Time Compute)",
+  "english": "Test-Time Compute",
+  "definition": "모델이 답을 내는 시점에 생성·탐색·검증 등에 사용하는 연산량. 추가 예산은 후보를 더 만들거나 검증하는 데 사용할 수 있다.",
+  "sourceDefinition": "추론 시 추가적인 계산·탐색·검증·반복 등을 수행하여 응답 품질을 개선하는 접근 방식.",
+  "keywords": [
+    "예산",
+    "후보",
+    "검증",
+    "선택"
+  ],
+  "diagrams": [
+    {
+      "title": "TTC(Test-Time Compute) 구성도",
+      "file": "architecture.svg",
+      "alt": "TTC(Test-Time Compute) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "예산",
+      "description": "토큰·호출·시간 한도 결정"
+    },
+    {
+      "category": "02",
+      "element": "후보",
+      "description": "복수 응답을 생성하거나 경로를 탐색"
+    },
+    {
+      "category": "03",
+      "element": "검증",
+      "description": "정답 검사기나 점수 기준으로 비교"
+    },
+    {
+      "category": "04",
+      "element": "선택",
+      "description": "예산 안에서 가장 적합한 결과 반환"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "단일 생성",
+        "Best-of-N 예시"
+      ],
+      "rows": [
+        [
+          "후보",
+          "한 개",
+          "복수 생성 후 선택"
+        ],
+        [
+          "비용",
+          "통상 적은 호출·토큰",
+          "생성과 평가 비용 추가"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-063",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Snell et al. — Scaling LLM Test-Time Compute Optimally",
+      "url": "https://arxiv.org/abs/2408.03314",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "기본 모델과 입력을 고정해도 후보 수, 검증 호출 수, 추론 토큰 수에 따라 요청별 연산이 달라진다.",
+  "purpose": "추론 자원을 답변 개선에 활용",
+  "summary": "모델이 답을 내는 시점에 생성·탐색·검증 등에 사용하는 연산량. 추가 예산은 후보를 더 만들거나 검증하는 데 사용할 수 있다. 기본 모델과 입력을 고정해도 후보 수, 검증 호출 수, 추론 토큰 수에 따라 요청별 연산이 달라진다.",
+  "advantages": [
+    "파라미터 학습 없이 추론에서 대안 검토 가능"
+  ],
+  "limitations": [
+    "검증 기준이 부정확하면 더 많은 연산이 품질 향상으로 이어지지 않음"
+  ],
+  "mnemonic": "예후검선",
+  "mnemonicDetail": [
+    "예산",
+    "후보",
+    "검증",
+    "선택"
+  ],
+  "drawingSteps": [
+    "입력 / 후보 A / 후보 B / 후보 C / 검증·순위 / 최종 답",
+    "복수 후보 생성과 검증에 사용한 연산이 추론 예산에 포함된다."
+  ],
+  "verificationNotes": [
+    "공식 자료로 핵심 개념을 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

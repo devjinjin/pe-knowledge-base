@@ -1,0 +1,98 @@
+{
+  "id": "SWE-047",
+  "sourceId": "SWE-047",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "화이트박스 테스트(White-box Testing)",
+  "english": "White-box Testing",
+  "definition": "코드의 제어 흐름·분기·조건·경로 등 내부 구조를 기준으로 수행하는 테스트 기법.",
+  "sourceDefinition": "코드의 제어 흐름·분기·조건·경로 등 내부 구조를 기준으로 수행하는 테스트 기법.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "문장",
+    "분기",
+    "구조",
+    "기준",
+    "계측"
+  ],
+  "diagrams": [
+    {
+      "title": "화이트박스 테스트(White-box Testing) 구성도",
+      "file": "architecture.svg",
+      "alt": "화이트박스 테스트(White-box Testing) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "구조",
+      "description": "문장과 분기 식별"
+    },
+    {
+      "category": "02",
+      "element": "기준",
+      "description": "목표 커버리지 결정"
+    },
+    {
+      "category": "03",
+      "element": "계측",
+      "description": "누락 경로 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "문장",
+        "분기"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "실행 가능 문장",
+          "결정문의 결과"
+        ],
+        [
+          "활용·사례",
+          "문장 도달 여부",
+          "참·거짓 경로 실행"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-047 / Scan_20261121_225734.pdf 9페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "구조 커버리지와 요구사항 검증을 별도로 관리한다.",
+  "purpose": "누락 경로 확인",
+  "summary": "구조: 문장과 분기 식별 / 기준: 목표 커버리지 결정 / 계측: 누락 경로 확인",
+  "advantages": [
+    "검토 초점: 문장 - 실행 가능 문장"
+  ],
+  "limitations": [
+    "구조 커버리지와 요구사항 검증을 별도로 관리한다."
+  ],
+  "drawingSteps": [
+    "구조 → 기준 → 계측",
+    "구조 커버리지와 요구사항 검증을 별도로 관리한다."
+  ],
+  "mnemonic": "구기계",
+  "mnemonicDetail": [
+    "구조",
+    "기준",
+    "계측"
+  ],
+  "diagramType": "process"
+}

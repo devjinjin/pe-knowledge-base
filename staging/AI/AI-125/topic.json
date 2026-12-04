@@ -1,0 +1,38 @@
+{
+  "id": "AI-125",
+  "sourceId": "AI-125",
+  "domain": "AI",
+  "title": "인공지능 영향평가 가이드라인",
+  "english": "",
+  "definition": "고영향 인공지능 등이 사람의 기본권과 사회에 미치는 영향을 사전에 식별·평가하고 위험을 완화하기 위한 체계적 평가절차.",
+  "sourceDefinition": "고영향 인공지능 등이 사람의 기본권과 사회에 미치는 영향을 사전에 식별·평가하고 위험을 완화하기 위한 체계적 평가절차.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "인공지능 영향평가 가이드라인 구성도",
+      "file": "architecture.svg",
+      "alt": "평가 범위/시스템·영향받는 집단 | 영향 식별/기본권·사회적 영향 | 위험 평가/발생 가능성·심각도 | 평가 결과/잔여 위험·근거 기록 | 완화 조치/대책 적용·재평가"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-125",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIA — 인공지능 영향평가 가이드라인 공개본",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=28987&cbIdx=99835",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "구성도는 기본권 영향 식별부터 완화·재평가까지의 학습용 흐름이다. 실제 적용 범위와 절차는 가이드라인에서 확인한다."
+  ]
+}

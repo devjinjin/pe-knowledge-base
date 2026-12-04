@@ -1,0 +1,104 @@
+{
+  "id": "AI-084",
+  "sourceId": "AI-084",
+  "domain": "AI",
+  "title": "데이터 드리프트",
+  "english": "Data Drift",
+  "definition": "학습 또는 기준 기간 대비 운영 입력 X의 분포 P(X)가 달라지는 현상.",
+  "sourceDefinition": "모델 훈련 시 입력 데이터의 통계적 분포와 실제 운영 입력 데이터의 분포가 달라지는 현상.",
+  "keywords": [
+    "기준 분포",
+    "운영 비교",
+    "변화 탐지",
+    "영향 확인"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 드리프트 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 분포 변화는 경보 신호다. 곧바로 성능 저하를 뜻하지 않는다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기준 분포",
+      "description": "특성별 분포·결측률·범위를 기록"
+    },
+    {
+      "category": "02",
+      "element": "운영 비교",
+      "description": "같은 규칙으로 최근 입력의 지표 계산"
+    },
+    {
+      "category": "03",
+      "element": "변화 탐지",
+      "description": "특성별 분포 차이와 표본 수를 고려해 경보"
+    },
+    {
+      "category": "04",
+      "element": "영향 확인",
+      "description": "수집 오류·계절성·성능 영향을 추가로 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "데이터 드리프트",
+        "컨셉 드리프트"
+      ],
+      "rows": [
+        [
+          "변화 대상",
+          "P(X)",
+          "P(Y|X)"
+        ],
+        [
+          "예시",
+          "유입 사용자 연령 분포 변화",
+          "같은 특성에서 구매 확률 변화"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-084",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Efficient and Multiply Robust Risk Estimation under General Forms of Dataset Shift",
+      "url": "https://arxiv.org/abs/2306.16406",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "입력 분포가 변했다고 분류 성능 저하나 P(Y|X)의 변화가 확정되는 것은 아니다. 계절성이나 수집 설정 변화도 원인 후보다.",
+  "purpose": "정답이 아직 없을 때도 입력 변화 징후를 먼저 탐지",
+  "summary": "학습 또는 기준 기간 대비 운영 입력 X의 분포 P(X)가 달라지는 현상. 입력 분포가 변했다고 분류 성능 저하나 P(Y|X)의 변화가 확정되는 것은 아니다. 계절성이나 수집 설정 변화도 원인 후보다.",
+  "advantages": [
+    "정답 확보 전에도 입력 구성의 이상을 탐지 가능"
+  ],
+  "limitations": [
+    "입력 분포 차이만으로 모델 변경 필요 여부를 결정할 수 없음"
+  ],
+  "mnemonic": "기비탐영",
+  "mnemonicDetail": [
+    "기준 분포",
+    "운영 비교",
+    "변화 탐지",
+    "영향 확인"
+  ],
+  "drawingSteps": [
+    "학습·기준 입력 / 최근 운영 입력 / 분포 차이 평가 / 영향 분석",
+    "입력 분포 변화는 경보 신호다. 곧바로 성능 저하를 뜻하지 않는다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 공개 연구 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
+  ]
+}

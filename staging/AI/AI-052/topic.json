@@ -1,0 +1,104 @@
+{
+  "id": "AI-052",
+  "sourceId": "AI-052",
+  "domain": "AI",
+  "title": "컨텍스트 엔지니어링",
+  "english": "Context Engineering",
+  "definition": "모델 호출에 필요한 지시·문서·이력·도구 결과를 선택하고 구성해 제한된 문맥 창에 제공하는 기법.",
+  "sourceDefinition": "시스템 지침·사용자 대화 이력·검색 결과·도구 출력 등을 선별하고 배치하여 모델에 제공하는 문맥을 최적화하는 활동.",
+  "keywords": [
+    "수집",
+    "선별",
+    "구성",
+    "갱신"
+  ],
+  "diagrams": [
+    {
+      "title": "컨텍스트 엔지니어링 구성도",
+      "file": "architecture.svg",
+      "alt": "컨텍스트 엔지니어링 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수집",
+      "description": "지시·질문·검색 결과·이력·도구 결과 확보"
+    },
+    {
+      "category": "02",
+      "element": "선별",
+      "description": "권한·관련성·신선도 기준으로 포함 여부 판단"
+    },
+    {
+      "category": "03",
+      "element": "구성",
+      "description": "토큰 예산에 맞게 우선순위·순서·요약 결정"
+    },
+    {
+      "category": "04",
+      "element": "갱신",
+      "description": "호출 결과와 작업 상태를 반영해 다음 문맥 준비"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "프롬프트 엔지니어링",
+        "컨텍스트 엔지니어링"
+      ],
+      "rows": [
+        [
+          "중점",
+          "지시·출력 요구 표현",
+          "모델이 참조할 정보 전체의 구성"
+        ],
+        [
+          "예",
+          "출력 스키마와 예시 조정",
+          "검색 근거 선택·이력 요약"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-052",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Anthropic — Effective context engineering for AI agents",
+      "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "문맥의 양보다 출처와 관련성, 최신성, 토큰 예산이 중요하다. 선택한 정보와 사용자 데이터, 참조 자료의 출처를 구분한다.",
+  "purpose": "엉뚱한 자료를 줄이면서 추론에 필요한 정보와 상태 유지",
+  "summary": "모델 호출에 필요한 지시·문서·이력·도구 결과를 선택하고 구성해 제한된 문맥 창에 제공하는 기법. 문맥의 양보다 출처와 관련성, 최신성, 토큰 예산이 중요하다. 선택한 정보와 사용자 데이터, 참조 자료의 출처를 구분한다.",
+  "advantages": [
+    "한정된 문맥에서도 필요한 정보에 집중 가능"
+  ],
+  "limitations": [
+    "선별·요약 오류로 필수 문맥이 누락될 수 있음"
+  ],
+  "mnemonic": "수선구갱",
+  "mnemonicDetail": [
+    "수집",
+    "선별",
+    "구성",
+    "갱신"
+  ],
+  "drawingSteps": [
+    "지시·질문 / 검색·도구 결과 / 대화·작업 상태 / 선택·압축 / 문맥 창 / 모델 호출",
+    "호출 결과에서 새 상태를 얻고 다음 호출에 필요한 문맥을 다시 구성한다."
+  ],
+  "verificationNotes": [
+    "핵심 개념을 논문 또는 공식 문서와 대조한 학습 초안. 답안 전체 검증 미완료."
+  ]
+}

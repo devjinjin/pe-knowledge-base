@@ -1,0 +1,121 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "분류",
+  "english": "Classification",
+  "definition": "입력 특징으로 사전에 정의된 범주를 예측하는 지도학습",
+  "background": "보완 학습: 점수는 항상 보정된 확률이 아님",
+  "purpose": "범주 판별",
+  "diagrams": [
+    {
+      "title": "분류 개념도",
+      "file": "architecture.svg",
+      "alt": "분류 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "특징",
+      "description": "입력 벡터"
+    },
+    {
+      "category": "02",
+      "element": "분류 모델",
+      "description": "클래스 점수 산출"
+    },
+    {
+      "category": "03",
+      "element": "결정 규칙",
+      "description": "임계값 또는 최대 점수"
+    },
+    {
+      "category": "04",
+      "element": "범주 A",
+      "description": "예측 클래스 예시"
+    },
+    {
+      "category": "05",
+      "element": "범주 B",
+      "description": "예측 클래스 예시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "이진 분류",
+        "다중 클래스 분류"
+      ],
+      "rows": [
+        [
+          "범주",
+          "2개",
+          "3개 이상"
+        ],
+        [
+          "결정 예",
+          "임계값",
+          "최대 점수"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "범주별 자동 판단"
+  ],
+  "limitations": [
+    "클래스 불균형·오분류"
+  ],
+  "summary": "입력 특징으로 사전에 정의된 범주를 예측하는 지도학습 — 범주 판별",
+  "keywords": [
+    "특징",
+    "분류 모델",
+    "결정 규칙",
+    "범주 A",
+    "범주 B"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-005",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google ML Crash Course: Classification",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-005",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "점수는 항상 보정된 확률이 아님",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "기존 데이터의 레이블 특성을 학습하여 새로운 데이터의 레이블을 판단하는 지도학습.",
+  "relatedSourceIds": [
+    "AI-002",
+    "AI-074"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "특징→분류 모델→결정 규칙→범주 A",
+    "결정 규칙→범주 B"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "특모결범",
+  "mnemonicDetail": [
+    "특징",
+    "모델",
+    "결정 규칙",
+    "범주"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

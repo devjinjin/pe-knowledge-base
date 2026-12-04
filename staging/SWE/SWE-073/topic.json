@@ -1,0 +1,104 @@
+{
+  "id": "SWE-073",
+  "sourceId": "SWE-073",
+  "domain": "SWE",
+  "category": "SW 규모·사업비",
+  "title": "SW 사업대가 가이드",
+  "english": "",
+  "definition": "소프트웨어 대가산정 가이드는 예산수립·사업발주·계약시 적정대가를 산정하기 위한 기준을 제공하는 가이드.",
+  "sourceDefinition": "소프트웨어 대가산정 가이드는 예산수립·사업발주·계약시 적정대가를 산정하기 위한 기준을 제공하는 가이드.",
+  "importance": "상",
+  "keywords": [
+    "SW 규모·사업비",
+    "기능점수",
+    "투입공수",
+    "사업 분류",
+    "방식",
+    "산출"
+  ],
+  "diagrams": [
+    {
+      "title": "SW 사업대가 가이드 구성도",
+      "file": "architecture.svg",
+      "alt": "SW 사업대가 가이드 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사업 분류",
+      "description": "개발·운영 등 과업 구분"
+    },
+    {
+      "category": "02",
+      "element": "방식",
+      "description": "기능점수와 공수 등 기준 선택"
+    },
+    {
+      "category": "03",
+      "element": "산출",
+      "description": "단가·수량과 별도 비용 정의"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "기능점수",
+        "투입공수"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기능 규모",
+          "인력 투입량"
+        ],
+        [
+          "활용·사례",
+          "기능 목록",
+          "직무별 기간"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-073 / Scan_20261121_225734.pdf 15페이지",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "KOSA",
+      "url": "https://www.sw.or.kr/site/sw/ex/board/List.do?cbIdx=276",
+      "type": "external-reference"
+    }
+  ],
+  "verificationNotes": [
+    "확인 필요: 원문에 IFP당 수치가 필기되어 있으나 판독 및 적용시점 확인이 필요해 정확한 금액은 옮기지 않음",
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "사업 유형에 해당하는 가이드 판본을 확인하고 중복 계상을 피한다.",
+  "purpose": "단가·수량과 별도 비용 정의",
+  "summary": "사업 분류: 개발·운영 등 과업 구분 / 방식: 기능점수와 공수 등 기준 선택 / 산출: 단가·수량과 별도 비용 정의",
+  "advantages": [
+    "검토 초점: 기능점수 - 기능 규모"
+  ],
+  "limitations": [
+    "사업 유형에 해당하는 가이드 판본을 확인하고 중복 계상을 피한다."
+  ],
+  "drawingSteps": [
+    "사업 분류 → 방식 → 산출",
+    "사업 유형에 해당하는 가이드 판본을 확인하고 중복 계상을 피한다."
+  ],
+  "mnemonic": "사방산",
+  "mnemonicDetail": [
+    "사업 분류",
+    "방식",
+    "산출"
+  ],
+  "diagramType": "process"
+}

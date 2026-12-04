@@ -1,0 +1,98 @@
+{
+  "id": "SWE-034",
+  "sourceId": "SWE-034",
+  "domain": "SWE",
+  "category": "SW 개발방법론",
+  "title": "DDD(Domain Driven Design)",
+  "english": "Domain Driven Design",
+  "definition": "유비쿼터스 언어 사용을 통한 모델링과 개발의 분리 해결, 설계와 구현의 지속적인 수정과정을 반복함으로써 개발 품질을 향상시키는 소프트웨어 설계 방법.",
+  "sourceDefinition": "유비쿼터스 언어 사용을 통한 모델링과 개발의 분리 해결, 설계와 구현의 지속적인 수정과정을 반복함으로써 개발 품질을 향상시키는 소프트웨어 설계 방법.",
+  "importance": "상",
+  "keywords": [
+    "SW 개발방법론",
+    "엔티티",
+    "값 객체",
+    "공통 언어",
+    "경계 문맥",
+    "애그리게이트"
+  ],
+  "diagrams": [
+    {
+      "title": "DDD(Domain Driven Design) 구성도",
+      "file": "architecture.svg",
+      "alt": "DDD(Domain Driven Design) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "공통 언어",
+      "description": "팀 용어와 모델을 일치"
+    },
+    {
+      "category": "02",
+      "element": "경계 문맥",
+      "description": "모델의 의미 범위 설정"
+    },
+    {
+      "category": "03",
+      "element": "애그리게이트",
+      "description": "불변식의 변경 경계 설정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "엔티티",
+        "값 객체"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "식별자로 동일성 판단",
+          "속성 값으로 판단"
+        ],
+        [
+          "활용·사례",
+          "상태 변경 가능",
+          "일반적으로 불변"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-034 / Scan_20261121_225734.pdf 7페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "문맥마다 용어의 뜻이 다르면 모델을 분리한다.",
+  "purpose": "불변식의 변경 경계 설정",
+  "summary": "공통 언어: 팀 용어와 모델을 일치 / 경계 문맥: 모델의 의미 범위 설정 / 애그리게이트: 불변식의 변경 경계 설정",
+  "advantages": [
+    "검토 초점: 엔티티 - 식별자로 동일성 판단"
+  ],
+  "limitations": [
+    "문맥마다 용어의 뜻이 다르면 모델을 분리한다."
+  ],
+  "drawingSteps": [
+    "공통 언어 → 경계 문맥 → 애그리게이트",
+    "문맥마다 용어의 뜻이 다르면 모델을 분리한다."
+  ],
+  "mnemonic": "공경애",
+  "mnemonicDetail": [
+    "공통 언어",
+    "경계 문맥",
+    "애그리게이트"
+  ],
+  "diagramType": "process"
+}

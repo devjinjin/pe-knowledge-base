@@ -1,0 +1,98 @@
+{
+  "id": "SWE-046",
+  "sourceId": "SWE-046",
+  "domain": "SWE",
+  "category": "SW 테스트",
+  "title": "블랙박스 테스트(Black-box Testing)",
+  "english": "Black-box Testing",
+  "definition": "내부 구현 고려 없이 요구사항과 입출력 관계를 검증하는 테스트 기법.",
+  "sourceDefinition": "내부 구현 고려 없이 요구사항과 입출력 관계를 검증하는 테스트 기법.",
+  "importance": "상",
+  "keywords": [
+    "SW 테스트",
+    "블랙박스",
+    "화이트박스",
+    "명세",
+    "도출",
+    "대조"
+  ],
+  "diagrams": [
+    {
+      "title": "블랙박스 테스트(Black-box Testing) 구성도",
+      "file": "architecture.svg",
+      "alt": "블랙박스 테스트(Black-box Testing) 구성도"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "명세",
+      "description": "입출력과 규칙 파악"
+    },
+    {
+      "category": "02",
+      "element": "도출",
+      "description": "대표 구간과 경계 선택"
+    },
+    {
+      "category": "03",
+      "element": "대조",
+      "description": "기대 결과와 관측값 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "블랙박스",
+        "화이트박스"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "외부 명세",
+          "내부 코드"
+        ],
+        [
+          "활용·사례",
+          "경곗값",
+          "분기 커버리지"
+        ]
+      ]
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
+      "locator": "SWE-046 / Scan_20261121_225734.pdf 9페이지",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "verificationNotes": [
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "경계 전후의 입력과 정확한 경계값을 분리한다.",
+  "purpose": "기대 결과와 관측값 비교",
+  "summary": "명세: 입출력과 규칙 파악 / 도출: 대표 구간과 경계 선택 / 대조: 기대 결과와 관측값 비교",
+  "advantages": [
+    "검토 초점: 블랙박스 - 외부 명세"
+  ],
+  "limitations": [
+    "경계 전후의 입력과 정확한 경계값을 분리한다."
+  ],
+  "drawingSteps": [
+    "명세 → 도출 → 대조",
+    "경계 전후의 입력과 정확한 경계값을 분리한다."
+  ],
+  "mnemonic": "명도대",
+  "mnemonicDetail": [
+    "명세",
+    "도출",
+    "대조"
+  ],
+  "diagramType": "process"
+}

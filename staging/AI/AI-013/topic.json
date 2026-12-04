@@ -1,0 +1,122 @@
+{
+  "id": null,
+  "domain": "AI",
+  "title": "VLA(Vision-Language-Action) 모델",
+  "english": "Vision-Language-Action Model",
+  "definition": "시각 관측과 언어 지시를 결합해 행동 출력을 생성하는 모델",
+  "background": "보완 학습: 행동 표현과 제어 방식은 모델별 상이",
+  "purpose": "언어 지시 기반 로봇 행동",
+  "diagrams": [
+    {
+      "title": "VLA(Vision-Language-Action) 모델 개념도",
+      "file": "architecture.svg",
+      "alt": "VLA(Vision-Language-Action) 모델 핵심 구성과 관계"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "영상",
+      "description": "시각 관측"
+    },
+    {
+      "category": "02",
+      "element": "언어",
+      "description": "목표 지시"
+    },
+    {
+      "category": "03",
+      "element": "VLA",
+      "description": "시각·언어 융합 및 행동 생성"
+    },
+    {
+      "category": "04",
+      "element": "행동 출력",
+      "description": "동작 토큰 또는 제어 명령"
+    },
+    {
+      "category": "05",
+      "element": "로봇 제어",
+      "description": "실행과 안전 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교항목",
+        "VLA",
+        "VLM"
+      ],
+      "rows": [
+        [
+          "주 출력",
+          "행동 표현",
+          "언어·시각 관련 출력"
+        ],
+        [
+          "목표",
+          "행동 수행",
+          "시각·언어 이해"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "자연어 기반 작업 수행"
+  ],
+  "limitations": [
+    "실환경 일반화·안전"
+  ],
+  "summary": "시각 관측과 언어 지시를 결합해 행동 출력을 생성하는 모델 — 언어 지시 기반 로봇 행동",
+  "keywords": [
+    "영상",
+    "언어",
+    "VLA",
+    "행동 출력",
+    "로봇 제어"
+  ],
+  "relatedTopics": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-013",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google DeepMind RT-2",
+      "url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/",
+      "type": "external-reference",
+      "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    }
+  ],
+  "sourceId": "AI-013",
+  "category": "AI · 기계학습 기본 개념",
+  "importance": "상",
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "행동 표현과 제어 방식은 모델별 상이",
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+  ],
+  "importPolicy": "merge-after-id-and-schema-review",
+  "sourceDefinition": "영상과 자연어 지시를 함께 해석하여 로봇의 동작 제어 명령을 출력하는 멀티모달 모델.",
+  "relatedSourceIds": [
+    "AI-012",
+    "AI-016",
+    "AI-070"
+  ],
+  "diagramType": "branching",
+  "drawingSteps": [
+    "영상→VLA",
+    "언어→VLA→행동 출력→로봇 제어"
+  ],
+  "drawingTimeSeconds": 40,
+  "mnemonic": "영언행제",
+  "mnemonicDetail": [
+    "영상",
+    "언어",
+    "행동 출력",
+    "제어"
+  ],
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+}

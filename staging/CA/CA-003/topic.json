@@ -1,0 +1,24 @@
+{
+  "id": "CA-003",
+  "sourceId": "CA-003",
+  "domain": "CA",
+  "title": "RISC (Reduced Instruction Set Computer)",
+  "english": "",
+  "definition": "명령어의 종류를 적게 하고 내부 회로를 단순하게 만들어 각각의 명령어를 고속으로 실행할 수 있도록 하는 구조.",
+  "sourceDefinition": "명령어의 종류를 적게 하고 내부 회로를 단순하게 만들어 각각의 명령어를 고속으로 실행할 수 있도록 하는 구조.",
+  "keywords": [],
+  "diagrams": [],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "CA-003",
+      "type": "uploaded-study-note"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "source-only"
+}

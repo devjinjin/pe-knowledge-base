@@ -1,0 +1,38 @@
+{
+  "id": "AI-119",
+  "sourceId": "AI-119",
+  "domain": "AI",
+  "title": "생성형 인공지능 서비스 이용자 보호 가이드라인",
+  "english": "",
+  "definition": "AI 서비스의 고지·위험 대응·불법·유해정보 예방·이용자 보호 등을 안내하는 실무 지침.",
+  "sourceDefinition": "AI 서비스의 고지·위험 대응·불법·유해정보 예방·이용자 보호 등을 안내하는 실무 지침.",
+  "keywords": [],
+  "diagrams": [
+    {
+      "title": "생성형 인공지능 서비스 이용자 보호 가이드라인 구성도",
+      "file": "architecture.svg",
+      "alt": "AI 서비스/이용자 접점 | 이용 안내/AI 활용 사실 고지 | 예방 조치/불법·유해정보 점검 | 위험 대응/문제 접수·조치 | 이용자 보호/안전한 이용 지원"
+    }
+  ],
+  "components": [],
+  "comparisons": [],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "references": [
+    {
+      "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
+      "locator": "AI-119",
+      "type": "uploaded-study-note"
+    },
+    {
+      "title": "방송통신위원회 — 생성형 인공지능 서비스 이용자 보호 가이드라인 발표",
+      "url": "https://www.kcc.go.kr/download.do?fileSeq=60666",
+      "type": "external-reference"
+    }
+  ],
+  "contentStatus": "definition-only",
+  "verificationStatus": "partial-external-review",
+  "verificationNotes": [
+    "방송통신위원회 발표 자료를 참고했다. 구성도는 이용자 고지와 위험 예방·대응을 요약한다."
+  ]
+}
