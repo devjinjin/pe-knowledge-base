@@ -1,0 +1,106 @@
+{
+  "id": "DS-005",
+  "sourceId": "DS-005",
+  "domain": "DS",
+  "title": "오토 스케일링(Auto-Scaling)",
+  "english": "Auto Scaling",
+  "definition": "수요·자원 지표에 따라 처리 용량을 조절하여 성능 목표와 비용을 균형 있게 관리한다.",
+  "sourceDefinition": "수요·자원 지표에 따라 처리 용량을 조절하여 성능 목표와 비용을 균형 있게 관리한다.",
+  "background": "CPU·큐 길이·요청률",
+  "purpose": "지연·비용 지표 재관측",
+  "summary": "큐 길이가 여러 기간 임계값을 넘으면 복제본을 늘리고 안정화 기간 후 축소한다.",
+  "keywords": [
+    "관측",
+    "증설",
+    "축소",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "오토 스케일링(Auto-Scaling) 구성도",
+      "file": "architecture.svg",
+      "alt": "관측 ? 증설 (목표 초과) / 관측 ? 축소 (낮은 수요 지속) / 증설 ? 검증 / 축소 ? 검증 / 큐 길이가 여러 기간 임계값을 넘으면 복제본을 늘리고 안정화 기간 후 축소한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "관측",
+      "description": "CPU·큐 길이·요청률"
+    },
+    {
+      "category": "02",
+      "element": "증설",
+      "description": "상한과 용량 부족 확인"
+    },
+    {
+      "category": "03",
+      "element": "축소",
+      "description": "안정화와 하한 확인"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "지연·비용 지표 재관측"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "수평 확장",
+        "수직 확장"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "인스턴스 수 변경",
+          "인스턴스 자원 크기 변경"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "인스턴스 수 변경"
+  ],
+  "limitations": [
+    "콜드 스타트, 진동, 쿼터 및 저장소 병목이 효과를 제한한다."
+  ],
+  "mnemonic": "관증축검",
+  "mnemonicDetail": [
+    "관측",
+    "증설",
+    "축소",
+    "검증"
+  ],
+  "drawingSteps": [
+    "관측 ? 증설 (목표 초과)",
+    "관측 ? 축소 (낮은 수요 지속)",
+    "증설 ? 검증",
+    "축소 ? 검증",
+    "큐 길이가 여러 기간 임계값을 넘으면 복제본을 늘리고 안정화 기간 후 축소한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "오토 스케일링(Auto-Scaling)",
+      "type": "user-request"
+    },
+    {
+      "title": "Horizontal Pod Autoscaling",
+      "url": "https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 5
+}

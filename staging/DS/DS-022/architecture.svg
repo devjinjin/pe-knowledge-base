@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">자율주행자동차의 자율주행기술 단계 및 핵심기술 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">자율주행자동차의 자율주행기술 단계 및 핵심기술 구성도</text>
+<path d="M274 153.0L466 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 235.0L466 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 194.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="122.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="143.0" text-anchor="middle" font-size="17">인지</text>
+<text x="164" y="162.0" text-anchor="middle" font-size="13">센서 융합과 객체 추적</text>
+<rect x="54" y="204.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="164" y="225.0" text-anchor="middle" font-size="17">측위</text>
+<text x="164" y="244.0" text-anchor="middle" font-size="13">지도·관성 데이터 연계</text>
+<rect x="469" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="184.0" text-anchor="middle" font-size="17">계획·제어</text>
+<text x="579" y="203.0" text-anchor="middle" font-size="13">경로 결정과 차량 조작</text>
+<rect x="884" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="184.0" text-anchor="middle" font-size="17">안전</text>
+<text x="994" y="203.0" text-anchor="middle" font-size="13">ODD·대체 대응 확인</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">레벨 2에서는 운전자가 주행을 감독한다. 조건부 레벨 3은 시스템 운전 중 인수 요청에 대응할 사용자가 필요하다.</text>
+</g>
+</svg>

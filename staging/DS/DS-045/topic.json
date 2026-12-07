@@ -1,0 +1,98 @@
+{
+  "id": "DS-045",
+  "sourceId": "DS-045",
+  "domain": "DS",
+  "title": "RWA 토큰화 프로토콜",
+  "english": "Real-World Asset Tokenization Protocol",
+  "definition": "외부 자산 또는 이에 관한 권리를 디지털 토큰과 연결하고 발행·이전·상환과 규제 준수를 관리한다.",
+  "sourceDefinition": "외부 자산 또는 이에 관한 권리를 디지털 토큰과 연결하고 발행·이전·상환과 규제 준수를 관리한다.",
+  "background": "외부 자산·보관 관계",
+  "purpose": "오프체인 권리와 대사",
+  "summary": "채권 권리를 토큰화할 때 계약의 청구권자, 실물 보관 및 상환 기록을 장부와 대조한다.",
+  "keywords": [
+    "권리 확인",
+    "발행",
+    "유통",
+    "상환"
+  ],
+  "diagrams": [
+    {
+      "title": "RWA 토큰화 프로토콜 구성도",
+      "file": "architecture.svg",
+      "alt": "권리 확인 ? 발행 / 발행 ? 유통 / 유통 ? 상환 / 적용 예시: 채권 권리를 토큰화할 때 계약의 청구권자, 실물 보관 및 상환 기록을 장부와 대조한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "권리 확인",
+      "description": "외부 자산·보관 관계"
+    },
+    {
+      "category": "02",
+      "element": "발행",
+      "description": "토큰과 권리 조건 연결"
+    },
+    {
+      "category": "03",
+      "element": "유통",
+      "description": "자격과 이전 제약 적용"
+    },
+    {
+      "category": "04",
+      "element": "상환",
+      "description": "오프체인 권리와 대사"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "온체인 기록",
+        "외부 권리"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "토큰의 이전·상태",
+          "계약·법·실물 보관에 근거"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "토큰의 이전·상태"
+  ],
+  "limitations": [
+    "토큰 소유만으로 실물 소유권이 자동 이전되지는 않으며 책임과 상환 구조가 핵심이다."
+  ],
+  "mnemonic": "권발유상",
+  "mnemonicDetail": [
+    "권리 확인",
+    "발행",
+    "유통",
+    "상환"
+  ],
+  "drawingSteps": [
+    "권리 확인 ? 발행",
+    "발행 ? 유통",
+    "유통 ? 상환",
+    "채권 권리를 토큰화할 때 계약의 청구권자, 실물 보관 및 상환 기록을 장부와 대조한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "RWA 토큰화 프로토콜",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 45
+}

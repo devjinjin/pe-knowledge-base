@@ -1,0 +1,98 @@
+{
+  "id": "DS-014",
+  "sourceId": "DS-014",
+  "domain": "DS",
+  "title": "CNAPP",
+  "english": "Cloud Native Application Protection Platform",
+  "definition": "개발부터 운영까지 구성 위험·권한·워크로드 위협·취약점을 연계하는 클라우드 네이티브 보안 제품군이다.",
+  "sourceDefinition": "개발부터 운영까지 구성 위험·권한·워크로드 위협·취약점을 연계하는 클라우드 네이티브 보안 제품군이다.",
+  "background": "이미지·IaC·공급망 점검",
+  "purpose": "노출과 영향 결합",
+  "summary": "취약 이미지가 실제로 외부 경로에 노출되고 과다 권한을 갖는지 연결해 우선 조치한다.",
+  "keywords": [
+    "개발",
+    "구성",
+    "런타임",
+    "우선순위"
+  ],
+  "diagrams": [
+    {
+      "title": "CNAPP 구성도",
+      "file": "architecture.svg",
+      "alt": "개발 ? 우선순위 / 구성 ? 우선순위 / 런타임 ? 우선순위 / 적용 예시: 취약 이미지가 실제로 외부 경로에 노출되고 과다 권한을 갖는지 연결해 우선 조치한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "개발",
+      "description": "이미지·IaC·공급망 점검"
+    },
+    {
+      "category": "02",
+      "element": "구성",
+      "description": "공개 범위와 권한 검토"
+    },
+    {
+      "category": "03",
+      "element": "런타임",
+      "description": "실행 위협·이상 탐지"
+    },
+    {
+      "category": "04",
+      "element": "우선순위",
+      "description": "노출과 영향 결합"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CSPM",
+        "CNAPP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "클라우드 설정 점검",
+          "개발·구성·실행 신호 연계"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "클라우드 설정 점검"
+  ],
+  "limitations": [
+    "제품마다 범위와 연동이 다르고 사고 조치 책임은 별도로 정한다."
+  ],
+  "mnemonic": "개구런우",
+  "mnemonicDetail": [
+    "개발",
+    "구성",
+    "런타임",
+    "우선순위"
+  ],
+  "drawingSteps": [
+    "개발 ? 우선순위",
+    "구성 ? 우선순위",
+    "런타임 ? 우선순위",
+    "취약 이미지가 실제로 외부 경로에 노출되고 과다 권한을 갖는지 연결해 우선 조치한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "CNAPP",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 14
+}

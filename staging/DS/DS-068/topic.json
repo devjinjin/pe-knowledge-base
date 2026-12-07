@@ -1,0 +1,99 @@
+{
+  "id": "DS-068",
+  "sourceId": "DS-068",
+  "domain": "DS",
+  "title": "스마트 팜(Smart Farm)",
+  "english": "Smart Farm",
+  "definition": "농축산 환경을 센서로 관측하고 데이터 분석·자동제어로 생산성·품질과 자원 사용을 개선한다.",
+  "sourceDefinition": "농축산 환경을 센서로 관측하고 데이터 분석·자동제어로 생산성·품질과 자원 사용을 개선한다.",
+  "background": "온도·수분·양액 측정",
+  "purpose": "생육·에너지 측정 검증",
+  "summary": "토양 수분이 작물별 기준에 미달하면 관수하고 누수나 센서 오류는 운영자에게 알린다.",
+  "keywords": [
+    "감지",
+    "판단",
+    "제어",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "스마트 팜(Smart Farm) 구성도",
+      "file": "architecture.svg",
+      "alt": "감지 ? 판단 / 판단 ? 제어 / 제어 ? 환류 / 생육 결과와 오작동을 다음 제어 기준에 반영 / 토양 수분이 작물별 기준에 미달하면 관수하고 누수나 센서 오류는 운영자에게 알린다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "감지",
+      "description": "온도·수분·양액 측정"
+    },
+    {
+      "category": "02",
+      "element": "판단",
+      "description": "재배 기준과 조건 비교"
+    },
+    {
+      "category": "03",
+      "element": "제어",
+      "description": "관수·환기 등 실행"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "생육·에너지 측정 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "자동화",
+        "지능화"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정해진 조건에 따른 설비 동작",
+          "데이터로 제어 조건 개선"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정해진 조건에 따른 설비 동작"
+  ],
+  "limitations": [
+    "작물별 환경 차이와 현장 네트워크 단절에도 안전하게 운영해야 한다."
+  ],
+  "mnemonic": "감판제환",
+  "mnemonicDetail": [
+    "감지",
+    "판단",
+    "제어",
+    "환류"
+  ],
+  "drawingSteps": [
+    "감지 ? 판단",
+    "판단 ? 제어",
+    "제어 ? 환류",
+    "생육 결과와 오작동을 다음 제어 기준에 반영",
+    "토양 수분이 작물별 기준에 미달하면 관수하고 누수나 센서 오류는 운영자에게 알린다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "스마트 팜(Smart Farm)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 68
+}

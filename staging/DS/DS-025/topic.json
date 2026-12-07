@@ -1,0 +1,98 @@
+{
+  "id": "DS-025",
+  "sourceId": "DS-025",
+  "domain": "DS",
+  "title": "소프트웨어 정의 차량",
+  "english": "Software-Defined Vehicle",
+  "definition": "차량 기능을 소프트웨어 중심으로 설계하고 공통 플랫폼 및 OTA로 수명주기 동안 기능과 품질을 관리한다.",
+  "sourceDefinition": "차량 기능을 소프트웨어 중심으로 설계하고 공통 플랫폼 및 OTA로 수명주기 동안 기능과 품질을 관리한다.",
+  "background": "센서·연산·차량 네트워크",
+  "purpose": "검증·OTA·롤백",
+  "summary": "기능 업데이트는 서명과 호환성을 확인하고 장애 발생 시 검증된 버전으로 복구한다.",
+  "keywords": [
+    "기반",
+    "플랫폼",
+    "기능",
+    "수명주기"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 정의 차량 구성도",
+      "file": "architecture.svg",
+      "alt": "기반 ? 플랫폼 / 플랫폼 ? 기능 / 기능 ? 수명주기 / 적용 예시: 기능 업데이트는 서명과 호환성을 확인하고 장애 발생 시 검증된 버전으로 복구한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기반",
+      "description": "센서·연산·차량 네트워크"
+    },
+    {
+      "category": "02",
+      "element": "플랫폼",
+      "description": "미들웨어·추상화·분리"
+    },
+    {
+      "category": "03",
+      "element": "기능",
+      "description": "차량 서비스와 앱"
+    },
+    {
+      "category": "04",
+      "element": "수명주기",
+      "description": "검증·OTA·롤백"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "분산 ECU",
+        "SDV"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기능별 제어기 중심",
+          "소프트웨어 플랫폼과 지속 업데이트 중심"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기능별 제어기 중심"
+  ],
+  "limitations": [
+    "중앙화가 필수 조건은 아니다. 안전과 보안 영역의 분리 및 변경 검증이 중요하다."
+  ],
+  "mnemonic": "기플기수",
+  "mnemonicDetail": [
+    "기반",
+    "플랫폼",
+    "기능",
+    "수명주기"
+  ],
+  "drawingSteps": [
+    "기반 ? 플랫폼",
+    "플랫폼 ? 기능",
+    "기능 ? 수명주기",
+    "기능 업데이트는 서명과 호환성을 확인하고 장애 발생 시 검증된 버전으로 복구한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "소프트웨어 정의 차량",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 25
+}

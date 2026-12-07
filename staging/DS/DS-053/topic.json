@@ -1,0 +1,98 @@
+{
+  "id": "DS-053",
+  "sourceId": "DS-053",
+  "domain": "DS",
+  "title": "앰비언트 인비저블 인텔리전스",
+  "english": "Ambient Invisible Intelligence",
+  "definition": "환경에 내장된 센서와 태그가 제한된 사용자 개입으로 주변 자산 상태와 맥락을 관측하는 기술 동향이다.",
+  "sourceDefinition": "환경에 내장된 센서와 태그가 제한된 사용자 개입으로 주변 자산 상태와 맥락을 관측하는 기술 동향이다.",
+  "background": "자산과 상태 관측",
+  "purpose": "필요한 때만 알림·조치",
+  "summary": "유통 상품의 상태 변화를 수집해 공급망 담당자에게 조건 위반 시점만 알려준다.",
+  "keywords": [
+    "환경",
+    "연결",
+    "해석",
+    "서비스"
+  ],
+  "diagrams": [
+    {
+      "title": "앰비언트 인비저블 인텔리전스 구성도",
+      "file": "architecture.svg",
+      "alt": "환경 ? 연결 / 연결 ? 해석 / 해석 ? 서비스 / 적용 예시: 유통 상품의 상태 변화를 수집해 공급망 담당자에게 조건 위반 시점만 알려준다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "환경",
+      "description": "자산과 상태 관측"
+    },
+    {
+      "category": "02",
+      "element": "연결",
+      "description": "태그·센서 정보 수집"
+    },
+    {
+      "category": "03",
+      "element": "해석",
+      "description": "상태와 상황 맥락 추정"
+    },
+    {
+      "category": "04",
+      "element": "서비스",
+      "description": "필요한 때만 알림·조치"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Ambient IoT",
+        "Invisible Intelligence"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "저전력 연결 기술의 관점",
+          "관측 맥락과 업무 활용 관점"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "저전력 연결 기술의 관점"
+  ],
+  "limitations": [
+    "장치가 잘 드러나지 않아도 투명성, 고지, 적절한 수집 범위가 필요하다."
+  ],
+  "mnemonic": "환연해서",
+  "mnemonicDetail": [
+    "환경",
+    "연결",
+    "해석",
+    "서비스"
+  ],
+  "drawingSteps": [
+    "환경 ? 연결",
+    "연결 ? 해석",
+    "해석 ? 서비스",
+    "유통 상품의 상태 변화를 수집해 공급망 담당자에게 조건 위반 시점만 알려준다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "앰비언트 인비저블 인텔리전스",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 53
+}

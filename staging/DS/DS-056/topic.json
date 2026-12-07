@@ -1,0 +1,99 @@
+{
+  "id": "DS-056",
+  "sourceId": "DS-056",
+  "domain": "DS",
+  "title": "인터미턴트 컴퓨팅",
+  "english": "Intermittent Computing",
+  "definition": "수확 에너지처럼 전원이 반복적으로 끊기는 장치에서 작업 상태를 저장하고 재시작해 진행을 이어가는 방식이다.",
+  "sourceDefinition": "수확 에너지처럼 전원이 반복적으로 끊기는 장치에서 작업 상태를 저장하고 재시작해 진행을 이어가는 방식이다.",
+  "background": "수확·축적과 전원 감시",
+  "purpose": "비휘발 상태로 재시작",
+  "summary": "전력 부족 직전 측정 처리 단계를 비휘발 메모리에 기록한 뒤 전원 회복 시 다음 실행 위치를 복원한다.",
+  "keywords": [
+    "에너지",
+    "실행",
+    "중단",
+    "복구"
+  ],
+  "diagrams": [
+    {
+      "title": "인터미턴트 컴퓨팅 구성도",
+      "file": "architecture.svg",
+      "alt": "에너지 ? 실행 / 실행 ? 중단 / 중단 ? 복구 / 에너지 회복 뒤 마지막 일관 상태부터 실행 재개 / 전력 부족 직전 측정 처리 단계를 비휘발 메모리에 기록한 뒤 전원 회복 시 다음 실행 위치를 복원한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "에너지",
+      "description": "수확·축적과 전원 감시"
+    },
+    {
+      "category": "02",
+      "element": "실행",
+      "description": "작은 작업과 상태 계산"
+    },
+    {
+      "category": "03",
+      "element": "중단",
+      "description": "체크포인트·일관성 유지"
+    },
+    {
+      "category": "04",
+      "element": "복구",
+      "description": "비휘발 상태로 재시작"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "체크포인트",
+        "작업 트랜잭션"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "실행 상태 저장·재개",
+          "작업 단위에서 일관성 보장"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "실행 상태 저장·재개"
+  ],
+  "limitations": [
+    "체크포인트 자체의 비용과 외부 전송의 중복 효과를 관리한다."
+  ],
+  "mnemonic": "에실중복",
+  "mnemonicDetail": [
+    "에너지",
+    "실행",
+    "중단",
+    "복구"
+  ],
+  "drawingSteps": [
+    "에너지 ? 실행",
+    "실행 ? 중단",
+    "중단 ? 복구",
+    "에너지 회복 뒤 마지막 일관 상태부터 실행 재개",
+    "전력 부족 직전 측정 처리 단계를 비휘발 메모리에 기록한 뒤 전원 회복 시 다음 실행 위치를 복원한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "인터미턴트 컴퓨팅",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 56
+}

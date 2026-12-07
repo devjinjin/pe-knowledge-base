@@ -1,0 +1,98 @@
+{
+  "id": "DS-080",
+  "sourceId": "DS-080",
+  "domain": "DS",
+  "title": "QKDaaS",
+  "english": "Quantum Key Distribution as a Service",
+  "definition": "양자 키 분배 링크와 키 관리·연계를 외부 서비스 형태로 제공해 고객 암호 장비가 키를 사용할 수 있도록 한다.",
+  "sourceDefinition": "양자 키 분배 링크와 키 관리·연계를 외부 서비스 형태로 제공해 고객 암호 장비가 키를 사용할 수 있도록 한다.",
+  "background": "키 후보와 오류율 확인",
+  "purpose": "암호 장비에 키 제공",
+  "summary": "두 기관의 장비가 동일한 키 식별자를 확인해 연결을 보호하고 키 생성 실패 시 승인된 대안을 사용한다.",
+  "keywords": [
+    "양자 링크",
+    "고전 채널",
+    "키 관리",
+    "응용"
+  ],
+  "diagrams": [
+    {
+      "title": "QKDaaS 구성도",
+      "file": "architecture.svg",
+      "alt": "양자 링크 ? 고전 채널 / 고전 채널 ? 키 관리 / 키 관리 ? 응용 / 적용 예시: 두 기관의 장비가 동일한 키 식별자를 확인해 연결을 보호하고 키 생성 실패 시 승인된 대안을 사용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "양자 링크",
+      "description": "키 후보와 오류율 확인"
+    },
+    {
+      "category": "02",
+      "element": "고전 채널",
+      "description": "인증·오류정정·증폭"
+    },
+    {
+      "category": "03",
+      "element": "키 관리",
+      "description": "키 ID·용도·수명"
+    },
+    {
+      "category": "04",
+      "element": "응용",
+      "description": "암호 장비에 키 제공"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "QKD",
+        "QKDaaS"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "키를 분배하는 기술",
+          "링크·키 운영을 서비스로 제공"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "키를 분배하는 기술"
+  ],
+  "limitations": [
+    "인증된 고전 채널과 장비 신뢰가 필요하고 통신 내용은 별도 암호가 보호한다."
+  ],
+  "mnemonic": "양고키응",
+  "mnemonicDetail": [
+    "양자 링크",
+    "고전 채널",
+    "키 관리",
+    "응용"
+  ],
+  "drawingSteps": [
+    "양자 링크 ? 고전 채널",
+    "고전 채널 ? 키 관리",
+    "키 관리 ? 응용",
+    "두 기관의 장비가 동일한 키 식별자를 확인해 연결을 보호하고 키 생성 실패 시 승인된 대안을 사용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "QKDaaS",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 80
+}

@@ -1,0 +1,99 @@
+{
+  "id": "DS-032",
+  "sourceId": "DS-032",
+  "domain": "DS",
+  "title": "디지털 성숙도(Digital Maturity)",
+  "english": "Digital Maturity",
+  "definition": "조직의 전략·인력·데이터·기술·프로세스가 지속적 디지털 가치 창출을 지원하는 역량 수준이다.",
+  "sourceDefinition": "조직의 전략·인력·데이터·기술·프로세스가 지속적 디지털 가치 창출을 지원하는 역량 수준이다.",
+  "background": "목표와 책임 확인",
+  "purpose": "격차와 개선 우선순위",
+  "summary": "시스템 도입 수를 세는 대신 데이터 사용·배포·고객 성과가 지속적으로 개선되는지 확인한다.",
+  "keywords": [
+    "전략",
+    "역량",
+    "운영",
+    "로드맵"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 성숙도(Digital Maturity) 구성도",
+      "file": "architecture.svg",
+      "alt": "전략 ? 역량 / 전략 ? 운영 / 역량 ? 로드맵 / 운영 ? 로드맵 / 적용 예시: 시스템 도입 수를 세는 대신 데이터 사용·배포·고객 성과가 지속적으로 개선되는지 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "전략",
+      "description": "목표와 책임 확인"
+    },
+    {
+      "category": "02",
+      "element": "역량",
+      "description": "인력·데이터·기술 평가"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "반복 가능한 절차 검증"
+    },
+    {
+      "category": "04",
+      "element": "로드맵",
+      "description": "격차와 개선 우선순위"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "준비도",
+        "성숙도"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "변화 시작 조건 평가",
+          "역량의 내재화와 반복 관리 수준"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "변화 시작 조건 평가"
+  ],
+  "limitations": [
+    "모델마다 단계가 다르므로 증거 기준과 평가 시점을 함께 기록한다."
+  ],
+  "mnemonic": "전역운로",
+  "mnemonicDetail": [
+    "전략",
+    "역량",
+    "운영",
+    "로드맵"
+  ],
+  "drawingSteps": [
+    "전략 ? 역량",
+    "전략 ? 운영",
+    "역량 ? 로드맵",
+    "운영 ? 로드맵",
+    "시스템 도입 수를 세는 대신 데이터 사용·배포·고객 성과가 지속적으로 개선되는지 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털 성숙도(Digital Maturity)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 32
+}

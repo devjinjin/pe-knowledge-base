@@ -1,0 +1,98 @@
+{
+  "id": "DS-008",
+  "sourceId": "DS-008",
+  "domain": "DS",
+  "title": "엣지컴퓨팅과 포그컴퓨팅",
+  "english": "Edge and Fog Computing",
+  "definition": "엣지는 데이터 발생지 가까이에서 처리하고 포그는 단말과 클라우드 사이의 분산 중간 층을 조직한다.",
+  "sourceDefinition": "엣지는 데이터 발생지 가까이에서 처리하고 포그는 단말과 클라우드 사이의 분산 중간 층을 조직한다.",
+  "background": "센서에서 데이터 생성",
+  "purpose": "장기 저장과 학습",
+  "summary": "카메라가 현장에서 위험을 감지하고 게이트웨이는 여러 카메라의 사건만 모아 중앙에 보낸다.",
+  "keywords": [
+    "단말",
+    "엣지",
+    "포그",
+    "클라우드"
+  ],
+  "diagrams": [
+    {
+      "title": "엣지컴퓨팅과 포그컴퓨팅 구성도",
+      "file": "architecture.svg",
+      "alt": "단말 ? 엣지 / 엣지 ? 포그 / 포그 ? 클라우드 / 적용 예시: 카메라가 현장에서 위험을 감지하고 게이트웨이는 여러 카메라의 사건만 모아 중앙에 보낸다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "단말",
+      "description": "센서에서 데이터 생성"
+    },
+    {
+      "category": "02",
+      "element": "엣지",
+      "description": "초저지연 필터·추론"
+    },
+    {
+      "category": "03",
+      "element": "포그",
+      "description": "게이트웨이 수집·집계"
+    },
+    {
+      "category": "04",
+      "element": "클라우드",
+      "description": "장기 저장과 학습"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "엣지",
+        "포그"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "발생지 가까이 실행",
+          "중간 노드·계층이 협력"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "발생지 가까이 실행"
+  ],
+  "limitations": [
+    "중간 층의 정의가 문헌별로 겹치므로 배치와 관리 범위를 명시한다."
+  ],
+  "mnemonic": "단엣포클",
+  "mnemonicDetail": [
+    "단말",
+    "엣지",
+    "포그",
+    "클라우드"
+  ],
+  "drawingSteps": [
+    "단말 ? 엣지",
+    "엣지 ? 포그",
+    "포그 ? 클라우드",
+    "카메라가 현장에서 위험을 감지하고 게이트웨이는 여러 카메라의 사건만 모아 중앙에 보낸다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "엣지컴퓨팅과 포그컴퓨팅",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 8
+}

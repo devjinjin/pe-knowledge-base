@@ -1,0 +1,98 @@
+{
+  "id": "DS-035",
+  "sourceId": "DS-035",
+  "domain": "DS",
+  "title": "에듀테크(EduTech)",
+  "english": "Education Technology",
+  "definition": "학습 플랫폼·콘텐츠·분석 기술로 교수·학습 과정과 피드백을 지원한다.",
+  "sourceDefinition": "학습 플랫폼·콘텐츠·분석 기술로 교수·학습 과정과 피드백을 지원한다.",
+  "background": "목표·평가 기준 설정",
+  "purpose": "교수자 조정과 지원",
+  "summary": "퀴즈 오답 유형으로 보충 자료를 제공하고 교사가 실제 이해 향상을 수업에서 확인한다.",
+  "keywords": [
+    "학습 설계",
+    "활동",
+    "분석",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "에듀테크(EduTech) 구성도",
+      "file": "architecture.svg",
+      "alt": "학습 설계 ? 활동 / 활동 ? 분석 / 분석 ? 환류 / 적용 예시: 퀴즈 오답 유형으로 보충 자료를 제공하고 교사가 실제 이해 향상을 수업에서 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "학습 설계",
+      "description": "목표·평가 기준 설정"
+    },
+    {
+      "category": "02",
+      "element": "활동",
+      "description": "콘텐츠·과제·협업 제공"
+    },
+    {
+      "category": "03",
+      "element": "분석",
+      "description": "수행·이해도 관측"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "교수자 조정과 지원"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "LMS",
+        "적응형 학습"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "운영·과제·기록 중심",
+          "수행에 따라 경로 조정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "운영·과제·기록 중심"
+  ],
+  "limitations": [
+    "성과 검증, 학생 개인정보, 접근성과 기술 접근 격차를 고려한다."
+  ],
+  "mnemonic": "학활분환",
+  "mnemonicDetail": [
+    "학습 설계",
+    "활동",
+    "분석",
+    "환류"
+  ],
+  "drawingSteps": [
+    "학습 설계 ? 활동",
+    "활동 ? 분석",
+    "분석 ? 환류",
+    "퀴즈 오답 유형으로 보충 자료를 제공하고 교사가 실제 이해 향상을 수업에서 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "에듀테크(EduTech)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 35
+}

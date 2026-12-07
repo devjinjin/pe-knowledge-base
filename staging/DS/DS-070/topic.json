@@ -1,0 +1,99 @@
+{
+  "id": "DS-070",
+  "sourceId": "DS-070",
+  "domain": "DS",
+  "title": "스마트시티 데이터 거버넌스",
+  "english": "Smart City Data Governance",
+  "definition": "도시 데이터의 책임·품질·표준·공유·보호 규칙을 여러 기관과 시민 서비스에 적용하는 체계다.",
+  "sourceDefinition": "도시 데이터의 책임·품질·표준·공유·보호 규칙을 여러 기관과 시민 서비스에 적용하는 체계다.",
+  "background": "수집·관리 책임 지정",
+  "purpose": "오남용·공개 성과 확인",
+  "summary": "교통 데이터 공개 시 위치 정밀도와 재식별 위험을 점검하고 기관별 갱신 책임을 지정한다.",
+  "keywords": [
+    "역할",
+    "품질",
+    "공유",
+    "감사"
+  ],
+  "diagrams": [
+    {
+      "title": "스마트시티 데이터 거버넌스 구성도",
+      "file": "architecture.svg",
+      "alt": "역할 ? 품질 / 역할 ? 공유 / 품질 ? 감사 / 공유 ? 감사 / 적용 예시: 교통 데이터 공개 시 위치 정밀도와 재식별 위험을 점검하고 기관별 갱신 책임을 지정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "역할",
+      "description": "수집·관리 책임 지정"
+    },
+    {
+      "category": "02",
+      "element": "품질",
+      "description": "표준과 이력·정합성 검증"
+    },
+    {
+      "category": "03",
+      "element": "공유",
+      "description": "목적·권한·이용 조건"
+    },
+    {
+      "category": "04",
+      "element": "감사",
+      "description": "오남용·공개 성과 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "거버넌스",
+        "데이터 플랫폼"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "규칙·책임·의사결정",
+          "규칙을 실행하는 기반"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "규칙·책임·의사결정"
+  ],
+  "limitations": [
+    "기관 간 권한과 시민 의견 반영, 데이터의 변경·폐기 책임을 함께 관리한다."
+  ],
+  "mnemonic": "역품공감",
+  "mnemonicDetail": [
+    "역할",
+    "품질",
+    "공유",
+    "감사"
+  ],
+  "drawingSteps": [
+    "역할 ? 품질",
+    "역할 ? 공유",
+    "품질 ? 감사",
+    "공유 ? 감사",
+    "교통 데이터 공개 시 위치 정밀도와 재식별 위험을 점검하고 기관별 갱신 책임을 지정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "스마트시티 데이터 거버넌스",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 70
+}

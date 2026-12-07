@@ -1,0 +1,106 @@
+{
+  "id": "DS-019",
+  "sourceId": "DS-019",
+  "domain": "DS",
+  "title": "FinOps(Financial Operations)",
+  "english": "FinOps",
+  "definition": "제품·엔지니어링·재무 팀이 기술 사용 비용과 사업 가치를 연결해 협업하는 운영 체계다.",
+  "sourceDefinition": "제품·엔지니어링·재무 팀이 기술 사용 비용과 사업 가치를 연결해 협업하는 운영 체계다.",
+  "background": "사용량·비용 배분",
+  "purpose": "단위 경제성과 효과 검증",
+  "summary": "서비스별 요청당 비용을 측정해 낭비 자원을 줄이고 성능 목표를 보는 팀과 효과를 확인한다.",
+  "keywords": [
+    "정보",
+    "최적화",
+    "운영",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "FinOps(Financial Operations) 구성도",
+      "file": "architecture.svg",
+      "alt": "정보 ? 최적화 / 최적화 ? 운영 / 운영 ? 환류 / 단위 비용과 가치 성과를 다시 배분·최적화에 반영 / 서비스별 요청당 비용을 측정해 낭비 자원을 줄이고 성능 목표를 보는 팀과 효과를 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정보",
+      "description": "사용량·비용 배분"
+    },
+    {
+      "category": "02",
+      "element": "최적화",
+      "description": "사용·요율 대안 비교"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "예산·책임·정책 실행"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "단위 경제성과 효과 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "비용 최적화",
+        "FinOps"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "사용량·단가 개선",
+          "비용 책임·가치·지속 운영"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "사용량·단가 개선"
+  ],
+  "limitations": [
+    "비용만 줄이다 가용성과 제품 가치를 해치지 않도록 서비스 지표를 함께 본다."
+  ],
+  "mnemonic": "정최운환",
+  "mnemonicDetail": [
+    "정보",
+    "최적화",
+    "운영",
+    "환류"
+  ],
+  "drawingSteps": [
+    "정보 ? 최적화",
+    "최적화 ? 운영",
+    "운영 ? 환류",
+    "단위 비용과 가치 성과를 다시 배분·최적화에 반영",
+    "서비스별 요청당 비용을 측정해 낭비 자원을 줄이고 성능 목표를 보는 팀과 효과를 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "FinOps(Financial Operations)",
+      "type": "user-request"
+    },
+    {
+      "title": "FinOps Framework",
+      "url": "https://www.finops.org/framework/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 19
+}

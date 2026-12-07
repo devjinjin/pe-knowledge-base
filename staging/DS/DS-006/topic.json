@@ -1,0 +1,99 @@
+{
+  "id": "DS-006",
+  "sourceId": "DS-006",
+  "domain": "DS",
+  "title": "멀티 클라우드(Multi-Cloud)",
+  "english": "Multi-Cloud",
+  "definition": "둘 이상의 클라우드 제공자 서비스를 사용하고 업무별 배치와 공통 운영 정책을 관리하는 전략이다.",
+  "sourceDefinition": "둘 이상의 클라우드 제공자 서비스를 사용하고 업무별 배치와 공통 운영 정책을 관리하는 전략이다.",
+  "background": "비용·지역·종속성 기준",
+  "purpose": "신원·로그·비용 통합",
+  "summary": "특정 분석 서비스와 기존 고객 시스템을 다른 사업자에 배치하고 각각의 장애 범위를 확인한다.",
+  "keywords": [
+    "정책",
+    "클라우드 A",
+    "클라우드 B",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "멀티 클라우드(Multi-Cloud) 구성도",
+      "file": "architecture.svg",
+      "alt": "정책 ? 클라우드 A / 정책 ? 클라우드 B / 클라우드 A ? 운영 / 클라우드 B ? 운영 / 적용 예시: 특정 분석 서비스와 기존 고객 시스템을 다른 사업자에 배치하고 각각의 장애 범위를 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정책",
+      "description": "비용·지역·종속성 기준"
+    },
+    {
+      "category": "02",
+      "element": "클라우드 A",
+      "description": "핵심 워크로드 배치"
+    },
+    {
+      "category": "03",
+      "element": "클라우드 B",
+      "description": "다른 서비스 선택"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "신원·로그·비용 통합"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "멀티 클라우드",
+        "하이브리드"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "여러 공급자 사용",
+          "온프레미스와 클라우드 결합"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "여러 공급자 사용"
+  ],
+  "limitations": [
+    "공급자를 늘려도 동일 장애 의존성이 제거되지는 않는다."
+  ],
+  "mnemonic": "정클클운",
+  "mnemonicDetail": [
+    "정책",
+    "클라우드 A",
+    "클라우드 B",
+    "운영"
+  ],
+  "drawingSteps": [
+    "정책 ? 클라우드 A",
+    "정책 ? 클라우드 B",
+    "클라우드 A ? 운영",
+    "클라우드 B ? 운영",
+    "특정 분석 서비스와 기존 고객 시스템을 다른 사업자에 배치하고 각각의 장애 범위를 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "멀티 클라우드(Multi-Cloud)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 6
+}

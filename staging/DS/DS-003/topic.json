@@ -1,0 +1,105 @@
+{
+  "id": "DS-003",
+  "sourceId": "DS-003",
+  "domain": "DS",
+  "title": "도커(Docker)",
+  "english": "Docker",
+  "definition": "애플리케이션과 의존성을 이미지로 패키징하고 런타임에서 컨테이너로 실행하는 도구 체계다.",
+  "sourceDefinition": "애플리케이션과 의존성을 이미지로 패키징하고 런타임에서 컨테이너로 실행하는 도구 체계다.",
+  "background": "Dockerfile과 빌드 입력",
+  "purpose": "컨테이너와 볼륨 실행",
+  "summary": "CI가 이미지를 빌드해 레지스트리에 배포하면 운영은 확인된 다이제스트로 동일한 이미지를 실행한다.",
+  "keywords": [
+    "정의",
+    "이미지",
+    "레지스트리",
+    "런타임"
+  ],
+  "diagrams": [
+    {
+      "title": "도커(Docker) 구성도",
+      "file": "architecture.svg",
+      "alt": "정의 ? 이미지 / 이미지 ? 레지스트리 / 레지스트리 ? 런타임 / 적용 예시: CI가 이미지를 빌드해 레지스트리에 배포하면 운영은 확인된 다이제스트로 동일한 이미지를 실행한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정의",
+      "description": "Dockerfile과 빌드 입력"
+    },
+    {
+      "category": "02",
+      "element": "이미지",
+      "description": "읽기 전용 계층 구성"
+    },
+    {
+      "category": "03",
+      "element": "레지스트리",
+      "description": "버전과 해시 관리"
+    },
+    {
+      "category": "04",
+      "element": "런타임",
+      "description": "컨테이너와 볼륨 실행"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "이미지",
+        "컨테이너"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "배포 가능한 읽기 전용 원본",
+          "이미지에서 실행된 인스턴스"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "배포 가능한 읽기 전용 원본"
+  ],
+  "limitations": [
+    "영속 데이터는 볼륨으로 분리하고 이미지 출처와 최소권한을 검토한다."
+  ],
+  "mnemonic": "정이레런",
+  "mnemonicDetail": [
+    "정의",
+    "이미지",
+    "레지스트리",
+    "런타임"
+  ],
+  "drawingSteps": [
+    "정의 ? 이미지",
+    "이미지 ? 레지스트리",
+    "레지스트리 ? 런타임",
+    "CI가 이미지를 빌드해 레지스트리에 배포하면 운영은 확인된 다이제스트로 동일한 이미지를 실행한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "도커(Docker)",
+      "type": "user-request"
+    },
+    {
+      "title": "Docker Overview",
+      "url": "https://docs.docker.com/get-started/docker-overview/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 3
+}

@@ -1,0 +1,98 @@
+{
+  "id": "DS-038",
+  "sourceId": "DS-038",
+  "domain": "DS",
+  "title": "에이지테크(AgeTech)",
+  "english": "AgeTech",
+  "definition": "고령자의 건강·일상·이동·사회 참여를 지원하도록 설계된 기술과 서비스다.",
+  "sourceDefinition": "고령자의 건강·일상·이동·사회 참여를 지원하도록 설계된 기술과 서비스다.",
+  "background": "개인 능력·선호 조사",
+  "purpose": "독립성·오경보 평가",
+  "summary": "낙상 경보는 이용자의 의사에 따라 보호자에게 전달하고 오경보와 대응 지연을 시험한다.",
+  "keywords": [
+    "요구",
+    "접점",
+    "연계",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "에이지테크(AgeTech) 구성도",
+      "file": "architecture.svg",
+      "alt": "요구 ? 접점 / 접점 ? 연계 / 연계 ? 검증 / 적용 예시: 낙상 경보는 이용자의 의사에 따라 보호자에게 전달하고 오경보와 대응 지연을 시험한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구",
+      "description": "개인 능력·선호 조사"
+    },
+    {
+      "category": "02",
+      "element": "접점",
+      "description": "보조기기·쉬운 인터페이스"
+    },
+    {
+      "category": "03",
+      "element": "연계",
+      "description": "보호자·기관과 동의 관리"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "독립성·오경보 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "보조기술",
+        "에이지테크"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "특정 활동의 기능 보완",
+          "고령화 관련 생활 서비스 전반"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "특정 활동의 기능 보완"
+  ],
+  "limitations": [
+    "감시가 과도해지지 않도록 자율성, 동의와 대체 이용 수단을 보장한다."
+  ],
+  "mnemonic": "요접연검",
+  "mnemonicDetail": [
+    "요구",
+    "접점",
+    "연계",
+    "검증"
+  ],
+  "drawingSteps": [
+    "요구 ? 접점",
+    "접점 ? 연계",
+    "연계 ? 검증",
+    "낙상 경보는 이용자의 의사에 따라 보호자에게 전달하고 오경보와 대응 지연을 시험한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "에이지테크(AgeTech)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 38
+}

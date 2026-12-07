@@ -1,0 +1,98 @@
+{
+  "id": "DS-031",
+  "sourceId": "DS-031",
+  "domain": "DS",
+  "title": "디지털 리터러시(Digital Literacy)",
+  "english": "Digital Literacy",
+  "definition": "디지털 정보·기기를 활용해 정보를 찾고 평가·생산·소통하며 안전하고 책임 있게 참여하는 역량이다.",
+  "sourceDefinition": "디지털 정보·기기를 활용해 정보를 찾고 평가·생산·소통하며 안전하고 책임 있게 참여하는 역량이다.",
+  "background": "출처와 목적 확인",
+  "purpose": "권리·개인정보·보안 관리",
+  "summary": "생성형 AI 답변의 근거를 다른 자료에서 확인하고 개인정보의 입력 범위를 제한한다.",
+  "keywords": [
+    "탐색",
+    "평가",
+    "활용",
+    "보호"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 리터러시(Digital Literacy) 구성도",
+      "file": "architecture.svg",
+      "alt": "탐색 ? 평가 / 평가 ? 활용 / 활용 ? 보호 / 적용 예시: 생성형 AI 답변의 근거를 다른 자료에서 확인하고 개인정보의 입력 범위를 제한한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "탐색",
+      "description": "출처와 목적 확인"
+    },
+    {
+      "category": "02",
+      "element": "평가",
+      "description": "사실·편향·신뢰도 판단"
+    },
+    {
+      "category": "03",
+      "element": "활용",
+      "description": "협업·콘텐츠 생산"
+    },
+    {
+      "category": "04",
+      "element": "보호",
+      "description": "권리·개인정보·보안 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "기기 활용",
+        "리터러시"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "도구 조작 능력",
+          "비판적 판단과 사회적 참여 포함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "도구 조작 능력"
+  ],
+  "limitations": [
+    "이용 환경과 접근성, 연령과 언어에 맞는 학습 방식이 필요하다."
+  ],
+  "mnemonic": "탐평활보",
+  "mnemonicDetail": [
+    "탐색",
+    "평가",
+    "활용",
+    "보호"
+  ],
+  "drawingSteps": [
+    "탐색 ? 평가",
+    "평가 ? 활용",
+    "활용 ? 보호",
+    "생성형 AI 답변의 근거를 다른 자료에서 확인하고 개인정보의 입력 범위를 제한한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털 리터러시(Digital Literacy)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 31
+}

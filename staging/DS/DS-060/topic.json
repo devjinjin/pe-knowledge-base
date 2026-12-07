@@ -1,0 +1,98 @@
+{
+  "id": "DS-060",
+  "sourceId": "DS-060",
+  "domain": "DS",
+  "title": "AMR(Autonomous Mobile Robot)",
+  "english": "Autonomous Mobile Robot",
+  "definition": "센서와 지도, 경로 계획을 이용해 이동 작업을 스스로 수행하며 장애물과 운행 상황에 대응하는 로봇이다.",
+  "sourceDefinition": "센서와 지도, 경로 계획을 이용해 이동 작업을 스스로 수행하며 장애물과 운행 상황에 대응하는 로봇이다.",
+  "background": "주변 장애물·위치 추정",
+  "purpose": "정지·충돌 방지·재계획",
+  "summary": "창고 통로가 막히면 안전 조건을 유지하며 대체 경로를 찾고 불가능하면 정지한다.",
+  "keywords": [
+    "인지·측위",
+    "계획",
+    "제어",
+    "안전"
+  ],
+  "diagrams": [
+    {
+      "title": "AMR(Autonomous Mobile Robot) 구성도",
+      "file": "architecture.svg",
+      "alt": "인지·측위 ? 계획 / 계획 ? 제어 / 제어 ? 안전 / 적용 예시: 창고 통로가 막히면 안전 조건을 유지하며 대체 경로를 찾고 불가능하면 정지한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "인지·측위",
+      "description": "주변 장애물·위치 추정"
+    },
+    {
+      "category": "02",
+      "element": "계획",
+      "description": "목표와 이동 경로 결정"
+    },
+    {
+      "category": "03",
+      "element": "제어",
+      "description": "주행 속도와 회피"
+    },
+    {
+      "category": "04",
+      "element": "안전",
+      "description": "정지·충돌 방지·재계획"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "AGV",
+        "AMR"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정해진 유도 경로 중심",
+          "센서·지도 기반 동적 경로 판단"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정해진 유도 경로 중심"
+  ],
+  "limitations": [
+    "작업자 공유 구역에서 비상정지와 안전 속도를 검증한다."
+  ],
+  "mnemonic": "인계제안",
+  "mnemonicDetail": [
+    "인지·측위",
+    "계획",
+    "제어",
+    "안전"
+  ],
+  "drawingSteps": [
+    "인지·측위 ? 계획",
+    "계획 ? 제어",
+    "제어 ? 안전",
+    "창고 통로가 막히면 안전 조건을 유지하며 대체 경로를 찾고 불가능하면 정지한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "AMR(Autonomous Mobile Robot)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 60
+}

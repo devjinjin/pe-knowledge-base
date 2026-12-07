@@ -1,0 +1,99 @@
+{
+  "id": "DS-037",
+  "sourceId": "DS-037",
+  "domain": "DS",
+  "title": "기후테크",
+  "english": "Climate Technology",
+  "definition": "배출 감축 또는 기후 위험 적응을 지원하는 기술과 사업 모델이다.",
+  "sourceDefinition": "배출 감축 또는 기후 위험 적응을 지원하는 기술과 사업 모델이다.",
+  "background": "배출·위험 경계 정의",
+  "purpose": "성과와 부작용 검증",
+  "summary": "공장 에너지 최적화 사업은 기준선과 생산량 변동을 고려해 감축량을 산정한다.",
+  "keywords": [
+    "기준선",
+    "감축",
+    "적응",
+    "MRV"
+  ],
+  "diagrams": [
+    {
+      "title": "기후테크 구성도",
+      "file": "architecture.svg",
+      "alt": "기준선 ? 감축 / 기준선 ? 적응 / 감축 ? MRV / 적응 ? MRV / 적용 예시: 공장 에너지 최적화 사업은 기준선과 생산량 변동을 고려해 감축량을 산정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기준선",
+      "description": "배출·위험 경계 정의"
+    },
+    {
+      "category": "02",
+      "element": "감축",
+      "description": "효율·전력 전환·제거"
+    },
+    {
+      "category": "03",
+      "element": "적응",
+      "description": "예측·방재·회복력 지원"
+    },
+    {
+      "category": "04",
+      "element": "MRV",
+      "description": "성과와 부작용 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "감축",
+        "적응"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "배출원 감소·흡수 확대",
+          "피해와 취약성 감소"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "배출원 감소·흡수 확대"
+  ],
+  "limitations": [
+    "감축 주장의 추가성·이중계산과 전 과정 영향을 확인한다."
+  ],
+  "mnemonic": "기감적M",
+  "mnemonicDetail": [
+    "기준선",
+    "감축",
+    "적응",
+    "MRV"
+  ],
+  "drawingSteps": [
+    "기준선 ? 감축",
+    "기준선 ? 적응",
+    "감축 ? MRV",
+    "적응 ? MRV",
+    "공장 에너지 최적화 사업은 기준선과 생산량 변동을 고려해 감축량을 산정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "기후테크",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 37
+}

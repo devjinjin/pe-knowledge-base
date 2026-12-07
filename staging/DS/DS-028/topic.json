@@ -1,0 +1,98 @@
+{
+  "id": "DS-028",
+  "sourceId": "DS-028",
+  "domain": "DS",
+  "title": "MaaS(Mobility as a Service)",
+  "english": "Mobility as a Service",
+  "definition": "여러 교통수단을 통합하여 경로 안내, 예약, 결제와 여정 관리를 서비스로 제공한다.",
+  "sourceDefinition": "여러 교통수단을 통합하여 경로 안내, 예약, 결제와 여정 관리를 서비스로 제공한다.",
+  "background": "목적·시간·접근성 조건",
+  "purpose": "예약·결제·정산",
+  "summary": "버스와 공유 자전거를 잇는 여정을 추천하고 취소·환불은 공급자별 조건을 적용한다.",
+  "keywords": [
+    "수요",
+    "연계",
+    "구성",
+    "이용"
+  ],
+  "diagrams": [
+    {
+      "title": "MaaS(Mobility as a Service) 구성도",
+      "file": "architecture.svg",
+      "alt": "수요 ? 연계 / 연계 ? 구성 / 구성 ? 이용 / 적용 예시: 버스와 공유 자전거를 잇는 여정을 추천하고 취소·환불은 공급자별 조건을 적용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수요",
+      "description": "목적·시간·접근성 조건"
+    },
+    {
+      "category": "02",
+      "element": "연계",
+      "description": "노선·실시간·운임 데이터"
+    },
+    {
+      "category": "03",
+      "element": "구성",
+      "description": "다중 수단 여정 추천"
+    },
+    {
+      "category": "04",
+      "element": "이용",
+      "description": "예약·결제·정산"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "통합 조회",
+        "통합 이용"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "여정과 가격 정보 제공",
+          "예약·결제·정산까지 연계"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "여정과 가격 정보 제공"
+  ],
+  "limitations": [
+    "공급자 데이터 최신성과 환승 보장, 접근성 범위를 표시한다."
+  ],
+  "mnemonic": "수연구이",
+  "mnemonicDetail": [
+    "수요",
+    "연계",
+    "구성",
+    "이용"
+  ],
+  "drawingSteps": [
+    "수요 ? 연계",
+    "연계 ? 구성",
+    "구성 ? 이용",
+    "버스와 공유 자전거를 잇는 여정을 추천하고 취소·환불은 공급자별 조건을 적용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "MaaS(Mobility as a Service)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 28
+}

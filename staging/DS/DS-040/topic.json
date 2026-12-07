@@ -1,0 +1,98 @@
+{
+  "id": "DS-040",
+  "sourceId": "DS-040",
+  "domain": "DS",
+  "title": "블록체인 트릴레마",
+  "english": "Blockchain Trilemma",
+  "definition": "블록체인에서 탈중앙화·보안·확장성 목표가 설계에 따라 서로 제약할 수 있다는 분석 관점이다.",
+  "sourceDefinition": "블록체인에서 탈중앙화·보안·확장성 목표가 설계에 따라 서로 제약할 수 있다는 분석 관점이다.",
+  "background": "합의와 검증 비용 모델",
+  "purpose": "처리량·지연과 부하",
+  "summary": "블록 크기를 키우면 처리량이 늘 수 있으나 노드 자원 요구가 증가해 참여가 줄 수 있다.",
+  "keywords": [
+    "설계",
+    "탈중앙화",
+    "보안",
+    "확장성"
+  ],
+  "diagrams": [
+    {
+      "title": "블록체인 트릴레마 구성도",
+      "file": "architecture.svg",
+      "alt": "설계 ? 탈중앙화 / 설계 ? 보안 / 설계 ? 확장성 / 적용 예시: 블록 크기를 키우면 처리량이 늘 수 있으나 노드 자원 요구가 증가해 참여가 줄 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "설계",
+      "description": "합의와 검증 비용 모델"
+    },
+    {
+      "category": "02",
+      "element": "탈중앙화",
+      "description": "참여·노드 운영 장벽"
+    },
+    {
+      "category": "03",
+      "element": "보안",
+      "description": "공격 비용과 최종성"
+    },
+    {
+      "category": "04",
+      "element": "확장성",
+      "description": "처리량·지연과 부하"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "L1 개선",
+        "L2 확장"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기본 합의·데이터 구조 변화",
+          "외부 처리와 기본층 정산"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기본 합의·데이터 구조 변화"
+  ],
+  "limitations": [
+    "엄밀한 보편 정리가 아니며 각 목표의 기준과 신뢰 가정을 명시한다."
+  ],
+  "mnemonic": "설탈보확",
+  "mnemonicDetail": [
+    "설계",
+    "탈중앙화",
+    "보안",
+    "확장성"
+  ],
+  "drawingSteps": [
+    "설계 ? 탈중앙화",
+    "설계 ? 보안",
+    "설계 ? 확장성",
+    "블록 크기를 키우면 처리량이 늘 수 있으나 노드 자원 요구가 증가해 참여가 줄 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "블록체인 트릴레마",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 40
+}

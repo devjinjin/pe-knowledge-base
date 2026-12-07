@@ -1,0 +1,98 @@
+{
+  "id": "DS-010",
+  "sourceId": "DS-010",
+  "domain": "DS",
+  "title": "서비스형 엣지 머신러닝",
+  "english": "Edge Machine Learning as a Service",
+  "definition": "현장 추론을 위한 모델 배포·버전관리·관측을 관리형 서비스로 제공하는 방식이다.",
+  "sourceDefinition": "현장 추론을 위한 모델 배포·버전관리·관측을 관리형 서비스로 제공하는 방식이다.",
+  "background": "중앙에서 모델 생성",
+  "purpose": "품질 지표로 모델 갱신",
+  "summary": "현장 장치가 네트워크 단절 중에도 추론하고 연결이 복구되면 상태와 갱신 결과를 보고한다.",
+  "keywords": [
+    "학습",
+    "배포",
+    "엣지",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "서비스형 엣지 머신러닝 구성도",
+      "file": "architecture.svg",
+      "alt": "학습 ? 배포 / 배포 ? 엣지 / 엣지 ? 환류 / 적용 예시: 현장 장치가 네트워크 단절 중에도 추론하고 연결이 복구되면 상태와 갱신 결과를 보고한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "학습",
+      "description": "중앙에서 모델 생성"
+    },
+    {
+      "category": "02",
+      "element": "배포",
+      "description": "압축·서명과 대상 선택"
+    },
+    {
+      "category": "03",
+      "element": "엣지",
+      "description": "저지연·오프라인 추론"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "품질 지표로 모델 갱신"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "중앙 추론",
+        "엣지 추론"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "클라우드 요청 중심",
+          "현장 지연과 전송량 절감"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "클라우드 요청 중심"
+  ],
+  "limitations": [
+    "장치별 모델 호환성·전력·드리프트와 원격 복구를 확인한다."
+  ],
+  "mnemonic": "학배엣환",
+  "mnemonicDetail": [
+    "학습",
+    "배포",
+    "엣지",
+    "환류"
+  ],
+  "drawingSteps": [
+    "학습 ? 배포",
+    "배포 ? 엣지",
+    "엣지 ? 환류",
+    "현장 장치가 네트워크 단절 중에도 추론하고 연결이 복구되면 상태와 갱신 결과를 보고한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "서비스형 엣지 머신러닝",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 10
+}

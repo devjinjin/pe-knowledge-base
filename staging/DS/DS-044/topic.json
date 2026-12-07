@@ -1,0 +1,106 @@
+{
+  "id": "DS-044",
+  "sourceId": "DS-044",
+  "domain": "DS",
+  "title": "중앙은행 디지털화폐(CBDC)",
+  "english": "Central Bank Digital Currency",
+  "definition": "중앙은행이 발행하는 디지털 형태의 중앙은행 부채로 소매형과 도매형 등으로 설계할 수 있다.",
+  "sourceDefinition": "중앙은행이 발행하는 디지털 형태의 중앙은행 부채로 소매형과 도매형 등으로 설계할 수 있다.",
+  "background": "중앙은행과 운영 모형",
+  "purpose": "개인정보·회복력 검증",
+  "summary": "소매형 연구는 오프라인 이용과 개인정보를, 도매형 시험은 금융기관 간 동시 결제 조건을 살핀다.",
+  "keywords": [
+    "발행",
+    "소매",
+    "도매",
+    "통제"
+  ],
+  "diagrams": [
+    {
+      "title": "중앙은행 디지털화폐(CBDC) 구성도",
+      "file": "architecture.svg",
+      "alt": "발행 ? 소매 / 발행 ? 도매 / 소매 ? 통제 / 도매 ? 통제 / 적용 예시: 소매형 연구는 오프라인 이용과 개인정보를, 도매형 시험은 금융기관 간 동시 결제 조건을 살핀다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "발행",
+      "description": "중앙은행과 운영 모형"
+    },
+    {
+      "category": "02",
+      "element": "소매",
+      "description": "일반 이용자 접근 설계"
+    },
+    {
+      "category": "03",
+      "element": "도매",
+      "description": "금융기관 결제·정산"
+    },
+    {
+      "category": "04",
+      "element": "통제",
+      "description": "개인정보·회복력 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CBDC",
+        "스테이블코인"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "중앙은행에 대한 청구",
+          "민간 발행자의 구조와 담보에 의존"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "중앙은행에 대한 청구"
+  ],
+  "limitations": [
+    "국가마다 연구와 상용 도입 상태가 다르고 구현에 블록체인이 필수는 아니다."
+  ],
+  "mnemonic": "발소도통",
+  "mnemonicDetail": [
+    "발행",
+    "소매",
+    "도매",
+    "통제"
+  ],
+  "drawingSteps": [
+    "발행 ? 소매",
+    "발행 ? 도매",
+    "소매 ? 통제",
+    "도매 ? 통제",
+    "소매형 연구는 오프라인 이용과 개인정보를, 도매형 시험은 금융기관 간 동시 결제 조건을 살핀다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "중앙은행 디지털화폐(CBDC)",
+      "type": "user-request"
+    },
+    {
+      "title": "BIS CBDC",
+      "url": "https://www.bis.org/topic/future_of_finance/cbdc.htm",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 44
+}

@@ -1,0 +1,98 @@
+{
+  "id": "DS-059",
+  "sourceId": "DS-059",
+  "domain": "DS",
+  "title": "클라우드 로봇 지능",
+  "english": "Cloud Robot Intelligence",
+  "definition": "로봇이 클라우드의 모델·지도·학습·연산을 공유하여 능력을 확장하되 지연과 안전은 현장에서 관리하는 구조다.",
+  "sourceDefinition": "로봇이 클라우드의 모델·지도·학습·연산을 공유하여 능력을 확장하되 지연과 안전은 현장에서 관리하는 구조다.",
+  "background": "센서·안전 제어 유지",
+  "purpose": "버전 검증과 로봇 반영",
+  "summary": "로봇군이 지도 개선 정보를 공유하되 통신 장애 시 현장 안전 정지 기능은 독립적으로 작동한다.",
+  "keywords": [
+    "현장",
+    "전송",
+    "클라우드",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "클라우드 로봇 지능 구성도",
+      "file": "architecture.svg",
+      "alt": "현장 ? 전송 / 전송 ? 클라우드 / 클라우드 ? 환류 / 적용 예시: 로봇군이 지도 개선 정보를 공유하되 통신 장애 시 현장 안전 정지 기능은 독립적으로 작동한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "현장",
+      "description": "센서·안전 제어 유지"
+    },
+    {
+      "category": "02",
+      "element": "전송",
+      "description": "데이터 선별과 연결 관리"
+    },
+    {
+      "category": "03",
+      "element": "클라우드",
+      "description": "지도·학습·모델 관리"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "버전 검증과 로봇 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "현장 지능",
+        "클라우드 지능"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "낮은 지연과 자율 동작",
+          "대규모 학습·공유 연산"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "낮은 지연과 자율 동작"
+  ],
+  "limitations": [
+    "연결 단절, 개인정보, 지도와 모델 버전의 정합성을 관리한다."
+  ],
+  "mnemonic": "현전클환",
+  "mnemonicDetail": [
+    "현장",
+    "전송",
+    "클라우드",
+    "환류"
+  ],
+  "drawingSteps": [
+    "현장 ? 전송",
+    "전송 ? 클라우드",
+    "클라우드 ? 환류",
+    "로봇군이 지도 개선 정보를 공유하되 통신 장애 시 현장 안전 정지 기능은 독립적으로 작동한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "클라우드 로봇 지능",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 59
+}

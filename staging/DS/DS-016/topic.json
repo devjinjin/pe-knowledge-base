@@ -1,0 +1,106 @@
+{
+  "id": "DS-016",
+  "sourceId": "DS-016",
+  "domain": "DS",
+  "title": "깃옵스(GitOps)",
+  "english": "GitOps",
+  "definition": "버전 관리되는 선언적 상태를 실행 환경이 자동으로 가져와 실제 상태와 지속적으로 조정하는 운영 방식이다.",
+  "sourceDefinition": "버전 관리되는 선언적 상태를 실행 환경이 자동으로 가져와 실제 상태와 지속적으로 조정하는 운영 방식이다.",
+  "background": "변경 이력과 승인",
+  "purpose": "드리프트와 오류 기록",
+  "summary": "승인된 매니페스트가 병합되면 조정기가 배포하고 수동 변경으로 생긴 편차를 탐지한다.",
+  "keywords": [
+    "Git",
+    "조정기",
+    "실행계",
+    "상태 보고"
+  ],
+  "diagrams": [
+    {
+      "title": "깃옵스(GitOps) 구성도",
+      "file": "architecture.svg",
+      "alt": "Git ? 조정기 / 조정기 ? 실행계 / 실행계 ? 상태 보고 / 실행계 편차를 다시 관측하고 승인된 Git 상태와 조정 / 승인된 매니페스트가 병합되면 조정기가 배포하고 수동 변경으로 생긴 편차를 탐지한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "Git",
+      "description": "변경 이력과 승인"
+    },
+    {
+      "category": "02",
+      "element": "조정기",
+      "description": "원하는 상태를 가져옴"
+    },
+    {
+      "category": "03",
+      "element": "실행계",
+      "description": "차이 확인·반영"
+    },
+    {
+      "category": "04",
+      "element": "상태 보고",
+      "description": "드리프트와 오류 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CI/CD",
+        "GitOps"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "변경을 빌드·시험·전달",
+          "선언 상태와 실행계 지속 조정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "변경을 빌드·시험·전달"
+  ],
+  "limitations": [
+    "비밀값 관리와 비상 수동 조치의 재동기화 절차가 필요하다."
+  ],
+  "mnemonic": "G조실상",
+  "mnemonicDetail": [
+    "Git",
+    "조정기",
+    "실행계",
+    "상태 보고"
+  ],
+  "drawingSteps": [
+    "Git ? 조정기",
+    "조정기 ? 실행계",
+    "실행계 ? 상태 보고",
+    "실행계 편차를 다시 관측하고 승인된 Git 상태와 조정",
+    "승인된 매니페스트가 병합되면 조정기가 배포하고 수동 변경으로 생긴 편차를 탐지한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "깃옵스(GitOps)",
+      "type": "user-request"
+    },
+    {
+      "title": "OpenGitOps Principles",
+      "url": "https://opengitops.dev/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 16
+}

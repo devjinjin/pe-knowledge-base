@@ -1,0 +1,105 @@
+{
+  "id": "DS-041",
+  "sourceId": "DS-041",
+  "domain": "DS",
+  "title": "라이트닝 네트워크",
+  "english": "Lightning Network",
+  "definition": "비트코인 위에서 결제 채널의 잔액 상태를 장부 밖에서 갱신하고 필요한 경우 기본 장부에 정산하는 네트워크다.",
+  "sourceDefinition": "비트코인 위에서 결제 채널의 잔액 상태를 장부 밖에서 갱신하고 필요한 경우 기본 장부에 정산하는 네트워크다.",
+  "background": "기본 장부에 자금 예치",
+  "purpose": "최신 유효 상태 정산",
+  "summary": "상점 결제는 열린 채널을 경유해 처리하고 채널을 닫을 때 잔액을 기본 장부에 반영한다.",
+  "keywords": [
+    "채널",
+    "갱신",
+    "라우팅",
+    "종료"
+  ],
+  "diagrams": [
+    {
+      "title": "라이트닝 네트워크 구성도",
+      "file": "architecture.svg",
+      "alt": "채널 ? 갱신 / 갱신 ? 라우팅 / 라우팅 ? 종료 / 적용 예시: 상점 결제는 열린 채널을 경유해 처리하고 채널을 닫을 때 잔액을 기본 장부에 반영한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "채널",
+      "description": "기본 장부에 자금 예치"
+    },
+    {
+      "category": "02",
+      "element": "갱신",
+      "description": "서명된 잔액 상태 교환"
+    },
+    {
+      "category": "03",
+      "element": "라우팅",
+      "description": "조건부 다중 홉 결제"
+    },
+    {
+      "category": "04",
+      "element": "종료",
+      "description": "최신 유효 상태 정산"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "온체인",
+        "채널"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "거래를 기본 장부에 포함",
+          "상태 갱신을 오프체인 처리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "거래를 기본 장부에 포함"
+  ],
+  "limitations": [
+    "유동성·경로 가용성과 분쟁 감시, 온체인 혼잡을 고려한다."
+  ],
+  "mnemonic": "채갱라종",
+  "mnemonicDetail": [
+    "채널",
+    "갱신",
+    "라우팅",
+    "종료"
+  ],
+  "drawingSteps": [
+    "채널 ? 갱신",
+    "갱신 ? 라우팅",
+    "라우팅 ? 종료",
+    "상점 결제는 열린 채널을 경유해 처리하고 채널을 닫을 때 잔액을 기본 장부에 반영한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "라이트닝 네트워크",
+      "type": "user-request"
+    },
+    {
+      "title": "Lightning BOLTs",
+      "url": "https://github.com/lightning/bolts",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 41
+}

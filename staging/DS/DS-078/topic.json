@@ -1,0 +1,98 @@
+{
+  "id": "DS-078",
+  "sourceId": "DS-078",
+  "domain": "DS",
+  "title": "양자인터넷(Quantum Internet)",
+  "english": "Quantum Internet",
+  "definition": "양자 노드 사이에 양자 상태 전달이나 얽힘을 제공하고 고전 통신을 함께 사용하는 네트워크 구상이다.",
+  "sourceDefinition": "양자 노드 사이에 양자 상태 전달이나 얽힘을 제공하고 고전 통신을 함께 사용하는 네트워크 구상이다.",
+  "background": "광자·양자메모리 연결",
+  "purpose": "상태 전달·분산 양자 응용",
+  "summary": "독립 링크의 얽힘을 중계에서 결합해 양쪽 끝단에 얽힘을 분배하는 구성을 연구한다.",
+  "keywords": [
+    "끝단",
+    "링크",
+    "중계",
+    "사용"
+  ],
+  "diagrams": [
+    {
+      "title": "양자인터넷(Quantum Internet) 구성도",
+      "file": "architecture.svg",
+      "alt": "끝단 ? 링크 / 링크 ? 중계 / 중계 ? 사용 / 적용 예시: 독립 링크의 얽힘을 중계에서 결합해 양쪽 끝단에 얽힘을 분배하는 구성을 연구한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "끝단",
+      "description": "광자·양자메모리 연결"
+    },
+    {
+      "category": "02",
+      "element": "링크",
+      "description": "양자 상태 또는 얽힘 생성"
+    },
+    {
+      "category": "03",
+      "element": "중계",
+      "description": "얽힘 교환 등 연결 확장"
+    },
+    {
+      "category": "04",
+      "element": "사용",
+      "description": "상태 전달·분산 양자 응용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "양자 링크",
+        "고전 링크"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "양자 상태·얽힘 전달",
+          "확인·동기화·제어"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "양자 상태·얽힘 전달"
+  ],
+  "limitations": [
+    "광 손실, 메모리 수명과 오류가 거리·속도를 제한한다."
+  ],
+  "mnemonic": "끝링중사",
+  "mnemonicDetail": [
+    "끝단",
+    "링크",
+    "중계",
+    "사용"
+  ],
+  "drawingSteps": [
+    "끝단 ? 링크",
+    "링크 ? 중계",
+    "중계 ? 사용",
+    "독립 링크의 얽힘을 중계에서 결합해 양쪽 끝단에 얽힘을 분배하는 구성을 연구한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "양자인터넷(Quantum Internet)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 78
+}

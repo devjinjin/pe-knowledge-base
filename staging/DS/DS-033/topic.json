@@ -1,0 +1,105 @@
+{
+  "id": "DS-033",
+  "sourceId": "DS-033",
+  "domain": "DS",
+  "title": "디지털 권리장전",
+  "english": "Korean Digital Bill of Rights",
+  "definition": "대한민국의 디지털 권리장전은 디지털 공동번영을 위해 자유와 권리, 공정한 접근, 안전과 신뢰, 혁신, 인류 후생의 원칙을 제시한다.",
+  "sourceDefinition": "대한민국의 디지털 권리장전은 디지털 공동번영을 위해 자유와 권리, 공정한 접근, 안전과 신뢰, 혁신, 인류 후생의 원칙을 제시한다.",
+  "background": "자유와 기회 보장",
+  "purpose": "포용과 국제 협력",
+  "summary": "서비스 혁신을 추진하면서 접근성, 개인정보, 선택권을 함께 평가한다.",
+  "keywords": [
+    "권리·접근",
+    "안전·신뢰",
+    "혁신",
+    "공동번영"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 권리장전 구성도",
+      "file": "architecture.svg",
+      "alt": "권리·접근 ? 공동번영 / 안전·신뢰 ? 공동번영 / 혁신 ? 공동번영 / 적용 예시: 서비스 혁신을 추진하면서 접근성, 개인정보, 선택권을 함께 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "권리·접근",
+      "description": "자유와 기회 보장"
+    },
+    {
+      "category": "02",
+      "element": "안전·신뢰",
+      "description": "위험과 권리 보호"
+    },
+    {
+      "category": "03",
+      "element": "혁신",
+      "description": "책임 있는 발전 지원"
+    },
+    {
+      "category": "04",
+      "element": "공동번영",
+      "description": "포용과 국제 협력"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "권리장전",
+        "개별 법령"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정책의 기본 원칙 제시",
+          "구체적 권리·의무와 절차"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정책의 기본 원칙 제시"
+  ],
+  "limitations": [
+    "선언의 원칙과 법령상 직접 적용 가능한 권리·의무를 구별한다."
+  ],
+  "mnemonic": "권안혁공",
+  "mnemonicDetail": [
+    "권리·접근",
+    "안전·신뢰",
+    "혁신",
+    "공동번영"
+  ],
+  "drawingSteps": [
+    "권리·접근 ? 공동번영",
+    "안전·신뢰 ? 공동번영",
+    "혁신 ? 공동번영",
+    "서비스 혁신을 추진하면서 접근성, 개인정보, 선택권을 함께 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털 권리장전",
+      "type": "user-request"
+    },
+    {
+      "title": "과기정통부 디지털 권리장전 기본원칙",
+      "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=88&nttSeqNo=3175677&sCode=user",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 33
+}

@@ -1,0 +1,105 @@
+{
+  "id": "DS-066",
+  "sourceId": "DS-066",
+  "domain": "DS",
+  "title": "AMI(Advanced Metering Infrastructure) 2.0",
+  "english": "Next-Generation Advanced Metering Infrastructure",
+  "definition": "스마트 계량기, 양방향 통신, 데이터 관리에 더 세밀한 계통 관측과 운영 지원을 결합하는 차세대 계량 인프라를 가리킨다.",
+  "sourceDefinition": "스마트 계량기, 양방향 통신, 데이터 관리에 더 세밀한 계통 관측과 운영 지원을 결합하는 차세대 계량 인프라를 가리킨다.",
+  "background": "사용량·상태·품질 계측",
+  "purpose": "정전·분산전원 관리",
+  "summary": "계량 이벤트를 활용해 정전 범위를 추정하고 확인된 상태를 계통 운영 시스템에 전달한다.",
+  "keywords": [
+    "계량기",
+    "통신",
+    "데이터",
+    "계통"
+  ],
+  "diagrams": [
+    {
+      "title": "AMI(Advanced Metering Infrastructure) 2.0 구성도",
+      "file": "architecture.svg",
+      "alt": "계량기 ? 통신 / 통신 ? 데이터 / 데이터 ? 계통 / 적용 예시: 계량 이벤트를 활용해 정전 범위를 추정하고 확인된 상태를 계통 운영 시스템에 전달한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "계량기",
+      "description": "사용량·상태·품질 계측"
+    },
+    {
+      "category": "02",
+      "element": "통신",
+      "description": "원격 수집과 안전한 제어"
+    },
+    {
+      "category": "03",
+      "element": "데이터",
+      "description": "시계열 검증·정산·보관"
+    },
+    {
+      "category": "04",
+      "element": "계통",
+      "description": "정전·분산전원 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "기본 AMI",
+        "AMI 2.0"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "원격검침과 데이터 처리",
+          "세밀한 현장 센싱·양방향 운영 확대"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "원격검침과 데이터 처리"
+  ],
+  "limitations": [
+    "2.0의 기능 범위는 사업자마다 다르고 개인정보와 제어 보안이 필요하다."
+  ],
+  "mnemonic": "계통데계",
+  "mnemonicDetail": [
+    "계량기",
+    "통신",
+    "데이터",
+    "계통"
+  ],
+  "drawingSteps": [
+    "계량기 ? 통신",
+    "통신 ? 데이터",
+    "데이터 ? 계통",
+    "계량 이벤트를 활용해 정전 범위를 추정하고 확인된 상태를 계통 운영 시스템에 전달한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "AMI(Advanced Metering Infrastructure) 2.0",
+      "type": "user-request"
+    },
+    {
+      "title": "US DOE 차세대 AMI",
+      "url": "https://www.energy.gov/sites/default/files/2024-01/20-06-2022_doe-voe-a-system-in-transition-report.pdf#page=39",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 66
+}

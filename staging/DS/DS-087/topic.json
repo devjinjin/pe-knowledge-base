@@ -1,0 +1,112 @@
+{
+  "id": "DS-087",
+  "sourceId": "DS-087",
+  "domain": "DS",
+  "title": "민간투자형 SW 사업",
+  "english": "Private Investment Software Project",
+  "definition": "민간 자본·기술을 활용해 공공 SW 사업을 추진하고 비용·위험·성과·계약 종료 조건을 검토하는 사업 방식이다.",
+  "sourceDefinition": "민간 자본·기술을 활용해 공공 SW 사업을 추진하고 비용·위험·성과·계약 종료 조건을 검토하는 사업 방식이다.",
+  "background": "공공 수요·사업 구조 확인",
+  "purpose": "성과 관리·종료·이관",
+  "summary": "초기 구축비와 장기 이용료를 비교하면서 사업 중단, 운영자의 데이터 반환·이관 책임을 계약에 둔다.",
+  "keywords": [
+    "발굴",
+    "검토",
+    "계약",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "민간투자형 SW 사업 구성도",
+      "file": "architecture.svg",
+      "alt": "발굴 ? 검토 / 검토 ? 계약 / 계약 ? 운영 / 적용 예시: 초기 구축비와 장기 이용료를 비교하면서 사업 중단, 운영자의 데이터 반환·이관 책임을 계약에 둔다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "발굴",
+      "description": "공공 수요·사업 구조 확인"
+    },
+    {
+      "category": "02",
+      "element": "검토",
+      "description": "적격성·비용과 위험 평가"
+    },
+    {
+      "category": "03",
+      "element": "계약",
+      "description": "책임·성과·대가 조건"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "성과 관리·종료·이관"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "일반 발주",
+        "민간투자형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "공공이 소요 재원을 조달",
+          "민간 투자·사업 위험 분담을 검토"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "공공이 소요 재원을 조달"
+  ],
+  "limitations": [
+    "법령·타당성 절차와 가이드의 적용 범위 및 계약별 재무 구조를 확인한다."
+  ],
+  "mnemonic": "발검계운",
+  "mnemonicDetail": [
+    "발굴",
+    "검토",
+    "계약",
+    "운영"
+  ],
+  "drawingSteps": [
+    "발굴 ? 검토",
+    "검토 ? 계약",
+    "계약 ? 운영",
+    "초기 구축비와 장기 이용료를 비교하면서 사업 중단, 운영자의 데이터 반환·이관 책임을 계약에 둔다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "민간투자형 SW 사업",
+      "type": "user-request"
+    },
+    {
+      "title": "NIA 민간투자형 SW사업 가이드",
+      "url": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=27779&cbIdx=99835",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "NIA 민간투자형 SW사업 추진 가이드 1.0",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=24996&cbIdx=99835&parentSeq=24996",
+      "type": "external-reference",
+      "scope": "공개 자료의 해당 목차 또는 분류 대조"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "추가 공식 자료의 공개 목록 또는 문서 범위를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 87
+}

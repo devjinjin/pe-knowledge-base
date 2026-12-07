@@ -1,0 +1,99 @@
+{
+  "id": "DS-023",
+  "sourceId": "DS-023",
+  "domain": "DS",
+  "title": "레이더(RADAR) & 라이다(LiDAR)",
+  "english": "Radar and LiDAR",
+  "definition": "레이더는 전파 반사로 거리·속도 등을, 라이다는 빛 반사로 거리와 형상을 추정한다.",
+  "sourceDefinition": "레이더는 전파 반사로 거리·속도 등을, 라이다는 빛 반사로 거리와 형상을 추정한다.",
+  "background": "신호 방사·반사 수신",
+  "purpose": "객체 위치·속도 추정",
+  "summary": "차량은 레이더의 상대속도와 라이다 점군의 형상을 결합해 장애물 후보를 추적한다.",
+  "keywords": [
+    "측정",
+    "레이더",
+    "라이다",
+    "융합"
+  ],
+  "diagrams": [
+    {
+      "title": "레이더(RADAR) & 라이다(LiDAR) 구성도",
+      "file": "architecture.svg",
+      "alt": "측정 ? 레이더 / 측정 ? 라이다 / 레이더 ? 융합 / 라이다 ? 융합 / 적용 예시: 차량은 레이더의 상대속도와 라이다 점군의 형상을 결합해 장애물 후보를 추적한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "측정",
+      "description": "신호 방사·반사 수신"
+    },
+    {
+      "category": "02",
+      "element": "레이더",
+      "description": "거리·도플러 처리"
+    },
+    {
+      "category": "03",
+      "element": "라이다",
+      "description": "거리와 점군 생성"
+    },
+    {
+      "category": "04",
+      "element": "융합",
+      "description": "객체 위치·속도 추정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "레이더",
+        "라이다"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "속도 측정 및 악천후 강인성에 강점",
+          "높은 공간 형태 해상도"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "속도 측정 및 악천후 강인성에 강점"
+  ],
+  "limitations": [
+    "강수·반사 특성과 센서 좌표 보정에 따라 측정 품질이 달라진다."
+  ],
+  "mnemonic": "측레라융",
+  "mnemonicDetail": [
+    "측정",
+    "레이더",
+    "라이다",
+    "융합"
+  ],
+  "drawingSteps": [
+    "측정 ? 레이더",
+    "측정 ? 라이다",
+    "레이더 ? 융합",
+    "라이다 ? 융합",
+    "차량은 레이더의 상대속도와 라이다 점군의 형상을 결합해 장애물 후보를 추적한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "레이더(RADAR) & 라이다(LiDAR)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 23
+}

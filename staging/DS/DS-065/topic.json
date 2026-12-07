@@ -1,0 +1,98 @@
+{
+  "id": "DS-065",
+  "sourceId": "DS-065",
+  "domain": "DS",
+  "title": "DXaaS/DTaaS",
+  "english": "Digital Transformation as a Service",
+  "definition": "디지털 전환에 필요한 진단·플랫폼·구축·운영 역량을 외부 서비스로 묶어 이용하는 사업 모델이다.",
+  "sourceDefinition": "디지털 전환에 필요한 진단·플랫폼·구축·운영 역량을 외부 서비스로 묶어 이용하는 사업 모델이다.",
+  "background": "성숙도·성과와 범위",
+  "purpose": "성과 확인·기술 이관",
+  "summary": "중소 조직이 업무 자동화와 데이터 플랫폼을 서비스로 도입하고 내부 담당자의 교육과 이관을 계약한다.",
+  "keywords": [
+    "진단",
+    "설계",
+    "실행",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "DXaaS/DTaaS 구성도",
+      "file": "architecture.svg",
+      "alt": "진단 ? 설계 / 설계 ? 실행 / 실행 ? 운영 / 적용 예시: 중소 조직이 업무 자동화와 데이터 플랫폼을 서비스로 도입하고 내부 담당자의 교육과 이관을 계약한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "진단",
+      "description": "성숙도·성과와 범위"
+    },
+    {
+      "category": "02",
+      "element": "설계",
+      "description": "로드맵과 역할 분담"
+    },
+    {
+      "category": "03",
+      "element": "실행",
+      "description": "플랫폼 연계·업무 변화"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "성과 확인·기술 이관"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SaaS",
+        "DXaaS"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "특정 소프트웨어의 서비스 형태",
+          "전환 전반의 실행과 운영 지원"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "특정 소프트웨어의 서비스 형태"
+  ],
+  "limitations": [
+    "DTaaS는 다른 문맥에서 Digital Twin as a Service로도 쓰이므로 약어의 범위를 밝힌다."
+  ],
+  "mnemonic": "진설실운",
+  "mnemonicDetail": [
+    "진단",
+    "설계",
+    "실행",
+    "운영"
+  ],
+  "drawingSteps": [
+    "진단 ? 설계",
+    "설계 ? 실행",
+    "실행 ? 운영",
+    "중소 조직이 업무 자동화와 데이터 플랫폼을 서비스로 도입하고 내부 담당자의 교육과 이관을 계약한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "DXaaS/DTaaS",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 65
+}

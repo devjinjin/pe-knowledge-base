@@ -1,0 +1,98 @@
+{
+  "id": "DS-021",
+  "sourceId": "DS-021",
+  "domain": "DS",
+  "title": "C-ITS",
+  "english": "Cooperative Intelligent Transport Systems",
+  "definition": "차량·도로 인프라가 V2X 메시지로 주변 상태와 위험을 공유해 협력적 교통 안전을 지원한다.",
+  "sourceDefinition": "차량·도로 인프라가 V2X 메시지로 주변 상태와 위험을 공유해 협력적 교통 안전을 지원한다.",
+  "background": "위치·주행 상태 생성",
+  "purpose": "경보·운행 지원",
+  "summary": "도로 장치가 공사 구간을 알리고 차량은 메시지의 시각과 위치를 확인한 뒤 운전자에게 경보한다.",
+  "keywords": [
+    "차량",
+    "도로 장치",
+    "교환",
+    "활용"
+  ],
+  "diagrams": [
+    {
+      "title": "C-ITS 구성도",
+      "file": "architecture.svg",
+      "alt": "차량 ? 교환 / 도로 장치 ? 교환 / 교환 ? 활용 / 적용 예시: 도로 장치가 공사 구간을 알리고 차량은 메시지의 시각과 위치를 확인한 뒤 운전자에게 경보한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "차량",
+      "description": "위치·주행 상태 생성"
+    },
+    {
+      "category": "02",
+      "element": "도로 장치",
+      "description": "신호·공사 정보 제공"
+    },
+    {
+      "category": "03",
+      "element": "교환",
+      "description": "V2X 전달과 메시지 검증"
+    },
+    {
+      "category": "04",
+      "element": "활용",
+      "description": "경보·운행 지원"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "V2V",
+        "V2I"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "차량 간 교환",
+          "차량과 도로 인프라 교환"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "차량 간 교환"
+  ],
+  "limitations": [
+    "메시지 신선도·인증과 무선 사각지대를 관리하며 독립 센싱과 함께 사용한다."
+  ],
+  "mnemonic": "차도교활",
+  "mnemonicDetail": [
+    "차량",
+    "도로 장치",
+    "교환",
+    "활용"
+  ],
+  "drawingSteps": [
+    "차량 ? 교환",
+    "도로 장치 ? 교환",
+    "교환 ? 활용",
+    "도로 장치가 공사 구간을 알리고 차량은 메시지의 시각과 위치를 확인한 뒤 운전자에게 경보한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "C-ITS",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 21
+}

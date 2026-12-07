@@ -1,0 +1,106 @@
+{
+  "id": "DS-002",
+  "sourceId": "DS-002",
+  "domain": "DS",
+  "title": "리눅스 컨테이너(LXC)",
+  "english": "Linux Containers",
+  "definition": "Linux 커널의 네임스페이스와 cgroups로 격리된 사용자 공간 및 자원 제어를 제공하는 시스템 컨테이너 기술이다.",
+  "sourceDefinition": "Linux 커널의 네임스페이스와 cgroups로 격리된 사용자 공간 및 자원 제어를 제공하는 시스템 컨테이너 기술이다.",
+  "background": "모든 컨테이너가 공유",
+  "purpose": "사용자 공간 실행",
+  "summary": "서비스의 네트워크와 프로세스는 독립적으로 보이지만 시스템 호출은 공유 Linux 커널에서 처리한다.",
+  "keywords": [
+    "커널",
+    "네임스페이스",
+    "Cgroups",
+    "컨테이너"
+  ],
+  "diagrams": [
+    {
+      "title": "리눅스 컨테이너(LXC) 구성도",
+      "file": "architecture.svg",
+      "alt": "커널 ? 네임스페이스 / 커널 ? Cgroups / 네임스페이스 ? 컨테이너 / Cgroups ? 컨테이너 / 적용 예시: 서비스의 네트워크와 프로세스는 독립적으로 보이지만 시스템 호출은 공유 Linux 커널에서 처리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "커널",
+      "description": "모든 컨테이너가 공유"
+    },
+    {
+      "category": "02",
+      "element": "네임스페이스",
+      "description": "PID·네트워크 분리"
+    },
+    {
+      "category": "03",
+      "element": "Cgroups",
+      "description": "CPU·메모리 제한"
+    },
+    {
+      "category": "04",
+      "element": "컨테이너",
+      "description": "사용자 공간 실행"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "LXC",
+        "VM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "시스템 컨테이너 운영에 적합",
+          "게스트마다 별도 커널"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "시스템 컨테이너 운영에 적합"
+  ],
+  "limitations": [
+    "이미지나 권한 경계만으로 공유 커널 위험을 제거할 수 없다."
+  ],
+  "mnemonic": "커네C컨",
+  "mnemonicDetail": [
+    "커널",
+    "네임스페이스",
+    "Cgroups",
+    "컨테이너"
+  ],
+  "drawingSteps": [
+    "커널 ? 네임스페이스",
+    "커널 ? Cgroups",
+    "네임스페이스 ? 컨테이너",
+    "Cgroups ? 컨테이너",
+    "서비스의 네트워크와 프로세스는 독립적으로 보이지만 시스템 호출은 공유 Linux 커널에서 처리한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "리눅스 컨테이너(LXC)",
+      "type": "user-request"
+    },
+    {
+      "title": "Linux Containers - LXC",
+      "url": "https://linuxcontainers.org/lxc/introduction/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 2
+}

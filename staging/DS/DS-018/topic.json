@@ -1,0 +1,99 @@
+{
+  "id": "DS-018",
+  "sourceId": "DS-018",
+  "domain": "DS",
+  "title": "소버린 클라우드(Sovereign Cloud)",
+  "english": "Sovereign Cloud",
+  "definition": "데이터·키·운영 권한 및 관할권에 대한 통제 요구를 클라우드 설계와 계약에 반영하는 접근이다.",
+  "sourceDefinition": "데이터·키·운영 권한 및 관할권에 대한 통제 요구를 클라우드 설계와 계약에 반영하는 접근이다.",
+  "background": "관할권·처리지역 확정",
+  "purpose": "감사·이관 능력 검증",
+  "summary": "국내 리전에 저장하더라도 해외 운영자 접근과 하위처리자, 고객 키 통제를 별도로 평가한다.",
+  "keywords": [
+    "요구",
+    "데이터",
+    "운영",
+    "증거"
+  ],
+  "diagrams": [
+    {
+      "title": "소버린 클라우드(Sovereign Cloud) 구성도",
+      "file": "architecture.svg",
+      "alt": "요구 ? 데이터 / 요구 ? 운영 / 데이터 ? 증거 / 운영 ? 증거 / 적용 예시: 국내 리전에 저장하더라도 해외 운영자 접근과 하위처리자, 고객 키 통제를 별도로 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구",
+      "description": "관할권·처리지역 확정"
+    },
+    {
+      "category": "02",
+      "element": "데이터",
+      "description": "저장·이전 정책 적용"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "키·관리자·접속 통제"
+    },
+    {
+      "category": "04",
+      "element": "증거",
+      "description": "감사·이관 능력 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "데이터 레지던시",
+        "주권 통제"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "물리적 보관 위치",
+          "접근·법적 권한·운영 통제 포함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "물리적 보관 위치"
+  ],
+  "limitations": [
+    "사업자 제품 표시와 실제 계약·관리 경계가 일치하는지 확인한다."
+  ],
+  "mnemonic": "요데운증",
+  "mnemonicDetail": [
+    "요구",
+    "데이터",
+    "운영",
+    "증거"
+  ],
+  "drawingSteps": [
+    "요구 ? 데이터",
+    "요구 ? 운영",
+    "데이터 ? 증거",
+    "운영 ? 증거",
+    "국내 리전에 저장하더라도 해외 운영자 접근과 하위처리자, 고객 키 통제를 별도로 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "소버린 클라우드(Sovereign Cloud)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 18
+}

@@ -1,0 +1,98 @@
+{
+  "id": "DS-058",
+  "sourceId": "DS-058",
+  "domain": "DS",
+  "title": "Robot-as-a-Service(RaaS)",
+  "english": "Robot as a Service",
+  "definition": "로봇과 소프트웨어, 유지관리 또는 운영 지원을 구독·사용량 등의 방식으로 제공하는 서비스 모델이다.",
+  "sourceDefinition": "로봇과 소프트웨어, 유지관리 또는 운영 지원을 구독·사용량 등의 방식으로 제공하는 서비스 모델이다.",
+  "background": "작업량·현장 제약과 SLA",
+  "purpose": "사용량·가동 품질 평가",
+  "summary": "물류 기업은 장비 구매 대신 로봇 운영 서비스를 계약하고 월 가동시간과 복구 책임을 합의한다.",
+  "keywords": [
+    "요구",
+    "제공",
+    "운영",
+    "정산"
+  ],
+  "diagrams": [
+    {
+      "title": "Robot-as-a-Service(RaaS) 구성도",
+      "file": "architecture.svg",
+      "alt": "요구 ? 제공 / 제공 ? 운영 / 운영 ? 정산 / 적용 예시: 물류 기업은 장비 구매 대신 로봇 운영 서비스를 계약하고 월 가동시간과 복구 책임을 합의한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구",
+      "description": "작업량·현장 제약과 SLA"
+    },
+    {
+      "category": "02",
+      "element": "제공",
+      "description": "로봇·소프트웨어 배치"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "관제·정비·장애 대응"
+    },
+    {
+      "category": "04",
+      "element": "정산",
+      "description": "사용량·가동 품질 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "구매형",
+        "RaaS"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "설비 투자와 운영 책임 중심",
+          "계약 범위의 로봇 운영 서비스 사용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "설비 투자와 운영 책임 중심"
+  ],
+  "limitations": [
+    "안전 책임·현장 운영 역할, 공급자 종속성과 해지 시 데이터 반환을 확인한다."
+  ],
+  "mnemonic": "요제운정",
+  "mnemonicDetail": [
+    "요구",
+    "제공",
+    "운영",
+    "정산"
+  ],
+  "drawingSteps": [
+    "요구 ? 제공",
+    "제공 ? 운영",
+    "운영 ? 정산",
+    "물류 기업은 장비 구매 대신 로봇 운영 서비스를 계약하고 월 가동시간과 복구 책임을 합의한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "Robot-as-a-Service(RaaS)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 58
+}

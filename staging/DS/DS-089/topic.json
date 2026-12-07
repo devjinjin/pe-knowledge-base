@@ -1,0 +1,117 @@
+{
+  "id": "DS-089",
+  "sourceId": "DS-089",
+  "domain": "DS",
+  "title": "유럽 디지털 3법",
+  "english": "EU DSA, DMA and Data Governance Act",
+  "definition": "여기서는 DSA의 중개서비스 책임, DMA의 게이트키퍼 규율, DGA의 데이터 공유·재사용 거버넌스를 묶어 비교한다.",
+  "sourceDefinition": "여기서는 DSA의 중개서비스 책임, DMA의 게이트키퍼 규율, DGA의 데이터 공유·재사용 거버넌스를 묶어 비교한다.",
+  "background": "DSA 중개·플랫폼 의무",
+  "purpose": "서비스·주체별 적용 대조",
+  "summary": "온라인 플랫폼은 DSA와 DMA 의무가 함께 해당할 수 있고, 공공 보호 데이터 재사용·중개는 DGA 적용을 별도로 검토한다.",
+  "keywords": [
+    "서비스",
+    "시장",
+    "데이터",
+    "판단"
+  ],
+  "diagrams": [
+    {
+      "title": "유럽 디지털 3법 구성도",
+      "file": "architecture.svg",
+      "alt": "서비스 ? 판단 / 시장 ? 판단 / 데이터 ? 판단 / 적용 예시: 온라인 플랫폼은 DSA와 DMA 의무가 함께 해당할 수 있고, 공공 보호 데이터 재사용·중개는 DGA 적용을 별도로 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "서비스",
+      "description": "DSA 중개·플랫폼 의무"
+    },
+    {
+      "category": "02",
+      "element": "시장",
+      "description": "DMA 지정 게이트키퍼"
+    },
+    {
+      "category": "03",
+      "element": "데이터",
+      "description": "DGA 공유 신뢰 기반"
+    },
+    {
+      "category": "04",
+      "element": "판단",
+      "description": "서비스·주체별 적용 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "DSA·DMA",
+        "DGA"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "EU 디지털 서비스 패키지",
+          "데이터 공유와 재사용 신뢰 체계"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "EU 디지털 서비스 패키지"
+  ],
+  "limitations": [
+    "‘3법’은 EU 공식 단일 법명이 아니다. GDPR·Data Act·AI Act 등도 필요에 따라 별도로 확인한다."
+  ],
+  "mnemonic": "서시데판",
+  "mnemonicDetail": [
+    "서비스",
+    "시장",
+    "데이터",
+    "판단"
+  ],
+  "drawingSteps": [
+    "서비스 ? 판단",
+    "시장 ? 판단",
+    "데이터 ? 판단",
+    "온라인 플랫폼은 DSA와 DMA 의무가 함께 해당할 수 있고, 공공 보호 데이터 재사용·중개는 DGA 적용을 별도로 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "유럽 디지털 3법",
+      "type": "user-request"
+    },
+    {
+      "title": "EU Digital Services Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "EU Digital Markets Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/1925/oj",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "EU Data Governance Act",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/868/oj",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 89
+}

@@ -1,0 +1,99 @@
+{
+  "id": "DS-057",
+  "sourceId": "DS-057",
+  "domain": "DS",
+  "title": "에너지 효율적 컴퓨팅",
+  "english": "Energy-Efficient Computing",
+  "definition": "처리량·지연 등 서비스 요구를 만족시키면서 작업당 전력량과 자원 낭비를 줄이는 설계·운영이다.",
+  "sourceDefinition": "처리량·지연 등 서비스 요구를 만족시키면서 작업당 전력량과 자원 낭비를 줄이는 설계·운영이다.",
+  "background": "작업당 에너지·SLA 측정",
+  "purpose": "성능·에너지 동시 검증",
+  "summary": "모델 추론 성공 건당 Wh를 비교하면서 응답 지연과 품질이 목표를 만족하는지 확인한다.",
+  "keywords": [
+    "기준",
+    "장치",
+    "운영",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "에너지 효율적 컴퓨팅 구성도",
+      "file": "architecture.svg",
+      "alt": "기준 ? 장치 / 기준 ? 운영 / 장치 ? 평가 / 운영 ? 평가 / 적용 예시: 모델 추론 성공 건당 Wh를 비교하면서 응답 지연과 품질이 목표를 만족하는지 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기준",
+      "description": "작업당 에너지·SLA 측정"
+    },
+    {
+      "category": "02",
+      "element": "장치",
+      "description": "가속기·전력 상태 선택"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "배치와 유휴 자원 절감"
+    },
+    {
+      "category": "04",
+      "element": "평가",
+      "description": "성능·에너지 동시 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "전력",
+        "에너지"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "순간 소비율 W",
+          "시간 동안 누적 소비량 Wh"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "순간 소비율 W"
+  ],
+  "limitations": [
+    "장치만 최적화하면 냉각·전송과 전체 작업량 증가 효과를 놓칠 수 있다."
+  ],
+  "mnemonic": "기장운평",
+  "mnemonicDetail": [
+    "기준",
+    "장치",
+    "운영",
+    "평가"
+  ],
+  "drawingSteps": [
+    "기준 ? 장치",
+    "기준 ? 운영",
+    "장치 ? 평가",
+    "운영 ? 평가",
+    "모델 추론 성공 건당 Wh를 비교하면서 응답 지연과 품질이 목표를 만족하는지 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "에너지 효율적 컴퓨팅",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 57
+}

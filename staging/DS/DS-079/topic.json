@@ -1,0 +1,98 @@
+{
+  "id": "DS-079",
+  "sourceId": "DS-079",
+  "domain": "DS",
+  "title": "양자컴퓨터(Quantum Computer)",
+  "english": "Quantum Computer",
+  "definition": "큐비트 상태에 게이트 등 연산을 적용하고 측정하여 특정 계산 문제를 푸는 컴퓨터다.",
+  "sourceDefinition": "큐비트 상태에 게이트 등 연산을 적용하고 측정하여 특정 계산 문제를 푸는 컴퓨터다.",
+  "background": "큐비트 상태 준비",
+  "purpose": "반복·오류 관리와 해석",
+  "summary": "같은 회로를 여러 번 실행해 결과의 확률 분포를 추정하고 고전 계산 기준과 비교한다.",
+  "keywords": [
+    "초기화",
+    "연산",
+    "측정",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "양자컴퓨터(Quantum Computer) 구성도",
+      "file": "architecture.svg",
+      "alt": "초기화 ? 연산 / 연산 ? 측정 / 측정 ? 검증 / 적용 예시: 같은 회로를 여러 번 실행해 결과의 확률 분포를 추정하고 고전 계산 기준과 비교한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "초기화",
+      "description": "큐비트 상태 준비"
+    },
+    {
+      "category": "02",
+      "element": "연산",
+      "description": "간섭·얽힘으로 변화"
+    },
+    {
+      "category": "03",
+      "element": "측정",
+      "description": "확률적 결과를 관측"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "반복·오류 관리와 해석"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "물리 큐비트",
+        "논리 큐비트"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "장치에서 직접 구현",
+          "오류정정으로 보호된 단위"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "장치에서 직접 구현"
+  ],
+  "limitations": [
+    "모든 문제에서 빠르지 않으며 비용과 정확도를 고전 기준으로 비교한다."
+  ],
+  "mnemonic": "초연측검",
+  "mnemonicDetail": [
+    "초기화",
+    "연산",
+    "측정",
+    "검증"
+  ],
+  "drawingSteps": [
+    "초기화 ? 연산",
+    "연산 ? 측정",
+    "측정 ? 검증",
+    "같은 회로를 여러 번 실행해 결과의 확률 분포를 추정하고 고전 계산 기준과 비교한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "양자컴퓨터(Quantum Computer)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 79
+}

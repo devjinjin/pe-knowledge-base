@@ -1,0 +1,98 @@
+{
+  "id": "DS-049",
+  "sourceId": "DS-049",
+  "domain": "DS",
+  "title": "소프트웨어 정의 제조(SDM)",
+  "english": "Software-Defined Manufacturing",
+  "definition": "설비 능력을 소프트웨어로 표현하고 공정·자원 배치를 재구성해 제조의 유연성을 높이는 접근이다.",
+  "sourceDefinition": "설비 능력을 소프트웨어로 표현하고 공정·자원 배치를 재구성해 제조의 유연성을 높이는 접근이다.",
+  "background": "제품·품질 기준 표현",
+  "purpose": "안전 조건과 결과 검증",
+  "summary": "제품 변형에 따라 공정 순서를 재구성하고 설비의 제약을 확인한 뒤 검증된 레시피를 배포한다.",
+  "keywords": [
+    "공정 요구",
+    "능력 모델",
+    "조정",
+    "실행"
+  ],
+  "diagrams": [
+    {
+      "title": "소프트웨어 정의 제조(SDM) 구성도",
+      "file": "architecture.svg",
+      "alt": "공정 요구 ? 능력 모델 / 능력 모델 ? 조정 / 조정 ? 실행 / 적용 예시: 제품 변형에 따라 공정 순서를 재구성하고 설비의 제약을 확인한 뒤 검증된 레시피를 배포한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "공정 요구",
+      "description": "제품·품질 기준 표현"
+    },
+    {
+      "category": "02",
+      "element": "능력 모델",
+      "description": "설비·도구 기능 추상화"
+    },
+    {
+      "category": "03",
+      "element": "조정",
+      "description": "레시피와 자원 조합 선택"
+    },
+    {
+      "category": "04",
+      "element": "실행",
+      "description": "안전 조건과 결과 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "전통 고정 공정",
+        "SDM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "변경에 물리 재설정 비중 큼",
+          "제어와 재구성에 소프트웨어 활용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "변경에 물리 재설정 비중 큼"
+  ],
+  "limitations": [
+    "제조 공정의 물리적 한계와 안전 인증을 소프트웨어 변경으로 우회할 수 없다."
+  ],
+  "mnemonic": "공능조실",
+  "mnemonicDetail": [
+    "공정 요구",
+    "능력 모델",
+    "조정",
+    "실행"
+  ],
+  "drawingSteps": [
+    "공정 요구 ? 능력 모델",
+    "능력 모델 ? 조정",
+    "조정 ? 실행",
+    "제품 변형에 따라 공정 순서를 재구성하고 설비의 제약을 확인한 뒤 검증된 레시피를 배포한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "소프트웨어 정의 제조(SDM)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 49
+}

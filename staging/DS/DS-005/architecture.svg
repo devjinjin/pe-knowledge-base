@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">오토 스케일링(Auto-Scaling) 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">오토 스케일링(Auto-Scaling) 구성도</text>
+<path d="M274 194.0L466 153.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 194.0L466 235.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 153.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 235.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">관측</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">CPU·큐 길이·요청률</text>
+<rect x="469" y="122.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="143.0" text-anchor="middle" font-size="17">증설</text>
+<text x="579" y="162.0" text-anchor="middle" font-size="13">상한과 용량 부족 확인</text>
+<rect x="469" y="204.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="225.0" text-anchor="middle" font-size="17">축소</text>
+<text x="579" y="244.0" text-anchor="middle" font-size="13">안정화와 하한 확인</text>
+<rect x="884" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="184.0" text-anchor="middle" font-size="17">검증</text>
+<text x="994" y="203.0" text-anchor="middle" font-size="13">지연·비용 지표 재관측</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">큐 길이가 여러 기간 임계값을 넘으면 복제본을 늘리고 안정화 기간 후 축소한다.</text>
+<text x="370.0" y="164.5" font-size="13" text-anchor="middle" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">목표 초과</text><text x="370.0" y="205.5" font-size="13" text-anchor="middle" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">낮은 수요 지속</text></g>
+</svg>

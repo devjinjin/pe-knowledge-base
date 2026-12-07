@@ -1,0 +1,171 @@
+{
+  "id": "DS-084",
+  "sourceId": "DS-084",
+  "domain": "DS",
+  "title": "가트너(Gartner) 2026",
+  "english": "Gartner Top Strategic Technology Trends for 2026",
+  "definition": "Gartner의 2026 전략 기술 동향 10개는 기술 기반 구축, 기술 조합, 신뢰·보호라는 세 관점으로 제시된다.",
+  "sourceDefinition": "Gartner의 2026 전략 기술 동향 10개는 기술 기반 구축, 기술 조합, 신뢰·보호라는 세 관점으로 제시된다.",
+  "background": "개발·연산·기밀 기반",
+  "purpose": "가치·위험과 우선순위",
+  "summary": "조직은 2026년 발표 항목을 과제 후보로 매핑하되 규제와 성숙도, 실제 비용을 함께 평가한다.",
+  "keywords": [
+    "Architect",
+    "Synthesist",
+    "Vanguard",
+    "적용"
+  ],
+  "diagrams": [
+    {
+      "title": "가트너(Gartner) 2026 구성도",
+      "file": "architecture.svg",
+      "alt": "Architect ? 적용 / Synthesist ? 적용 / Vanguard ? 적용 / 적용 예시: 조직은 2026년 발표 항목을 과제 후보로 매핑하되 규제와 성숙도, 실제 비용을 함께 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "Architect",
+      "description": "개발·연산·기밀 기반"
+    },
+    {
+      "category": "02",
+      "element": "Synthesist",
+      "description": "에이전트·특화·물리 AI"
+    },
+    {
+      "category": "03",
+      "element": "Vanguard",
+      "description": "보안·출처·지역 통제"
+    },
+    {
+      "category": "04",
+      "element": "적용",
+      "description": "가치·위험과 우선순위"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "2026 목록",
+        "기술 도입"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "해당 연도의 Gartner 발표",
+          "조직 요구에 따른 타당성 판단"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "관점",
+        "2026 동향",
+        "핵심 내용"
+      ],
+      "rows": [
+        [
+          "Architect",
+          "AI 네이티브 개발 플랫폼",
+          "AI를 개발 수명주기에 결합"
+        ],
+        [
+          "Architect",
+          "AI 슈퍼컴퓨팅 플랫폼",
+          "대규모 모델·고성능 연산 지원"
+        ],
+        [
+          "Architect",
+          "기밀 컴퓨팅",
+          "처리 중인 데이터 보호"
+        ],
+        [
+          "Synthesist",
+          "멀티에이전트 시스템",
+          "여러 에이전트의 역할과 협업"
+        ],
+        [
+          "Synthesist",
+          "도메인 특화 언어 모델",
+          "영역별 데이터와 용어 특화"
+        ],
+        [
+          "Synthesist",
+          "피지컬 AI",
+          "로봇 등 현장 인지·행동"
+        ],
+        [
+          "Vanguard",
+          "선제적 사이버보안",
+          "예방 중심 위험 제어"
+        ],
+        [
+          "Vanguard",
+          "디지털 출처 증명",
+          "데이터·콘텐츠·SW 기원 확인"
+        ],
+        [
+          "Vanguard",
+          "AI 보안 플랫폼",
+          "AI 시스템과 사용의 통제"
+        ],
+        [
+          "Vanguard",
+          "지오패트리에이션",
+          "지정학·법적 요구에 맞춰 배치 재검토"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "해당 연도의 Gartner 발표"
+  ],
+  "limitations": [
+    "기술 전망 목록이며 강제 기준이 아니다. 이후 연도 목록과 섞지 않는다."
+  ],
+  "mnemonic": "ASV적",
+  "mnemonicDetail": [
+    "Architect",
+    "Synthesist",
+    "Vanguard",
+    "적용"
+  ],
+  "drawingSteps": [
+    "Architect ? 적용",
+    "Synthesist ? 적용",
+    "Vanguard ? 적용",
+    "조직은 2026년 발표 항목을 과제 후보로 매핑하되 규제와 성숙도, 실제 비용을 함께 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "가트너(Gartner) 2026",
+      "type": "user-request"
+    },
+    {
+      "title": "Gartner Top Strategic Technology Trends 2026",
+      "url": "https://www.gartner.com/en/articles/top-technology-trends-2026",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "Gartner 2026 공식 FAQ",
+      "url": "https://www.gartner.com/en/information-technology/topics/technology-trends?RewriteStatus=3",
+      "type": "external-reference",
+      "scope": "공개 자료의 해당 목차 또는 분류 대조"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "추가 공식 자료의 공개 목록 또는 문서 범위를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 84
+}

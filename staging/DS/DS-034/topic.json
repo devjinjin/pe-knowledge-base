@@ -1,0 +1,106 @@
+{
+  "id": "DS-034",
+  "sourceId": "DS-034",
+  "domain": "DS",
+  "title": "디지털포용법",
+  "english": "Digital Inclusion Act",
+  "definition": "디지털포용 증진과 관련 산업 육성을 규정하고 접근성·역량·서비스 참여의 격차 해소를 지원하는 국내법이다.",
+  "sourceDefinition": "디지털포용 증진과 관련 산업 육성을 규정하고 접근성·역량·서비스 참여의 격차 해소를 지원하는 국내법이다.",
+  "background": "정책·기본계획과 책임",
+  "purpose": "기술·서비스 확산",
+  "summary": "기관은 무인서비스 도입 시 정보 접근성과 디지털 이용이 어려운 사람을 위한 지원을 함께 검토한다.",
+  "keywords": [
+    "계획",
+    "접근",
+    "역량",
+    "산업"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털포용법 구성도",
+      "file": "architecture.svg",
+      "alt": "계획 ? 접근 / 계획 ? 역량 / 접근 ? 산업 / 역량 ? 산업 / 적용 예시: 기관은 무인서비스 도입 시 정보 접근성과 디지털 이용이 어려운 사람을 위한 지원을 함께 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "계획",
+      "description": "정책·기본계획과 책임"
+    },
+    {
+      "category": "02",
+      "element": "접근",
+      "description": "이용 가능 환경과 지원"
+    },
+    {
+      "category": "03",
+      "element": "역량",
+      "description": "교육·지원과 참여"
+    },
+    {
+      "category": "04",
+      "element": "산업",
+      "description": "기술·서비스 확산"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "디지털 접근",
+        "디지털 역량"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "이용 가능한 환경",
+          "실제 활용과 참여 역량"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "이용 가능한 환경"
+  ],
+  "limitations": [
+    "시행일과 대상별 세부 의무는 현행 법령과 하위 규정을 확인한다."
+  ],
+  "mnemonic": "계접역산",
+  "mnemonicDetail": [
+    "계획",
+    "접근",
+    "역량",
+    "산업"
+  ],
+  "drawingSteps": [
+    "계획 ? 접근",
+    "계획 ? 역량",
+    "접근 ? 산업",
+    "역량 ? 산업",
+    "기관은 무인서비스 도입 시 정보 접근성과 디지털 이용이 어려운 사람을 위한 지원을 함께 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털포용법",
+      "type": "user-request"
+    },
+    {
+      "title": "디지털포용법",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?chrClsCd=010202&efYd=20260122&lsiSeq=268533&urlMode=lsInfoP",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 34
+}

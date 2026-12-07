@@ -1,0 +1,106 @@
+{
+  "id": "DS-074",
+  "sourceId": "DS-074",
+  "domain": "DS",
+  "title": "유니버설디자인과 웹접근성",
+  "english": "Universal Design and Web Accessibility",
+  "definition": "유니버설디자인은 다양한 이용자가 쓰기 쉬운 환경을 지향하고 웹접근성은 웹 콘텐츠의 이용 장벽을 줄이는 기준과 실천이다.",
+  "sourceDefinition": "유니버설디자인은 다양한 이용자가 쓰기 쉬운 환경을 지향하고 웹접근성은 웹 콘텐츠의 이용 장벽을 줄이는 기준과 실천이다.",
+  "background": "다양한 이용 맥락 고려",
+  "purpose": "자동·수동·사용자 평가",
+  "summary": "결제 폼을 키보드로 이용할 수 있게 하고 오류를 색과 텍스트, 스크린리더 안내로 전달한다.",
+  "keywords": [
+    "설계",
+    "인식·운용",
+    "이해·견고",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "유니버설디자인과 웹접근성 구성도",
+      "file": "architecture.svg",
+      "alt": "설계 ? 인식·운용 / 설계 ? 이해·견고 / 인식·운용 ? 검증 / 이해·견고 ? 검증 / 적용 예시: 결제 폼을 키보드로 이용할 수 있게 하고 오류를 색과 텍스트, 스크린리더 안내로 전달한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "설계",
+      "description": "다양한 이용 맥락 고려"
+    },
+    {
+      "category": "02",
+      "element": "인식·운용",
+      "description": "대체텍스트·키보드"
+    },
+    {
+      "category": "03",
+      "element": "이해·견고",
+      "description": "예측성과 보조기술"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "자동·수동·사용자 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "유니버설디자인",
+        "웹접근성"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "제품·공간·서비스 전반 설계",
+          "웹의 구체 기준과 검증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "제품·공간·서비스 전반 설계"
+  ],
+  "limitations": [
+    "WCAG 적합성 도구만으로 실제 과업 수행과 모든 장벽을 확인할 수 없다."
+  ],
+  "mnemonic": "설인이검",
+  "mnemonicDetail": [
+    "설계",
+    "인식·운용",
+    "이해·견고",
+    "검증"
+  ],
+  "drawingSteps": [
+    "설계 ? 인식·운용",
+    "설계 ? 이해·견고",
+    "인식·운용 ? 검증",
+    "이해·견고 ? 검증",
+    "결제 폼을 키보드로 이용할 수 있게 하고 오류를 색과 텍스트, 스크린리더 안내로 전달한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "유니버설디자인과 웹접근성",
+      "type": "user-request"
+    },
+    {
+      "title": "W3C WCAG 2.2",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 74
+}

@@ -1,0 +1,104 @@
+{
+  "id": "DS-012",
+  "sourceId": "DS-012",
+  "domain": "DS",
+  "title": "클라우드 네이티브 참조 아키텍처",
+  "english": "Cloud Native Reference Architecture",
+  "definition": "서비스 접점, 실행 플랫폼, 데이터, 전달 자동화 및 운영 통제를 역할과 경계에 맞춰 배치하는 참조 구조다.",
+  "sourceDefinition": "서비스 접점, 실행 플랫폼, 데이터, 전달 자동화 및 운영 통제를 역할과 경계에 맞춰 배치하는 참조 구조다.",
+  "background": "게이트웨이 인증·라우팅",
+  "purpose": "CI/CD·관측·정책",
+  "summary": "게이트웨이는 외부 요청을 라우팅하고 플랫폼의 관측·배포 구성은 여러 서비스를 공통 지원한다.",
+  "keywords": [
+    "접점",
+    "서비스",
+    "데이터",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "클라우드 네이티브 참조 아키텍처 구성도",
+      "file": "architecture.svg",
+      "alt": "요청 경로: 사용자 → 게이트웨이 → 워크로드 → 데이터 / 관리 경로: CI/CD·정책이 실행계에 반영되고 관측 결과를 수집 / 게이트웨이는 외부 요청을 라우팅하고 플랫폼의 관측·배포 구성은 여러 서비스를 공통 지원한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "접점",
+      "description": "게이트웨이 인증·라우팅"
+    },
+    {
+      "category": "02",
+      "element": "서비스",
+      "description": "독립 실행과 통신"
+    },
+    {
+      "category": "03",
+      "element": "데이터",
+      "description": "저장·메시징과 지속성"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "CI/CD·관측·정책"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "업무 경로",
+        "관리 경로"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "요청·처리·데이터",
+          "배포·정책·관측"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "요청·처리·데이터"
+  ],
+  "limitations": [
+    "참조 모델의 기능을 실제 가용성·보안·규모 요구에 맞춰 선택한다."
+  ],
+  "mnemonic": "접서데운",
+  "mnemonicDetail": [
+    "접점",
+    "서비스",
+    "데이터",
+    "운영"
+  ],
+  "drawingSteps": [
+    "요청 경로: 사용자 → 게이트웨이 → 워크로드 → 데이터",
+    "관리 경로: CI/CD·정책이 실행계에 반영되고 관측 결과를 수집",
+    "게이트웨이는 외부 요청을 라우팅하고 플랫폼의 관측·배포 구성은 여러 서비스를 공통 지원한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "클라우드 네이티브 참조 아키텍처",
+      "type": "user-request"
+    },
+    {
+      "title": "공공 클라우드 네이티브 참조 모델 부록",
+      "url": "https://saas.go.kr/govcloud/mainpage/community/resourceroom/RSRC2026020209000050",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 12
+}

@@ -1,0 +1,105 @@
+{
+  "id": "DS-088",
+  "sourceId": "DS-088",
+  "domain": "DS",
+  "title": "디지털서비스 전문계약제도",
+  "english": "Korean Professional Contracting for Digital Services",
+  "definition": "정부가 선정·등록한 클라우드 등 디지털서비스를 수요기관이 검색하고 해당 방식으로 계약할 수 있도록 지원한다.",
+  "sourceDefinition": "정부가 선정·등록한 클라우드 등 디지털서비스를 수요기관이 검색하고 해당 방식으로 계약할 수 있도록 지원한다.",
+  "background": "공급자가 자격·자료 제출",
+  "purpose": "SLA·이용 종료·자료 반출",
+  "summary": "기관이 이용지원시스템에서 등록 서비스를 확인하고 조달청 디지털서비스몰 또는 적용 가능한 계약 절차를 사용한다.",
+  "keywords": [
+    "신청",
+    "선정",
+    "계약",
+    "이행"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털서비스 전문계약제도 구성도",
+      "file": "architecture.svg",
+      "alt": "신청 ? 선정 / 선정 ? 계약 / 계약 ? 이행 / 적용 예시: 기관이 이용지원시스템에서 등록 서비스를 확인하고 조달청 디지털서비스몰 또는 적용 가능한 계약 절차를 사용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "신청",
+      "description": "공급자가 자격·자료 제출"
+    },
+    {
+      "category": "02",
+      "element": "선정",
+      "description": "심사와 서비스 등록"
+    },
+    {
+      "category": "03",
+      "element": "계약",
+      "description": "수요기관 조건·방식 확인"
+    },
+    {
+      "category": "04",
+      "element": "이행",
+      "description": "SLA·이용 종료·자료 반출"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "이용지원시스템",
+        "디지털서비스몰"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "서비스 선정·검색",
+          "조달 구매 접점"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "서비스 선정·검색"
+  ],
+  "limitations": [
+    "등록과 개별기관의 보안·예산·계약 적합 판단은 구별한다."
+  ],
+  "mnemonic": "신선계이",
+  "mnemonicDetail": [
+    "신청",
+    "선정",
+    "계약",
+    "이행"
+  ],
+  "drawingSteps": [
+    "신청 ? 선정",
+    "선정 ? 계약",
+    "계약 ? 이행",
+    "기관이 이용지원시스템에서 등록 서비스를 확인하고 조달청 디지털서비스몰 또는 적용 가능한 계약 절차를 사용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털서비스 전문계약제도",
+      "type": "user-request"
+    },
+    {
+      "title": "디지털서비스 이용지원시스템 전문계약제도",
+      "url": "https://www.digitalmarket.kr/kor/introduction/ompIntro/professionalContract.jsp?section=contract",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 88
+}

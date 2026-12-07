@@ -1,0 +1,98 @@
+{
+  "id": "DS-001",
+  "sourceId": "DS-001",
+  "domain": "DS",
+  "title": "하이퍼바이저(Hypervisor)",
+  "english": "Hypervisor",
+  "definition": "물리 CPU·메모리·I/O를 가상화해 여러 게스트 OS의 실행과 격리를 제어한다.",
+  "sourceDefinition": "물리 CPU·메모리·I/O를 가상화해 여러 게스트 OS의 실행과 격리를 제어한다.",
+  "background": "CPU·메모리·장치",
+  "purpose": "가상 자원과 게스트 OS",
+  "summary": "서버형 하이퍼바이저는 게스트의 특권 동작을 제어하고 vCPU와 메모리 페이지를 물리 자원에 매핑한다.",
+  "keywords": [
+    "하드웨어",
+    "Type 1",
+    "Type 2",
+    "VM"
+  ],
+  "diagrams": [
+    {
+      "title": "하이퍼바이저(Hypervisor) 구성도",
+      "file": "architecture.svg",
+      "alt": "물리 자원 위에 Type 1 직접 배치 / 호스트 OS 위에서 Type 2 실행 / 각 하이퍼바이저가 VM과 게스트 OS에 가상 자원을 제공 / 서버형 하이퍼바이저는 게스트의 특권 동작을 제어하고 vCPU와 메모리 페이지를 물리 자원에 매핑한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "하드웨어",
+      "description": "CPU·메모리·장치"
+    },
+    {
+      "category": "02",
+      "element": "Type 1",
+      "description": "하드웨어 위 가상화"
+    },
+    {
+      "category": "03",
+      "element": "Type 2",
+      "description": "호스트 OS 위 실행"
+    },
+    {
+      "category": "04",
+      "element": "VM",
+      "description": "가상 자원과 게스트 OS"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "VM",
+        "컨테이너"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "게스트별 OS 커널",
+          "호스트 커널 공유"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "게스트별 OS 커널"
+  ],
+  "limitations": [
+    "장치 에뮬레이션 비용과 하이퍼바이저 관리 경계를 점검한다."
+  ],
+  "mnemonic": "하TTV",
+  "mnemonicDetail": [
+    "하드웨어",
+    "Type 1",
+    "Type 2",
+    "VM"
+  ],
+  "drawingSteps": [
+    "물리 자원 위에 Type 1 직접 배치",
+    "호스트 OS 위에서 Type 2 실행",
+    "각 하이퍼바이저가 VM과 게스트 OS에 가상 자원을 제공",
+    "서버형 하이퍼바이저는 게스트의 특권 동작을 제어하고 vCPU와 메모리 페이지를 물리 자원에 매핑한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "하이퍼바이저(Hypervisor)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 1
+}

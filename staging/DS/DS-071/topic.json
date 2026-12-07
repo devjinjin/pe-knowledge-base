@@ -1,0 +1,99 @@
+{
+  "id": "DS-071",
+  "sourceId": "DS-071",
+  "domain": "DS",
+  "title": "웹3.0(Web 3.0)",
+  "english": "Web 3.0 and Web3",
+  "definition": "웹3.0은 문맥에 따라 시맨틱 웹 또는 블록체인 기반 탈중앙 웹을 가리키며 이 항목은 두 용례를 구분한다.",
+  "sourceDefinition": "웹3.0은 문맥에 따라 시맨틱 웹 또는 블록체인 기반 탈중앙 웹을 가리키며 이 항목은 두 용례를 구분한다.",
+  "background": "데이터·서비스 연결",
+  "purpose": "신뢰·소유권·서비스 검증",
+  "summary": "공공 지식 그래프는 데이터 의미의 상호운용을, 탈중앙 앱은 지갑 기반 권한과 거래를 다룬다.",
+  "keywords": [
+    "웹 기반",
+    "시맨틱",
+    "Web3",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "웹3.0(Web 3.0) 구성도",
+      "file": "architecture.svg",
+      "alt": "웹 기반 ? 시맨틱 / 웹 기반 ? Web3 / 시맨틱 ? 평가 / Web3 ? 평가 / 적용 예시: 공공 지식 그래프는 데이터 의미의 상호운용을, 탈중앙 앱은 지갑 기반 권한과 거래를 다룬다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "웹 기반",
+      "description": "데이터·서비스 연결"
+    },
+    {
+      "category": "02",
+      "element": "시맨틱",
+      "description": "의미와 관계의 표준화"
+    },
+    {
+      "category": "03",
+      "element": "Web3",
+      "description": "지갑·분산 상태·계약"
+    },
+    {
+      "category": "04",
+      "element": "평가",
+      "description": "신뢰·소유권·서비스 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "시맨틱 웹",
+        "블록체인 Web3"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기계가 읽는 의미 연결",
+          "분산 기록과 사용자 권한 강조"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기계가 읽는 의미 연결"
+  ],
+  "limitations": [
+    "이름만으로 탈중앙성이나 이용자의 자산 통제 범위를 판단하기 어렵다."
+  ],
+  "mnemonic": "웹시W평",
+  "mnemonicDetail": [
+    "웹 기반",
+    "시맨틱",
+    "Web3",
+    "평가"
+  ],
+  "drawingSteps": [
+    "웹 기반 ? 시맨틱",
+    "웹 기반 ? Web3",
+    "시맨틱 ? 평가",
+    "Web3 ? 평가",
+    "공공 지식 그래프는 데이터 의미의 상호운용을, 탈중앙 앱은 지갑 기반 권한과 거래를 다룬다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "웹3.0(Web 3.0)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 71
+}

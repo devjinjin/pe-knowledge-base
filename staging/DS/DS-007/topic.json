@@ -1,0 +1,99 @@
+{
+  "id": "DS-007",
+  "sourceId": "DS-007",
+  "domain": "DS",
+  "title": "분산 클라우드(Distributed Cloud)",
+  "english": "Distributed Cloud",
+  "definition": "클라우드 서비스를 지역·사업장 등 가까운 위치에서 실행하고 제공자의 공통 제어·운영 체계를 적용한다.",
+  "sourceDefinition": "클라우드 서비스를 지역·사업장 등 가까운 위치에서 실행하고 제공자의 공통 제어·운영 체계를 적용한다.",
+  "background": "정책·버전·관측 통합",
+  "purpose": "연결 단절과 정책 검증",
+  "summary": "공장 현장에서 영상을 분석하면서 중앙 서비스가 정책과 소프트웨어 버전을 관리한다.",
+  "keywords": [
+    "중앙 운영",
+    "지역 노드",
+    "현장 노드",
+    "보증"
+  ],
+  "diagrams": [
+    {
+      "title": "분산 클라우드(Distributed Cloud) 구성도",
+      "file": "architecture.svg",
+      "alt": "중앙 운영 ? 지역 노드 / 중앙 운영 ? 현장 노드 / 지역 노드 ? 보증 / 현장 노드 ? 보증 / 적용 예시: 공장 현장에서 영상을 분석하면서 중앙 서비스가 정책과 소프트웨어 버전을 관리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "중앙 운영",
+      "description": "정책·버전·관측 통합"
+    },
+    {
+      "category": "02",
+      "element": "지역 노드",
+      "description": "데이터 소재 요건"
+    },
+    {
+      "category": "03",
+      "element": "현장 노드",
+      "description": "지연 민감 처리"
+    },
+    {
+      "category": "04",
+      "element": "보증",
+      "description": "연결 단절과 정책 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "분산 클라우드",
+        "멀티 클라우드"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "물리 배치 분산과 통합 운영",
+          "공급자 다변화 전략"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "물리 배치 분산과 통합 운영"
+  ],
+  "limitations": [
+    "연결 단절 시 로컬 운영 범위와 중앙 재동기화 방식을 정한다."
+  ],
+  "mnemonic": "중지현보",
+  "mnemonicDetail": [
+    "중앙 운영",
+    "지역 노드",
+    "현장 노드",
+    "보증"
+  ],
+  "drawingSteps": [
+    "중앙 운영 ? 지역 노드",
+    "중앙 운영 ? 현장 노드",
+    "지역 노드 ? 보증",
+    "현장 노드 ? 보증",
+    "공장 현장에서 영상을 분석하면서 중앙 서비스가 정책과 소프트웨어 버전을 관리한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "분산 클라우드(Distributed Cloud)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 7
+}

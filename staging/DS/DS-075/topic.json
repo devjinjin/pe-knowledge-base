@@ -1,0 +1,98 @@
+{
+  "id": "DS-075",
+  "sourceId": "DS-075",
+  "domain": "DS",
+  "title": "디지털 휴먼(Digital Human)",
+  "english": "Digital Human",
+  "definition": "인간과 유사한 외형·음성·행동 또는 대화를 제공하는 디지털 캐릭터나 인터페이스다.",
+  "sourceDefinition": "인간과 유사한 외형·음성·행동 또는 대화를 제공하는 디지털 캐릭터나 인터페이스다.",
+  "background": "대화·콘텐츠·상황 정보",
+  "purpose": "사용 고지·권리·안전",
+  "summary": "안내 캐릭터는 합성임을 고지하고 확신이 낮은 질문을 사람 상담원에게 연결한다.",
+  "keywords": [
+    "입력",
+    "생성",
+    "표현",
+    "통제"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 휴먼(Digital Human) 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 생성 / 생성 ? 표현 / 표현 ? 통제 / 적용 예시: 안내 캐릭터는 합성임을 고지하고 확신이 낮은 질문을 사람 상담원에게 연결한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "대화·콘텐츠·상황 정보"
+    },
+    {
+      "category": "02",
+      "element": "생성",
+      "description": "언어·음성·표정 합성"
+    },
+    {
+      "category": "03",
+      "element": "표현",
+      "description": "화면 렌더링과 동기화"
+    },
+    {
+      "category": "04",
+      "element": "통제",
+      "description": "사용 고지·권리·안전"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "아바타",
+        "디지털 휴먼"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "사용자를 표현·대리",
+          "독립 대화·행동 기능 포함 가능"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "사용자를 표현·대리"
+  ],
+  "limitations": [
+    "초상·음성 권리, 합성 표시, 오답 및 민감정보 노출 위험을 관리한다."
+  ],
+  "mnemonic": "입생표통",
+  "mnemonicDetail": [
+    "입력",
+    "생성",
+    "표현",
+    "통제"
+  ],
+  "drawingSteps": [
+    "입력 ? 생성",
+    "생성 ? 표현",
+    "표현 ? 통제",
+    "안내 캐릭터는 합성임을 고지하고 확신이 낮은 질문을 사람 상담원에게 연결한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털 휴먼(Digital Human)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 75
+}

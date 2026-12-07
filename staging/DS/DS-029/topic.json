@@ -1,0 +1,98 @@
+{
+  "id": "DS-029",
+  "sourceId": "DS-029",
+  "domain": "DS",
+  "title": "UAM(Urban Air Mobility)",
+  "english": "Urban Air Mobility",
+  "definition": "도시 또는 도시권의 공중 이동 서비스로 항공기·버티포트·교통관리·지상 연계의 협력으로 운영된다.",
+  "sourceDefinition": "도시 또는 도시권의 공중 이동 서비스로 항공기·버티포트·교통관리·지상 연계의 협력으로 운영된다.",
+  "background": "운항 성능과 안전",
+  "purpose": "지상 연계와 여정 이용",
+  "summary": "기상 기준을 충족하지 못하면 항로를 취소하거나 대체하고 이용자에게 교통 연계 변경을 알린다.",
+  "keywords": [
+    "항공기",
+    "버티포트",
+    "교통관리",
+    "이용자"
+  ],
+  "diagrams": [
+    {
+      "title": "UAM(Urban Air Mobility) 구성도",
+      "file": "architecture.svg",
+      "alt": "항공기 ? 교통관리 / 버티포트 ? 교통관리 / 교통관리 ? 이용자 / 적용 예시: 기상 기준을 충족하지 못하면 항로를 취소하거나 대체하고 이용자에게 교통 연계 변경을 알린다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "항공기",
+      "description": "운항 성능과 안전"
+    },
+    {
+      "category": "02",
+      "element": "버티포트",
+      "description": "탑승·충전·이착륙"
+    },
+    {
+      "category": "03",
+      "element": "교통관리",
+      "description": "항로·기상·운항 조정"
+    },
+    {
+      "category": "04",
+      "element": "이용자",
+      "description": "지상 연계와 여정 이용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "버티포트",
+        "교통관리"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "지상 시설과 운영 접점",
+          "공역·운항 정보 조정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "지상 시설과 운영 접점"
+  ],
+  "limitations": [
+    "기체 인증과 실제 상용 지역, 소음, 기상 기준을 따로 확인한다."
+  ],
+  "mnemonic": "항버교이",
+  "mnemonicDetail": [
+    "항공기",
+    "버티포트",
+    "교통관리",
+    "이용자"
+  ],
+  "drawingSteps": [
+    "항공기 ? 교통관리",
+    "버티포트 ? 교통관리",
+    "교통관리 ? 이용자",
+    "기상 기준을 충족하지 못하면 항로를 취소하거나 대체하고 이용자에게 교통 연계 변경을 알린다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "UAM(Urban Air Mobility)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 29
+}

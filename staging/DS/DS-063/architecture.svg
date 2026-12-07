@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">디지털 스레드(Digital Thread) 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">디지털 스레드(Digital Thread) 구성도</text>
+<path d="M274 112.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 194.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 276.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="81.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="102.0" text-anchor="middle" font-size="17">요구·설계</text>
+<text x="164" y="121.0" text-anchor="middle" font-size="13">기준과 형상 식별</text>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">제조</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">공정·부품·시험 이력</text>
+<rect x="54" y="245.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="164" y="266.0" text-anchor="middle" font-size="17">운영</text>
+<text x="164" y="285.0" text-anchor="middle" font-size="13">사용·고장·정비 이력</text>
+<rect x="884" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="184.0" text-anchor="middle" font-size="17">연계</text>
+<text x="994" y="203.0" text-anchor="middle" font-size="13">식별자와 버전 추적</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">현장 고장 부품의 일련번호에서 생산 로트, 적용 설계 버전, 검증 요구까지 거슬러 올라간다.</text>
+</g>
+</svg>

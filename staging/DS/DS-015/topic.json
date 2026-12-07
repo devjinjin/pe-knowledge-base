@@ -1,0 +1,111 @@
+{
+  "id": "DS-015",
+  "sourceId": "DS-015",
+  "domain": "DS",
+  "title": "클라우드 네이티브 구축·운영 상세 가이드(2026.1)",
+  "english": "Korean Public Cloud Native Implementation Guide",
+  "definition": "행정·공공기관 대상 2026년 1월 상세 가이드는 기획·구축·운영 단계의 클라우드 네이티브 핵심 기술과 실무를 안내한다.",
+  "sourceDefinition": "행정·공공기관 대상 2026년 1월 상세 가이드는 기획·구축·운영 단계의 클라우드 네이티브 핵심 기술과 실무를 안내한다.",
+  "background": "서비스·DB 분리와 규모",
+  "purpose": "요구와 운영 증거 대조",
+  "summary": "DB 이관과 서비스 간 정합성의 시험 결과를 운영 복구 절차 및 관제 기준에 연결한다.",
+  "keywords": [
+    "기획",
+    "구축",
+    "운영",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "클라우드 네이티브 구축·운영 상세 가이드(2026.1) 구성도",
+      "file": "architecture.svg",
+      "alt": "기획 ? 구축 / 구축 ? 운영 / 운영 ? 검증 / 적용 예시: DB 이관과 서비스 간 정합성의 시험 결과를 운영 복구 절차 및 관제 기준에 연결한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기획",
+      "description": "서비스·DB 분리와 규모"
+    },
+    {
+      "category": "02",
+      "element": "구축",
+      "description": "컨테이너·API·메시·테스트"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "관제·CI/CD·백업·복구"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "요구와 운영 증거 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "상세 가이드",
+        "구축·운영 가이드"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "단계별 핵심기술 중심",
+          "공공사업 절차·설계 기준 포함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "단계별 핵심기술 중심"
+  ],
+  "limitations": [
+    "게시된 2026.1 상세 가이드와 별도 절차 가이드의 목차·역할을 구분한다."
+  ],
+  "mnemonic": "기구운검",
+  "mnemonicDetail": [
+    "기획",
+    "구축",
+    "운영",
+    "검증"
+  ],
+  "drawingSteps": [
+    "기획 ? 구축",
+    "구축 ? 운영",
+    "운영 ? 검증",
+    "DB 이관과 서비스 간 정합성의 시험 결과를 운영 복구 절차 및 관제 기준에 연결한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "클라우드 네이티브 구축·운영 상세 가이드(2026.1)",
+      "type": "user-request"
+    },
+    {
+      "title": "클라우드 네이티브 구축·운영 상세 가이드",
+      "url": "https://saas.go.kr/govcloud/mainpage/community/resourceroom/RSRC2026020209000051",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "공공 구축·운영 가이드 개정",
+      "url": "https://saas.go.kr/govcloud/mainpage/community/resourceroom/RSRC2026020209000050",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 15
+}

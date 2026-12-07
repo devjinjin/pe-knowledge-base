@@ -1,0 +1,182 @@
+{
+  "id": "DS-013",
+  "sourceId": "DS-013",
+  "domain": "DS",
+  "title": "Cloud Native 12-Factor App & 15-Factor",
+  "english": "Twelve-Factor App and Beyond the Twelve-Factor App",
+  "definition": "12-Factor는 서비스형 앱의 배포·실행 원칙을 제시하며, 15-Factor는 저자가 확장·재구성한 권고다.",
+  "sourceDefinition": "12-Factor는 서비스형 앱의 배포·실행 원칙을 제시하며, 15-Factor는 저자가 확장·재구성한 권고다.",
+  "background": "코드·의존성·설정 분리",
+  "purpose": "API 우선·관측·인증",
+  "summary": "환경마다 다른 데이터 접속 설정을 코드에서 분리하고 실행 로그를 이벤트 스트림으로 모은다.",
+  "keywords": [
+    "기반",
+    "배포",
+    "운영",
+    "확장"
+  ],
+  "diagrams": [
+    {
+      "title": "Cloud Native 12-Factor App & 15-Factor 구성도",
+      "file": "architecture.svg",
+      "alt": "기반 ? 배포 / 기반 ? 운영 / 배포 ? 확장 / 운영 ? 확장 / 적용 예시: 환경마다 다른 데이터 접속 설정을 코드에서 분리하고 실행 로그를 이벤트 스트림으로 모은다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기반",
+      "description": "코드·의존성·설정 분리"
+    },
+    {
+      "category": "02",
+      "element": "배포",
+      "description": "빌드·릴리스·실행 분리"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "무상태·로그·환경 일치"
+    },
+    {
+      "category": "04",
+      "element": "확장",
+      "description": "API 우선·관측·인증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "12-Factor",
+        "15-Factor"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "원래 12개 방법론",
+          "Kevin Hoffman의 확장 관점"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "12-Factor 분류",
+        "원본 요약",
+        "15-Factor 참고"
+      ],
+      "rows": [
+        [
+          "1",
+          "코드베이스",
+          "API 우선: 계약 먼저 정의"
+        ],
+        [
+          "2",
+          "의존성",
+          ""
+        ],
+        [
+          "3",
+          "설정",
+          ""
+        ],
+        [
+          "4",
+          "지원 서비스",
+          ""
+        ],
+        [
+          "5",
+          "빌드·릴리스·실행",
+          "텔레메트리: 로그·지표를 관측"
+        ],
+        [
+          "6",
+          "프로세스",
+          ""
+        ],
+        [
+          "7",
+          "포트 바인딩",
+          ""
+        ],
+        [
+          "8",
+          "동시성",
+          ""
+        ],
+        [
+          "9",
+          "일회성",
+          "인증·인가: 신원과 접근 범위 관리"
+        ],
+        [
+          "10",
+          "개발·운영 일치",
+          ""
+        ],
+        [
+          "11",
+          "로그",
+          ""
+        ],
+        [
+          "12",
+          "관리 프로세스",
+          ""
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "원래 12개 방법론"
+  ],
+  "limitations": [
+    "15-Factor를 독립 국제표준이나 단순히 마지막에 항목 3개를 붙인 구성으로 해석하지 않는다."
+  ],
+  "mnemonic": "기배운확",
+  "mnemonicDetail": [
+    "기반",
+    "배포",
+    "운영",
+    "확장"
+  ],
+  "drawingSteps": [
+    "기반 ? 배포",
+    "기반 ? 운영",
+    "배포 ? 확장",
+    "운영 ? 확장",
+    "환경마다 다른 데이터 접속 설정을 코드에서 분리하고 실행 로그를 이벤트 스트림으로 모은다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "Cloud Native 12-Factor App & 15-Factor",
+      "type": "user-request"
+    },
+    {
+      "title": "The Twelve-Factor App",
+      "url": "https://12factor.net/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "Kevin Hoffman, Beyond the Twelve-Factor App",
+      "url": "https://www.oreilly.com/library/view/beyond-the-twelve-factor/9781492042631/",
+      "type": "external-reference",
+      "scope": "공개 자료의 해당 목차 또는 분류 대조"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "추가 공식 자료의 공개 목록 또는 문서 범위를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 13
+}

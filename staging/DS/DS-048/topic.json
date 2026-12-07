@@ -1,0 +1,98 @@
+{
+  "id": "DS-048",
+  "sourceId": "DS-048",
+  "domain": "DS",
+  "title": "스마트 팩토리 시스템",
+  "english": "Smart Factory System",
+  "definition": "설비·제조실행·경영 시스템을 연계해 생산 상태를 실시간으로 관측하고 품질과 공정을 개선한다.",
+  "sourceDefinition": "설비·제조실행·경영 시스템을 연계해 생산 상태를 실시간으로 관측하고 품질과 공정을 개선한다.",
+  "background": "센서·PLC와 안전 제어",
+  "purpose": "ERP·계획·개선 연계",
+  "summary": "측정 이상을 MES의 작업 이력과 대조하고 현장 제어는 안전 경계 안에서 수행한다.",
+  "keywords": [
+    "현장",
+    "수집",
+    "MES",
+    "경영"
+  ],
+  "diagrams": [
+    {
+      "title": "스마트 팩토리 시스템 구성도",
+      "file": "architecture.svg",
+      "alt": "현장 ? 수집 / 수집 ? MES / MES ? 경영 / 적용 예시: 측정 이상을 MES의 작업 이력과 대조하고 현장 제어는 안전 경계 안에서 수행한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "현장",
+      "description": "센서·PLC와 안전 제어"
+    },
+    {
+      "category": "02",
+      "element": "수집",
+      "description": "게이트웨이와 설비 데이터"
+    },
+    {
+      "category": "03",
+      "element": "MES",
+      "description": "공정·품질·추적 관리"
+    },
+    {
+      "category": "04",
+      "element": "경영",
+      "description": "ERP·계획·개선 연계"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "MES",
+        "ERP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "작업 지시·생산 이력 관리",
+          "자원·구매·회계 등 전사 관리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "작업 지시·생산 이력 관리"
+  ],
+  "limitations": [
+    "IT와 OT의 요구가 다르므로 실시간 제어와 운영 분석의 경계를 둔다."
+  ],
+  "mnemonic": "현수M경",
+  "mnemonicDetail": [
+    "현장",
+    "수집",
+    "MES",
+    "경영"
+  ],
+  "drawingSteps": [
+    "현장 ? 수집",
+    "수집 ? MES",
+    "MES ? 경영",
+    "측정 이상을 MES의 작업 이력과 대조하고 현장 제어는 안전 경계 안에서 수행한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "스마트 팩토리 시스템",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 48
+}

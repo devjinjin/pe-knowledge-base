@@ -1,0 +1,98 @@
+{
+  "id": "DS-081",
+  "sourceId": "DS-081",
+  "domain": "DS",
+  "title": "마이 데이터(MyData)",
+  "english": "MyData",
+  "definition": "정보주체가 자기 데이터의 이동과 활용을 통제하고 여러 서비스에 필요한 정보를 활용하도록 하는 제도·서비스 접근이다.",
+  "sourceDefinition": "정보주체가 자기 데이터의 이동과 활용을 통제하고 여러 서비스에 필요한 정보를 활용하도록 하는 제도·서비스 접근이다.",
+  "background": "목적·항목·수신자 선택",
+  "purpose": "수신·철회·기록 관리",
+  "summary": "이용자가 자산 조회를 위해 기관을 선택하면 필요한 항목만 제공되고 이용자는 연결 내역을 확인한다.",
+  "keywords": [
+    "이용자",
+    "제공자",
+    "전송",
+    "활용"
+  ],
+  "diagrams": [
+    {
+      "title": "마이 데이터(MyData) 구성도",
+      "file": "architecture.svg",
+      "alt": "이용자 ? 제공자 / 제공자 ? 전송 / 전송 ? 활용 / 적용 예시: 이용자가 자산 조회를 위해 기관을 선택하면 필요한 항목만 제공되고 이용자는 연결 내역을 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "이용자",
+      "description": "목적·항목·수신자 선택"
+    },
+    {
+      "category": "02",
+      "element": "제공자",
+      "description": "대상과 요청 검증"
+    },
+    {
+      "category": "03",
+      "element": "전송",
+      "description": "보호된 형식과 채널"
+    },
+    {
+      "category": "04",
+      "element": "활용",
+      "description": "수신·철회·기록 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "마이데이터",
+        "전송요구권"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "이동·활용 모델",
+          "법령이 정하는 범위의 권리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "이동·활용 모델"
+  ],
+  "limitations": [
+    "금융·공공·개인정보 제도마다 전송 대상과 운용 요건이 다르다."
+  ],
+  "mnemonic": "이제전활",
+  "mnemonicDetail": [
+    "이용자",
+    "제공자",
+    "전송",
+    "활용"
+  ],
+  "drawingSteps": [
+    "이용자 ? 제공자",
+    "제공자 ? 전송",
+    "전송 ? 활용",
+    "이용자가 자산 조회를 위해 기관을 선택하면 필요한 항목만 제공되고 이용자는 연결 내역을 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "마이 데이터(MyData)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 81
+}

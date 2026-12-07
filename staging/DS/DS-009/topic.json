@@ -1,0 +1,98 @@
+{
+  "id": "DS-009",
+  "sourceId": "DS-009",
+  "domain": "DS",
+  "title": "서버리스 아키텍처",
+  "english": "Serverless Architecture",
+  "definition": "관리형 실행·데이터 서비스를 조합하고 이벤트에 따라 실행 자원과 비용을 조절하는 구조다.",
+  "sourceDefinition": "관리형 실행·데이터 서비스를 조합하고 이벤트에 따라 실행 자원과 비용을 조절하는 구조다.",
+  "background": "요청·파일·메시지 유입",
+  "purpose": "결과·재시도·실패 격리",
+  "summary": "파일 업로드가 함수를 호출하고 결과는 외부 저장소에 쓰며 실패 메시지는 재처리한다.",
+  "keywords": [
+    "이벤트",
+    "실행",
+    "상태",
+    "관측"
+  ],
+  "diagrams": [
+    {
+      "title": "서버리스 아키텍처 구성도",
+      "file": "architecture.svg",
+      "alt": "이벤트 ? 실행 / 실행 ? 상태 / 상태 ? 관측 / 적용 예시: 파일 업로드가 함수를 호출하고 결과는 외부 저장소에 쓰며 실패 메시지는 재처리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "이벤트",
+      "description": "요청·파일·메시지 유입"
+    },
+    {
+      "category": "02",
+      "element": "실행",
+      "description": "관리형 함수 호출"
+    },
+    {
+      "category": "03",
+      "element": "상태",
+      "description": "DB·큐에 상태 분리"
+    },
+    {
+      "category": "04",
+      "element": "관측",
+      "description": "결과·재시도·실패 격리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "FaaS",
+        "BaaS"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "함수 실행 환경 제공",
+          "관리형 백엔드 기능 제공"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "함수 실행 환경 제공"
+  ],
+  "limitations": [
+    "콜드 스타트, 실행시간 한도와 중복 호출에 대비한 멱등 처리가 필요하다."
+  ],
+  "mnemonic": "이실상관",
+  "mnemonicDetail": [
+    "이벤트",
+    "실행",
+    "상태",
+    "관측"
+  ],
+  "drawingSteps": [
+    "이벤트 ? 실행",
+    "실행 ? 상태",
+    "상태 ? 관측",
+    "파일 업로드가 함수를 호출하고 결과는 외부 저장소에 쓰며 실패 메시지는 재처리한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "서버리스 아키텍처",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 9
+}

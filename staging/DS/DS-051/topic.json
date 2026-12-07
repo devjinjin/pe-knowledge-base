@@ -1,0 +1,99 @@
+{
+  "id": "DS-051",
+  "sourceId": "DS-051",
+  "domain": "DS",
+  "title": "지능형 IoT와 자율형 IoT",
+  "english": "Intelligent and Autonomous IoT",
+  "definition": "지능형 IoT는 센서 데이터에서 상태를 추론하고, 자율형 IoT는 한정된 권한에서 결정과 조치까지 수행한다.",
+  "sourceDefinition": "지능형 IoT는 센서 데이터에서 상태를 추론하고, 자율형 IoT는 한정된 권한에서 결정과 조치까지 수행한다.",
+  "background": "센서 입력과 이상 확인",
+  "purpose": "안전 한계와 기록 확인",
+  "summary": "냉동창고 시스템은 이상을 경보하거나 허용 범위 내에서 설정을 조정한 뒤 조치 결과를 확인할 수 있다.",
+  "keywords": [
+    "감지",
+    "지능형",
+    "자율형",
+    "감독"
+  ],
+  "diagrams": [
+    {
+      "title": "지능형 IoT와 자율형 IoT 구성도",
+      "file": "architecture.svg",
+      "alt": "감지 ? 지능형 / 감지 ? 자율형 / 지능형 ? 감독 / 자율형 ? 감독 / 적용 예시: 냉동창고 시스템은 이상을 경보하거나 허용 범위 내에서 설정을 조정한 뒤 조치 결과를 확인할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "감지",
+      "description": "센서 입력과 이상 확인"
+    },
+    {
+      "category": "02",
+      "element": "지능형",
+      "description": "추론과 권고 제공"
+    },
+    {
+      "category": "03",
+      "element": "자율형",
+      "description": "정책에 따른 조치 실행"
+    },
+    {
+      "category": "04",
+      "element": "감독",
+      "description": "안전 한계와 기록 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "지능형",
+        "자율형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "해석·권고 중심",
+          "결정과 실행의 닫힌 루프"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "해석·권고 중심"
+  ],
+  "limitations": [
+    "자율 수준은 일률적이지 않으며 제어권, 중단 조건과 실패 복구를 명시한다."
+  ],
+  "mnemonic": "감지자감",
+  "mnemonicDetail": [
+    "감지",
+    "지능형",
+    "자율형",
+    "감독"
+  ],
+  "drawingSteps": [
+    "감지 ? 지능형",
+    "감지 ? 자율형",
+    "지능형 ? 감독",
+    "자율형 ? 감독",
+    "냉동창고 시스템은 이상을 경보하거나 허용 범위 내에서 설정을 조정한 뒤 조치 결과를 확인할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "지능형 IoT와 자율형 IoT",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 51
+}

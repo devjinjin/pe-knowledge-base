@@ -1,0 +1,99 @@
+{
+  "id": "DS-050",
+  "sourceId": "DS-050",
+  "domain": "DS",
+  "title": "AI 예지 보전(Predictive Maintenance, PdM)",
+  "english": "Predictive Maintenance",
+  "definition": "설비 상태와 이력을 분석해 고장 위험이나 잔여수명을 추정하고 정비 시점을 결정한다.",
+  "sourceDefinition": "설비 상태와 이력을 분석해 고장 위험이나 잔여수명을 추정하고 정비 시점을 결정한다.",
+  "background": "진동·온도·정비 기록",
+  "purpose": "정비 실행과 결과 환류",
+  "summary": "베어링 진동 추세가 달라지면 부하 조건을 비교하고 고장 위험과 생산 계획으로 점검을 예약한다.",
+  "keywords": [
+    "관측",
+    "모델",
+    "판정",
+    "작업"
+  ],
+  "diagrams": [
+    {
+      "title": "AI 예지 보전(Predictive Maintenance, PdM) 구성도",
+      "file": "architecture.svg",
+      "alt": "관측 ? 모델 / 모델 ? 판정 / 판정 ? 작업 / 실제 고장·정비 결과로 모델과 의사결정 기준 갱신 / 베어링 진동 추세가 달라지면 부하 조건을 비교하고 고장 위험과 생산 계획으로 점검을 예약한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "관측",
+      "description": "진동·온도·정비 기록"
+    },
+    {
+      "category": "02",
+      "element": "모델",
+      "description": "이상·고장 확률 추정"
+    },
+    {
+      "category": "03",
+      "element": "판정",
+      "description": "위험·비용·부품 고려"
+    },
+    {
+      "category": "04",
+      "element": "작업",
+      "description": "정비 실행과 결과 환류"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "예방 보전",
+        "예지 보전"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "시간·주기 기준",
+          "상태·위험 추정 기준"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "시간·주기 기준"
+  ],
+  "limitations": [
+    "희소 고장, 센서 교체, 품질 변화로 생기는 데이터 편향을 관리한다."
+  ],
+  "mnemonic": "관모판작",
+  "mnemonicDetail": [
+    "관측",
+    "모델",
+    "판정",
+    "작업"
+  ],
+  "drawingSteps": [
+    "관측 ? 모델",
+    "모델 ? 판정",
+    "판정 ? 작업",
+    "실제 고장·정비 결과로 모델과 의사결정 기준 갱신",
+    "베어링 진동 추세가 달라지면 부하 조건을 비교하고 고장 위험과 생산 계획으로 점검을 예약한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "AI 예지 보전(Predictive Maintenance, PdM)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 50
+}

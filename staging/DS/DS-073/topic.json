@@ -1,0 +1,98 @@
+{
+  "id": "DS-073",
+  "sourceId": "DS-073",
+  "domain": "DS",
+  "title": "헤드리스 커머스",
+  "english": "Headless Commerce",
+  "definition": "상거래의 상품·재고·장바구니·주문 기능과 고객 경험 프런트엔드를 API로 분리한다.",
+  "sourceDefinition": "상거래의 상품·재고·장바구니·주문 기능과 고객 경험 프런트엔드를 API로 분리한다.",
+  "background": "웹·앱·매장 화면",
+  "purpose": "재고·배송·이벤트 검증",
+  "summary": "같은 재고·주문 API를 웹과 키오스크가 사용하며 화면은 채널별로 배포한다.",
+  "keywords": [
+    "채널",
+    "API",
+    "상거래",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "헤드리스 커머스 구성도",
+      "file": "architecture.svg",
+      "alt": "채널 ? API / API ? 상거래 / 상거래 ? 운영 / 적용 예시: 같은 재고·주문 API를 웹과 키오스크가 사용하며 화면은 채널별로 배포한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "채널",
+      "description": "웹·앱·매장 화면"
+    },
+    {
+      "category": "02",
+      "element": "API",
+      "description": "자격과 계약·버전 관리"
+    },
+    {
+      "category": "03",
+      "element": "상거래",
+      "description": "상품·가격·주문 로직"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "재고·배송·이벤트 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "결합형",
+        "헤드리스"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "UI와 상거래 코어 함께 변경",
+          "UI와 백엔드 배포 분리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "UI와 상거래 코어 함께 변경"
+  ],
+  "limitations": [
+    "장애 전파, 가격·재고 정합성 및 API 계약 버전을 관리한다."
+  ],
+  "mnemonic": "채A상운",
+  "mnemonicDetail": [
+    "채널",
+    "API",
+    "상거래",
+    "운영"
+  ],
+  "drawingSteps": [
+    "채널 ? API",
+    "API ? 상거래",
+    "상거래 ? 운영",
+    "같은 재고·주문 API를 웹과 키오스크가 사용하며 화면은 채널별로 배포한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "헤드리스 커머스",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 73
+}

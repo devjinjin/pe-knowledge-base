@@ -1,0 +1,99 @@
+{
+  "id": "DS-062",
+  "sourceId": "DS-062",
+  "domain": "DS",
+  "title": "디지털 트윈(Digital Twin)",
+  "english": "Digital Twin",
+  "definition": "실제 대상과 데이터를 연계한 디지털 표현으로 상태를 분석하고 대안과 운영 결과를 검증한다.",
+  "sourceDefinition": "실제 대상과 데이터를 연계한 디지털 표현으로 상태를 분석하고 대안과 운영 결과를 검증한다.",
+  "background": "센서·운영 상태",
+  "purpose": "승인·조치와 결과 환류",
+  "summary": "생산 설비의 상태를 트윈에 수집하고 가동 조건을 변경하기 전에 위험과 생산성을 시뮬레이션한다.",
+  "keywords": [
+    "물리 대상",
+    "동기화",
+    "트윈",
+    "적용"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 트윈(Digital Twin) 구성도",
+      "file": "architecture.svg",
+      "alt": "물리 대상 ? 동기화 / 동기화 ? 트윈 / 트윈 ? 적용 / 적용 결과를 다시 관측하여 물리 상태와 모델을 대조 / 생산 설비의 상태를 트윈에 수집하고 가동 조건을 변경하기 전에 위험과 생산성을 시뮬레이션한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "물리 대상",
+      "description": "센서·운영 상태"
+    },
+    {
+      "category": "02",
+      "element": "동기화",
+      "description": "시간·식별·데이터 품질"
+    },
+    {
+      "category": "03",
+      "element": "트윈",
+      "description": "모델·시뮬레이션 분석"
+    },
+    {
+      "category": "04",
+      "element": "적용",
+      "description": "승인·조치와 결과 환류"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "일반 모사",
+        "디지털 트윈"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "주어진 입력으로 시험",
+          "운영 대상과 상태 연계"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "주어진 입력으로 시험"
+  ],
+  "limitations": [
+    "동기화 지연과 모델 오차를 검증하며 자동 제어에는 별도 안전 경계를 둔다."
+  ],
+  "mnemonic": "물동트적",
+  "mnemonicDetail": [
+    "물리 대상",
+    "동기화",
+    "트윈",
+    "적용"
+  ],
+  "drawingSteps": [
+    "물리 대상 ? 동기화",
+    "동기화 ? 트윈",
+    "트윈 ? 적용",
+    "적용 결과를 다시 관측하여 물리 상태와 모델을 대조",
+    "생산 설비의 상태를 트윈에 수집하고 가동 조건을 변경하기 전에 위험과 생산성을 시뮬레이션한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털 트윈(Digital Twin)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 62
+}

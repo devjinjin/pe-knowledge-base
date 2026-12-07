@@ -1,0 +1,105 @@
+{
+  "id": "DS-027",
+  "sourceId": "DS-027",
+  "domain": "DS",
+  "title": "ASIL(Automotive Safety Integrity Level)",
+  "english": "Automotive Safety Integrity Level",
+  "definition": "ISO 26262의 자동차 안전 무결성 수준으로 위험의 심각도·노출도·제어가능성을 평가하여 QM 또는 ASIL A~D를 결정한다.",
+  "sourceDefinition": "ISO 26262의 자동차 안전 무결성 수준으로 위험의 심각도·노출도·제어가능성을 평가하여 QM 또는 ASIL A~D를 결정한다.",
+  "background": "운행 상황과 고장 정의",
+  "purpose": "안전목표·요구·검증 연결",
+  "summary": "특정 주행 상황의 제동 기능 상실을 평가하고 그 결과에 따라 안전목표와 검증 수준을 정한다.",
+  "keywords": [
+    "위험원",
+    "S·E·C",
+    "분류",
+    "조치"
+  ],
+  "diagrams": [
+    {
+      "title": "ASIL(Automotive Safety Integrity Level) 구성도",
+      "file": "architecture.svg",
+      "alt": "위험원 ? S·E·C / S·E·C ? 분류 / 분류 ? 조치 / 적용 예시: 특정 주행 상황의 제동 기능 상실을 평가하고 그 결과에 따라 안전목표와 검증 수준을 정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "위험원",
+      "description": "운행 상황과 고장 정의"
+    },
+    {
+      "category": "02",
+      "element": "S·E·C",
+      "description": "심각도·노출·제어평가"
+    },
+    {
+      "category": "03",
+      "element": "분류",
+      "description": "QM 또는 ASIL A~D"
+    },
+    {
+      "category": "04",
+      "element": "조치",
+      "description": "안전목표·요구·검증 연결"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "QM",
+        "ASIL D"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "일반 품질관리 적용 범주",
+          "분류상 가장 높은 수준"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "일반 품질관리 적용 범주"
+  ],
+  "limitations": [
+    "ASIL은 Automotive Safety Integrity Level이며 소프트웨어에만 적용되는 개념이 아니다."
+  ],
+  "mnemonic": "위S분조",
+  "mnemonicDetail": [
+    "위험원",
+    "S·E·C",
+    "분류",
+    "조치"
+  ],
+  "drawingSteps": [
+    "위험원 ? S·E·C",
+    "S·E·C ? 분류",
+    "분류 ? 조치",
+    "특정 주행 상황의 제동 기능 상실을 평가하고 그 결과에 따라 안전목표와 검증 수준을 정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "ASIL(Automotive Safety Integrity Level)",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO 26262-3:2018",
+      "url": "https://www.iso.org/standard/68385.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 27
+}

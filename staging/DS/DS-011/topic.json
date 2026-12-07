@@ -1,0 +1,106 @@
+{
+  "id": "DS-011",
+  "sourceId": "DS-011",
+  "domain": "DS",
+  "title": "클라우드 네이티브",
+  "english": "Cloud Native",
+  "definition": "동적인 클라우드 환경에서 느슨하게 결합된 시스템을 자동 배포·관찰·복구할 수 있도록 설계하고 운영하는 접근이다.",
+  "sourceDefinition": "동적인 클라우드 환경에서 느슨하게 결합된 시스템을 자동 배포·관찰·복구할 수 있도록 설계하고 운영하는 접근이다.",
+  "background": "독립 배포와 상태 분리",
+  "purpose": "관측·복원력 검증",
+  "summary": "서비스별 배포를 분리하고 소규모 트래픽으로 변경을 검증한 뒤 지표에 따라 확대한다.",
+  "keywords": [
+    "설계",
+    "실행",
+    "전달",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "클라우드 네이티브 구성도",
+      "file": "architecture.svg",
+      "alt": "설계 ? 실행 / 설계 ? 전달 / 실행 ? 운영 / 전달 ? 운영 / 적용 예시: 서비스별 배포를 분리하고 소규모 트래픽으로 변경을 검증한 뒤 지표에 따라 확대한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "설계",
+      "description": "독립 배포와 상태 분리"
+    },
+    {
+      "category": "02",
+      "element": "실행",
+      "description": "컨테이너·동적 오케스트레이션"
+    },
+    {
+      "category": "03",
+      "element": "전달",
+      "description": "선언적 환경과 자동화"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "관측·복원력 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "클라우드 호스팅",
+        "클라우드 네이티브"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "실행 위치 중심",
+          "변경·운영 설계 포함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "실행 위치 중심"
+  ],
+  "limitations": [
+    "모든 서비스를 분할할 필요는 없으며 운영 복잡도와 변경 이점을 비교한다."
+  ],
+  "mnemonic": "설실전운",
+  "mnemonicDetail": [
+    "설계",
+    "실행",
+    "전달",
+    "운영"
+  ],
+  "drawingSteps": [
+    "설계 ? 실행",
+    "설계 ? 전달",
+    "실행 ? 운영",
+    "전달 ? 운영",
+    "서비스별 배포를 분리하고 소규모 트래픽으로 변경을 검증한 뒤 지표에 따라 확대한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "클라우드 네이티브",
+      "type": "user-request"
+    },
+    {
+      "title": "CNCF Cloud Native Definition",
+      "url": "https://github.com/cncf/toc/blob/main/DEFINITION.md",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 11
+}

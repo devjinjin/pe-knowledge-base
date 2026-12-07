@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">블록체인 트릴레마 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">블록체인 트릴레마 구성도</text>
+<path d="M274 194.0L881 112.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 194.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 194.0L881 276.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">설계</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">합의와 검증 비용 모델</text>
+<rect x="884" y="81.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="994" y="102.0" text-anchor="middle" font-size="17">탈중앙화</text>
+<text x="994" y="121.0" text-anchor="middle" font-size="13">참여·노드 운영 장벽</text>
+<rect x="884" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="994" y="184.0" text-anchor="middle" font-size="17">보안</text>
+<text x="994" y="203.0" text-anchor="middle" font-size="13">공격 비용과 최종성</text>
+<rect x="884" y="245.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="266.0" text-anchor="middle" font-size="17">확장성</text>
+<text x="994" y="285.0" text-anchor="middle" font-size="13">처리량·지연과 부하</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">블록 크기를 키우면 처리량이 늘 수 있으나 노드 자원 요구가 증가해 참여가 줄 수 있다.</text>
+</g>
+</svg>

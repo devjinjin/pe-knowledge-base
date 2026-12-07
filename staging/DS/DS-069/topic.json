@@ -1,0 +1,98 @@
+{
+  "id": "DS-069",
+  "sourceId": "DS-069",
+  "domain": "DS",
+  "title": "스마트 시티(Smart City)",
+  "english": "Smart City",
+  "definition": "도시 인프라와 데이터를 연결해 교통·안전·환경·생활 서비스 성과를 개선하는 도시 운영 접근이다.",
+  "sourceDefinition": "도시 인프라와 데이터를 연결해 교통·안전·환경·생활 서비스 성과를 개선하는 도시 운영 접근이다.",
+  "background": "도시 인프라·센서 관측",
+  "purpose": "시민 효과와 운영 위험",
+  "summary": "교통량과 보행 안전 데이터를 연계해 신호 운영을 개선하고 접근성과 개인정보를 평가한다.",
+  "keywords": [
+    "현장",
+    "플랫폼",
+    "서비스",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "스마트 시티(Smart City) 구성도",
+      "file": "architecture.svg",
+      "alt": "현장 ? 플랫폼 / 플랫폼 ? 서비스 / 서비스 ? 평가 / 적용 예시: 교통량과 보행 안전 데이터를 연계해 신호 운영을 개선하고 접근성과 개인정보를 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "현장",
+      "description": "도시 인프라·센서 관측"
+    },
+    {
+      "category": "02",
+      "element": "플랫폼",
+      "description": "표준·공간 데이터 연계"
+    },
+    {
+      "category": "03",
+      "element": "서비스",
+      "description": "교통·안전·환경 활용"
+    },
+    {
+      "category": "04",
+      "element": "평가",
+      "description": "시민 효과와 운영 위험"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "도시 플랫폼",
+        "도시 서비스"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "공통 데이터·연계 기반",
+          "문제별 사용자 편익 실현"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "공통 데이터·연계 기반"
+  ],
+  "limitations": [
+    "관제 시스템 수보다 시민 성과, 조직 책임, 보안과 접근성을 확인한다."
+  ],
+  "mnemonic": "현플서평",
+  "mnemonicDetail": [
+    "현장",
+    "플랫폼",
+    "서비스",
+    "평가"
+  ],
+  "drawingSteps": [
+    "현장 ? 플랫폼",
+    "플랫폼 ? 서비스",
+    "서비스 ? 평가",
+    "교통량과 보행 안전 데이터를 연계해 신호 운영을 개선하고 접근성과 개인정보를 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "스마트 시티(Smart City)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 69
+}

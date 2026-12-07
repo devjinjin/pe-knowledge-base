@@ -1,0 +1,98 @@
+{
+  "id": "DS-067",
+  "sourceId": "DS-067",
+  "domain": "DS",
+  "title": "VPP(Virtual Power Plant)",
+  "english": "Virtual Power Plant",
+  "definition": "분산 발전·저장장치와 유연 부하를 모아 예측·제어하고 하나의 자원처럼 전력계통 또는 시장에 제공한다.",
+  "sourceDefinition": "분산 발전·저장장치와 유연 부하를 모아 예측·제어하고 하나의 자원처럼 전력계통 또는 시장에 제공한다.",
+  "background": "태양광·ESS·수요자원",
+  "purpose": "실적 측정·시장 연계",
+  "summary": "전력 피크 시 참여 배터리의 가용량과 고객 제약을 확인한 뒤 방전을 분배한다.",
+  "keywords": [
+    "집합",
+    "예측",
+    "배분",
+    "정산"
+  ],
+  "diagrams": [
+    {
+      "title": "VPP(Virtual Power Plant) 구성도",
+      "file": "architecture.svg",
+      "alt": "집합 ? 예측 / 예측 ? 배분 / 배분 ? 정산 / 적용 예시: 전력 피크 시 참여 배터리의 가용량과 고객 제약을 확인한 뒤 방전을 분배한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "집합",
+      "description": "태양광·ESS·수요자원"
+    },
+    {
+      "category": "02",
+      "element": "예측",
+      "description": "발전과 부하 가용성"
+    },
+    {
+      "category": "03",
+      "element": "배분",
+      "description": "제약을 반영한 제어"
+    },
+    {
+      "category": "04",
+      "element": "정산",
+      "description": "실적 측정·시장 연계"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "물리 발전소",
+        "VPP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "단일 발전 설비",
+          "다수 분산자원을 논리적으로 운영"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "단일 발전 설비"
+  ],
+  "limitations": [
+    "계통 제약·통신 지연과 자원별 응답의 불확실성을 고려한다."
+  ],
+  "mnemonic": "집예배정",
+  "mnemonicDetail": [
+    "집합",
+    "예측",
+    "배분",
+    "정산"
+  ],
+  "drawingSteps": [
+    "집합 ? 예측",
+    "예측 ? 배분",
+    "배분 ? 정산",
+    "전력 피크 시 참여 배터리의 가용량과 고객 제약을 확인한 뒤 방전을 분배한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "VPP(Virtual Power Plant)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 67
+}

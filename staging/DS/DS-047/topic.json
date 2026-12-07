@@ -1,0 +1,98 @@
+{
+  "id": "DS-047",
+  "sourceId": "DS-047",
+  "domain": "DS",
+  "title": "디지털 지갑(Digital Wallet)",
+  "english": "Digital Wallet",
+  "definition": "결제 수단 또는 검증 가능한 자격증명을 저장·참조하고 이용자 승인에 따라 제시·사용하는 서비스다.",
+  "sourceDefinition": "결제 수단 또는 검증 가능한 자격증명을 저장·참조하고 이용자 승인에 따라 제시·사용하는 서비스다.",
+  "background": "발급자와 소지자 연결",
+  "purpose": "유효성·철회 상태 확인",
+  "summary": "신원 지갑에서 나이 조건만 제시하고 검증자가 발급자 서명과 유효성을 확인한다.",
+  "keywords": [
+    "발급",
+    "보관",
+    "제시",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 지갑(Digital Wallet) 구성도",
+      "file": "architecture.svg",
+      "alt": "발급 ? 보관 / 보관 ? 제시 / 제시 ? 검증 / 적용 예시: 신원 지갑에서 나이 조건만 제시하고 검증자가 발급자 서명과 유효성을 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "발급",
+      "description": "발급자와 소지자 연결"
+    },
+    {
+      "category": "02",
+      "element": "보관",
+      "description": "토큰·자격·키 보호"
+    },
+    {
+      "category": "03",
+      "element": "제시",
+      "description": "승인과 필요한 속성 전송"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "유효성·철회 상태 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "결제 지갑",
+        "신원 지갑"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "결제 토큰과 거래 중심",
+          "자격증명 발급과 제시 중심"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "결제 토큰과 거래 중심"
+  ],
+  "limitations": [
+    "기기 교체·복구·자격 철회와 추적 가능성의 통제가 필요하다."
+  ],
+  "mnemonic": "발보제검",
+  "mnemonicDetail": [
+    "발급",
+    "보관",
+    "제시",
+    "검증"
+  ],
+  "drawingSteps": [
+    "발급 ? 보관",
+    "보관 ? 제시",
+    "제시 ? 검증",
+    "신원 지갑에서 나이 조건만 제시하고 검증자가 발급자 서명과 유효성을 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털 지갑(Digital Wallet)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 47
+}

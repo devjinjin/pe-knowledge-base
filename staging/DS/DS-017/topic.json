@@ -1,0 +1,105 @@
+{
+  "id": "DS-017",
+  "sourceId": "DS-017",
+  "domain": "DS",
+  "title": "공공부문 SaaS 이용 가이드라인",
+  "english": "Public Sector SaaS Usage Guideline",
+  "definition": "공공기관이 SaaS의 이용 적합성, 보안과 계약, 운영 및 종료 절차를 검토하는 실무 가이드다.",
+  "sourceDefinition": "공공기관이 SaaS의 이용 적합성, 보안과 계약, 운영 및 종료 절차를 검토하는 실무 가이드다.",
+  "background": "업무·데이터 성격 확인",
+  "purpose": "이용점검·종료·이관",
+  "summary": "협업 SaaS 도입 시 처리 대상 데이터와 이용자 권한, 장애 대응 및 계약 종료 후 자료 반환을 확인한다.",
+  "keywords": [
+    "분류",
+    "검토",
+    "계약",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "공공부문 SaaS 이용 가이드라인 구성도",
+      "file": "architecture.svg",
+      "alt": "분류 ? 검토 / 검토 ? 계약 / 계약 ? 운영 / 적용 예시: 협업 SaaS 도입 시 처리 대상 데이터와 이용자 권한, 장애 대응 및 계약 종료 후 자료 반환을 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분류",
+      "description": "업무·데이터 성격 확인"
+    },
+    {
+      "category": "02",
+      "element": "검토",
+      "description": "보안·접근·기능 적합성"
+    },
+    {
+      "category": "03",
+      "element": "계약",
+      "description": "SLA·책임·반출 조건"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "이용점검·종료·이관"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "이용 검토",
+        "전문계약"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "업무·보안 적합성",
+          "서비스 선정·조달 경로"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "업무·보안 적합성"
+  ],
+  "limitations": [
+    "가이드만으로 적용 가능한 서비스나 보안인증 요건을 확정하지 않는다."
+  ],
+  "mnemonic": "분검계운",
+  "mnemonicDetail": [
+    "분류",
+    "검토",
+    "계약",
+    "운영"
+  ],
+  "drawingSteps": [
+    "분류 ? 검토",
+    "검토 ? 계약",
+    "계약 ? 운영",
+    "협업 SaaS 도입 시 처리 대상 데이터와 이용자 권한, 장애 대응 및 계약 종료 후 자료 반환을 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "공공부문 SaaS 이용 가이드라인",
+      "type": "user-request"
+    },
+    {
+      "title": "NIA 공공부문 SaaS 이용 가이드라인",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=26399&cbIdx=99835",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 17
+}

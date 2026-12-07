@@ -1,0 +1,105 @@
+{
+  "id": "DS-046",
+  "sourceId": "DS-046",
+  "domain": "DS",
+  "title": "증권형 토큰 발행(STO)",
+  "english": "Security Token Offering",
+  "definition": "분산원장에 기록되는 토큰 형태로 증권에 해당하는 권리를 발행·공모하는 방식이다.",
+  "sourceDefinition": "분산원장에 기록되는 토큰 형태로 증권에 해당하는 권리를 발행·공모하는 방식이다.",
+  "background": "권리 실질과 증권성 판단",
+  "purpose": "정산·배당·상환",
+  "summary": "토큰 형태로 발행해도 투자자가 받는 권리와 발행 조건을 증권 규제 기준으로 검토한다.",
+  "keywords": [
+    "분류",
+    "발행",
+    "유통",
+    "권리 행사"
+  ],
+  "diagrams": [
+    {
+      "title": "증권형 토큰 발행(STO) 구성도",
+      "file": "architecture.svg",
+      "alt": "분류 ? 발행 / 발행 ? 유통 / 유통 ? 권리 행사 / 적용 예시: 토큰 형태로 발행해도 투자자가 받는 권리와 발행 조건을 증권 규제 기준으로 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분류",
+      "description": "권리 실질과 증권성 판단"
+    },
+    {
+      "category": "02",
+      "element": "발행",
+      "description": "공시·권리·기관 관계"
+    },
+    {
+      "category": "03",
+      "element": "유통",
+      "description": "거래 자격과 이전 기록"
+    },
+    {
+      "category": "04",
+      "element": "권리 행사",
+      "description": "정산·배당·상환"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "STO",
+        "RWA 토큰화"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "증권형 토큰의 발행·공모",
+          "더 넓은 자산·권리의 디지털 표현"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "증권형 토큰의 발행·공모"
+  ],
+  "limitations": [
+    "허용 시장, 공시 및 인허가 요건은 국내 현행 법령과 시행 시점을 확인한다."
+  ],
+  "mnemonic": "분발유권",
+  "mnemonicDetail": [
+    "분류",
+    "발행",
+    "유통",
+    "권리 행사"
+  ],
+  "drawingSteps": [
+    "분류 ? 발행",
+    "발행 ? 유통",
+    "유통 ? 권리 행사",
+    "토큰 형태로 발행해도 투자자가 받는 권리와 발행 조건을 증권 규제 기준으로 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "증권형 토큰 발행(STO)",
+      "type": "user-request"
+    },
+    {
+      "title": "금융위원회 토큰증권 정책방향",
+      "url": "https://www.fsc.go.kr/no010101/87650",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 46
+}

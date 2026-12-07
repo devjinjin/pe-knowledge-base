@@ -1,0 +1,105 @@
+{
+  "id": "DS-082",
+  "sourceId": "DS-082",
+  "domain": "DS",
+  "title": "개인정보 전송요구권",
+  "english": "Personal Data Portability Right",
+  "definition": "개인정보 보호법 등이 정한 조건에서 정보주체가 대상 개인정보의 본인 또는 적격 수신자 전송을 요구하는 권리다.",
+  "sourceDefinition": "개인정보 보호법 등이 정한 조건에서 정보주체가 대상 개인정보의 본인 또는 적격 수신자 전송을 요구하는 권리다.",
+  "background": "대상·수신자·방식 확인",
+  "purpose": "제한 사유 통지·정정",
+  "summary": "이용자가 전송을 요청하면 제공자는 적용 대상과 본인 확인을 거쳐 전송하고 거절하는 경우 사유를 알린다.",
+  "keywords": [
+    "요구",
+    "확인",
+    "전송",
+    "구제"
+  ],
+  "diagrams": [
+    {
+      "title": "개인정보 전송요구권 구성도",
+      "file": "architecture.svg",
+      "alt": "요구 ? 확인 / 확인 ? 전송 / 전송 ? 구제 / 적용 예시: 이용자가 전송을 요청하면 제공자는 적용 대상과 본인 확인을 거쳐 전송하고 거절하는 경우 사유를 알린다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구",
+      "description": "대상·수신자·방식 확인"
+    },
+    {
+      "category": "02",
+      "element": "확인",
+      "description": "본인과 적용 범위 검증"
+    },
+    {
+      "category": "03",
+      "element": "전송",
+      "description": "보호 채널과 내역 기록"
+    },
+    {
+      "category": "04",
+      "element": "구제",
+      "description": "제한 사유 통지·정정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "열람권",
+        "전송요구권"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "처리된 개인정보 접근",
+          "일정한 방식으로 이동 요구"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "처리된 개인정보 접근"
+  ],
+  "limitations": [
+    "대상 제외·전송 이행 시점과 수신자 요건은 적용 법령과 가이드라인을 확인한다."
+  ],
+  "mnemonic": "요확전구",
+  "mnemonicDetail": [
+    "요구",
+    "확인",
+    "전송",
+    "구제"
+  ],
+  "drawingSteps": [
+    "요구 ? 확인",
+    "확인 ? 전송",
+    "전송 ? 구제",
+    "이용자가 전송을 요청하면 제공자는 적용 대상과 본인 확인을 거쳐 전송하고 거절하는 경우 사유를 알린다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "개인정보 전송요구권",
+      "type": "user-request"
+    },
+    {
+      "title": "개인정보보호위원회 전송요구권 자료",
+      "url": "https://www.privacy.go.kr/front/bbs/bbsView.do?bbsNo=BBSMSTR_000000000049&bbscttNo=20808",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 82
+}

@@ -1,0 +1,98 @@
+{
+  "id": "DS-076",
+  "sourceId": "DS-076",
+  "domain": "DS",
+  "title": "공간 컴퓨팅(Spatial Computing)",
+  "english": "Spatial Computing",
+  "definition": "센서가 추정한 실제 공간에 디지털 콘텐츠를 배치하고 몸짓·시선·음성 등으로 상호작용하는 컴퓨팅 방식이다.",
+  "sourceDefinition": "센서가 추정한 실제 공간에 디지털 콘텐츠를 배치하고 몸짓·시선·음성 등으로 상호작용하는 컴퓨팅 방식이다.",
+  "background": "카메라·깊이·관성 관측",
+  "purpose": "입력과 실시간 피드백",
+  "summary": "정비 매뉴얼을 실제 장비 위치에 맞춰 겹쳐 보이고 사용자의 시점 변화에 따라 배치를 갱신한다.",
+  "keywords": [
+    "감지",
+    "추정",
+    "배치",
+    "상호작용"
+  ],
+  "diagrams": [
+    {
+      "title": "공간 컴퓨팅(Spatial Computing) 구성도",
+      "file": "architecture.svg",
+      "alt": "감지 ? 추정 / 추정 ? 배치 / 배치 ? 상호작용 / 적용 예시: 정비 매뉴얼을 실제 장비 위치에 맞춰 겹쳐 보이고 사용자의 시점 변화에 따라 배치를 갱신한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "감지",
+      "description": "카메라·깊이·관성 관측"
+    },
+    {
+      "category": "02",
+      "element": "추정",
+      "description": "위치·표면·공간 지도"
+    },
+    {
+      "category": "03",
+      "element": "배치",
+      "description": "앵커·가림·렌더링"
+    },
+    {
+      "category": "04",
+      "element": "상호작용",
+      "description": "입력과 실시간 피드백"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "AR",
+        "공간 컴퓨팅"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "현실에 디지털 콘텐츠 중첩",
+          "공간 맥락·입력·연산의 통합"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "현실에 디지털 콘텐츠 중첩"
+  ],
+  "limitations": [
+    "측위 오차, 멀미, 시각 개인정보와 현장 안전을 평가한다."
+  ],
+  "mnemonic": "감추배상",
+  "mnemonicDetail": [
+    "감지",
+    "추정",
+    "배치",
+    "상호작용"
+  ],
+  "drawingSteps": [
+    "감지 ? 추정",
+    "추정 ? 배치",
+    "배치 ? 상호작용",
+    "정비 매뉴얼을 실제 장비 위치에 맞춰 겹쳐 보이고 사용자의 시점 변화에 따라 배치를 갱신한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "공간 컴퓨팅(Spatial Computing)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 76
+}

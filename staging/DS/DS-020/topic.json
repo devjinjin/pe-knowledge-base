@@ -1,0 +1,98 @@
+{
+  "id": "DS-020",
+  "sourceId": "DS-020",
+  "domain": "DS",
+  "title": "클라우드 마이그레이션(Cloud Migration)",
+  "english": "Cloud Migration",
+  "definition": "워크로드와 데이터를 클라우드로 옮길 때 의존성, 전환 전략, 중단·복구 기준을 관리한다.",
+  "sourceDefinition": "워크로드와 데이터를 클라우드로 옮길 때 의존성, 전환 전략, 중단·복구 기준을 관리한다.",
+  "background": "자산·데이터·의존성 파악",
+  "purpose": "검증·롤백 또는 종료",
+  "summary": "데이터 복제 후 소규모 트래픽을 먼저 이동하고 오류율이 기준을 넘으면 원래 환경으로 되돌린다.",
+  "keywords": [
+    "발견",
+    "전략",
+    "전환",
+    "안정화"
+  ],
+  "diagrams": [
+    {
+      "title": "클라우드 마이그레이션(Cloud Migration) 구성도",
+      "file": "architecture.svg",
+      "alt": "발견 ? 전략 / 전략 ? 전환 / 전환 ? 안정화 / 적용 예시: 데이터 복제 후 소규모 트래픽을 먼저 이동하고 오류율이 기준을 넘으면 원래 환경으로 되돌린다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "발견",
+      "description": "자산·데이터·의존성 파악"
+    },
+    {
+      "category": "02",
+      "element": "전략",
+      "description": "리호스트·재설계 등 선택"
+    },
+    {
+      "category": "03",
+      "element": "전환",
+      "description": "시험·동기화·트래픽 이동"
+    },
+    {
+      "category": "04",
+      "element": "안정화",
+      "description": "검증·롤백 또는 종료"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "리호스트",
+        "리팩터링"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "변경을 줄여 이전",
+          "클라우드 방식에 맞춰 구조 변경"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "변경을 줄여 이전"
+  ],
+  "limitations": [
+    "변경 후 데이터 역동기화와 계약 종료를 포함해 롤백 가능 기간을 정한다."
+  ],
+  "mnemonic": "발전전안",
+  "mnemonicDetail": [
+    "발견",
+    "전략",
+    "전환",
+    "안정화"
+  ],
+  "drawingSteps": [
+    "발견 ? 전략",
+    "전략 ? 전환",
+    "전환 ? 안정화",
+    "데이터 복제 후 소규모 트래픽을 먼저 이동하고 오류율이 기준을 넘으면 원래 환경으로 되돌린다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "클라우드 마이그레이션(Cloud Migration)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 20
+}

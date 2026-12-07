@@ -1,0 +1,106 @@
+{
+  "id": "DS-077",
+  "sourceId": "DS-077",
+  "domain": "DS",
+  "title": "가상융합산업 진흥법",
+  "english": "Virtual Convergence Industry Promotion Act",
+  "definition": "가상융합산업의 진흥·지원과 규제 개선을 위한 국내법으로 계획, 기반 조성, 표준화 등을 다룬다.",
+  "sourceDefinition": "가상융합산업의 진흥·지원과 규제 개선을 위한 국내법으로 계획, 기반 조성, 표준화 등을 다룬다.",
+  "background": "기술·서비스·산업 범위",
+  "purpose": "관련 법과 이용자 보호",
+  "summary": "가상공간 관광 콘텐츠를 제공할 때 산업 진흥 지원과 개인정보·저작권 요건을 별도로 대조한다.",
+  "keywords": [
+    "대상",
+    "진흥",
+    "연계",
+    "검토"
+  ],
+  "diagrams": [
+    {
+      "title": "가상융합산업 진흥법 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 ? 진흥 / 대상 ? 연계 / 진흥 ? 검토 / 연계 ? 검토 / 적용 예시: 가상공간 관광 콘텐츠를 제공할 때 산업 진흥 지원과 개인정보·저작권 요건을 별도로 대조한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "기술·서비스·산업 범위"
+    },
+    {
+      "category": "02",
+      "element": "진흥",
+      "description": "계획·인력·지원 기반"
+    },
+    {
+      "category": "03",
+      "element": "연계",
+      "description": "표준·공공데이터·사업화"
+    },
+    {
+      "category": "04",
+      "element": "검토",
+      "description": "관련 법과 이용자 보호"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "산업 진흥",
+        "이용자 보호"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "계획·지원·실증 기반 마련",
+          "관계 법령 및 서비스 책임 검토"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "계획·지원·실증 기반 마련"
+  ],
+  "limitations": [
+    "법적 정의와 하위 규정, 다른 법률의 특별한 적용 여부를 확인한다."
+  ],
+  "mnemonic": "대진연검",
+  "mnemonicDetail": [
+    "대상",
+    "진흥",
+    "연계",
+    "검토"
+  ],
+  "drawingSteps": [
+    "대상 ? 진흥",
+    "대상 ? 연계",
+    "진흥 ? 검토",
+    "연계 ? 검토",
+    "가상공간 관광 콘텐츠를 제공할 때 산업 진흥 지원과 개인정보·저작권 요건을 별도로 대조한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "가상융합산업 진흥법",
+      "type": "user-request"
+    },
+    {
+      "title": "가상융합산업 진흥법",
+      "url": "https://www.law.go.kr/lsInfoP.do?lsiSeq=260801",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 77
+}

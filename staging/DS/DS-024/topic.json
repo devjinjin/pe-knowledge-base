@@ -1,0 +1,98 @@
+{
+  "id": "DS-024",
+  "sourceId": "DS-024",
+  "domain": "DS",
+  "title": "LDM(Local Dynamic Map)",
+  "english": "Local Dynamic Map",
+  "definition": "차량·인프라의 로컬 교통 맥락을 지도와 동적 객체 등 여러 시간 특성의 정보로 통합한다.",
+  "sourceDefinition": "차량·인프라의 로컬 교통 맥락을 지도와 동적 객체 등 여러 시간 특성의 정보로 통합한다.",
+  "background": "도로·차선 구조",
+  "purpose": "위치와 유효 시간 기준",
+  "summary": "최근 수신 차량 위치가 만료되면 위험 판단에 사용하지 않고 새 측정과 대조한다.",
+  "keywords": [
+    "정적",
+    "준정적",
+    "동적",
+    "질의"
+  ],
+  "diagrams": [
+    {
+      "title": "LDM(Local Dynamic Map) 구성도",
+      "file": "architecture.svg",
+      "alt": "정적 ? 질의 / 준정적 ? 질의 / 동적 ? 질의 / 적용 예시: 최근 수신 차량 위치가 만료되면 위험 판단에 사용하지 않고 새 측정과 대조한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정적",
+      "description": "도로·차선 구조"
+    },
+    {
+      "category": "02",
+      "element": "준정적",
+      "description": "신호 위치·통제 정보"
+    },
+    {
+      "category": "03",
+      "element": "동적",
+      "description": "차량·보행자 상태"
+    },
+    {
+      "category": "04",
+      "element": "질의",
+      "description": "위치와 유효 시간 기준"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "정적 지도",
+        "LDM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "장기간 유지되는 지리 정보",
+          "시간에 따라 갱신되는 주변 교통 상태 포함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "장기간 유지되는 지리 정보"
+  ],
+  "limitations": [
+    "서로 다른 좌표계·시간·신뢰도의 데이터를 정합화해야 한다."
+  ],
+  "mnemonic": "정준동질",
+  "mnemonicDetail": [
+    "정적",
+    "준정적",
+    "동적",
+    "질의"
+  ],
+  "drawingSteps": [
+    "정적 ? 질의",
+    "준정적 ? 질의",
+    "동적 ? 질의",
+    "최근 수신 차량 위치가 만료되면 위험 판단에 사용하지 않고 새 측정과 대조한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "LDM(Local Dynamic Map)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 24
+}

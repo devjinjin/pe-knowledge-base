@@ -1,0 +1,106 @@
+{
+  "id": "DS-064",
+  "sourceId": "DS-064",
+  "domain": "DS",
+  "title": "트윈 트랜스포메이션",
+  "english": "Twin Transformation",
+  "definition": "디지털 전환과 환경·지속가능성 전환을 함께 설계해 업무 가치와 자원·배출 개선을 추구한다.",
+  "sourceDefinition": "디지털 전환과 환경·지속가능성 전환을 함께 설계해 업무 가치와 자원·배출 개선을 추구한다.",
+  "background": "업무·에너지·배출 측정",
+  "purpose": "재무·환경 성과 대조",
+  "summary": "공장 설비를 디지털로 제어해 불량과 전력을 함께 줄이고 추가 서버 전력까지 감축 평가에 반영한다.",
+  "keywords": [
+    "기준선",
+    "디지털",
+    "녹색",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "트윈 트랜스포메이션 구성도",
+      "file": "architecture.svg",
+      "alt": "기준선 ? 디지털 / 기준선 ? 녹색 / 디지털 ? 검증 / 녹색 ? 검증 / 적용 예시: 공장 설비를 디지털로 제어해 불량과 전력을 함께 줄이고 추가 서버 전력까지 감축 평가에 반영한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기준선",
+      "description": "업무·에너지·배출 측정"
+    },
+    {
+      "category": "02",
+      "element": "디지털",
+      "description": "데이터·자동화 적용"
+    },
+    {
+      "category": "03",
+      "element": "녹색",
+      "description": "감축·자원 효율 개선"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "재무·환경 성과 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "디지털 전환",
+        "녹색 전환"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "업무·가치 방식 변화",
+          "자원·배출·환경 성과 변화"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "업무·가치 방식 변화"
+  ],
+  "limitations": [
+    "디지털 적용이 환경 개선을 자동 보장하지 않으므로 반동 효과와 경계를 측정한다."
+  ],
+  "mnemonic": "기디녹검",
+  "mnemonicDetail": [
+    "기준선",
+    "디지털",
+    "녹색",
+    "검증"
+  ],
+  "drawingSteps": [
+    "기준선 ? 디지털",
+    "기준선 ? 녹색",
+    "디지털 ? 검증",
+    "녹색 ? 검증",
+    "공장 설비를 디지털로 제어해 불량과 전력을 함께 줄이고 추가 서버 전력까지 감축 평가에 반영한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "트윈 트랜스포메이션",
+      "type": "user-request"
+    },
+    {
+      "title": "KISDI 트윈 트랜스포메이션",
+      "url": "https://www.kisdi.re.kr/report/view.do?arrMasterId=3934580&artId=1167836&key=m2101113024770&masterId=3934580",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 64
+}

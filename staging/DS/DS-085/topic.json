@@ -1,0 +1,98 @@
+{
+  "id": "DS-085",
+  "sourceId": "DS-085",
+  "domain": "DS",
+  "title": "로우 코드(Low Code)",
+  "english": "Low-Code Development",
+  "definition": "시각 모델, 재사용 컴포넌트와 자동화로 개발량을 줄이고 필요한 곳에 코드를 확장하는 방식이다.",
+  "sourceDefinition": "시각 모델, 재사용 컴포넌트와 자동화로 개발량을 줄이고 필요한 곳에 코드를 확장하는 방식이다.",
+  "background": "데이터·흐름 모델 구성",
+  "purpose": "검증·감사·버전 관리",
+  "summary": "승인 업무를 시각 흐름으로 만들고 복잡한 요율 계산만 별도 모듈로 관리한다.",
+  "keywords": [
+    "설계",
+    "재사용",
+    "확장",
+    "배포"
+  ],
+  "diagrams": [
+    {
+      "title": "로우 코드(Low Code) 구성도",
+      "file": "architecture.svg",
+      "alt": "설계 ? 재사용 / 재사용 ? 확장 / 확장 ? 배포 / 적용 예시: 승인 업무를 시각 흐름으로 만들고 복잡한 요율 계산만 별도 모듈로 관리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "설계",
+      "description": "데이터·흐름 모델 구성"
+    },
+    {
+      "category": "02",
+      "element": "재사용",
+      "description": "화면·권한·연동 요소"
+    },
+    {
+      "category": "03",
+      "element": "확장",
+      "description": "복잡한 로직에 코드 적용"
+    },
+    {
+      "category": "04",
+      "element": "배포",
+      "description": "검증·감사·버전 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "노코드",
+        "로우코드"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "미리 제공된 구성 중심",
+          "코드 기반 확장 가능"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "미리 제공된 구성 중심"
+  ],
+  "limitations": [
+    "보안 검토·이관성·성능 및 생성 결과의 수명주기를 관리한다."
+  ],
+  "mnemonic": "설재확배",
+  "mnemonicDetail": [
+    "설계",
+    "재사용",
+    "확장",
+    "배포"
+  ],
+  "drawingSteps": [
+    "설계 ? 재사용",
+    "재사용 ? 확장",
+    "확장 ? 배포",
+    "승인 업무를 시각 흐름으로 만들고 복잡한 요율 계산만 별도 모듈로 관리한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "로우 코드(Low Code)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 85
+}

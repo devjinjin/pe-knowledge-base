@@ -1,0 +1,105 @@
+{
+  "id": "DS-004",
+  "sourceId": "DS-004",
+  "domain": "DS",
+  "title": "쿠버네티스(Kubernetes)",
+  "english": "Kubernetes",
+  "definition": "API와 제어 루프가 선언적 워크로드 상태를 유지하도록 컨테이너 배치·확장·복구를 관리한다.",
+  "sourceDefinition": "API와 제어 루프가 선언적 워크로드 상태를 유지하도록 컨테이너 배치·확장·복구를 관리한다.",
+  "background": "선언과 상태 접점",
+  "purpose": "kubelet이 실행과 상태 보고",
+  "summary": "Deployment의 복제본을 3으로 지정하면 제어기가 부족한 Pod를 만들고 스케줄러가 노드를 선택한다.",
+  "keywords": [
+    "API 서버",
+    "제어기",
+    "스케줄러",
+    "워커"
+  ],
+  "diagrams": [
+    {
+      "title": "쿠버네티스(Kubernetes) 구성도",
+      "file": "architecture.svg",
+      "alt": "API 서버에 선언 제출 / 제어기가 상태를 조정하고 스케줄러가 노드 선택 / 워커가 Pod 실행 및 상태 보고 / Deployment의 복제본을 3으로 지정하면 제어기가 부족한 Pod를 만들고 스케줄러가 노드를 선택한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "API 서버",
+      "description": "선언과 상태 접점"
+    },
+    {
+      "category": "02",
+      "element": "제어기",
+      "description": "원하는 상태와 비교"
+    },
+    {
+      "category": "03",
+      "element": "스케줄러",
+      "description": "Pod의 노드 선택"
+    },
+    {
+      "category": "04",
+      "element": "워커",
+      "description": "kubelet이 실행과 상태 보고"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Deployment",
+        "Service"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "배포와 복제 상태 관리",
+          "Pod 집합에 안정된 접점 제공"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "배포와 복제 상태 관리"
+  ],
+  "limitations": [
+    "관리형도 애플리케이션 권한·네트워크·자원 정책을 설계해야 한다."
+  ],
+  "mnemonic": "A제스워",
+  "mnemonicDetail": [
+    "API 서버",
+    "제어기",
+    "스케줄러",
+    "워커"
+  ],
+  "drawingSteps": [
+    "API 서버에 선언 제출",
+    "제어기가 상태를 조정하고 스케줄러가 노드 선택",
+    "워커가 Pod 실행 및 상태 보고",
+    "Deployment의 복제본을 3으로 지정하면 제어기가 부족한 Pod를 만들고 스케줄러가 노드를 선택한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "쿠버네티스(Kubernetes)",
+      "type": "user-request"
+    },
+    {
+      "title": "Kubernetes Components",
+      "url": "https://kubernetes.io/docs/concepts/overview/components/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 4
+}

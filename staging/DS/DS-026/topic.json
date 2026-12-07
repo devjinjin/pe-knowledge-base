@@ -1,0 +1,105 @@
+{
+  "id": "DS-026",
+  "sourceId": "DS-026",
+  "domain": "DS",
+  "title": "IEC 61508",
+  "english": "Functional Safety of E/E/PE Safety-Related Systems",
+  "definition": "전기·전자·프로그램 가능 전자 안전 관련 시스템의 기능안전 요구와 수명주기를 다루는 기본 표준군이다.",
+  "sourceDefinition": "전기·전자·프로그램 가능 전자 안전 관련 시스템의 기능안전 요구와 수명주기를 다루는 기본 표준군이다.",
+  "background": "위험원·허용 수준 분석",
+  "purpose": "시험·변경·폐기 관리",
+  "summary": "제어기가 고장나도 위험 설비가 안전 상태로 전환하도록 안전 기능과 요구 무결성을 정한다.",
+  "keywords": [
+    "위험",
+    "안전기능",
+    "실현",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "IEC 61508 구성도",
+      "file": "architecture.svg",
+      "alt": "위험 ? 안전기능 / 안전기능 ? 실현 / 실현 ? 운영 / 적용 예시: 제어기가 고장나도 위험 설비가 안전 상태로 전환하도록 안전 기능과 요구 무결성을 정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "위험",
+      "description": "위험원·허용 수준 분석"
+    },
+    {
+      "category": "02",
+      "element": "안전기능",
+      "description": "요구와 SIL 결정"
+    },
+    {
+      "category": "03",
+      "element": "실현",
+      "description": "설계·검증·확인"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "시험·변경·폐기 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SIL",
+        "검증"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "안전 기능의 무결성 수준",
+          "정의한 설계 요구 충족 확인"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "안전 기능의 무결성 수준"
+  ],
+  "limitations": [
+    "SIL은 안전 기능에 배정하며 산업별 파생 표준의 범위도 대조한다."
+  ],
+  "mnemonic": "위안실운",
+  "mnemonicDetail": [
+    "위험",
+    "안전기능",
+    "실현",
+    "운영"
+  ],
+  "drawingSteps": [
+    "위험 ? 안전기능",
+    "안전기능 ? 실현",
+    "실현 ? 운영",
+    "제어기가 고장나도 위험 설비가 안전 상태로 전환하도록 안전 기능과 요구 무결성을 정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "IEC 61508",
+      "type": "user-request"
+    },
+    {
+      "title": "IEC Functional Safety",
+      "url": "https://www.iec.ch/functional-safety",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 26
+}

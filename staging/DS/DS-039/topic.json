@@ -1,0 +1,98 @@
+{
+  "id": "DS-039",
+  "sourceId": "DS-039",
+  "domain": "DS",
+  "title": "GovTech",
+  "english": "GovTech",
+  "definition": "디지털 기술과 데이터를 활용해 정부의 업무 과정과 시민 중심 공공서비스를 개선하는 접근이다.",
+  "sourceDefinition": "디지털 기술과 데이터를 활용해 정부의 업무 과정과 시민 중심 공공서비스를 개선하는 접근이다.",
+  "background": "이용자와 공공 목적 정의",
+  "purpose": "접근·성과·책임 확인",
+  "summary": "기관 간 자료 재사용으로 시민의 반복 제출을 줄이면서 정당한 접근 권한과 기록을 확인한다.",
+  "keywords": [
+    "문제",
+    "기반",
+    "제공",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "GovTech 구성도",
+      "file": "architecture.svg",
+      "alt": "문제 ? 기반 / 기반 ? 제공 / 제공 ? 평가 / 적용 예시: 기관 간 자료 재사용으로 시민의 반복 제출을 줄이면서 정당한 접근 권한과 기록을 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "문제",
+      "description": "이용자와 공공 목적 정의"
+    },
+    {
+      "category": "02",
+      "element": "기반",
+      "description": "디지털 신원·데이터·API"
+    },
+    {
+      "category": "03",
+      "element": "제공",
+      "description": "기관 간 서비스 연계"
+    },
+    {
+      "category": "04",
+      "element": "평가",
+      "description": "접근·성과·책임 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "디지털화",
+        "GovTech"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기존 절차의 전자화",
+          "조직·데이터·서비스 방식 개선"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기존 절차의 전자화"
+  ],
+  "limitations": [
+    "접근성·투명성·보안과 조달·장기 운영 책임을 설계한다."
+  ],
+  "mnemonic": "문기제평",
+  "mnemonicDetail": [
+    "문제",
+    "기반",
+    "제공",
+    "평가"
+  ],
+  "drawingSteps": [
+    "문제 ? 기반",
+    "기반 ? 제공",
+    "제공 ? 평가",
+    "기관 간 자료 재사용으로 시민의 반복 제출을 줄이면서 정당한 접근 권한과 기록을 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "GovTech",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 39
+}

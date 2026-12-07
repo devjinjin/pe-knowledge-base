@@ -1,0 +1,105 @@
+{
+  "id": "DS-052",
+  "sourceId": "DS-052",
+  "domain": "DS",
+  "title": "엠비언트 IoT(Ambient IoT)",
+  "english": "Ambient Internet of Things",
+  "definition": "주변 에너지 활용과 초저전력 통신으로 배터리 유지 부담을 줄이는 IoT다. 3GPP Rel-19는 NR에서의 Ambient IoT 솔루션을 다룬다.",
+  "sourceDefinition": "주변 에너지 활용과 초저전력 통신으로 배터리 유지 부담을 줄이는 IoT다. 3GPP Rel-19는 NR에서의 Ambient IoT 솔루션을 다룬다.",
+  "background": "주변 에너지 또는 제한 저장",
+  "purpose": "물품·센서 상태 반영",
+  "summary": "물류 태그가 충분한 에너지를 얻을 때 식별 응답을 보내면 리더가 재고 시스템에 반영한다.",
+  "keywords": [
+    "에너지",
+    "태그",
+    "리더",
+    "서비스"
+  ],
+  "diagrams": [
+    {
+      "title": "엠비언트 IoT(Ambient IoT) 구성도",
+      "file": "architecture.svg",
+      "alt": "에너지 ? 태그 / 태그 ? 리더 / 리더 ? 서비스 / 적용 예시: 물류 태그가 충분한 에너지를 얻을 때 식별 응답을 보내면 리더가 재고 시스템에 반영한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "에너지",
+      "description": "주변 에너지 또는 제한 저장"
+    },
+    {
+      "category": "02",
+      "element": "태그",
+      "description": "초저전력 식별·감지"
+    },
+    {
+      "category": "03",
+      "element": "리더",
+      "description": "질의·응답 수집"
+    },
+    {
+      "category": "04",
+      "element": "서비스",
+      "description": "물품·센서 상태 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "일반 센서 IoT",
+        "Ambient IoT"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "지속 전원·주기 보고 가능",
+          "에너지 한도 중심의 동작"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "지속 전원·주기 보고 가능"
+  ],
+  "limitations": [
+    "에너지 가용성과 읽기 범위, 패킷 누락률이 적용 범위를 결정한다."
+  ],
+  "mnemonic": "에태리서",
+  "mnemonicDetail": [
+    "에너지",
+    "태그",
+    "리더",
+    "서비스"
+  ],
+  "drawingSteps": [
+    "에너지 ? 태그",
+    "태그 ? 리더",
+    "리더 ? 서비스",
+    "물류 태그가 충분한 에너지를 얻을 때 식별 응답을 보내면 리더가 재고 시스템에 반영한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "엠비언트 IoT(Ambient IoT)",
+      "type": "user-request"
+    },
+    {
+      "title": "3GPP Release 19 Ambient IoT Work Item",
+      "url": "https://portal.3gpp.org/desktopmodules/WorkItem/WorkItemDetails.aspx?workitemId=1060084",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 52
+}

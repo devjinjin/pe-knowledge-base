@@ -1,0 +1,98 @@
+{
+  "id": "DS-030",
+  "sourceId": "DS-030",
+  "domain": "DS",
+  "title": "디지털 치료제(Digital Therapeutics)",
+  "english": "Digital Therapeutics",
+  "definition": "임상 근거를 바탕으로 질환의 예방·관리·치료에 개입하는 소프트웨어 기반 중재다.",
+  "sourceDefinition": "임상 근거를 바탕으로 질환의 예방·관리·치료에 개입하는 소프트웨어 기반 중재다.",
+  "background": "적응증·이용 조건 확인",
+  "purpose": "근거와 사용 버전 관리",
+  "summary": "처방 대상 소프트웨어의 개입 효과는 정의한 임상 지표와 비교하고 사용 중 안전성을 관찰한다.",
+  "keywords": [
+    "대상",
+    "개입",
+    "관측",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 치료제(Digital Therapeutics) 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 ? 개입 / 개입 ? 관측 / 관측 ? 검증 / 적용 예시: 처방 대상 소프트웨어의 개입 효과는 정의한 임상 지표와 비교하고 사용 중 안전성을 관찰한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "적응증·이용 조건 확인"
+    },
+    {
+      "category": "02",
+      "element": "개입",
+      "description": "치료 콘텐츠와 계획 제공"
+    },
+    {
+      "category": "03",
+      "element": "관측",
+      "description": "수행·효과·이상 기록"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "근거와 사용 버전 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "웰니스 앱",
+        "디지털 치료제"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "일반 건강 습관 지원",
+          "특정 적응증의 검증된 중재"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "일반 건강 습관 지원"
+  ],
+  "limitations": [
+    "의료기기 허가, 근거 및 처방 조건은 제품과 관할권별로 확인한다."
+  ],
+  "mnemonic": "대개관검",
+  "mnemonicDetail": [
+    "대상",
+    "개입",
+    "관측",
+    "검증"
+  ],
+  "drawingSteps": [
+    "대상 ? 개입",
+    "개입 ? 관측",
+    "관측 ? 검증",
+    "처방 대상 소프트웨어의 개입 효과는 정의한 임상 지표와 비교하고 사용 중 안전성을 관찰한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "디지털 치료제(Digital Therapeutics)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 30
+}

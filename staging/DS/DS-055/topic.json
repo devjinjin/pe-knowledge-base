@@ -1,0 +1,98 @@
+{
+  "id": "DS-055",
+  "sourceId": "DS-055",
+  "domain": "DS",
+  "title": "위치 측위(Positioning)",
+  "english": "Positioning",
+  "definition": "신호의 시간·각도·강도 또는 이동 센서를 이용해 객체의 위치와 오차를 추정한다.",
+  "sourceDefinition": "신호의 시간·각도·강도 또는 이동 센서를 이용해 객체의 위치와 오차를 추정한다.",
+  "background": "위성·UWB·Wi-Fi·관성",
+  "purpose": "위치·오차·좌표계",
+  "summary": "실내에서는 UWB 거리 측정과 관성 추정을 결합하고 가림 구간에서 위치 신뢰도를 낮춘다.",
+  "keywords": [
+    "관측",
+    "거리·각도",
+    "융합",
+    "출력"
+  ],
+  "diagrams": [
+    {
+      "title": "위치 측위(Positioning) 구성도",
+      "file": "architecture.svg",
+      "alt": "관측 ? 거리·각도 / 거리·각도 ? 융합 / 융합 ? 출력 / 적용 예시: 실내에서는 UWB 거리 측정과 관성 추정을 결합하고 가림 구간에서 위치 신뢰도를 낮춘다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "관측",
+      "description": "위성·UWB·Wi-Fi·관성"
+    },
+    {
+      "category": "02",
+      "element": "거리·각도",
+      "description": "시간·방향 특징 추정"
+    },
+    {
+      "category": "03",
+      "element": "융합",
+      "description": "지도·다중 센서 결합"
+    },
+    {
+      "category": "04",
+      "element": "출력",
+      "description": "위치·오차·좌표계"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "삼변측량",
+        "삼각측량"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기준점까지 거리 사용",
+          "방향·각도 사용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기준점까지 거리 사용"
+  ],
+  "limitations": [
+    "비가시선, 시계 오차, 기하 배치와 좌표 기준을 점검한다."
+  ],
+  "mnemonic": "관거융출",
+  "mnemonicDetail": [
+    "관측",
+    "거리·각도",
+    "융합",
+    "출력"
+  ],
+  "drawingSteps": [
+    "관측 ? 거리·각도",
+    "거리·각도 ? 융합",
+    "융합 ? 출력",
+    "실내에서는 UWB 거리 측정과 관성 추정을 결합하고 가림 구간에서 위치 신뢰도를 낮춘다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 디지털서비스 토픽 목록",
+      "locator": "위치 측위(Positioning)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 55
+}
