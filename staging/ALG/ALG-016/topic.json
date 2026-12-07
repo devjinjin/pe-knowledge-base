@@ -1,0 +1,106 @@
+{
+  "id": "ALG-016",
+  "sourceId": "ALG-016",
+  "domain": "ALG",
+  "title": "트리순회",
+  "english": "Tree Traversal",
+  "definition": "트리의 모든 노드를 규칙에 따라 방문하는 절차로, 이진 트리 깊이 우선 순회는 루트 방문 시점에 따라 구분한다.",
+  "sourceDefinition": "트리의 모든 노드를 규칙에 따라 방문하는 절차로, 이진 트리 깊이 우선 순회는 루트 방문 시점에 따라 구분한다.",
+  "background": "전위는 루트를 먼저, 중위는 왼쪽과 오른쪽 사이에, 후위는 두 자식 뒤에 처리한다. 모든 노드 방문 시간은 O(n)이다. 재귀 DFS 스택은 O(h), 레벨 순회 큐는 최대 너비에 비례한다.",
+  "purpose": "트리의 모든 노드를 규칙에 따라 방문하는 절차로, 이진 트리 깊이 우선 순회는 루트 방문 시점에 따라 구분한다.",
+  "summary": "전위는 루트를 먼저, 중위는 왼쪽과 오른쪽 사이에, 후위는 두 자식 뒤에 처리한다. 모든 노드 방문 시간은 O(n)이다. 재귀 DFS 스택은 O(h), 레벨 순회 큐는 최대 너비에 비례한다.",
+  "keywords": [
+    "예제 트리",
+    "전위",
+    "중위",
+    "후위",
+    "레벨 순회"
+  ],
+  "diagrams": [
+    {
+      "title": "이진 트리에서 방문 시점 비교",
+      "file": "architecture.svg",
+      "alt": "예제: A의 왼쪽 B, 오른쪽 C 전위는 A·B·C, 중위는 B·A·C, 후위는 B·C·A 순서다. / 깊이가 있는 트리에서 순회 순서가 달라지는 예 / 트리: A의 자식 B·C, B의 왼쪽 자식 D / 전위: A → B → D → C / 중위: D → B → A → C / 후위: D → B → C → A, 레벨: A → B → C → D"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "예제 트리",
+      "description": "A의 왼쪽 B·오른쪽 C"
+    },
+    {
+      "category": "02",
+      "element": "전위",
+      "description": "A → B → C"
+    },
+    {
+      "category": "03",
+      "element": "중위",
+      "description": "B → A → C"
+    },
+    {
+      "category": "04",
+      "element": "후위",
+      "description": "B → C → A"
+    },
+    {
+      "category": "05",
+      "element": "레벨 순회",
+      "description": "큐로 A → B → C"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "깊이 우선",
+        "레벨 순회"
+      ],
+      "rows": [
+        [
+          "핵심 기준",
+          "자식 방향으로 먼저 이동",
+          "같은 깊이의 노드를 먼저 방문"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "자식 방향으로 먼저 이동"
+  ],
+  "limitations": [
+    "편향 트리는 높이가 n이 될 수 있어 재귀 스택이 커진다."
+  ],
+  "mnemonic": "예전중후레",
+  "mnemonicDetail": [
+    "예제 트리",
+    "전위",
+    "중위",
+    "후위",
+    "레벨 순회"
+  ],
+  "drawingSteps": [
+    "예제: A의 왼쪽 B, 오른쪽 C",
+    "전위는 A·B·C, 중위는 B·A·C, 후위는 B·C·A 순서다.",
+    "깊이가 있는 트리에서 순회 순서가 달라지는 예",
+    "트리: A의 자식 B·C, B의 왼쪽 자식 D",
+    "전위: A → B → D → C",
+    "중위: D → B → A → C",
+    "후위: D → B → C → A, 레벨: A → B → C → D"
+  ],
+  "references": [
+    {
+      "title": "알고리즘 토픽 작성 요청",
+      "locator": "트리순회",
+      "type": "user-request"
+    }
+  ],
+  "relatedSourceIds": [],
+  "relatedTopics": [],
+  "verificationNotes": [
+    "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

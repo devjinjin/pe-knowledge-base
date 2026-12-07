@@ -1,0 +1,96 @@
+{
+  "id": "DSCT-010",
+  "sourceId": "DSCT-010",
+  "domain": "DSCT",
+  "title": "방향성 비순환 그래프(DAG)",
+  "english": "Directed Acyclic Graph",
+  "definition": "간선에 방향이 있고 방향을 따라 출발점으로 돌아오는 사이클이 없는 그래프.",
+  "sourceDefinition": "간선에 방향이 있고 방향을 따라 출발점으로 돌아오는 사이클이 없는 그래프.",
+  "background": "A / B / C / D",
+  "purpose": "방향성 비순환 그래프(DAG)의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "A→B, A→C, B→D, C→D에서 A,B,C,D 또는 A,C,B,D가 위상 순서다. 진입 차수 0 정점을 반복 제거하는 방법은 인접 리스트에서 O(V+E)다.",
+  "keywords": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "diagrams": [
+    {
+      "title": "방향성 비순환 그래프(DAG) 구성도",
+      "file": "architecture.svg",
+      "alt": "A: 선수 작업 / B: A 이후 가능 / C: A 이후 가능 / D: B·C 모두 완료 후 가능"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "A",
+      "description": "선수 작업"
+    },
+    {
+      "category": "02",
+      "element": "B",
+      "description": "A 이후 가능"
+    },
+    {
+      "category": "03",
+      "element": "C",
+      "description": "A 이후 가능"
+    },
+    {
+      "category": "04",
+      "element": "D",
+      "description": "B·C 모두 완료 후 가능"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "DAG",
+        "순환 방향 그래프"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "위상 순서 존재",
+          "모든 간선을 만족하는 위상 순서 없음"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. B·C 모두 완료 후 가능"
+  ],
+  "limitations": [
+    "위상 순서는 유일하지 않을 수 있다. 처리 수가 정점 수보다 적으면 사이클이 있다."
+  ],
+  "mnemonic": "ABCD",
+  "mnemonicDetail": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "drawingSteps": [
+    "A ? B",
+    "A ? C",
+    "B ? D",
+    "C ? D"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "방향성 비순환 그래프(DAG)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "STAT-009",
+  "sourceId": "STAT-009",
+  "domain": "STAT",
+  "title": "이상치",
+  "english": "Outlier",
+  "definition": "나머지 관측과 비교해 매우 멀거나 모델이 예상하는 패턴과 크게 어긋나는 값.",
+  "sourceDefinition": "나머지 관측과 비교해 매우 멀거나 모델이 예상하는 패턴과 크게 어긋나는 값.",
+  "background": "탐지 / 원인 확인 / 오류 / 유효 값",
+  "purpose": "이상치의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "IQR=Q3−Q1일 때 Q1−1.5IQR 아래 또는 Q3+1.5IQR 위를 후보로 표시하는 규칙이 있다. 업무상 중요한 희귀값일 수 있으므로 원인을 확인한다.",
+  "keywords": [
+    "탐지",
+    "원인 확인",
+    "오류",
+    "유효 값"
+  ],
+  "diagrams": [
+    {
+      "title": "이상치 구성도",
+      "file": "architecture.svg",
+      "alt": "탐지: IQR·산점도·잔차 / 원인 확인: 입력 오류 또는 관측값 / 오류: 원자료 대조 후 정정 / 유효 값: 유지·강건 분석"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "탐지",
+      "description": "IQR·산점도·잔차"
+    },
+    {
+      "category": "02",
+      "element": "원인 확인",
+      "description": "입력 오류 또는 관측값"
+    },
+    {
+      "category": "03",
+      "element": "오류",
+      "description": "원자료 대조 후 정정"
+    },
+    {
+      "category": "04",
+      "element": "유효 값",
+      "description": "유지·강건 분석"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "단변량 탐지",
+        "다변량 탐지"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "한 변수의 분포",
+          "변수 조합의 패턴"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 유지·강건 분석"
+  ],
+  "limitations": [
+    "이상치로 표시됐다는 이유만으로 자동 제거하면 결과가 왜곡될 수 있다."
+  ],
+  "mnemonic": "탐원오유",
+  "mnemonicDetail": [
+    "탐지",
+    "원인 확인",
+    "오류",
+    "유효 값"
+  ],
+  "drawingSteps": [
+    "탐지 ? 원인 확인",
+    "원인 확인 ? 오류",
+    "원인 확인 ? 유효 값"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "이상치",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "DSCT-003",
+  "sourceId": "DSCT-003",
+  "domain": "DSCT",
+  "title": "링크드 리스트",
+  "english": "Linked List",
+  "definition": "데이터와 연결 정보를 담은 노드들을 링크로 연결해 논리 순서를 표현하는 자료구조.",
+  "sourceDefinition": "데이터와 연결 정보를 담은 노드들을 링크로 연결해 논리 순서를 표현하는 자료구조.",
+  "background": "head / A / B / C",
+  "purpose": "링크드 리스트의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "A 뒤에 X를 넣으려면 X.next에 기존 A.next를 넣고 A.next를 X로 바꾼다. 선행 노드가 주어지면 이 삽입은 O(1)이고, 위치를 찾는 비용은 별도다.",
+  "keywords": [
+    "head",
+    "A",
+    "B",
+    "C"
+  ],
+  "diagrams": [
+    {
+      "title": "링크드 리스트 구성도",
+      "file": "architecture.svg",
+      "alt": "head: 첫 노드 참조 / A: next → B / B: next → C / C: next → null"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "head",
+      "description": "첫 노드 참조"
+    },
+    {
+      "category": "02",
+      "element": "A",
+      "description": "next → B"
+    },
+    {
+      "category": "03",
+      "element": "B",
+      "description": "next → C"
+    },
+    {
+      "category": "04",
+      "element": "C",
+      "description": "next → null"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "단일 연결",
+        "이중 연결"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "다음 노드만 참조",
+          "이전·다음 노드를 참조"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. next → null"
+  ],
+  "limitations": [
+    "순차 탐색 비용과 링크 저장 비용이 있고 배열보다 메모리 지역성이 낮을 수 있다."
+  ],
+  "mnemonic": "hABC",
+  "mnemonicDetail": [
+    "head",
+    "A",
+    "B",
+    "C"
+  ],
+  "drawingSteps": [
+    "head ? A",
+    "A ? B",
+    "B ? C"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "링크드 리스트",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

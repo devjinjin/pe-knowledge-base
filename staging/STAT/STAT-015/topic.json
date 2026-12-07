@@ -1,0 +1,96 @@
+{
+  "id": "STAT-015",
+  "sourceId": "STAT-015",
+  "domain": "STAT",
+  "title": "연관성 분석",
+  "english": "Association Analysis",
+  "definition": "두 변수 또는 항목이 함께 나타나거나 변하는 관계의 방향과 강도를 분석하는 방법.",
+  "sourceDefinition": "두 변수 또는 항목이 함께 나타나거나 변하는 관계의 방향과 강도를 분석하는 방법.",
+  "background": "변수·항목 / 수치 관계 / 항목 동시출현 / 해석",
+  "purpose": "연관성 분석의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "거래 100건 중 X는 20건, Y는 25건, 둘 다 10건이면 X⇒Y의 지지도 0.10, 신뢰도 0.50, 향상도 2다.",
+  "keywords": [
+    "변수·항목",
+    "수치 관계",
+    "항목 동시출현",
+    "해석"
+  ],
+  "diagrams": [
+    {
+      "title": "연관성 분석 구성도",
+      "file": "architecture.svg",
+      "alt": "변수·항목: 측정 수준 확인 / 수치 관계: 상관계수와 산점도 / 항목 동시출현: 지지도·신뢰도·향상도 / 해석: 교란·기저빈도 확인"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "변수·항목",
+      "description": "측정 수준 확인"
+    },
+    {
+      "category": "02",
+      "element": "수치 관계",
+      "description": "상관계수와 산점도"
+    },
+    {
+      "category": "03",
+      "element": "항목 동시출현",
+      "description": "지지도·신뢰도·향상도"
+    },
+    {
+      "category": "04",
+      "element": "해석",
+      "description": "교란·기저빈도 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "상관분석",
+        "연관 규칙"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "수치 변수 관계 평가",
+          "항목 조합의 동시 출현 비교"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 교란·기저빈도 확인"
+  ],
+  "limitations": [
+    "관찰된 관계는 인과를 보장하지 않으며 작은 지지도에 큰 향상도가 나올 수 있다."
+  ],
+  "mnemonic": "변수항해",
+  "mnemonicDetail": [
+    "변수·항목",
+    "수치 관계",
+    "항목 동시출현",
+    "해석"
+  ],
+  "drawingSteps": [
+    "변수·항목 ? 수치 관계",
+    "변수·항목 ? 항목 동시출현",
+    "수치 관계 ? 해석",
+    "항목 동시출현 ? 해석"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "연관성 분석",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

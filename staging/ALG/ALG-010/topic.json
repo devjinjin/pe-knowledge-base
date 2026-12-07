@@ -1,0 +1,109 @@
+{
+  "id": "ALG-010",
+  "sourceId": "ALG-010",
+  "domain": "ALG",
+  "title": "빔탐색",
+  "english": "Beam Search",
+  "definition": "탐색 깊이마다 점수가 높은 후보를 최대 B개만 남겨 다음 단계로 확장하는 근사 탐색.",
+  "sourceDefinition": "탐색 깊이마다 점수가 높은 후보를 최대 B개만 남겨 다음 단계로 확장하는 근사 탐색.",
+  "background": "B=2이면 같은 깊이에서 후보 네 개를 평가한 뒤 상위 두 개만 남긴다. 제거된 경로는 이후 더 좋은 해가 되어도 복구하지 않는다. 생성에서는 종료 토큰과 길이 한도를 함께 적용한다.",
+  "purpose": "탐색 깊이마다 점수가 높은 후보를 최대 B개만 남겨 다음 단계로 확장하는 근사 탐색.",
+  "summary": "B=2이면 같은 깊이에서 후보 네 개를 평가한 뒤 상위 두 개만 남긴다. 제거된 경로는 이후 더 좋은 해가 되어도 복구하지 않는다. 생성에서는 종료 토큰과 길이 한도를 함께 적용한다.",
+  "keywords": [
+    "초기 후보",
+    "확장",
+    "평가",
+    "가지치기",
+    "종료"
+  ],
+  "diagrams": [
+    {
+      "title": "빔탐색 구성도",
+      "file": "architecture.svg",
+      "alt": "초기 후보 -> 확장 / 확장 -> 평가 / 평가 -> 가지치기 / 가지치기 -> 종료 (완료·한도) / 가지치기 -> 확장 (계속) / 같은 깊이에서 빔 폭 B=2를 적용하는 예 / 확장: 후보 A·B·C·D 생성 / 누적 점수: A=9, B=8, C=7, D=6 / 가지치기: A·B만 다음 깊이로 이동 / 종료: 완료 후보 중 평가 기준으로 선택"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "초기 후보",
+      "description": "시작 상태·빔 폭 B"
+    },
+    {
+      "category": "02",
+      "element": "확장",
+      "description": "살아 있는 후보의 자식"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "누적 점수 계산"
+    },
+    {
+      "category": "04",
+      "element": "가지치기",
+      "description": "상위 B개 유지"
+    },
+    {
+      "category": "05",
+      "element": "종료",
+      "description": "완료 후보 중 선택"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "빔탐색",
+        "너비 우선 탐색"
+      ],
+      "rows": [
+        [
+          "핵심 기준",
+          "깊이마다 상위 B개 유지",
+          "같은 깊이의 모든 후보 처리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "깊이마다 상위 B개 유지"
+  ],
+  "limitations": [
+    "빔 폭을 키우면 비용이 늘고, 폭을 넓혀도 일반적으로 최적해는 보장되지 않는다."
+  ],
+  "mnemonic": "초확평가종",
+  "mnemonicDetail": [
+    "초기 후보",
+    "확장",
+    "평가",
+    "가지치기",
+    "종료"
+  ],
+  "drawingSteps": [
+    "초기 후보 -> 확장",
+    "확장 -> 평가",
+    "평가 -> 가지치기",
+    "가지치기 -> 종료 (완료·한도)",
+    "가지치기 -> 확장 (계속)",
+    "같은 깊이에서 빔 폭 B=2를 적용하는 예",
+    "확장: 후보 A·B·C·D 생성",
+    "누적 점수: A=9, B=8, C=7, D=6",
+    "가지치기: A·B만 다음 깊이로 이동",
+    "종료: 완료 후보 중 평가 기준으로 선택"
+  ],
+  "references": [
+    {
+      "title": "알고리즘 토픽 작성 요청",
+      "locator": "빔탐색",
+      "type": "user-request"
+    }
+  ],
+  "relatedSourceIds": [],
+  "relatedTopics": [],
+  "verificationNotes": [
+    "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

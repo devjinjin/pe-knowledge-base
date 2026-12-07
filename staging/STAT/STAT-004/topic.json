@@ -1,0 +1,95 @@
+{
+  "id": "STAT-004",
+  "sourceId": "STAT-004",
+  "domain": "STAT",
+  "title": "중심극한 정리",
+  "english": "Central Limit Theorem",
+  "definition": "독립·동일분포이고 유한한 양의 분산을 가진 표본에서, 표준화한 표본평균이 표본 크기가 커질수록 표준정규분포로 수렴한다는 정리.",
+  "sourceDefinition": "독립·동일분포이고 유한한 양의 분산을 가진 표본에서, 표준화한 표본평균이 표본 크기가 커질수록 표준정규분포로 수렴한다는 정리.",
+  "background": "모집단 / 독립 표본 / 표본평균 / 표준화 평균",
+  "purpose": "중심극한 정리의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "주사위 값 자체는 이산 균등분포지만 여러 번 던진 평균을 반복해서 모으면 평균 3.5 부근의 정규분포로 근사할 수 있다.",
+  "keywords": [
+    "모집단",
+    "독립 표본",
+    "표본평균",
+    "표준화 평균"
+  ],
+  "diagrams": [
+    {
+      "title": "중심극한 정리 구성도",
+      "file": "architecture.svg",
+      "alt": "모집단: 평균 μ·분산 σ² / 독립 표본: 크기 n / 표본평균: 표준오차 σ/√n / 표준화 평균: 분포가 N(0,1)에 수렴"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "모집단",
+      "description": "평균 μ·분산 σ²"
+    },
+    {
+      "category": "02",
+      "element": "독립 표본",
+      "description": "크기 n"
+    },
+    {
+      "category": "03",
+      "element": "표본평균",
+      "description": "표준오차 σ/√n"
+    },
+    {
+      "category": "04",
+      "element": "표준화 평균",
+      "description": "분포가 N(0,1)에 수렴"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "중심극한 정리",
+        "대수의 법칙"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "평균의 변동 분포",
+          "평균이 모집단 평균에 가까워짐"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 분포가 N(0,1)에 수렴"
+  ],
+  "limitations": [
+    "원자료가 정규분포가 된다는 뜻은 아니다. 필요한 n은 분포와 의존성에 따라 다르다."
+  ],
+  "mnemonic": "모독표표",
+  "mnemonicDetail": [
+    "모집단",
+    "독립 표본",
+    "표본평균",
+    "표준화 평균"
+  ],
+  "drawingSteps": [
+    "모집단 ? 독립 표본",
+    "독립 표본 ? 표본평균",
+    "표본평균 ? 표준화 평균"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "중심극한 정리",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

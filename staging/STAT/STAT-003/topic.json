@@ -1,0 +1,95 @@
+{
+  "id": "STAT-003",
+  "sourceId": "STAT-003",
+  "domain": "STAT",
+  "title": "정규분포",
+  "english": "Normal Distribution",
+  "definition": "평균 μ를 중심으로 좌우 대칭이며 분산 σ²가 퍼짐을 정하는 연속분포.",
+  "sourceDefinition": "평균 μ를 중심으로 좌우 대칭이며 분산 σ²가 퍼짐을 정하는 연속분포.",
+  "background": "분포 N(μ,σ²) / 표준화 / 표준정규 / 구간확률",
+  "purpose": "정규분포의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "X가 N(100,15²)이면 115는 Z=1에 해당한다. 정규분포에서는 평균에서 한 표준편차 이내 확률이 약 68.3%다.",
+  "keywords": [
+    "분포 N(μ,σ²)",
+    "표준화",
+    "표준정규",
+    "구간확률"
+  ],
+  "diagrams": [
+    {
+      "title": "정규분포 구성도",
+      "file": "architecture.svg",
+      "alt": "분포 N(μ,σ²): σ>0 / 표준화: Z=(X−μ)/σ / 표준정규: 평균 0·분산 1 / 구간확률: 곡선 아래 면적"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분포 N(μ,σ²)",
+      "description": "σ>0"
+    },
+    {
+      "category": "02",
+      "element": "표준화",
+      "description": "Z=(X−μ)/σ"
+    },
+    {
+      "category": "03",
+      "element": "표준정규",
+      "description": "평균 0·분산 1"
+    },
+    {
+      "category": "04",
+      "element": "구간확률",
+      "description": "곡선 아래 면적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "μ 변경",
+        "σ 변경"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "중심 이동",
+          "퍼짐과 높이 변화"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 곡선 아래 면적"
+  ],
+  "limitations": [
+    "왜도가 크거나 꼬리가 두꺼운 데이터에는 정규 근사가 부정확할 수 있다."
+  ],
+  "mnemonic": "분표표구",
+  "mnemonicDetail": [
+    "분포 N(μ,σ²)",
+    "표준화",
+    "표준정규",
+    "구간확률"
+  ],
+  "drawingSteps": [
+    "분포 N(μ,σ²) ? 표준화",
+    "표준화 ? 표준정규",
+    "표준정규 ? 구간확률"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "정규분포",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

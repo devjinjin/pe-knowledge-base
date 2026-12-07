@@ -1,0 +1,100 @@
+{
+  "id": "STAT-008",
+  "sourceId": "STAT-008",
+  "domain": "STAT",
+  "title": "첨도",
+  "english": "Kurtosis",
+  "definition": "평균에서 멀리 떨어진 값을 강하게 반영하는 표준화 4차 중심모멘트.",
+  "sourceDefinition": "평균에서 멀리 떨어진 값을 강하게 반영하는 표준화 4차 중심모멘트.",
+  "background": "분포 / 4차 모멘트 / 표준화 / 초과 첨도",
+  "purpose": "첨도의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "정규분포의 모집단 첨도는 3, 초과 첨도는 0이다. 큰 편차를 네제곱하므로 이상치와 꼬리 극단에 민감하다.",
+  "keywords": [
+    "분포",
+    "4차 모멘트",
+    "표준화",
+    "초과 첨도"
+  ],
+  "diagrams": [
+    {
+      "title": "첨도 구성도",
+      "file": "architecture.svg",
+      "alt": "분포: 평균과 분산 계산 / 4차 모멘트: 편차의 네제곱 평균 / 표준화: 분산의 제곱으로 나눔 / 초과 첨도: 첨도−3"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분포",
+      "description": "평균과 분산 계산"
+    },
+    {
+      "category": "02",
+      "element": "4차 모멘트",
+      "description": "편차의 네제곱 평균"
+    },
+    {
+      "category": "03",
+      "element": "표준화",
+      "description": "분산의 제곱으로 나눔"
+    },
+    {
+      "category": "04",
+      "element": "초과 첨도",
+      "description": "첨도−3"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "첨도",
+        "초과 첨도"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정규 기준 3",
+          "정규 기준 0"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 첨도−3"
+  ],
+  "limitations": [
+    "봉우리 높이만 나타내는 값으로 해석하면 부정확하다."
+  ],
+  "mnemonic": "분4표초",
+  "mnemonicDetail": [
+    "분포",
+    "4차 모멘트",
+    "표준화",
+    "초과 첨도"
+  ],
+  "drawingSteps": [
+    "분포 ? 4차 모멘트",
+    "4차 모멘트 ? 표준화",
+    "표준화 ? 초과 첨도"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "첨도",
+      "type": "user-request"
+    },
+    {
+      "title": "NIST/SEMATECH — Measures of Skewness and Kurtosis",
+      "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda35b.htm",
+      "type": "external-reference"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

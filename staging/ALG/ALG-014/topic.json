@@ -1,0 +1,114 @@
+{
+  "id": "ALG-014",
+  "sourceId": "ALG-014",
+  "domain": "ALG",
+  "title": "TF-IDF",
+  "english": "Term Frequency–Inverse Document Frequency",
+  "definition": "문서 안의 단어 빈도와 말뭉치에서의 희소성을 곱해 단어의 문서별 중요도를 가중하는 방법.",
+  "sourceDefinition": "문서 안의 단어 빈도와 말뭉치에서의 희소성을 곱해 단어의 문서별 중요도를 가중하는 방법.",
+  "background": "기본식 idf=ln(N/df)를 쓰면 총 10개 문서 중 2개에 등장한 단어의 idf는 ln 5다. 한 문서에서 3번 나오면 가중치는 3 ln 5다. 라이브러리는 평활화나 상수항으로 식을 바꿀 수 있다.",
+  "purpose": "문서 안의 단어 빈도와 말뭉치에서의 희소성을 곱해 단어의 문서별 중요도를 가중하는 방법.",
+  "summary": "기본식 idf=ln(N/df)를 쓰면 총 10개 문서 중 2개에 등장한 단어의 idf는 ln 5다. 한 문서에서 3번 나오면 가중치는 3 ln 5다. 라이브러리는 평활화나 상수항으로 식을 바꿀 수 있다.",
+  "keywords": [
+    "토큰화",
+    "TF",
+    "IDF",
+    "곱",
+    "검색·분류"
+  ],
+  "diagrams": [
+    {
+      "title": "TF-IDF 구성도",
+      "file": "architecture.svg",
+      "alt": "토큰화 -> TF / 토큰화 -> IDF / TF -> 곱 / IDF -> 곱 / 곱 -> 검색·분류 / TF와 IDF를 따로 구해 가중치로 합치는 예 / 말뭉치: N=10, 단어 포함 문서 df=2 / 문서 내 빈도: TF=3 / 비평활 IDF: ln(10/2)=ln 5 / 최종: 3 ln 5≈4.83, 필요시 벡터 정규화"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "토큰화",
+      "description": "문서·단어 단위 확정"
+    },
+    {
+      "category": "02",
+      "element": "TF",
+      "description": "해당 문서의 등장 횟수"
+    },
+    {
+      "category": "03",
+      "element": "IDF",
+      "description": "포함 문서 수로 희소성 계산"
+    },
+    {
+      "category": "04",
+      "element": "곱",
+      "description": "문서별 가중치 벡터"
+    },
+    {
+      "category": "05",
+      "element": "검색·분류",
+      "description": "필요하면 L2 정규화"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "TF",
+        "IDF"
+      ],
+      "rows": [
+        [
+          "핵심 기준",
+          "한 문서의 등장 횟수",
+          "여러 문서에 흔한 단어의 비중을 낮춤"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "한 문서의 등장 횟수"
+  ],
+  "limitations": [
+    "단어 순서와 의미적 동의어 관계를 직접 반영하지 않는다."
+  ],
+  "mnemonic": "토TI곱검",
+  "mnemonicDetail": [
+    "토큰화",
+    "TF",
+    "IDF",
+    "곱",
+    "검색·분류"
+  ],
+  "drawingSteps": [
+    "토큰화 -> TF",
+    "토큰화 -> IDF",
+    "TF -> 곱",
+    "IDF -> 곱",
+    "곱 -> 검색·분류",
+    "TF와 IDF를 따로 구해 가중치로 합치는 예",
+    "말뭉치: N=10, 단어 포함 문서 df=2",
+    "문서 내 빈도: TF=3",
+    "비평활 IDF: ln(10/2)=ln 5",
+    "최종: 3 ln 5≈4.83, 필요시 벡터 정규화"
+  ],
+  "references": [
+    {
+      "title": "알고리즘 토픽 작성 요청",
+      "locator": "TF-IDF",
+      "type": "user-request"
+    },
+    {
+      "title": "scikit-learn - Feature extraction",
+      "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
+      "type": "external-reference"
+    }
+  ],
+  "relatedSourceIds": [],
+  "relatedTopics": [],
+  "verificationNotes": [
+    "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

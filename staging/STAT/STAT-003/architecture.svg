@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 495" role="img" aria-labelledby="title">
+<title id="title">정규분포 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1080" height="495" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="540" y="37" text-anchor="middle" font-size="23">정규분포 구성도</text>
+<path d="M238 183L293 183" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M506 183L561 183" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M774 183L829 183" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="28" y="155" width="210" height="56" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="133" y="178" text-anchor="middle" font-size="17">분포 N(μ,σ²)</text>
+<text x="133" y="199" text-anchor="middle" font-size="13">σ&gt;0</text>
+<rect x="296" y="155" width="210" height="56" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="401" y="178" text-anchor="middle" font-size="17">표준화</text>
+<text x="401" y="199" text-anchor="middle" font-size="13">Z=(X−μ)/σ</text>
+<rect x="564" y="155" width="210" height="56" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="669" y="178" text-anchor="middle" font-size="17">표준정규</text>
+<text x="669" y="199" text-anchor="middle" font-size="13">평균 0·분산 1</text>
+<rect x="832" y="155" width="210" height="56" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="937" y="178" text-anchor="middle" font-size="17">구간확률</text>
+<text x="937" y="199" text-anchor="middle" font-size="13">곡선 아래 면적</text>
+<path d="M105 438H971" stroke="#64748b" stroke-width="2" fill="none"/>
+<path d="M105 438V307" stroke="#64748b" stroke-width="2" fill="none"/>
+<polygon points="440,438 440,368.2 450,361.3 460,354.5 470,348.0 480,341.9 490,336.5 500,331.8 510,328.1 520,325.3 530,323.6 540,323.0 550,323.6 560,325.3 570,328.1 580,331.8 590,336.5 600,341.9 610,348.0 620,354.5 630,361.3 640,368.2 640,438" fill="#e0efee"/>
+<polyline points="140,438.0 150,437.9 160,437.9 170,437.9 180,437.8 190,437.7 200,437.6 210,437.5 220,437.3 230,437.1 240,436.7 250,436.3 260,435.7 270,435.0 280,434.1 290,432.9 300,431.5 310,429.8 320,427.8 330,425.3 340,422.4 350,419.1 360,415.2 370,410.9 380,406.0 390,400.7 400,394.8 410,388.6 420,382.0 430,375.2 440,368.2 450,361.3 460,354.5 470,348.0 480,341.9 490,336.5 500,331.8 510,328.1 520,325.3 530,323.6 540,323.0 550,323.6 560,325.3 570,328.1 580,331.8 590,336.5 600,341.9 610,348.0 620,354.5 630,361.3 640,368.2 650,375.2 660,382.0 670,388.6 680,394.8 690,400.7 700,406.0 710,410.9 720,415.2 730,419.1 740,422.4 750,425.3 760,427.8 770,429.8 780,431.5 790,432.9 800,434.1 810,435.0 820,435.7 830,436.3 840,436.7 850,437.1 860,437.3 870,437.5 880,437.6 890,437.7 900,437.8 910,437.9 920,437.9 930,437.9 940,438.0" fill="none" stroke="#008f86" stroke-width="2"/>
+<text x="440" y="464" text-anchor="middle" font-size="15">?1</text>
+<text x="540" y="464" text-anchor="middle" font-size="15">0</text>
+<text x="640" y="464" text-anchor="middle" font-size="15">1</text>
+<text x="540" y="410" text-anchor="middle" font-size="15">68.3%</text>
+</g>
+</svg>

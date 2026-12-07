@@ -1,0 +1,95 @@
+{
+  "id": "DSCT-001",
+  "sourceId": "DSCT-001",
+  "domain": "DSCT",
+  "title": "선형자료구조",
+  "english": "Linear Data Structure",
+  "definition": "원소가 논리적인 순서를 이루어 앞뒤 관계로 연결되는 자료구조.",
+  "sourceDefinition": "원소가 논리적인 순서를 이루어 앞뒤 관계로 연결되는 자료구조.",
+  "background": "논리 순서 / 배열 / 연결 리스트 / 스택·큐",
+  "purpose": "선형자료구조의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "분류 기준은 원소의 논리적 순서다. 배열은 보통 연속 저장하지만 연결 리스트는 물리적으로 떨어진 노드로도 같은 순서를 표현한다.",
+  "keywords": [
+    "논리 순서",
+    "배열",
+    "연결 리스트",
+    "스택·큐"
+  ],
+  "diagrams": [
+    {
+      "title": "선형자료구조 구성도",
+      "file": "architecture.svg",
+      "alt": "논리 순서: a₀ → a₁ → a₂ / 배열: 인덱스로 접근 / 연결 리스트: 링크를 따라 접근 / 스택·큐: 끝점의 연산 규칙"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "논리 순서",
+      "description": "a₀ → a₁ → a₂"
+    },
+    {
+      "category": "02",
+      "element": "배열",
+      "description": "인덱스로 접근"
+    },
+    {
+      "category": "03",
+      "element": "연결 리스트",
+      "description": "링크를 따라 접근"
+    },
+    {
+      "category": "04",
+      "element": "스택·큐",
+      "description": "끝점의 연산 규칙"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "배열",
+        "단일 연결 리스트"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "임의 인덱스 접근 O(1)",
+          "인덱스 위치까지 순차 탐색 O(n)"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. 끝점의 연산 규칙"
+  ],
+  "limitations": [
+    "연산 비용은 인터페이스와 구현을 함께 보아야 한다."
+  ],
+  "mnemonic": "논배연스",
+  "mnemonicDetail": [
+    "논리 순서",
+    "배열",
+    "연결 리스트",
+    "스택·큐"
+  ],
+  "drawingSteps": [
+    "논리 순서 ? 배열",
+    "논리 순서 ? 연결 리스트",
+    "논리 순서 ? 스택·큐"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "선형자료구조",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

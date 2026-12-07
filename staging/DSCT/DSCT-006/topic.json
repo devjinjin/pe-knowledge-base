@@ -1,0 +1,95 @@
+{
+  "id": "DSCT-006",
+  "sourceId": "DSCT-006",
+  "domain": "DSCT",
+  "title": "이진탐색트리",
+  "english": "Binary Search Tree",
+  "definition": "각 노드의 왼쪽 부분트리에는 작은 키, 오른쪽 부분트리에는 큰 키를 두는 이진 트리.",
+  "sourceDefinition": "각 노드의 왼쪽 부분트리에는 작은 키, 오른쪽 부분트리에는 큰 키를 두는 이진 트리.",
+  "background": "키 8 / 왼쪽 3 / 오른쪽 10 / 일치",
+  "purpose": "이진탐색트리의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "키 10을 찾으면 8보다 커 오른쪽으로 이동한다. 중위 순회는 키를 정렬 순서로 방문한다. 검색·삽입·삭제는 높이 h에 대해 O(h)다.",
+  "keywords": [
+    "키 8",
+    "왼쪽 3",
+    "오른쪽 10",
+    "일치"
+  ],
+  "diagrams": [
+    {
+      "title": "이진탐색트리 구성도",
+      "file": "architecture.svg",
+      "alt": "키 8: 비교 기준 / 왼쪽 3: 작은 키 / 오른쪽 10: 큰 키 / 일치: 검색 종료"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "키 8",
+      "description": "비교 기준"
+    },
+    {
+      "category": "02",
+      "element": "왼쪽 3",
+      "description": "작은 키"
+    },
+    {
+      "category": "03",
+      "element": "오른쪽 10",
+      "description": "큰 키"
+    },
+    {
+      "category": "04",
+      "element": "일치",
+      "description": "검색 종료"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "일반 BST",
+        "AVL"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "키 순서 불변식",
+          "키 순서에 높이 균형까지 유지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. 검색 종료"
+  ],
+  "limitations": [
+    "정렬된 입력으로 편향되면 높이가 O(n)이 될 수 있다. 중복 키의 처리 규칙을 정한다."
+  ],
+  "mnemonic": "키왼오일",
+  "mnemonicDetail": [
+    "키 8",
+    "왼쪽 3",
+    "오른쪽 10",
+    "일치"
+  ],
+  "drawingSteps": [
+    "키 8 ? 왼쪽 3",
+    "키 8 ? 오른쪽 10",
+    "키 8 ? 일치"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "이진탐색트리",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "ALG-011",
+  "sourceId": "ALG-011",
+  "domain": "ALG",
+  "title": "허프만코딩",
+  "english": "Huffman Coding",
+  "definition": "빈도가 낮은 두 노드를 반복 결합해 평균 코드 길이를 줄이는 접두어 자유 부호를 만드는 무손실 압축 기법.",
+  "sourceDefinition": "빈도가 낮은 두 노드를 반복 결합해 평균 코드 길이를 줄이는 접두어 자유 부호를 만드는 무손실 압축 기법.",
+  "background": "A:5, B:2, C:1이면 C와 B를 먼저 합치고 A와 결합한다. A에 0, B에 10, C에 11을 줄 수 있다. 기호 종류가 k개일 때 최소 힙으로 트리를 만드는 비용은 O(k log k)다.",
+  "purpose": "빈도가 낮은 두 노드를 반복 결합해 평균 코드 길이를 줄이는 접두어 자유 부호를 만드는 무손실 압축 기법.",
+  "summary": "A:5, B:2, C:1이면 C와 B를 먼저 합치고 A와 결합한다. A에 0, B에 10, C에 11을 줄 수 있다. 기호 종류가 k개일 때 최소 힙으로 트리를 만드는 비용은 O(k log k)다.",
+  "keywords": [
+    "빈도 집계",
+    "최소 힙",
+    "결합",
+    "종료 검사",
+    "부호 생성"
+  ],
+  "diagrams": [
+    {
+      "title": "허프만코딩 구성도",
+      "file": "architecture.svg",
+      "alt": "빈도 집계 -> 최소 힙 / 최소 힙 -> 결합 / 결합 -> 종료 검사 / 종료 검사 -> 부호 생성 (하나 남음) / 종료 검사 -> 최소 힙 (둘 이상) / 빈도 A:5, B:2, C:1의 결합과 부호 / 1차 결합: C(1)+B(2)→3 / 2차 결합: 내부 3 + A(5)→8 / 비트 배정: 루트에서 A로 0, 내부로 1 / 한 가지 코드: A=0, B=10, C=11"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "빈도 집계",
+      "description": "기호별 가중치"
+    },
+    {
+      "category": "02",
+      "element": "최소 힙",
+      "description": "가장 작은 두 노드 추출"
+    },
+    {
+      "category": "03",
+      "element": "결합",
+      "description": "합산한 부모 재삽입"
+    },
+    {
+      "category": "04",
+      "element": "종료 검사",
+      "description": "남은 노드 하나"
+    },
+    {
+      "category": "05",
+      "element": "부호 생성",
+      "description": "루트에서 0·1 배정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "허프만",
+        "고정 길이 부호"
+      ],
+      "rows": [
+        [
+          "핵심 기준",
+          "빈도에 따라 가변 길이 부호",
+          "모든 기호에 같은 비트 수"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "빈도에 따라 가변 길이 부호"
+  ],
+  "limitations": [
+    "빈도표나 코드 정보의 저장 비용이 있으며, 기호가 하나인 입력은 별도 표기 규칙이 필요하다."
+  ],
+  "mnemonic": "빈최결종부",
+  "mnemonicDetail": [
+    "빈도 집계",
+    "최소 힙",
+    "결합",
+    "종료 검사",
+    "부호 생성"
+  ],
+  "drawingSteps": [
+    "빈도 집계 -> 최소 힙",
+    "최소 힙 -> 결합",
+    "결합 -> 종료 검사",
+    "종료 검사 -> 부호 생성 (하나 남음)",
+    "종료 검사 -> 최소 힙 (둘 이상)",
+    "빈도 A:5, B:2, C:1의 결합과 부호",
+    "1차 결합: C(1)+B(2)→3",
+    "2차 결합: 내부 3 + A(5)→8",
+    "비트 배정: 루트에서 A로 0, 내부로 1",
+    "한 가지 코드: A=0, B=10, C=11"
+  ],
+  "references": [
+    {
+      "title": "알고리즘 토픽 작성 요청",
+      "locator": "허프만코딩",
+      "type": "user-request"
+    }
+  ],
+  "relatedSourceIds": [],
+  "relatedTopics": [],
+  "verificationNotes": [
+    "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

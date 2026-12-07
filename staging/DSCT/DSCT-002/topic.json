@@ -1,0 +1,96 @@
+{
+  "id": "DSCT-002",
+  "sourceId": "DSCT-002",
+  "domain": "DSCT",
+  "title": "비선형자료구조",
+  "english": "Nonlinear Data Structure",
+  "definition": "원소 사이에 분기 또는 다대다 관계가 있어 하나의 앞뒤 순서만으로 구조를 나타내기 어려운 자료구조.",
+  "sourceDefinition": "원소 사이에 분기 또는 다대다 관계가 있어 하나의 앞뒤 순서만으로 구조를 나타내기 어려운 자료구조.",
+  "background": "관계 구조 / 트리 / 그래프 / 활용",
+  "purpose": "비선형자료구조의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "디렉터리 계층은 루트 트리로, 여러 경로와 사이클이 가능한 도로망은 그래프로 표현할 수 있다.",
+  "keywords": [
+    "관계 구조",
+    "트리",
+    "그래프",
+    "활용"
+  ],
+  "diagrams": [
+    {
+      "title": "비선형자료구조 구성도",
+      "file": "architecture.svg",
+      "alt": "관계 구조: 분기·다대다 / 트리: 연결되고 사이클 없음 / 그래프: 임의 정점·간선 / 활용: 계층·연결·의존 표현"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "관계 구조",
+      "description": "분기·다대다"
+    },
+    {
+      "category": "02",
+      "element": "트리",
+      "description": "연결되고 사이클 없음"
+    },
+    {
+      "category": "03",
+      "element": "그래프",
+      "description": "임의 정점·간선"
+    },
+    {
+      "category": "04",
+      "element": "활용",
+      "description": "계층·연결·의존 표현"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "루트 트리",
+        "일반 그래프"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "루트 외 노드는 부모 하나",
+          "부모 개념과 사이클 제한이 필수는 아님"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. 계층·연결·의존 표현"
+  ],
+  "limitations": [
+    "순회 순서와 저장 비용은 정점·간선 표현에 따라 달라진다."
+  ],
+  "mnemonic": "관트그활",
+  "mnemonicDetail": [
+    "관계 구조",
+    "트리",
+    "그래프",
+    "활용"
+  ],
+  "drawingSteps": [
+    "관계 구조 ? 트리",
+    "관계 구조 ? 그래프",
+    "트리 ? 활용",
+    "그래프 ? 활용"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "비선형자료구조",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

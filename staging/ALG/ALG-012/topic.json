@@ -1,0 +1,110 @@
+{
+  "id": "ALG-012",
+  "sourceId": "ALG-012",
+  "domain": "ALG",
+  "title": "런랭스 코딩",
+  "english": "Run-Length Encoding",
+  "definition": "연속해서 나타나는 동일 기호를 기호와 반복 횟수의 쌍으로 표현하는 무손실 압축.",
+  "sourceDefinition": "연속해서 나타나는 동일 기호를 기호와 반복 횟수의 쌍으로 표현하는 무손실 압축.",
+  "background": "AAAABBCC는 (A,4)(B,2)(C,2)로 표현할 수 있다. 복호기는 각 기호를 횟수만큼 반복한다. 입력 n개를 한 번 순회하므로 인코딩 시간은 O(n)이다.",
+  "purpose": "연속해서 나타나는 동일 기호를 기호와 반복 횟수의 쌍으로 표현하는 무손실 압축.",
+  "summary": "AAAABBCC는 (A,4)(B,2)(C,2)로 표현할 수 있다. 복호기는 각 기호를 횟수만큼 반복한다. 입력 n개를 한 번 순회하므로 인코딩 시간은 O(n)이다.",
+  "keywords": [
+    "입력",
+    "비교",
+    "같음",
+    "다름",
+    "마지막"
+  ],
+  "diagrams": [
+    {
+      "title": "런랭스 코딩 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 -> 비교 / 비교 -> 같음 (같음) / 비교 -> 다름 (다름) / 비교 -> 마지막 (입력 끝) / 같음 -> 비교 (다음 기호) / 다름 -> 비교 (새 묶음 시작) / 런이 바뀔 때 기록하고 입력 끝에서 플러시 / 입력: AAAABBCC / A 네 개 뒤 B 발견: (A,4) 기록 / B 두 개 뒤 C 발견: (B,2) 기록 / 입력 끝: 남은 (C,2) 기록"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "순서대로 기호 읽기"
+    },
+    {
+      "category": "02",
+      "element": "비교",
+      "description": "직전 기호와 같은지"
+    },
+    {
+      "category": "03",
+      "element": "같음",
+      "description": "횟수 증가"
+    },
+    {
+      "category": "04",
+      "element": "다름",
+      "description": "이전 묶음 기록"
+    },
+    {
+      "category": "05",
+      "element": "마지막",
+      "description": "남은 묶음 출력"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "RLE",
+        "허프만"
+      ],
+      "rows": [
+        [
+          "핵심 기준",
+          "연속 반복 길이를 이용",
+          "기호의 전체 빈도 분포를 이용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "연속 반복 길이를 이용"
+  ],
+  "limitations": [
+    "교대로 바뀌는 입력에서는 횟수 정보 때문에 데이터가 커질 수 있다."
+  ],
+  "mnemonic": "입비같다마",
+  "mnemonicDetail": [
+    "입력",
+    "비교",
+    "같음",
+    "다름",
+    "마지막"
+  ],
+  "drawingSteps": [
+    "입력 -> 비교",
+    "비교 -> 같음 (같음)",
+    "비교 -> 다름 (다름)",
+    "비교 -> 마지막 (입력 끝)",
+    "같음 -> 비교 (다음 기호)",
+    "다름 -> 비교 (새 묶음 시작)",
+    "런이 바뀔 때 기록하고 입력 끝에서 플러시",
+    "입력: AAAABBCC",
+    "A 네 개 뒤 B 발견: (A,4) 기록",
+    "B 두 개 뒤 C 발견: (B,2) 기록",
+    "입력 끝: 남은 (C,2) 기록"
+  ],
+  "references": [
+    {
+      "title": "알고리즘 토픽 작성 요청",
+      "locator": "런랭스 코딩",
+      "type": "user-request"
+    }
+  ],
+  "relatedSourceIds": [],
+  "relatedTopics": [],
+  "verificationNotes": [
+    "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "STAT-006",
+  "sourceId": "STAT-006",
+  "domain": "STAT",
+  "title": "표본추출",
+  "english": "Sampling",
+  "definition": "모집단을 조사할 수 있도록 표본 단위를 정하고 선택하는 절차.",
+  "sourceDefinition": "모집단을 조사할 수 있도록 표본 단위를 정하고 선택하는 절차.",
+  "background": "모집단·추출틀 / 확률추출 / 비확률추출 / 표본",
+  "purpose": "표본추출의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "층화추출은 지역 등으로 모집단을 나눈 뒤 각 층에서 추출한다. 집락추출은 학교 등 일부 집락을 먼저 무작위로 뽑는다.",
+  "keywords": [
+    "모집단·추출틀",
+    "확률추출",
+    "비확률추출",
+    "표본"
+  ],
+  "diagrams": [
+    {
+      "title": "표본추출 구성도",
+      "file": "architecture.svg",
+      "alt": "모집단·추출틀: 대상과 목록 확인 / 확률추출: 선택확률이 알려짐 / 비확률추출: 편의·판단 등 / 표본: 편향과 응답 여부 점검"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "모집단·추출틀",
+      "description": "대상과 목록 확인"
+    },
+    {
+      "category": "02",
+      "element": "확률추출",
+      "description": "선택확률이 알려짐"
+    },
+    {
+      "category": "03",
+      "element": "비확률추출",
+      "description": "편의·판단 등"
+    },
+    {
+      "category": "04",
+      "element": "표본",
+      "description": "편향과 응답 여부 점검"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "층화추출",
+        "집락추출"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "모든 층에서 일부 선택",
+          "일부 집락을 선택한 뒤 조사"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 편향과 응답 여부 점검"
+  ],
+  "limitations": [
+    "추출틀 누락과 무응답은 무작위 추출을 했어도 편향을 일으킬 수 있다."
+  ],
+  "mnemonic": "모확비표",
+  "mnemonicDetail": [
+    "모집단·추출틀",
+    "확률추출",
+    "비확률추출",
+    "표본"
+  ],
+  "drawingSteps": [
+    "모집단·추출틀 ? 확률추출",
+    "모집단·추출틀 ? 비확률추출",
+    "확률추출 ? 표본",
+    "비확률추출 ? 표본"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "표본추출",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

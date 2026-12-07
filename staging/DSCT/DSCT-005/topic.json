@@ -1,0 +1,95 @@
+{
+  "id": "DSCT-005",
+  "sourceId": "DSCT-005",
+  "domain": "DSCT",
+  "title": "큐",
+  "english": "Queue",
+  "definition": "먼저 넣은 원소를 먼저 꺼내는 선입선출 자료구조.",
+  "sourceDefinition": "먼저 넣은 원소를 먼저 꺼내는 선입선출 자료구조.",
+  "background": "enqueue / 대기열 / front / dequeue",
+  "purpose": "큐의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "A를 넣고 B를 넣은 뒤 꺼내면 A가 먼저 나온다. 원형 배열은 인덱스를 모듈러로 이동시켜 빈 슬롯을 재사용한다.",
+  "keywords": [
+    "enqueue",
+    "대기열",
+    "front",
+    "dequeue"
+  ],
+  "diagrams": [
+    {
+      "title": "큐 구성도",
+      "file": "architecture.svg",
+      "alt": "enqueue: 뒤쪽에 추가 / 대기열: rear 쪽에서 삽입 / front: 가장 오래된 원소 / dequeue: 앞에서 제거"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "enqueue",
+      "description": "뒤쪽에 추가"
+    },
+    {
+      "category": "02",
+      "element": "대기열",
+      "description": "rear 쪽에서 삽입"
+    },
+    {
+      "category": "03",
+      "element": "front",
+      "description": "가장 오래된 원소"
+    },
+    {
+      "category": "04",
+      "element": "dequeue",
+      "description": "앞에서 제거"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "일반 큐",
+        "우선순위 큐"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "도착 순서로 처리",
+          "우선순위에 따라 처리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. 앞에서 제거"
+  ],
+  "limitations": [
+    "고정 용량 원형 큐는 빈 상태와 가득 찬 상태의 구분이 필요하다."
+  ],
+  "mnemonic": "e대fd",
+  "mnemonicDetail": [
+    "enqueue",
+    "대기열",
+    "front",
+    "dequeue"
+  ],
+  "drawingSteps": [
+    "enqueue ? 대기열",
+    "대기열 ? front",
+    "front ? dequeue"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "큐",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

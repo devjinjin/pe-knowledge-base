@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 624" role="img" aria-labelledby="title">
+<title id="title">동적계획법 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1080" height="445" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="540" y="36" text-anchor="middle" font-size="23">동적계획법 구성도</text>
+<path d="M235 172L287 97" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M235 172L552 172" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M500 97L552 172" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M765 172L817 97" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M925 122V219" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="25" y="147" width="210" height="50" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="130" y="168" text-anchor="middle" font-size="16">상태</text>
+<text x="130" y="188" text-anchor="middle" font-size="13">dp[i] 의미 정의</text>
+<rect x="290" y="72" width="210" height="50" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395" y="93" text-anchor="middle" font-size="16">기저값</text>
+<text x="395" y="113" text-anchor="middle" font-size="13">dp[0], dp[1]</text>
+<rect x="555" y="147" width="210" height="50" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="660" y="168" text-anchor="middle" font-size="16">전이</text>
+<text x="660" y="188" text-anchor="middle" font-size="13">이전 상태로 계산</text>
+<rect x="820" y="72" width="210" height="50" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="925" y="93" text-anchor="middle" font-size="16">의존 순서</text>
+<text x="925" y="113" text-anchor="middle" font-size="13">메모이제이션·표 채우기</text>
+<rect x="820" y="222" width="210" height="50" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="925" y="243" text-anchor="middle" font-size="16">결과</text>
+<text x="925" y="263" text-anchor="middle" font-size="13">목표 상태 반환</text>
+</g>
+
+<g role="group" aria-label="계단 예시의 상태·기저값·점화식">
+<rect y="435" width="1080" height="189" fill="#f8f8f8"/>
+<path d="M20 445H1060" stroke="#cbd5e1"/>
+<text x="540.0" y="475" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="19" fill="#334155">계단 예시의 상태·기저값·점화식</text>
+<rect x="25" y="496" width="232" height="98" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="141" y="523" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="16" fill="#334155">기저값</text>
+<text x="141" y="546" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">dp[0]=1, dp[1]=1</text>
+<path d="M260 545h18" stroke="#64748b" stroke-width="2"/>
+<path d="M273 540l6 5l-6 5" fill="none" stroke="#64748b" stroke-width="2"/>
+<rect x="290" y="496" width="232" height="98" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="406" y="523" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="16" fill="#334155">상태 2</text>
+<text x="406" y="546" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">dp[2]=dp[1]+dp[0]=2</text>
+<path d="M525 545h18" stroke="#64748b" stroke-width="2"/>
+<path d="M538 540l6 5l-6 5" fill="none" stroke="#64748b" stroke-width="2"/>
+<rect x="555" y="496" width="232" height="98" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="671" y="523" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="16" fill="#334155">상태 3</text>
+<text x="671" y="546" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">dp[3]=dp[2]+dp[1]=3</text>
+<path d="M790 545h18" stroke="#64748b" stroke-width="2"/>
+<path d="M803 540l6 5l-6 5" fill="none" stroke="#64748b" stroke-width="2"/>
+<rect x="820" y="496" width="232" height="98" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="936" y="523" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="16" fill="#334155">상태 4</text>
+<text x="936" y="546" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">dp[4]=dp[3]+dp[2]=5</text>
+</g>
+</svg>

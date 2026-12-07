@@ -1,0 +1,95 @@
+{
+  "id": "STAT-002",
+  "sourceId": "STAT-002",
+  "domain": "STAT",
+  "title": "확률밀도함수",
+  "english": "Probability Density Function",
+  "definition": "연속 확률변수의 구간 확률을 적분으로 계산하게 하는 음이 아닌 함수.",
+  "sourceDefinition": "연속 확률변수의 구간 확률을 적분으로 계산하게 하는 음이 아닌 함수.",
+  "background": "밀도 f(x) / 구간 [a,b] / 면적 / 전체",
+  "purpose": "확률밀도함수의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "X가 [0,0.5]에서 균등하면 밀도는 2이고 P(0.1≤X≤0.2)=2×0.1=0.2다. 한 점의 확률은 0이다.",
+  "keywords": [
+    "밀도 f(x)",
+    "구간 [a,b]",
+    "면적",
+    "전체"
+  ],
+  "diagrams": [
+    {
+      "title": "확률밀도함수 구성도",
+      "file": "architecture.svg",
+      "alt": "밀도 f(x): f≥0 / 구간 [a,b]: 적분 영역 선택 / 면적: ∫ₐᵇ f(x) dx / 전체: 적분값 1"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "밀도 f(x)",
+      "description": "f≥0"
+    },
+    {
+      "category": "02",
+      "element": "구간 [a,b]",
+      "description": "적분 영역 선택"
+    },
+    {
+      "category": "03",
+      "element": "면적",
+      "description": "∫ₐᵇ f(x) dx"
+    },
+    {
+      "category": "04",
+      "element": "전체",
+      "description": "적분값 1"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "확률밀도",
+        "구간 확률"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "함수 높이는 1 초과 가능",
+          "면적이며 0~1"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 적분값 1"
+  ],
+  "limitations": [
+    "밀도값 자체를 점 확률로 해석하면 안 된다."
+  ],
+  "mnemonic": "밀구면전",
+  "mnemonicDetail": [
+    "밀도 f(x)",
+    "구간 [a,b]",
+    "면적",
+    "전체"
+  ],
+  "drawingSteps": [
+    "밀도 f(x) ? 구간 [a,b]",
+    "구간 [a,b] ? 면적",
+    "밀도 f(x) ? 전체"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "확률밀도함수",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

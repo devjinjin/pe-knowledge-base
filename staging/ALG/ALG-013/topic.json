@@ -1,0 +1,110 @@
+{
+  "id": "ALG-013",
+  "sourceId": "ALG-013",
+  "domain": "ALG",
+  "title": "다익스트라 알고리즘",
+  "english": "Dijkstra’s Algorithm",
+  "definition": "음이 아닌 가중치 그래프에서 한 시작점으로부터 각 정점까지의 최단 거리를 구하는 알고리즘.",
+  "sourceDefinition": "음이 아닌 가중치 그래프에서 한 시작점으로부터 각 정점까지의 최단 거리를 구하는 알고리즘.",
+  "background": "A→B=4, A→C=1, C→B=2이면 C를 먼저 확정하고 B의 거리를 4에서 3으로 줄인다. 인접 리스트와 이진 힙을 사용할 때 일반적인 시간은 O((V+E) log V)다.",
+  "purpose": "음이 아닌 가중치 그래프에서 한 시작점으로부터 각 정점까지의 최단 거리를 구하는 알고리즘.",
+  "summary": "A→B=4, A→C=1, C→B=2이면 C를 먼저 확정하고 B의 거리를 4에서 3으로 줄인다. 인접 리스트와 이진 힙을 사용할 때 일반적인 시간은 O((V+E) log V)다.",
+  "keywords": [
+    "초기화",
+    "최소 후보",
+    "유효 항목",
+    "완화",
+    "종료"
+  ],
+  "diagrams": [
+    {
+      "title": "다익스트라 알고리즘 구성도",
+      "file": "architecture.svg",
+      "alt": "초기화 -> 최소 후보 / 최소 후보 -> 유효 항목 (큐에 항목 있음) / 유효 항목 -> 완화 / 완화 -> 최소 후보 (다음 후보) / 최소 후보 -> 종료 (큐가 빔) / 유효 항목 -> 최소 후보 / 우선순위 큐와 완화가 거리값을 바꾸는 과정 / 시작 A: d(A)=0, d(B)=∞, d(C)=∞ / A 완화: d(B)=4, d(C)=1 / 최소 C 처리: d(C)+2=3<4 → d(B)=3 / B 처리: 거리 3 확정, 예전 큐 항목 4는 건너뜀"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "초기화",
+      "description": "출발지 0·나머지 ∞"
+    },
+    {
+      "category": "02",
+      "element": "최소 후보",
+      "description": "우선순위 큐에서 꺼냄"
+    },
+    {
+      "category": "03",
+      "element": "유효 항목",
+      "description": "오래된 큐 항목 제외"
+    },
+    {
+      "category": "04",
+      "element": "완화",
+      "description": "더 짧으면 거리 갱신"
+    },
+    {
+      "category": "05",
+      "element": "종료",
+      "description": "큐 소진 후 거리 반환"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "다익스트라",
+        "벨만–포드"
+      ],
+      "rows": [
+        [
+          "핵심 기준",
+          "음이 아닌 가중치에 적용",
+          "음의 가중치를 다루고 도달 가능한 음수 순환 검사"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "음이 아닌 가중치에 적용"
+  ],
+  "limitations": [
+    "음수 간선에서는 최소 후보를 확정하는 성질이 깨질 수 있다."
+  ],
+  "mnemonic": "초최유완종",
+  "mnemonicDetail": [
+    "초기화",
+    "최소 후보",
+    "유효 항목",
+    "완화",
+    "종료"
+  ],
+  "drawingSteps": [
+    "초기화 -> 최소 후보",
+    "최소 후보 -> 유효 항목 (큐에 항목 있음)",
+    "유효 항목 -> 완화",
+    "완화 -> 최소 후보 (다음 후보)",
+    "최소 후보 -> 종료 (큐가 빔)",
+    "유효 항목 -> 최소 후보",
+    "우선순위 큐와 완화가 거리값을 바꾸는 과정",
+    "시작 A: d(A)=0, d(B)=∞, d(C)=∞",
+    "A 완화: d(B)=4, d(C)=1",
+    "최소 C 처리: d(C)+2=3<4 → d(B)=3",
+    "B 처리: 거리 3 확정, 예전 큐 항목 4는 건너뜀"
+  ],
+  "references": [
+    {
+      "title": "알고리즘 토픽 작성 요청",
+      "locator": "다익스트라 알고리즘",
+      "type": "user-request"
+    }
+  ],
+  "relatedSourceIds": [],
+  "relatedTopics": [],
+  "verificationNotes": [
+    "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

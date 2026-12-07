@@ -1,0 +1,96 @@
+{
+  "id": "STAT-005",
+  "sourceId": "STAT-005",
+  "domain": "STAT",
+  "title": "데이터 유형",
+  "english": "Statistical Data Types",
+  "definition": "변수를 범주형·수치형과 하위 측정 수준에 따라 구분해 적절한 요약과 분석을 선택하는 분류.",
+  "sourceDefinition": "변수를 범주형·수치형과 하위 측정 수준에 따라 구분해 적절한 요약과 분석을 선택하는 분류.",
+  "background": "변수 / 범주형 / 수치형 / 분석",
+  "purpose": "데이터 유형의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "혈액형은 명목형, 만족도 등급은 순서형, 방문 횟수는 이산형, 키는 연속형 예다. 섭씨 온도는 등간척도, 길이는 비율척도다.",
+  "keywords": [
+    "변수",
+    "범주형",
+    "수치형",
+    "분석"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 유형 구성도",
+      "file": "architecture.svg",
+      "alt": "변수: 값의 의미 판단 / 범주형: 명목·순서 / 수치형: 이산·연속 / 분석: 척도·표현에 맞춰 선정"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "변수",
+      "description": "값의 의미 판단"
+    },
+    {
+      "category": "02",
+      "element": "범주형",
+      "description": "명목·순서"
+    },
+    {
+      "category": "03",
+      "element": "수치형",
+      "description": "이산·연속"
+    },
+    {
+      "category": "04",
+      "element": "분석",
+      "description": "척도·표현에 맞춰 선정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "명목형",
+        "순서형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "순서 없는 범주",
+          "순서가 있으나 간격 동일성이 보장되지 않음"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 척도·표현에 맞춰 선정"
+  ],
+  "limitations": [
+    "범주에 숫자를 부여해도 평균이나 비율이 항상 의미 있는 것은 아니다."
+  ],
+  "mnemonic": "변범수분",
+  "mnemonicDetail": [
+    "변수",
+    "범주형",
+    "수치형",
+    "분석"
+  ],
+  "drawingSteps": [
+    "변수 ? 범주형",
+    "변수 ? 수치형",
+    "범주형 ? 분석",
+    "수치형 ? 분석"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "데이터 유형",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

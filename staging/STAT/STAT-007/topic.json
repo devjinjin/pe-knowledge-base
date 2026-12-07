@@ -1,0 +1,101 @@
+{
+  "id": "STAT-007",
+  "sourceId": "STAT-007",
+  "domain": "STAT",
+  "title": "왜도",
+  "english": "Skewness",
+  "definition": "분포의 비대칭을 나타내는 지표로, 모집단 모멘트 왜도는 표준화한 3차 중심모멘트다.",
+  "sourceDefinition": "분포의 비대칭을 나타내는 지표로, 모집단 모멘트 왜도는 표준화한 3차 중심모멘트다.",
+  "background": "분포 / 양의 왜도 / 음의 왜도 / 해석",
+  "purpose": "왜도의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "[1,2,2,3,20]은 오른쪽에 큰 값이 있어서 양의 왜도를 보인다. 표본 왜도 계산식은 편향 보정 방식에 따라 다를 수 있다.",
+  "keywords": [
+    "분포",
+    "양의 왜도",
+    "음의 왜도",
+    "해석"
+  ],
+  "diagrams": [
+    {
+      "title": "왜도 구성도",
+      "file": "architecture.svg",
+      "alt": "분포: 중심과 양쪽 꼬리 / 양의 왜도: 오른쪽 꼬리 / 음의 왜도: 왼쪽 꼬리 / 해석: 히스토그램과 함께"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분포",
+      "description": "중심과 양쪽 꼬리"
+    },
+    {
+      "category": "02",
+      "element": "양의 왜도",
+      "description": "오른쪽 꼬리"
+    },
+    {
+      "category": "03",
+      "element": "음의 왜도",
+      "description": "왼쪽 꼬리"
+    },
+    {
+      "category": "04",
+      "element": "해석",
+      "description": "히스토그램과 함께"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "양의 왜도",
+        "음의 왜도"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "오른쪽 비대칭",
+          "왼쪽 비대칭"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 히스토그램과 함께"
+  ],
+  "limitations": [
+    "왜도 0만으로 좌우 대칭을 증명할 수 없다."
+  ],
+  "mnemonic": "분양음해",
+  "mnemonicDetail": [
+    "분포",
+    "양의 왜도",
+    "음의 왜도",
+    "해석"
+  ],
+  "drawingSteps": [
+    "분포 ? 양의 왜도",
+    "분포 ? 음의 왜도",
+    "양의 왜도 ? 해석",
+    "음의 왜도 ? 해석"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "왜도",
+      "type": "user-request"
+    },
+    {
+      "title": "NIST/SEMATECH — Measures of Skewness and Kurtosis",
+      "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda35b.htm",
+      "type": "external-reference"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

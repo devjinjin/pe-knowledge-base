@@ -1,0 +1,95 @@
+{
+  "id": "STAT-016",
+  "sourceId": "STAT-016",
+  "domain": "STAT",
+  "title": "회귀분석",
+  "english": "Regression Analysis",
+  "definition": "설명변수와 결과변수의 조건부 관계를 모델링해 예측하거나 계수를 해석하는 방법.",
+  "sourceDefinition": "설명변수와 결과변수의 조건부 관계를 모델링해 예측하거나 계수를 해석하는 방법.",
+  "background": "설명변수 X / 결과변수 Y / 모델 적합 / 잔차 진단",
+  "purpose": "회귀분석의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "선형회귀 Ŷ=10+2X에서 X가 한 단위 증가하면 예측 평균이 2만큼 변한다. 다중회귀에서는 다른 설명변수를 고정한 해석이다.",
+  "keywords": [
+    "설명변수 X",
+    "결과변수 Y",
+    "모델 적합",
+    "잔차 진단"
+  ],
+  "diagrams": [
+    {
+      "title": "회귀분석 구성도",
+      "file": "architecture.svg",
+      "alt": "설명변수 X: 예측값의 근거 / 결과변수 Y: 모델링 대상 / 모델 적합: 계수·오차 계산 / 잔차 진단: 적합성·예측 평가"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "설명변수 X",
+      "description": "예측값의 근거"
+    },
+    {
+      "category": "02",
+      "element": "결과변수 Y",
+      "description": "모델링 대상"
+    },
+    {
+      "category": "03",
+      "element": "모델 적합",
+      "description": "계수·오차 계산"
+    },
+    {
+      "category": "04",
+      "element": "잔차 진단",
+      "description": "적합성·예측 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "회귀",
+        "상관"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "결과변수의 조건부 관계",
+          "두 변수의 대칭적 관계 요약"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 적합성·예측 평가"
+  ],
+  "limitations": [
+    "잔차 구조, 외삽, 교란을 점검한다. 유의한 계수만으로 인과를 주장할 수 없다."
+  ],
+  "mnemonic": "설결모잔",
+  "mnemonicDetail": [
+    "설명변수 X",
+    "결과변수 Y",
+    "모델 적합",
+    "잔차 진단"
+  ],
+  "drawingSteps": [
+    "설명변수 X ? 모델 적합",
+    "결과변수 Y ? 모델 적합",
+    "모델 적합 ? 잔차 진단"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "회귀분석",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

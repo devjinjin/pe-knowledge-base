@@ -1,0 +1,100 @@
+{
+  "id": "STAT-017",
+  "sourceId": "STAT-017",
+  "domain": "STAT",
+  "title": "AIC",
+  "english": "Akaike Information Criterion",
+  "definition": "최대 로그우도에 모델 복잡도 벌점을 더해 같은 자료에 적합한 후보 모델을 비교하는 기준.",
+  "sourceDefinition": "최대 로그우도에 모델 복잡도 벌점을 더해 같은 자료에 적합한 후보 모델을 비교하는 기준.",
+  "background": "최대 로그우도 / 모수 수 k / AIC / 비교",
+  "purpose": "AIC의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "ℓ=−100, k=3이면 AIC는 206이다. AIC는 후보 간 상대적 비교이며 작은 값이 기준상 유리하다.",
+  "keywords": [
+    "최대 로그우도",
+    "모수 수 k",
+    "AIC",
+    "비교"
+  ],
+  "diagrams": [
+    {
+      "title": "AIC 구성도",
+      "file": "architecture.svg",
+      "alt": "최대 로그우도: 적합도 ℓ / 모수 수 k: 복잡도 / AIC: −2ℓ+2k / 비교: 동일 데이터에서 작은 값"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "최대 로그우도",
+      "description": "적합도 ℓ"
+    },
+    {
+      "category": "02",
+      "element": "모수 수 k",
+      "description": "복잡도"
+    },
+    {
+      "category": "03",
+      "element": "AIC",
+      "description": "−2ℓ+2k"
+    },
+    {
+      "category": "04",
+      "element": "비교",
+      "description": "동일 데이터에서 작은 값"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "AIC",
+        "BIC"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "벌점 2k",
+          "벌점 k·ln n"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 동일 데이터에서 작은 값"
+  ],
+  "limitations": [
+    "반응변수와 적합 자료, 우도의 정의가 다르면 수치를 직접 비교하기 어렵다."
+  ],
+  "mnemonic": "최모A비",
+  "mnemonicDetail": [
+    "최대 로그우도",
+    "모수 수 k",
+    "AIC",
+    "비교"
+  ],
+  "drawingSteps": [
+    "최대 로그우도 ? AIC",
+    "모수 수 k ? AIC",
+    "AIC ? 비교"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "AIC",
+      "type": "user-request"
+    },
+    {
+      "title": "R stats — AIC and BIC",
+      "url": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/AIC.html",
+      "type": "external-reference"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

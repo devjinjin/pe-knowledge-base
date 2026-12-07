@@ -1,0 +1,109 @@
+{
+  "id": "ALG-008",
+  "sourceId": "ALG-008",
+  "domain": "ALG",
+  "title": "동적계획법",
+  "english": "Dynamic Programming",
+  "definition": "겹치는 부분문제의 해를 저장하고 점화식으로 조합해 전체 문제를 푸는 방법.",
+  "sourceDefinition": "겹치는 부분문제의 해를 저장하고 점화식으로 조합해 전체 문제를 푸는 방법.",
+  "background": "계단을 한 칸 또는 두 칸 올라가는 방법 수는 dp[0]=1, dp[1]=1, dp[i]=dp[i−1]+dp[i−2]로 계산한다. n까지 O(n) 시간이며 값만 필요하면 직전 두 상태로 공간을 줄일 수 있다.",
+  "purpose": "겹치는 부분문제의 해를 저장하고 점화식으로 조합해 전체 문제를 푸는 방법.",
+  "summary": "계단을 한 칸 또는 두 칸 올라가는 방법 수는 dp[0]=1, dp[1]=1, dp[i]=dp[i−1]+dp[i−2]로 계산한다. n까지 O(n) 시간이며 값만 필요하면 직전 두 상태로 공간을 줄일 수 있다.",
+  "keywords": [
+    "상태",
+    "기저값",
+    "전이",
+    "의존 순서",
+    "결과"
+  ],
+  "diagrams": [
+    {
+      "title": "동적계획법 구성도",
+      "file": "architecture.svg",
+      "alt": "상태 -> 기저값 / 상태 -> 전이 / 기저값 -> 전이 / 전이 -> 의존 순서 / 의존 순서 -> 결과 / 계단 예시의 상태·기저값·점화식 / 기저값: dp[0]=1, dp[1]=1 / 상태 2: dp[2]=dp[1]+dp[0]=2 / 상태 3: dp[3]=dp[2]+dp[1]=3 / 상태 4: dp[4]=dp[3]+dp[2]=5"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "상태",
+      "description": "dp[i] 의미 정의"
+    },
+    {
+      "category": "02",
+      "element": "기저값",
+      "description": "dp[0], dp[1]"
+    },
+    {
+      "category": "03",
+      "element": "전이",
+      "description": "이전 상태로 계산"
+    },
+    {
+      "category": "04",
+      "element": "의존 순서",
+      "description": "메모이제이션·표 채우기"
+    },
+    {
+      "category": "05",
+      "element": "결과",
+      "description": "목표 상태 반환"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 항목",
+        "메모이제이션",
+        "표 채우기"
+      ],
+      "rows": [
+        [
+          "핵심 기준",
+          "필요한 상태만 위에서 아래로 계산",
+          "의존 순서대로 아래에서 위로 계산"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "필요한 상태만 위에서 아래로 계산"
+  ],
+  "limitations": [
+    "상태가 과도하게 많으면 시간·공간 비용이 커지며, 잘못된 상태 정의는 정답을 잃는다."
+  ],
+  "mnemonic": "상기전의결",
+  "mnemonicDetail": [
+    "상태",
+    "기저값",
+    "전이",
+    "의존 순서",
+    "결과"
+  ],
+  "drawingSteps": [
+    "상태 -> 기저값",
+    "상태 -> 전이",
+    "기저값 -> 전이",
+    "전이 -> 의존 순서",
+    "의존 순서 -> 결과",
+    "계단 예시의 상태·기저값·점화식",
+    "기저값: dp[0]=1, dp[1]=1",
+    "상태 2: dp[2]=dp[1]+dp[0]=2",
+    "상태 3: dp[3]=dp[2]+dp[1]=3",
+    "상태 4: dp[4]=dp[3]+dp[2]=5"
+  ],
+  "references": [
+    {
+      "title": "알고리즘 토픽 작성 요청",
+      "locator": "동적계획법",
+      "type": "user-request"
+    }
+  ],
+  "relatedSourceIds": [],
+  "relatedTopics": [],
+  "verificationNotes": [
+    "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "DSCT-008",
+  "sourceId": "DSCT-008",
+  "domain": "DSCT",
+  "title": "힙(HEAP)",
+  "english": "Binary Heap",
+  "definition": "완전 이진 트리의 모양과 부모·자식 간 우선순위 조건을 유지하는 자료구조.",
+  "sourceDefinition": "완전 이진 트리의 모양과 부모·자식 간 우선순위 조건을 유지하는 자료구조.",
+  "background": "최소 힙 2 / 왼쪽 5 / 오른쪽 7 / 갱신",
+  "purpose": "힙(HEAP)의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "최소 힙에서 1을 배열 끝에 붙이고 부모보다 작으면 교환하며 올라간다. 최소 확인 O(1), 삽입·최소 삭제 O(log n), 바닥부터 힙 구성 O(n)이다.",
+  "keywords": [
+    "최소 힙 2",
+    "왼쪽 5",
+    "오른쪽 7",
+    "갱신"
+  ],
+  "diagrams": [
+    {
+      "title": "힙(HEAP) 구성도",
+      "file": "architecture.svg",
+      "alt": "최소 힙 2: 루트가 최소 / 왼쪽 5: 부모 이상 / 오른쪽 7: 부모 이상 / 갱신: 위로·아래로 이동"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "최소 힙 2",
+      "description": "루트가 최소"
+    },
+    {
+      "category": "02",
+      "element": "왼쪽 5",
+      "description": "부모 이상"
+    },
+    {
+      "category": "03",
+      "element": "오른쪽 7",
+      "description": "부모 이상"
+    },
+    {
+      "category": "04",
+      "element": "갱신",
+      "description": "위로·아래로 이동"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "힙",
+        "BST"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "루트로 최솟값 또는 최댓값 접근",
+          "왼쪽·오른쪽으로 전체 키 순서 유지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. 위로·아래로 이동"
+  ],
+  "limitations": [
+    "힙 조건은 형제나 같은 깊이 사이의 정렬을 보장하지 않는다."
+  ],
+  "mnemonic": "최왼오갱",
+  "mnemonicDetail": [
+    "최소 힙 2",
+    "왼쪽 5",
+    "오른쪽 7",
+    "갱신"
+  ],
+  "drawingSteps": [
+    "최소 힙 2 ? 왼쪽 5",
+    "최소 힙 2 ? 오른쪽 7",
+    "최소 힙 2 ? 갱신"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "힙(HEAP)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

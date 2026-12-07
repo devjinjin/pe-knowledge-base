@@ -1,0 +1,103 @@
+{
+  "id": "STAT-019",
+  "sourceId": "STAT-019",
+  "domain": "STAT",
+  "title": "통계적 가설검정",
+  "english": "Statistical Hypothesis Testing",
+  "definition": "귀무가설 아래 관측 결과가 얼마나 극단적인지 평가해 사전에 정한 기준으로 판단하는 절차.",
+  "sourceDefinition": "귀무가설 아래 관측 결과가 얼마나 극단적인지 평가해 사전에 정한 기준으로 판단하는 절차.",
+  "background": "가설과 α / 검정 통계량 / p값 / 기각 / 기각하지 않음",
+  "purpose": "통계적 가설검정의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "α=0.05에서 p=0.03이면 귀무가설을 기각한다. p값은 귀무가설의 참일 확률이 아니며, 효과 크기나 실무 중요성을 대신하지 않는다.",
+  "keywords": [
+    "가설과 α",
+    "검정 통계량",
+    "p값",
+    "기각",
+    "기각하지 않음"
+  ],
+  "diagrams": [
+    {
+      "title": "통계적 가설검정 구성도",
+      "file": "architecture.svg",
+      "alt": "가설과 α: 검정 전에 설정 / 검정 통계량: 관측값 계산 / p값: 귀무가설 아래 꼬리확률 / 기각: p≤α / 기각하지 않음: 증거 부족"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "가설과 α",
+      "description": "검정 전에 설정"
+    },
+    {
+      "category": "02",
+      "element": "검정 통계량",
+      "description": "관측값 계산"
+    },
+    {
+      "category": "03",
+      "element": "p값",
+      "description": "귀무가설 아래 꼬리확률"
+    },
+    {
+      "category": "04",
+      "element": "기각",
+      "description": "p≤α"
+    },
+    {
+      "category": "05",
+      "element": "기각하지 않음",
+      "description": "증거 부족"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "제1종 오류",
+        "제2종 오류"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "참인 귀무가설 기각",
+          "거짓인 귀무가설을 기각하지 못함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 증거 부족"
+  ],
+  "limitations": [
+    "검정 가정, 다중검정과 사후 선택의 영향을 확인한다."
+  ],
+  "mnemonic": "가검p기기",
+  "mnemonicDetail": [
+    "가설과 α",
+    "검정 통계량",
+    "p값",
+    "기각",
+    "기각하지 않음"
+  ],
+  "drawingSteps": [
+    "가설과 α ? 검정 통계량",
+    "검정 통계량 ? p값",
+    "p값 ? 기각",
+    "p값 ? 기각하지 않음"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "통계적 가설검정",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

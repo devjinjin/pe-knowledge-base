@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 524" role="img" aria-labelledby="title"><title id="title">이진 트리에서 방문 시점 비교</title><rect width="1080" height="345" fill="#f8f8f8"/><g font-family="Malgun Gothic, sans-serif" fill="#334155" text-anchor="middle" font-size="18"><text x="540" y="38" font-size="24">이진 트리에서 방문 시점 비교</text><path d="M258 126L164 235M282 126L376 235" stroke="#64748b" stroke-width="3"/><circle cx="270" cy="107" r="23" fill="#e0efee" stroke="#008f86"/><circle cx="149" cy="252" r="23" fill="#e8eaed" stroke="#64748b"/><circle cx="391" cy="252" r="23" fill="#e8eaed" stroke="#64748b"/><text x="270" y="113">A</text><text x="149" y="258">B</text><text x="391" y="258">C</text><rect x="500" y="78" width="485" height="215" rx="8" fill="#e8eaed" stroke="#64748b"/><text x="741" y="119">전위 (루트를 먼저)　 A → B → C</text><text x="741" y="164">중위 (두 자식 사이)　 B → A → C</text><text x="741" y="209">후위 (두 자식 다음)　 B → C → A</text><text x="741" y="254">레벨 (큐 사용)　 A → B → C</text></g>
+<g role="group" aria-label="깊이가 있는 트리에서 순회 순서가 달라지는 예">
+<rect y="335" width="1080" height="189" fill="#f8f8f8"/>
+<path d="M20 345H1060" stroke="#cbd5e1"/>
+<text x="540.0" y="375" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="19" fill="#334155">깊이가 있는 트리에서 순회 순서가 달라지는 예</text>
+<rect x="25" y="396" width="232" height="98" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="141" y="423" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="16" fill="#334155">트리</text>
+<text x="141" y="446" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">A의 자식 B·C, B의 왼쪽 자식 D</text>
+<rect x="290" y="396" width="232" height="98" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="406" y="423" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="16" fill="#334155">전위</text>
+<text x="406" y="446" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">A → B → D → C</text>
+<rect x="555" y="396" width="232" height="98" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="671" y="423" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="16" fill="#334155">중위</text>
+<text x="671" y="446" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">D → B → A → C</text>
+<rect x="820" y="396" width="232" height="98" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="936" y="423" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="16" fill="#334155">후위</text>
+<text x="936" y="446" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">D → B → C → A, 레벨: A → B →</text>
+<text x="936" y="463" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#334155">C → D</text>
+</g>
+</svg>

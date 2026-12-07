@@ -1,0 +1,95 @@
+{
+  "id": "DSCT-004",
+  "sourceId": "DSCT-004",
+  "domain": "DSCT",
+  "title": "Stack",
+  "english": "Stack",
+  "definition": "마지막에 넣은 원소를 가장 먼저 꺼내는 후입선출 자료구조.",
+  "sourceDefinition": "마지막에 넣은 원소를 가장 먼저 꺼내는 후입선출 자료구조.",
+  "background": "push / top / pop / 빈 상태",
+  "purpose": "Stack의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "push(A), push(B), pop()의 반환값은 B다. 함수 호출, 괄호 검사, 실행 취소 등에 쓴다. 링크 구현의 끝점 연산은 O(1)이다.",
+  "keywords": [
+    "push",
+    "top",
+    "pop",
+    "빈 상태"
+  ],
+  "diagrams": [
+    {
+      "title": "Stack 구성도",
+      "file": "architecture.svg",
+      "alt": "push: 위에 새 원소 추가 / top: 마지막에 넣은 원소 / pop: 맨 위 원소 제거 / 빈 상태: 언더플로 처리"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "push",
+      "description": "위에 새 원소 추가"
+    },
+    {
+      "category": "02",
+      "element": "top",
+      "description": "마지막에 넣은 원소"
+    },
+    {
+      "category": "03",
+      "element": "pop",
+      "description": "맨 위 원소 제거"
+    },
+    {
+      "category": "04",
+      "element": "빈 상태",
+      "description": "언더플로 처리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "스택",
+        "큐"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "LIFO",
+          "FIFO"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. 언더플로 처리"
+  ],
+  "limitations": [
+    "동적 배열의 크기 확장이 발생하는 push는 개별 연산 기준 O(n)이 될 수 있다."
+  ],
+  "mnemonic": "ptp빈",
+  "mnemonicDetail": [
+    "push",
+    "top",
+    "pop",
+    "빈 상태"
+  ],
+  "drawingSteps": [
+    "push ? top",
+    "top ? pop",
+    "top ? 빈 상태"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "Stack",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

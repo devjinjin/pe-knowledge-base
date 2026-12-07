@@ -1,0 +1,95 @@
+{
+  "id": "STAT-011",
+  "sourceId": "STAT-011",
+  "domain": "STAT",
+  "title": "베이즈 정리",
+  "english": "Bayes’ Theorem",
+  "definition": "관측된 증거를 이용해 사건의 사전확률을 사후확률로 갱신하는 조건부 확률 공식.",
+  "sourceDefinition": "관측된 증거를 이용해 사건의 사전확률을 사후확률로 갱신하는 조건부 확률 공식.",
+  "background": "사전 P(A) / 가능도 P(B∣A) / 증거 P(B) / 사후 P(A∣B)",
+  "purpose": "베이즈 정리의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "P(A)=0.1, P(B∣A)=0.9, P(B∣Aᶜ)=0.2이면 P(B)=0.27이고 P(A∣B)=0.09/0.27=1/3이다.",
+  "keywords": [
+    "사전 P(A)",
+    "가능도 P(B∣A)",
+    "증거 P(B)",
+    "사후 P(A∣B)"
+  ],
+  "diagrams": [
+    {
+      "title": "베이즈 정리 구성도",
+      "file": "architecture.svg",
+      "alt": "사전 P(A): 관측 전 가능성 / 가능도 P(B∣A): A가 참일 때 증거 / 증거 P(B): 전체 증거 확률 / 사후 P(A∣B): 사전×가능도÷증거"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사전 P(A)",
+      "description": "관측 전 가능성"
+    },
+    {
+      "category": "02",
+      "element": "가능도 P(B∣A)",
+      "description": "A가 참일 때 증거"
+    },
+    {
+      "category": "03",
+      "element": "증거 P(B)",
+      "description": "전체 증거 확률"
+    },
+    {
+      "category": "04",
+      "element": "사후 P(A∣B)",
+      "description": "사전×가능도÷증거"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "가능도",
+        "사후확률"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "원인이 주어졌을 때 관측 확률",
+          "관측이 주어졌을 때 원인의 확률"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 사전×가능도÷증거"
+  ],
+  "limitations": [
+    "조건으로 삼는 사건 B의 확률이 양수여야 하며, 사전과 가능도 가정이 결과를 좌우한다."
+  ],
+  "mnemonic": "사가증사",
+  "mnemonicDetail": [
+    "사전 P(A)",
+    "가능도 P(B∣A)",
+    "증거 P(B)",
+    "사후 P(A∣B)"
+  ],
+  "drawingSteps": [
+    "사전 P(A) ? 사후 P(A∣B)",
+    "가능도 P(B∣A) ? 사후 P(A∣B)",
+    "증거 P(B) ? 사후 P(A∣B)"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "베이즈 정리",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

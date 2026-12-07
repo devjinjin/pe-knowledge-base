@@ -1,0 +1,96 @@
+{
+  "id": "STAT-001",
+  "sourceId": "STAT-001",
+  "domain": "STAT",
+  "title": "확률분포",
+  "english": "Probability Distribution",
+  "definition": "확률변수가 취할 값 또는 구간에 확률을 배정하는 규칙.",
+  "sourceDefinition": "확률변수가 취할 값 또는 구간에 확률을 배정하는 규칙.",
+  "background": "확률변수 / 이산형 / 연속형 / 누적분포",
+  "purpose": "확률분포의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "동전 두 번의 앞면 수는 0, 1, 2에 각각 1/4, 1/2, 1/4을 배정한다. 연속형은 예를 들어 균등분포의 구간 길이로 확률을 구한다.",
+  "keywords": [
+    "확률변수",
+    "이산형",
+    "연속형",
+    "누적분포"
+  ],
+  "diagrams": [
+    {
+      "title": "확률분포 구성도",
+      "file": "architecture.svg",
+      "alt": "확률변수: 결과를 수치로 대응 / 이산형: 확률질량함수 PMF / 연속형: 밀도의 적분으로 확률 / 누적분포: F(x)=P(X≤x)"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "확률변수",
+      "description": "결과를 수치로 대응"
+    },
+    {
+      "category": "02",
+      "element": "이산형",
+      "description": "확률질량함수 PMF"
+    },
+    {
+      "category": "03",
+      "element": "연속형",
+      "description": "밀도의 적분으로 확률"
+    },
+    {
+      "category": "04",
+      "element": "누적분포",
+      "description": "F(x)=P(X≤x)"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "PMF",
+        "PDF"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "점에 확률 배정",
+          "구간에서 밀도를 적분"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. F(x)=P(X≤x)"
+  ],
+  "limitations": [
+    "이산형과 밀도를 가진 연속형 외에도 혼합분포가 있다."
+  ],
+  "mnemonic": "확이연누",
+  "mnemonicDetail": [
+    "확률변수",
+    "이산형",
+    "연속형",
+    "누적분포"
+  ],
+  "drawingSteps": [
+    "확률변수 ? 이산형",
+    "확률변수 ? 연속형",
+    "이산형 ? 누적분포",
+    "연속형 ? 누적분포"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "확률분포",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

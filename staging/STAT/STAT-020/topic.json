@@ -1,0 +1,104 @@
+{
+  "id": "STAT-020",
+  "sourceId": "STAT-020",
+  "domain": "STAT",
+  "title": "ANOVA",
+  "english": "Analysis of Variance",
+  "definition": "집단 간 평균 차이를 집단 사이 변동과 집단 내부 변동의 비교로 검정하는 방법.",
+  "sourceDefinition": "집단 간 평균 차이를 집단 사이 변동과 집단 내부 변동의 비교로 검정하는 방법.",
+  "background": "총 변동 / 집단 간 / 집단 내 / F 검정 / 후속 비교",
+  "purpose": "ANOVA의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "일원 ANOVA의 귀무가설은 모든 집단의 모집단 평균이 같다는 것이다. 기각하면 적어도 하나의 차이에 대한 근거가 생기며, 어떤 집단이 다른지는 사후 비교로 살핀다.",
+  "keywords": [
+    "총 변동",
+    "집단 간",
+    "집단 내",
+    "F 검정",
+    "후속 비교"
+  ],
+  "diagrams": [
+    {
+      "title": "ANOVA 구성도",
+      "file": "architecture.svg",
+      "alt": "총 변동: 전체 평균 기준 / 집단 간: 평균 차이에 따른 변동 / 집단 내: 집단 내부 편차 / F 검정: MS간 ÷ MS내 / 후속 비교: 어느 집단인지 확인"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "총 변동",
+      "description": "전체 평균 기준"
+    },
+    {
+      "category": "02",
+      "element": "집단 간",
+      "description": "평균 차이에 따른 변동"
+    },
+    {
+      "category": "03",
+      "element": "집단 내",
+      "description": "집단 내부 편차"
+    },
+    {
+      "category": "04",
+      "element": "F 검정",
+      "description": "MS간 ÷ MS내"
+    },
+    {
+      "category": "05",
+      "element": "후속 비교",
+      "description": "어느 집단인지 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "고전 일원 ANOVA",
+        "Welch ANOVA"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "독립성·정규 오차·등분산 가정",
+          "등분산 가정을 완화"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 어느 집단인지 확인"
+  ],
+  "limitations": [
+    "비독립 반복측정은 별도 모형이 필요하고, 사후 비교에는 다중비교 통제가 필요하다."
+  ],
+  "mnemonic": "총집집F후",
+  "mnemonicDetail": [
+    "총 변동",
+    "집단 간",
+    "집단 내",
+    "F 검정",
+    "후속 비교"
+  ],
+  "drawingSteps": [
+    "총 변동 ? 집단 간",
+    "총 변동 ? 집단 내",
+    "집단 간 ? F 검정",
+    "집단 내 ? F 검정",
+    "F 검정 ? 후속 비교"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "ANOVA",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

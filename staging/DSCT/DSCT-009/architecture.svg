@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 335" role="img" aria-labelledby="title">
+<title id="title">B-TREE (Balance Tree) 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1080" height="335" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="540" y="37" text-anchor="middle" font-size="23">B-TREE (Balance Tree) 구성도</text>
+<path d="M238 183L561 103" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M238 183L561 183" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M238 183L561 263" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="28" y="155" width="210" height="56" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="133" y="178" text-anchor="middle" font-size="17">루트 [20,40]</text>
+<text x="133" y="199" text-anchor="middle" font-size="13">두 분리 키</text>
+<rect x="564" y="75" width="210" height="56" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="669" y="98" text-anchor="middle" font-size="17">자식 A</text>
+<text x="669" y="119" text-anchor="middle" font-size="13">k &lt; 20</text>
+<rect x="564" y="155" width="210" height="56" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="669" y="178" text-anchor="middle" font-size="17">자식 B</text>
+<text x="669" y="199" text-anchor="middle" font-size="13">20 &lt; k &lt; 40</text>
+<rect x="564" y="235" width="210" height="56" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="669" y="258" text-anchor="middle" font-size="17">자식 C</text>
+<text x="669" y="279" text-anchor="middle" font-size="13">k &gt; 40</text>
+</g>
+</svg>

@@ -1,0 +1,95 @@
+{
+  "id": "DSCT-009",
+  "sourceId": "DSCT-009",
+  "domain": "DSCT",
+  "title": "B-TREE (Balance Tree)",
+  "english": "B-tree",
+  "definition": "여러 정렬 키와 여러 자식 포인터를 한 노드에 두고 모든 리프의 깊이를 같게 유지하는 균형 탐색 트리.",
+  "sourceDefinition": "여러 정렬 키와 여러 자식 포인터를 한 노드에 두고 모든 리프의 깊이를 같게 유지하는 균형 탐색 트리.",
+  "background": "루트 [20,40] / 자식 A / 자식 B / 자식 C",
+  "purpose": "B-TREE (Balance Tree)의 구조와 적용 조건을 설명할 수 있다.",
+  "summary": "키 30은 루트의 두 키 사이이므로 가운데 자식으로 내려간다. 삽입 시 넘친 노드를 분할해 중간 키를 승격한다. 삭제 시 최소 점유율을 복구하기 위해 재분배 또는 병합한다.",
+  "keywords": [
+    "루트 [20,40]",
+    "자식 A",
+    "자식 B",
+    "자식 C"
+  ],
+  "diagrams": [
+    {
+      "title": "B-TREE (Balance Tree) 구성도",
+      "file": "architecture.svg",
+      "alt": "루트 [20,40]: 두 분리 키 / 자식 A: k < 20 / 자식 B: 20 < k < 40 / 자식 C: k > 40"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "루트 [20,40]",
+      "description": "두 분리 키"
+    },
+    {
+      "category": "02",
+      "element": "자식 A",
+      "description": "k < 20"
+    },
+    {
+      "category": "03",
+      "element": "자식 B",
+      "description": "20 < k < 40"
+    },
+    {
+      "category": "04",
+      "element": "자식 C",
+      "description": "k > 40"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "B-tree",
+        "B+tree"
+      ],
+      "rows": [
+        [
+          "핵심 동작",
+          "내부 노드에도 레코드 저장 가능",
+          "데이터 레코드를 주로 리프에 두고 리프 순회 가능"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "핵심 결과를 정리한다. k > 40"
+  ],
+  "limitations": [
+    "차수와 최소·최대 키 수의 정의는 교재나 구현에 따라 확인한다."
+  ],
+  "mnemonic": "루자자자",
+  "mnemonicDetail": [
+    "루트 [20,40]",
+    "자식 A",
+    "자식 B",
+    "자식 C"
+  ],
+  "drawingSteps": [
+    "루트 [20,40] ? 자식 A",
+    "루트 [20,40] ? 자식 B",
+    "루트 [20,40] ? 자식 C"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "B-TREE (Balance Tree)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

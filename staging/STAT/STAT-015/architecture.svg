@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 335" role="img" aria-labelledby="title">
+<title id="title">연관성 분석 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1080" height="335" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="540" y="37" text-anchor="middle" font-size="23">연관성 분석 구성도</text>
+<path d="M238 183L293 103" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M238 183L293 263" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M506 103L829 183" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M506 263L829 183" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="28" y="155" width="210" height="56" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="133" y="178" text-anchor="middle" font-size="17">변수·항목</text>
+<text x="133" y="199" text-anchor="middle" font-size="13">측정 수준 확인</text>
+<rect x="296" y="75" width="210" height="56" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="401" y="98" text-anchor="middle" font-size="17">수치 관계</text>
+<text x="401" y="119" text-anchor="middle" font-size="13">상관계수와 산점도</text>
+<rect x="296" y="235" width="210" height="56" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="401" y="258" text-anchor="middle" font-size="17">항목 동시출현</text>
+<text x="401" y="279" text-anchor="middle" font-size="13">지지도·신뢰도·향상도</text>
+<rect x="832" y="155" width="210" height="56" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="937" y="178" text-anchor="middle" font-size="17">해석</text>
+<text x="937" y="199" text-anchor="middle" font-size="13">교란·기저빈도 확인</text>
+</g>
+</svg>

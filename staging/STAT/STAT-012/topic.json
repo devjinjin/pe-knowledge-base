@@ -1,0 +1,96 @@
+{
+  "id": "STAT-012",
+  "sourceId": "STAT-012",
+  "domain": "STAT",
+  "title": "기술통계",
+  "english": "Descriptive Statistics",
+  "definition": "관측 자료의 중심, 산포, 모양과 관계를 수치와 그래프로 요약하는 방법.",
+  "sourceDefinition": "관측 자료의 중심, 산포, 모양과 관계를 수치와 그래프로 요약하는 방법.",
+  "background": "관측 자료 / 중심 / 산포 / 시각화",
+  "purpose": "기술통계의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "[1,2,3,100]의 평균은 26.5, 중앙값은 2.5다. 극단값의 영향이 큰 자료에서는 두 요약을 함께 제시한다.",
+  "keywords": [
+    "관측 자료",
+    "중심",
+    "산포",
+    "시각화"
+  ],
+  "diagrams": [
+    {
+      "title": "기술통계 구성도",
+      "file": "architecture.svg",
+      "alt": "관측 자료: 변수 유형 확인 / 중심: 평균·중앙값 / 산포: 표준편차·IQR / 시각화: 분포와 예외 확인"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "관측 자료",
+      "description": "변수 유형 확인"
+    },
+    {
+      "category": "02",
+      "element": "중심",
+      "description": "평균·중앙값"
+    },
+    {
+      "category": "03",
+      "element": "산포",
+      "description": "표준편차·IQR"
+    },
+    {
+      "category": "04",
+      "element": "시각화",
+      "description": "분포와 예외 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "평균·표준편차",
+        "중앙값·IQR"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "값의 크기에 민감",
+          "극단값에 상대적으로 강건"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 분포와 예외 확인"
+  ],
+  "limitations": [
+    "요약값만으로 분포의 여러 봉우리나 집단 차이를 설명하기 어렵다."
+  ],
+  "mnemonic": "관중산시",
+  "mnemonicDetail": [
+    "관측 자료",
+    "중심",
+    "산포",
+    "시각화"
+  ],
+  "drawingSteps": [
+    "관측 자료 ? 중심",
+    "관측 자료 ? 산포",
+    "중심 ? 시각화",
+    "산포 ? 시각화"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "기술통계",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "STAT-014",
+  "sourceId": "STAT-014",
+  "domain": "STAT",
+  "title": "추정이론",
+  "english": "Estimation Theory",
+  "definition": "표본으로 미지 모수를 추정하는 통계량을 만들고 그 성질과 정확도를 평가하는 이론.",
+  "sourceDefinition": "표본으로 미지 모수를 추정하는 통계량을 만들고 그 성질과 정확도를 평가하는 이론.",
+  "background": "모수 θ / 점추정 / 구간추정 / 성질 평가",
+  "purpose": "추정이론의 적용 조건을 확인하고 결과를 올바르게 해석한다.",
+  "summary": "독립·동일분포 표본에서 표본평균은 모평균의 불편 추정량이다. 추정량의 평균제곱오차는 분산과 편향 제곱의 합이다.",
+  "keywords": [
+    "모수 θ",
+    "점추정",
+    "구간추정",
+    "성질 평가"
+  ],
+  "diagrams": [
+    {
+      "title": "추정이론 구성도",
+      "file": "architecture.svg",
+      "alt": "모수 θ: 목표량 정의 / 점추정: 표본에서 하나의 값 / 구간추정: 불확실성 범위 / 성질 평가: 편향·분산·일치성"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "모수 θ",
+      "description": "목표량 정의"
+    },
+    {
+      "category": "02",
+      "element": "점추정",
+      "description": "표본에서 하나의 값"
+    },
+    {
+      "category": "03",
+      "element": "구간추정",
+      "description": "불확실성 범위"
+    },
+    {
+      "category": "04",
+      "element": "성질 평가",
+      "description": "편향·분산·일치성"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "점추정",
+        "구간추정"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "단일 수치 제공",
+          "정해진 절차의 불확실성 범위 제공"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 결과를 다음 판단에 활용한다. 편향·분산·일치성"
+  ],
+  "limitations": [
+    "불편성만으로 좋은 추정량이 되는 것은 아니다. 분산과 자료 가정을 같이 본다."
+  ],
+  "mnemonic": "모점구성",
+  "mnemonicDetail": [
+    "모수 θ",
+    "점추정",
+    "구간추정",
+    "성질 평가"
+  ],
+  "drawingSteps": [
+    "모수 θ ? 점추정",
+    "모수 θ ? 구간추정",
+    "점추정 ? 성질 평가",
+    "구간추정 ? 성질 평가"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 토픽 목록",
+      "locator": "추정이론",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}
