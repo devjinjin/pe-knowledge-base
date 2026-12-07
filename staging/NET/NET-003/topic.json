@@ -1,0 +1,98 @@
+{
+  "id": "NET-003",
+  "sourceId": "NET-003",
+  "domain": "NET",
+  "title": "서비스 프리미티브(Service Primitive)",
+  "english": "OSI Service Primitive",
+  "definition": "인접 계층의 서비스 접점에서 요청·통지·응답·확인을 통해 서비스 사용과 결과를 나타내는 추상 동작이다.",
+  "sourceDefinition": "인접 계층의 서비스 접점에서 요청·통지·응답·확인을 통해 서비스 사용과 결과를 나타내는 추상 동작이다.",
+  "background": "발신 사용자의 요청",
+  "purpose": "발신 사용자에게 결과",
+  "summary": "확인형 서비스에서 A가 연결을 요청하면 B는 통지를 받고 응답한 뒤 A가 확인을 받는다.",
+  "keywords": [
+    "Request",
+    "Indication",
+    "Response",
+    "Confirm"
+  ],
+  "diagrams": [
+    {
+      "title": "서비스 프리미티브(Service Primitive) 구성도",
+      "file": "architecture.svg",
+      "alt": "발신 사용자가 접점에서 요청 / 제공자가 상대에게 통지 / 상대의 응답으로 발신 측에 확인 전달 / 확인형 서비스에서 A가 연결을 요청하면 B는 통지를 받고 응답한 뒤 A가 확인을 받는다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "Request",
+      "description": "발신 사용자의 요청"
+    },
+    {
+      "category": "02",
+      "element": "Indication",
+      "description": "상대 사용자에게 통지"
+    },
+    {
+      "category": "03",
+      "element": "Response",
+      "description": "상대 사용자의 응답"
+    },
+    {
+      "category": "04",
+      "element": "Confirm",
+      "description": "발신 사용자에게 결과"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "확인형",
+        "비확인형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "응답과 확인을 포함할 수 있음",
+          "요청과 통지가 중심"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "응답과 확인을 포함할 수 있음"
+  ],
+  "limitations": [
+    "프리미티브는 서비스 접점의 추상 동작이며 프로토콜 패킷과 일대일 대응을 가정하지 않는다."
+  ],
+  "mnemonic": "RIRC",
+  "mnemonicDetail": [
+    "Request",
+    "Indication",
+    "Response",
+    "Confirm"
+  ],
+  "drawingSteps": [
+    "발신 사용자가 접점에서 요청",
+    "제공자가 상대에게 통지",
+    "상대의 응답으로 발신 측에 확인 전달",
+    "확인형 서비스에서 A가 연결을 요청하면 B는 통지를 받고 응답한 뒤 A가 확인을 받는다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "서비스 프리미티브(Service Primitive)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 3
+}

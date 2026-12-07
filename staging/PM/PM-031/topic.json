@@ -1,0 +1,99 @@
+{
+  "id": "PM-031",
+  "sourceId": "PM-031",
+  "domain": "PM",
+  "title": "린 (Lean) 방법론",
+  "english": "Lean Software Development",
+  "definition": "고객 가치와 흐름을 중심에 두고 대기와 재작업을 줄이며 사람과 학습을 존중하는 접근법이다.",
+  "sourceDefinition": "고객 가치와 흐름을 중심에 두고 대기와 재작업을 줄이며 사람과 학습을 존중하는 접근법이다.",
+  "background": "고객이 원하는 결과 정의",
+  "purpose": "리드타임 변화로 검증",
+  "summary": "검토 대기열을 줄이기 위해 진행 중 작업을 제한하고 변경 전후 리드타임과 품질을 비교한다.",
+  "keywords": [
+    "가치",
+    "흐름",
+    "개선",
+    "학습"
+  ],
+  "diagrams": [
+    {
+      "title": "린 (Lean) 방법론 구성도",
+      "file": "architecture.svg",
+      "alt": "가치 ? 흐름 / 흐름 ? 개선 / 개선 ? 학습 / 실험 결과로 다음 개선 목표 갱신 / 검토 대기열을 줄이기 위해 진행 중 작업을 제한하고 변경 전후 리드타임과 품질을 비교한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "가치",
+      "description": "고객이 원하는 결과 정의"
+    },
+    {
+      "category": "02",
+      "element": "흐름",
+      "description": "대기·인계·병목 관찰"
+    },
+    {
+      "category": "03",
+      "element": "개선",
+      "description": "WIP 제한과 작은 배치"
+    },
+    {
+      "category": "04",
+      "element": "학습",
+      "description": "리드타임 변화로 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "리드타임",
+        "처리시간"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "요청부터 완료까지",
+          "실제 작업에 사용한 시간"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "요청부터 완료까지"
+  ],
+  "limitations": [
+    "개별 팀의 효율 극대화가 전체 시스템의 흐름을 해칠 수 있어 전 과정 성과를 함께 본다."
+  ],
+  "mnemonic": "가흐개학",
+  "mnemonicDetail": [
+    "가치",
+    "흐름",
+    "개선",
+    "학습"
+  ],
+  "drawingSteps": [
+    "가치 ? 흐름",
+    "흐름 ? 개선",
+    "개선 ? 학습",
+    "실험 결과로 다음 개선 목표 갱신",
+    "검토 대기열을 줄이기 위해 진행 중 작업을 제한하고 변경 전후 리드타임과 품질을 비교한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "린 (Lean) 방법론",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 31
+}

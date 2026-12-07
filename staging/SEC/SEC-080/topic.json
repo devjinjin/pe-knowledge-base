@@ -1,0 +1,103 @@
+{
+  "id": "SEC-080",
+  "sourceId": "SEC-080",
+  "domain": "SEC",
+  "title": "차량 사이버 보안 국제 표준(ISO/SAE 21434)",
+  "english": "Road Vehicles Cybersecurity Engineering",
+  "definition": "차량 전기·전자 시스템의 사이버보안 위험을 개념부터 개발·생산·운영·폐기까지 관리하는 엔지니어링 표준이다.",
+  "sourceDefinition": "차량 전기·전자 시스템의 사이버보안 위험을 개념부터 개발·생산·운영·폐기까지 관리하는 엔지니어링 표준이다.",
+  "background": "대상과 경계 정의",
+  "purpose": "사건·업데이트 추적",
+  "summary": "차량 원격 업데이트의 위협을 평가하고 서명 검증과 실패 복구를 시험하며 운영 사건을 추적한다.",
+  "keywords": [
+    "개념",
+    "TARA",
+    "개발",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "차량 사이버 보안 국제 표준(ISO/SAE 21434) 구성도",
+      "file": "architecture.svg",
+      "alt": "개념 ? TARA / TARA ? 개발 / 개발 ? 운영 / 적용 예시: 차량 원격 업데이트의 위협을 평가하고 서명 검증과 실패 복구를 시험하며 운영 사건을 추적한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "개념",
+      "description": "대상과 경계 정의"
+    },
+    {
+      "category": "02",
+      "element": "TARA",
+      "description": "위협·공격 가능성·영향"
+    },
+    {
+      "category": "03",
+      "element": "개발",
+      "description": "목표·요구사항 검증"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "사건·업데이트 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "21434",
+        "26262"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "사이버보안 공학",
+          "차량 기능 안전"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "사이버보안 공학"
+  ],
+  "limitations": [
+    "소프트웨어 변경과 공급망 의존성이 바뀌면 위험 분석을 갱신한다."
+  ],
+  "mnemonic": "개T개운",
+  "mnemonicDetail": [
+    "개념",
+    "TARA",
+    "개발",
+    "운영"
+  ],
+  "drawingSteps": [
+    "개념 ? TARA",
+    "TARA ? 개발",
+    "개발 ? 운영",
+    "차량 원격 업데이트의 위협을 평가하고 서명 검증과 실패 복구를 시험하며 운영 사건을 추적한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "차량 사이버 보안 국제 표준(ISO/SAE 21434)",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO/SAE 21434:2021",
+      "url": "https://www.iso.org/standard/70918.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

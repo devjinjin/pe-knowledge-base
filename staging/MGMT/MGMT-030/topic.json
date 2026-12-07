@@ -1,0 +1,119 @@
+{
+  "id": "MGMT-030",
+  "sourceId": "MGMT-030",
+  "domain": "MGMT",
+  "title": "기술 가치 평가",
+  "english": "Technology Valuation",
+  "definition": "기술이 만들어낼 경제적 효익을 평가 목적·기준일·거래 조건에 따라 추정한다.",
+  "sourceDefinition": "기술이 만들어낼 경제적 효익을 평가 목적·기준일·거래 조건에 따라 추정한다.",
+  "background": "권리·시장·기준일 정의",
+  "purpose": "가정과 민감도 분석",
+  "summary": "특허를 이전하기 전 예상 매출, 기술 기여율과 유효기간을 확인하고 로열티 가정을 바꿔 가치를 비교한다.",
+  "keywords": [
+    "대상",
+    "수익",
+    "시장·원가",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "기술 가치 평가 구성도",
+      "file": "architecture.svg",
+      "alt": "평가 목적에 알맞은 가치산정 접근법 선택 / 평가대상과 기준일 — 권리·시장·기술 수명 확인 / 수익 접근 — 현금흐름과 위험 할인 / 시장 접근 — 비교 거래와 조건 조정 / 원가 접근 — 재현·대체 비용 추정 / 비교 거래가 부족하면 가정과 민감도를 명시하고 접근법 간 결과를 교차 검증한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "권리·시장·기준일 정의"
+    },
+    {
+      "category": "02",
+      "element": "수익",
+      "description": "미래 현금흐름 할인"
+    },
+    {
+      "category": "03",
+      "element": "시장·원가",
+      "description": "비교 거래·대체비용"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "가정과 민감도 분석"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "수익 접근법",
+        "원가 접근법"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "미래 경제적 효익 중심",
+          "재현·대체 비용 중심"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "미래 경제적 효익 중심"
+  ],
+  "limitations": [
+    "권리 범위, 기술 진부화, 사업화 성공 가능성과 자료 부족을 명시한다."
+  ],
+  "mnemonic": "대수시검",
+  "mnemonicDetail": [
+    "대상",
+    "수익",
+    "시장·원가",
+    "검증"
+  ],
+  "drawingSteps": [
+    "평가 목적에 알맞은 가치산정 접근법 선택",
+    "평가대상과 기준일 — 권리·시장·기술 수명 확인",
+    "수익 접근 — 현금흐름과 위험 할인",
+    "시장 접근 — 비교 거래와 조건 조정",
+    "원가 접근 — 재현·대체 비용 추정",
+    "비교 거래가 부족하면 가정과 민감도를 명시하고 접근법 간 결과를 교차 검증한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "기술 가치 평가",
+      "type": "user-request"
+    },
+    {
+      "title": "기술의 이전 및 사업화 촉진에 관한 법률 제2조",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286279",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "WIPO — IP Valuation Methods",
+      "url": "https://www.wipo.int/web-publications/intellectual-property-valuation-basics-for-technology-transfer-professionals/en/3-ip-valuation-methods.html",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "IT 투자성과 평가",
+    "정보화 투자관리 가이드"
+  ],
+  "relatedSourceIds": [
+    "MGMT-029",
+    "MGMT-031"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: WIPO — IP Valuation Methods. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 30
+}

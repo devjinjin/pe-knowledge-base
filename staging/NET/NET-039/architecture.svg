@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">ISAC(Integrated Sensing and Communication) 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">ISAC(Integrated Sensing and Communication) 구성도</text>
+<path d="M274 194.0L466 153.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 194.0L466 235.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 153.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 235.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">신호</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">공유 파형과 자원 할당</text>
+<rect x="469" y="122.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="143.0" text-anchor="middle" font-size="17">통신</text>
+<text x="579" y="162.0" text-anchor="middle" font-size="13">수신 데이터 복조</text>
+<rect x="469" y="204.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="225.0" text-anchor="middle" font-size="17">센싱</text>
+<text x="579" y="244.0" text-anchor="middle" font-size="13">반사 신호에서 특성 추정</text>
+<rect x="884" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="184.0" text-anchor="middle" font-size="17">융합</text>
+<text x="994" y="203.0" text-anchor="middle" font-size="13">목적별 결과와 지표 확인</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">기지국이 사용자 데이터를 전달하면서 반사 신호를 처리하여 주변 이동체의 거리를 추정하는 구성을 검토한다.</text>
+</g>
+</svg>

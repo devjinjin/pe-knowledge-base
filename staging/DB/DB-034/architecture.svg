@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">데이터베이스 샤딩 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">데이터베이스 샤딩 구성도</text>
+<path d="M274 194.0L466 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 194.0L881 153.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="786.5" y="162.5" font-size="12" text-anchor="middle" fill="#334155" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">키 A</text>
+<path d="M689 194.0L881 235.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="786.5" y="203.5" font-size="12" text-anchor="middle" fill="#334155" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">키 B</text>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">샤드 키</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">테넌트·해시</text>
+<rect x="469" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="184.0" text-anchor="middle" font-size="17">라우터</text>
+<text x="579" y="203.0" text-anchor="middle" font-size="13">대상 샤드 계산</text>
+<rect x="884" y="122.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="994" y="143.0" text-anchor="middle" font-size="17">샤드 A</text>
+<text x="994" y="162.0" text-anchor="middle" font-size="13">일부 행 처리</text>
+<rect x="884" y="204.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="225.0" text-anchor="middle" font-size="17">샤드 B</text>
+<text x="994" y="244.0" text-anchor="middle" font-size="13">다른 행 처리</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">따라 해 보는 예</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">테넌트별로 샤드를 정하면 한 테넌트 조회는 한 샤드에 집중할 수 있다. 테넌트 간 집계는 여러 샤드의 결과를 병합한다.</text>
+</g>
+</svg>

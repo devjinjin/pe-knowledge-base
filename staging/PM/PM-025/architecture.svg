@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">위험 대응 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">위험 대응 구성도</text>
+<path d="M274 194.0L466 153.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 194.0L466 235.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 153.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 235.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">대상</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">위협·기회 구분</text>
+<rect x="469" y="122.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="143.0" text-anchor="middle" font-size="17">위협 전략</text>
+<text x="579" y="162.0" text-anchor="middle" font-size="13">회피·완화·이전·수용</text>
+<rect x="469" y="204.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="225.0" text-anchor="middle" font-size="17">기회 전략</text>
+<text x="579" y="244.0" text-anchor="middle" font-size="13">활용·증대·공유·수용</text>
+<rect x="884" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="184.0" text-anchor="middle" font-size="17">실행</text>
+<text x="994" y="203.0" text-anchor="middle" font-size="13">담당·촉발 조건·잔여 검토</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">연동 실패를 줄이려면 조기 검증으로 완화하고, 반복 재사용 기회는 표준화를 통해 확대한다.</text>
+</g>
+</svg>

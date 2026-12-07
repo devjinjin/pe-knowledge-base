@@ -1,0 +1,96 @@
+{
+  "id": "SEC-040",
+  "sourceId": "SEC-040",
+  "domain": "SEC",
+  "title": "IPSec",
+  "english": "Internet Protocol Security",
+  "definition": "IP 계층에서 통신을 인증하거나 암호화하는 프로토콜 모음.",
+  "sourceDefinition": "IP 계층에서 통신을 인증하거나 암호화하는 프로토콜 모음.",
+  "background": "보호할 패킷 범위",
+  "purpose": "검증·재전송 방지",
+  "summary": "지점 간 VPN에서는 게이트웨이끼리 터널 모드를 구성해 원래 IP 패킷을 새 외부 IP 헤더 안에 전달할 수 있다.",
+  "keywords": [
+    "정책",
+    "IKE",
+    "ESP·AH",
+    "수신"
+  ],
+  "diagrams": [
+    {
+      "title": "IPSec 구성도",
+      "file": "architecture.svg",
+      "alt": "정책 ? IKE / IKE ? ESP·AH / ESP·AH ? 수신 / 적용 예시: 지점 간 VPN에서는 게이트웨이끼리 터널 모드를 구성해 원래 IP 패킷을 새 외부 IP 헤더 안에 전달할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정책",
+      "description": "보호할 패킷 범위"
+    },
+    {
+      "category": "02",
+      "element": "IKE",
+      "description": "인증과 보안연관 협상"
+    },
+    {
+      "category": "03",
+      "element": "ESP·AH",
+      "description": "패킷 보호"
+    },
+    {
+      "category": "04",
+      "element": "수신",
+      "description": "검증·재전송 방지"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "전송 모드",
+        "터널 모드"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "주로 IP 페이로드 보호",
+          "내부 IP 패킷을 캡슐화"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "주로 IP 페이로드 보호"
+  ],
+  "limitations": [
+    "인증·암호 설정과 네트워크 경로가 맞아야 하며 터널 바깥의 접근 권한도 통제한다."
+  ],
+  "mnemonic": "정IE수",
+  "mnemonicDetail": [
+    "정책",
+    "IKE",
+    "ESP·AH",
+    "수신"
+  ],
+  "drawingSteps": [
+    "정책 ? IKE",
+    "IKE ? ESP·AH",
+    "ESP·AH ? 수신",
+    "지점 간 VPN에서는 게이트웨이끼리 터널 모드를 구성해 원래 IP 패킷을 새 외부 IP 헤더 안에 전달할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "IPSec",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

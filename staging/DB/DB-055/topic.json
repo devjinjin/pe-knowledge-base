@@ -1,0 +1,97 @@
+{
+  "id": "DB-055",
+  "sourceId": "DB-055",
+  "domain": "DB",
+  "title": "데이터 패브릭",
+  "english": "Data Fabric",
+  "definition": "분산된 데이터 환경을 메타데이터·통합·정책 기능으로 연결해 발견과 활용을 돕는 아키텍처 접근.",
+  "sourceDefinition": "분산된 데이터 환경을 메타데이터·통합·정책 기능으로 연결해 발견과 활용을 돕는 아키텍처 접근.",
+  "background": "클라우드·온프레미스",
+  "purpose": "적합한 데이터 탐색",
+  "summary": "전사 카탈로그에서 자료의 의미와 품질을 찾고 권한에 따라 원천 또는 가공된 제공 경로를 선택하게 한다.",
+  "keywords": [
+    "여러 소스",
+    "메타데이터",
+    "연결과 정책",
+    "소비",
+    "데이터 패프릭"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 패브릭 구성도",
+      "file": "architecture.svg",
+      "alt": "여러 소스 ? 메타데이터 / 메타데이터 ? 연결과 정책 / 연결과 정책 ? 소비 / 따라 해 보는 예: 전사 카탈로그에서 자료의 의미와 품질을 찾고 권한에 따라 원천 또는 가공된 제공 경로를 선택하게 한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "여러 소스",
+      "description": "클라우드·온프레미스"
+    },
+    {
+      "category": "02",
+      "element": "메타데이터",
+      "description": "의미·계보·품질"
+    },
+    {
+      "category": "03",
+      "element": "연결과 정책",
+      "description": "통합·접근·관리"
+    },
+    {
+      "category": "04",
+      "element": "소비",
+      "description": "적합한 데이터 탐색"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "패브릭",
+        "메시"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "통합 연결과 정책 구현에 초점",
+          "도메인별 소유권과 제품 운영에 초점"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "통합 연결과 정책 구현에 초점"
+  ],
+  "limitations": [
+    "메타데이터 최신성, 이기종 시스템 연계와 일관된 권한 집행이 필요하다."
+  ],
+  "mnemonic": "여메연소",
+  "mnemonicDetail": [
+    "여러 소스",
+    "메타데이터",
+    "연결과 정책",
+    "소비"
+  ],
+  "drawingSteps": [
+    "여러 소스 ? 메타데이터",
+    "메타데이터 ? 연결과 정책",
+    "연결과 정책 ? 소비",
+    "전사 카탈로그에서 자료의 의미와 품질을 찾고 권한에 따라 원천 또는 가공된 제공 경로를 선택하게 한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터 패브릭",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "NET-013",
+  "sourceId": "NET-013",
+  "domain": "NET",
+  "title": "DNS(Domain Name System)",
+  "english": "Domain Name System",
+  "definition": "계층적으로 위임된 네임스페이스에서 재귀 해석기가 권한 서버를 찾아 레코드를 확인하거나 캐시에서 반환한다.",
+  "sourceDefinition": "계층적으로 위임된 네임스페이스에서 재귀 해석기가 권한 서버를 찾아 레코드를 확인하거나 캐시에서 반환한다.",
+  "background": "이름과 유형 질의",
+  "purpose": "응답과 TTL 캐시",
+  "summary": "캐시가 없으면 루트와 TLD에서 위임을 따라 도메인의 권한 서버에서 A 또는 AAAA 레코드를 얻는다.",
+  "keywords": [
+    "클라이언트",
+    "재귀 해석기",
+    "권한 계층",
+    "결과"
+  ],
+  "diagrams": [
+    {
+      "title": "DNS(Domain Name System) 구성도",
+      "file": "architecture.svg",
+      "alt": "클라이언트 ? 재귀 해석기 / 재귀 해석기 ? 권한 계층 / 권한 계층 ? 결과 / 적용 예시: 캐시가 없으면 루트와 TLD에서 위임을 따라 도메인의 권한 서버에서 A 또는 AAAA 레코드를 얻는다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "클라이언트",
+      "description": "이름과 유형 질의"
+    },
+    {
+      "category": "02",
+      "element": "재귀 해석기",
+      "description": "캐시 확인·반복 질의"
+    },
+    {
+      "category": "03",
+      "element": "권한 계층",
+      "description": "루트·TLD·권한 서버"
+    },
+    {
+      "category": "04",
+      "element": "결과",
+      "description": "응답과 TTL 캐시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "재귀 해석기",
+        "권한 서버"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "클라이언트 대신 답 탐색",
+          "자신이 관리하는 영역의 답 제공"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "클라이언트 대신 답 탐색"
+  ],
+  "limitations": [
+    "TTL 동안 변경 전 레코드가 캐시에 남을 수 있으며 DNSSEC는 데이터 진위를 검증한다."
+  ],
+  "mnemonic": "클재권결",
+  "mnemonicDetail": [
+    "클라이언트",
+    "재귀 해석기",
+    "권한 계층",
+    "결과"
+  ],
+  "drawingSteps": [
+    "클라이언트 ? 재귀 해석기",
+    "재귀 해석기 ? 권한 계층",
+    "권한 계층 ? 결과",
+    "캐시가 없으면 루트와 TLD에서 위임을 따라 도메인의 권한 서버에서 A 또는 AAAA 레코드를 얻는다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "DNS(Domain Name System)",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 1034",
+      "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 13
+}

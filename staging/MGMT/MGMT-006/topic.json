@@ -1,0 +1,118 @@
+{
+  "id": "MGMT-006",
+  "sourceId": "MGMT-006",
+  "domain": "MGMT",
+  "title": "BIA",
+  "english": "Business Impact Analysis",
+  "definition": "업무 중단의 영향을 시간 경과에 따라 분석해 우선 업무와 필요한 복구 시간·자원·최소 운영 수준을 도출한다.",
+  "sourceDefinition": "업무 중단의 영향을 시간 경과에 따라 분석해 우선 업무와 필요한 복구 시간·자원·최소 운영 수준을 도출한다.",
+  "background": "활동과 고객·자원 식별",
+  "purpose": "의존성과 가능한 자원 대조",
+  "summary": "접수 업무가 8시간 중단되면 영향이 허용 범위를 넘고 4시간 내 대체 운영이 필요하다고 판단한다.",
+  "keywords": [
+    "대상",
+    "영향",
+    "목표",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "BIA 구성도",
+      "file": "architecture.svg",
+      "alt": "업무 중단 영향에서 복구 우선순위 산출 / 핵심 업무 식별 — 업무 소유자와 의존성 파악 / 시간별 영향 — 안전·법적·재무 영향 누적 / 복구 한계 — 최대 허용 시간과 목표 시간 / 자원 요구 — 인력·시설·시스템 최소 수량 / 각 업무의 중단 영향과 의존성을 근거로 복구 순서를 정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "활동과 고객·자원 식별"
+    },
+    {
+      "category": "02",
+      "element": "영향",
+      "description": "지연별 안전·재무 피해"
+    },
+    {
+      "category": "03",
+      "element": "목표",
+      "description": "허용 한계와 복구 순서"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "의존성과 가능한 자원 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "BIA",
+        "위험평가"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "중단이 초래하는 영향과 우선순위",
+          "위협의 가능성과 영향을 평가"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "중단이 초래하는 영향과 우선순위"
+  ],
+  "limitations": [
+    "업무 담당자의 추정은 성수기, 상·하류 의존성, 시나리오별로 대조한다."
+  ],
+  "mnemonic": "대영목검",
+  "mnemonicDetail": [
+    "대상",
+    "영향",
+    "목표",
+    "검증"
+  ],
+  "drawingSteps": [
+    "업무 중단 영향에서 복구 우선순위 산출",
+    "핵심 업무 식별 — 업무 소유자와 의존성 파악",
+    "시간별 영향 — 안전·법적·재무 영향 누적",
+    "복구 한계 — 최대 허용 시간과 목표 시간",
+    "자원 요구 — 인력·시설·시스템 최소 수량",
+    "각 업무의 중단 영향과 의존성을 근거로 복구 순서를 정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "BIA",
+      "type": "user-request"
+    },
+    {
+      "title": "NIST SP 800-34 Rev. 1",
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "BCP",
+    "MBCO, MTPD, MAO",
+    "DRS",
+    "DRaaS",
+    "ISO 22301"
+  ],
+  "relatedSourceIds": [
+    "MGMT-005",
+    "MGMT-007",
+    "MGMT-008",
+    "MGMT-009",
+    "MGMT-010"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: NIST SP 800-34 Rev. 1. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 6
+}

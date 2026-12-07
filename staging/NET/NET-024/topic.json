@@ -1,0 +1,98 @@
+{
+  "id": "NET-024",
+  "sourceId": "NET-024",
+  "domain": "NET",
+  "title": "C-RAN(Centralized / Cloud RAN)",
+  "english": "Centralized and Cloud Radio Access Network",
+  "definition": "여러 무선 장치의 기저대역 처리 기능을 집약하거나 클라우드화해 관리와 자원 할당을 효율화한다.",
+  "sourceDefinition": "여러 무선 장치의 기저대역 처리 기능을 집약하거나 클라우드화해 관리와 자원 할당을 효율화한다.",
+  "background": "현장에서 무선 송수신",
+  "purpose": "코어망 연동 및 운영",
+  "summary": "여러 셀의 기저대역 작업을 공유 풀에서 처리하되 프런트홀 지연과 동기 한도를 충족한다.",
+  "keywords": [
+    "무선 장치",
+    "프런트홀",
+    "처리 풀",
+    "연결"
+  ],
+  "diagrams": [
+    {
+      "title": "C-RAN(Centralized / Cloud RAN) 구성도",
+      "file": "architecture.svg",
+      "alt": "무선 장치 ? 프런트홀 / 프런트홀 ? 처리 풀 / 처리 풀 ? 연결 / 적용 예시: 여러 셀의 기저대역 작업을 공유 풀에서 처리하되 프런트홀 지연과 동기 한도를 충족한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "무선 장치",
+      "description": "현장에서 무선 송수신"
+    },
+    {
+      "category": "02",
+      "element": "프런트홀",
+      "description": "분리 지점의 데이터 전달"
+    },
+    {
+      "category": "03",
+      "element": "처리 풀",
+      "description": "기저대역 기능 집약"
+    },
+    {
+      "category": "04",
+      "element": "연결",
+      "description": "코어망 연동 및 운영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "분산 RAN",
+        "C-RAN"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "셀 현장 중심 기저대역",
+          "공유 처리 풀과 프런트홀"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "셀 현장 중심 기저대역"
+  ],
+  "limitations": [
+    "기능 분리 방식에 따라 용량·지연 요구와 장애 영향 범위가 달라진다."
+  ],
+  "mnemonic": "무프처연",
+  "mnemonicDetail": [
+    "무선 장치",
+    "프런트홀",
+    "처리 풀",
+    "연결"
+  ],
+  "drawingSteps": [
+    "무선 장치 ? 프런트홀",
+    "프런트홀 ? 처리 풀",
+    "처리 풀 ? 연결",
+    "여러 셀의 기저대역 작업을 공유 풀에서 처리하되 프런트홀 지연과 동기 한도를 충족한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "C-RAN(Centralized / Cloud RAN)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 24
+}

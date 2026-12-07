@@ -1,0 +1,106 @@
+{
+  "id": "NET-006",
+  "sourceId": "NET-006",
+  "domain": "NET",
+  "title": "TCP 혼잡제어",
+  "english": "TCP Congestion Control",
+  "definition": "송신자는 네트워크 혼잡 신호를 바탕으로 혼잡창 cwnd와 전송 속도를 조절한다.",
+  "sourceDefinition": "송신자는 네트워크 혼잡 신호를 바탕으로 혼잡창 cwnd와 전송 속도를 조절한다.",
+  "background": "cwnd와 수신창 한도",
+  "purpose": "창 감소 후 전송 재조정",
+  "summary": "기본 Reno 계열에서 슬로 스타트로 시작하고 임계값 이후 완만히 증가하다 혼잡 신호에서 창을 줄인다.",
+  "keywords": [
+    "전송",
+    "증가",
+    "혼잡",
+    "복구"
+  ],
+  "diagrams": [
+    {
+      "title": "TCP 혼잡제어 구성도",
+      "file": "architecture.svg",
+      "alt": "전송 ? 증가 / 전송 ? 혼잡 (손실·ECN) / 증가 ? 복구 / 혼잡 ? 복구 (혼잡 감지) / 기본 Reno 계열에서 슬로 스타트로 시작하고 임계값 이후 완만히 증가하다 혼잡 신호에서 창을 줄인다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "전송",
+      "description": "cwnd와 수신창 한도"
+    },
+    {
+      "category": "02",
+      "element": "증가",
+      "description": "ACK 기반 창 확대"
+    },
+    {
+      "category": "03",
+      "element": "혼잡",
+      "description": "손실·ECN 등 신호"
+    },
+    {
+      "category": "04",
+      "element": "복구",
+      "description": "창 감소 후 전송 재조정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "혼잡 제어",
+        "흐름 제어"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "경로 부담을 조절",
+          "수신 버퍼 초과 방지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "경로 부담을 조절"
+  ],
+  "limitations": [
+    "알고리즘마다 증가·감소 규칙과 지연 또는 손실 해석이 다르다."
+  ],
+  "mnemonic": "전증혼복",
+  "mnemonicDetail": [
+    "전송",
+    "증가",
+    "혼잡",
+    "복구"
+  ],
+  "drawingSteps": [
+    "전송 ? 증가",
+    "전송 ? 혼잡 (손실·ECN)",
+    "증가 ? 복구",
+    "혼잡 ? 복구 (혼잡 감지)",
+    "기본 Reno 계열에서 슬로 스타트로 시작하고 임계값 이후 완만히 증가하다 혼잡 신호에서 창을 줄인다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "TCP 혼잡제어",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 5681",
+      "url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 6
+}

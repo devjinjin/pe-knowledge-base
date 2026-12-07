@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">사이버전(Cyber Warfare) 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">사이버전(Cyber Warfare) 구성도</text>
+<path d="M274 194.0L327 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M550 194.0L603 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 194.0L879 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">위협 상황</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">중요 서비스와 의존성</text>
+<rect x="330" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="440" y="184.0" text-anchor="middle" font-size="17">방어 준비</text>
+<text x="440" y="203.0" text-anchor="middle" font-size="13">훈련·분리·복구 계획</text>
+<rect x="606" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="716" y="184.0" text-anchor="middle" font-size="17">사고 대응</text>
+<text x="716" y="203.0" text-anchor="middle" font-size="13">관측·격리·협업</text>
+<rect x="882" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="992" y="184.0" text-anchor="middle" font-size="17">연속성</text>
+<text x="992" y="203.0" text-anchor="middle" font-size="13">필수 기능 우선 회복</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">중요 기반 서비스는 운영망 장애 시 수동 운영 절차와 유관 기관의 보고 경로를 사전 훈련한다.</text>
+</g>
+</svg>

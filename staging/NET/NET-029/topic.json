@@ -1,0 +1,98 @@
+{
+  "id": "NET-029",
+  "sourceId": "NET-029",
+  "domain": "NET",
+  "title": "SDN(Software Defined Network)",
+  "english": "Software-Defined Networking",
+  "definition": "제어 기능과 패킷 전달 기능을 분리하고 논리적으로 중앙화된 제어가 네트워크 정책을 프로그래밍한다.",
+  "sourceDefinition": "제어 기능과 패킷 전달 기능을 분리하고 논리적으로 중앙화된 제어가 네트워크 정책을 프로그래밍한다.",
+  "background": "경로·보안 정책 요청",
+  "purpose": "통계와 상태 보고",
+  "summary": "정책 앱이 두 구간의 경로 제약을 지정하면 제어기가 장비의 전송 규칙으로 변환한다.",
+  "keywords": [
+    "응용",
+    "제어기",
+    "장비",
+    "피드백"
+  ],
+  "diagrams": [
+    {
+      "title": "SDN(Software Defined Network) 구성도",
+      "file": "architecture.svg",
+      "alt": "응용 ? 제어기 / 제어기 ? 장비 / 장비 ? 피드백 / 적용 예시: 정책 앱이 두 구간의 경로 제약을 지정하면 제어기가 장비의 전송 규칙으로 변환한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "응용",
+      "description": "경로·보안 정책 요청"
+    },
+    {
+      "category": "02",
+      "element": "제어기",
+      "description": "토폴로지로 정책 계산"
+    },
+    {
+      "category": "03",
+      "element": "장비",
+      "description": "규칙 저장과 패킷 전달"
+    },
+    {
+      "category": "04",
+      "element": "피드백",
+      "description": "통계와 상태 보고"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "제어 평면",
+        "데이터 평면"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "경로·정책 결정",
+          "결정된 규칙으로 전달"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "경로·정책 결정"
+  ],
+  "limitations": [
+    "제어기의 물리적 분산·가용성 및 제어 채널의 지연과 접근 권한을 관리한다."
+  ],
+  "mnemonic": "응제장피",
+  "mnemonicDetail": [
+    "응용",
+    "제어기",
+    "장비",
+    "피드백"
+  ],
+  "drawingSteps": [
+    "응용 ? 제어기",
+    "제어기 ? 장비",
+    "장비 ? 피드백",
+    "정책 앱이 두 구간의 경로 제약을 지정하면 제어기가 장비의 전송 규칙으로 변환한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "SDN(Software Defined Network)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 29
+}

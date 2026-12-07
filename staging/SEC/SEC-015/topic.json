@@ -1,0 +1,96 @@
+{
+  "id": "SEC-015",
+  "sourceId": "SEC-015",
+  "domain": "SEC",
+  "title": "사이버전(Cyber Warfare)",
+  "english": "Cyber Warfare",
+  "definition": "국가·분쟁 맥락에서 정보 시스템과 통신, 사회 기능이 영향을 받는 사이버 활동을 다루는 개념.",
+  "sourceDefinition": "국가·분쟁 맥락에서 정보 시스템과 통신, 사회 기능이 영향을 받는 사이버 활동을 다루는 개념.",
+  "background": "중요 서비스와 의존성",
+  "purpose": "필수 기능 우선 회복",
+  "summary": "중요 기반 서비스는 운영망 장애 시 수동 운영 절차와 유관 기관의 보고 경로를 사전 훈련한다.",
+  "keywords": [
+    "위협 상황",
+    "방어 준비",
+    "사고 대응",
+    "연속성"
+  ],
+  "diagrams": [
+    {
+      "title": "사이버전(Cyber Warfare) 구성도",
+      "file": "architecture.svg",
+      "alt": "위협 상황 ? 방어 준비 / 방어 준비 ? 사고 대응 / 사고 대응 ? 연속성 / 적용 예시: 중요 기반 서비스는 운영망 장애 시 수동 운영 절차와 유관 기관의 보고 경로를 사전 훈련한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "위협 상황",
+      "description": "중요 서비스와 의존성"
+    },
+    {
+      "category": "02",
+      "element": "방어 준비",
+      "description": "훈련·분리·복구 계획"
+    },
+    {
+      "category": "03",
+      "element": "사고 대응",
+      "description": "관측·격리·협업"
+    },
+    {
+      "category": "04",
+      "element": "연속성",
+      "description": "필수 기능 우선 회복"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "사이버전 맥락",
+        "일반 사이버 사고"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "국가·분쟁과 전략적 영향",
+          "조직별 침해·가용성 피해"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "국가·분쟁과 전략적 영향"
+  ],
+  "limitations": [
+    "기술 징후만으로 행위자와 법적 성격을 확정하기 어렵다."
+  ],
+  "mnemonic": "위방사연",
+  "mnemonicDetail": [
+    "위협 상황",
+    "방어 준비",
+    "사고 대응",
+    "연속성"
+  ],
+  "drawingSteps": [
+    "위협 상황 ? 방어 준비",
+    "방어 준비 ? 사고 대응",
+    "사고 대응 ? 연속성",
+    "중요 기반 서비스는 운영망 장애 시 수동 운영 절차와 유관 기관의 보고 경로를 사전 훈련한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "사이버전(Cyber Warfare)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

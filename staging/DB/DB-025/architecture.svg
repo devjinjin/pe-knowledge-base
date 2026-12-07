@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">PACELC 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">PACELC 구성도</text>
+<path d="M274 194.0L466 153.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 194.0L466 235.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 153.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 235.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">상태 판단</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">네트워크 분할 여부</text>
+<rect x="469" y="122.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="143.0" text-anchor="middle" font-size="17">P 상황</text>
+<text x="579" y="162.0" text-anchor="middle" font-size="13">A 또는 C 고려</text>
+<rect x="469" y="204.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="225.0" text-anchor="middle" font-size="17">E 상황</text>
+<text x="579" y="244.0" text-anchor="middle" font-size="13">L 또는 C 고려</text>
+<rect x="884" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="184.0" text-anchor="middle" font-size="17">운영 선택</text>
+<text x="994" y="203.0" text-anchor="middle" font-size="13">보장과 지연 설정</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">따라 해 보는 예</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">분할이 없어도 여러 복제본의 동기 응답을 기다리면 쓰기 지연이 늘 수 있다. 이 정상 시점의 절충을 PACELC가 드러낸다.</text>
+</g>
+</svg>

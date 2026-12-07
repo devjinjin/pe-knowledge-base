@@ -1,0 +1,98 @@
+{
+  "id": "PM-002",
+  "sourceId": "PM-002",
+  "domain": "PM",
+  "title": "프로젝트 관리 계획서",
+  "english": "Project Management Plan",
+  "definition": "성과물 인도와 프로젝트 수행·감시·통제·종료 방법을 통합하여 이해관계자와 공유하는 계획이다.",
+  "sourceDefinition": "성과물 인도와 프로젝트 수행·감시·통제·종료 방법을 통합하여 이해관계자와 공유하는 계획이다.",
+  "background": "헌장·제약·가정 파악",
+  "purpose": "변경 평가와 승인 이력",
+  "summary": "범위 확대 요청을 검토할 때 추적표와 일정·원가 기준선에 미칠 영향을 함께 평가한다.",
+  "keywords": [
+    "입력",
+    "세부계획",
+    "통합",
+    "통제"
+  ],
+  "diagrams": [
+    {
+      "title": "프로젝트 관리 계획서 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 세부계획 / 세부계획 ? 통합 / 통합 ? 통제 / 적용 예시: 범위 확대 요청을 검토할 때 추적표와 일정·원가 기준선에 미칠 영향을 함께 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "헌장·제약·가정 파악"
+    },
+    {
+      "category": "02",
+      "element": "세부계획",
+      "description": "범위·일정·원가·위험"
+    },
+    {
+      "category": "03",
+      "element": "통합",
+      "description": "기준선과 책임 체계 승인"
+    },
+    {
+      "category": "04",
+      "element": "통제",
+      "description": "변경 평가와 승인 이력"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "헌장",
+        "관리 계획서"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "프로젝트를 공식 승인",
+          "프로젝트 관리 방식을 정의"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "프로젝트를 공식 승인"
+  ],
+  "limitations": [
+    "승인된 기준선의 변경 권한과 절차를 합의하고 실적과 구분한다."
+  ],
+  "mnemonic": "입세통통",
+  "mnemonicDetail": [
+    "입력",
+    "세부계획",
+    "통합",
+    "통제"
+  ],
+  "drawingSteps": [
+    "입력 ? 세부계획",
+    "세부계획 ? 통합",
+    "통합 ? 통제",
+    "범위 확대 요청을 검토할 때 추적표와 일정·원가 기준선에 미칠 영향을 함께 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "프로젝트 관리 계획서",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 2
+}

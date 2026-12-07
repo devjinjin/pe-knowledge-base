@@ -1,0 +1,105 @@
+{
+  "id": "NET-016",
+  "sourceId": "NET-016",
+  "domain": "NET",
+  "title": "ARP(Address Resolution Protocol)",
+  "english": "Address Resolution Protocol",
+  "definition": "IPv4 노드가 같은 링크에 있는 다음 홉의 IPv4 주소를 MAC 주소로 해석한다.",
+  "sourceDefinition": "IPv4 노드가 같은 링크에 있는 다음 홉의 IPv4 주소를 MAC 주소로 해석한다.",
+  "background": "대상 또는 게이트웨이 결정",
+  "purpose": "MAC 저장 후 프레임 전송",
+  "summary": "다른 서브넷의 목적지로 전송할 때 호스트는 목적지 IP가 아닌 기본 게이트웨이의 MAC 주소를 구한다.",
+  "keywords": [
+    "경로",
+    "캐시",
+    "질의",
+    "응답"
+  ],
+  "diagrams": [
+    {
+      "title": "ARP(Address Resolution Protocol) 구성도",
+      "file": "architecture.svg",
+      "alt": "경로 ? 캐시 / 캐시 ? 질의 / 질의 ? 응답 / 적용 예시: 다른 서브넷의 목적지로 전송할 때 호스트는 목적지 IP가 아닌 기본 게이트웨이의 MAC 주소를 구한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "경로",
+      "description": "대상 또는 게이트웨이 결정"
+    },
+    {
+      "category": "02",
+      "element": "캐시",
+      "description": "알려진 IP·MAC 확인"
+    },
+    {
+      "category": "03",
+      "element": "질의",
+      "description": "링크에 ARP 요청 전달"
+    },
+    {
+      "category": "04",
+      "element": "응답",
+      "description": "MAC 저장 후 프레임 전송"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ARP",
+        "ND"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "IPv4에서 링크 주소 해석",
+          "IPv6에서 이웃·라우터 탐색"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "IPv4에서 링크 주소 해석"
+  ],
+  "limitations": [
+    "ARP 응답을 신뢰하므로 링크 보호, 불일치 탐지와 캐시 관리가 중요하다."
+  ],
+  "mnemonic": "경캐질응",
+  "mnemonicDetail": [
+    "경로",
+    "캐시",
+    "질의",
+    "응답"
+  ],
+  "drawingSteps": [
+    "경로 ? 캐시",
+    "캐시 ? 질의",
+    "질의 ? 응답",
+    "다른 서브넷의 목적지로 전송할 때 호스트는 목적지 IP가 아닌 기본 게이트웨이의 MAC 주소를 구한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "ARP(Address Resolution Protocol)",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 826",
+      "url": "https://www.rfc-editor.org/rfc/rfc826.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 16
+}

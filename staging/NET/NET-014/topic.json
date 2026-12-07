@@ -1,0 +1,99 @@
+{
+  "id": "NET-014",
+  "sourceId": "NET-014",
+  "domain": "NET",
+  "title": "라우팅 알고리즘(Routing Protocol, 거리벡터, 링크상태)",
+  "english": "Distance Vector and Link State Routing",
+  "definition": "라우터가 경로 정보를 교환해 목적지별 다음 홉을 계산하며 거리 벡터와 링크 상태는 공유 정보와 계산 방식이 다르다.",
+  "sourceDefinition": "라우터가 경로 정보를 교환해 목적지별 다음 홉을 계산하며 거리 벡터와 링크 상태는 공유 정보와 계산 방식이 다르다.",
+  "background": "이웃과 링크 비용",
+  "purpose": "다음 홉과 수렴 검증",
+  "summary": "RIP는 이웃이 알린 홉 수를, OSPF는 영역의 링크 상태 데이터베이스와 SPF를 이용한다.",
+  "keywords": [
+    "토폴로지",
+    "거리 벡터",
+    "링크 상태",
+    "경로"
+  ],
+  "diagrams": [
+    {
+      "title": "라우팅 알고리즘(Routing Protocol, 거리벡터, 링크상태) 구성도",
+      "file": "architecture.svg",
+      "alt": "토폴로지 ? 거리 벡터 / 토폴로지 ? 링크 상태 / 거리 벡터 ? 경로 / 링크 상태 ? 경로 / 적용 예시: RIP는 이웃이 알린 홉 수를, OSPF는 영역의 링크 상태 데이터베이스와 SPF를 이용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "토폴로지",
+      "description": "이웃과 링크 비용"
+    },
+    {
+      "category": "02",
+      "element": "거리 벡터",
+      "description": "이웃 거리 기반 갱신"
+    },
+    {
+      "category": "03",
+      "element": "링크 상태",
+      "description": "상태 전파와 SPF 계산"
+    },
+    {
+      "category": "04",
+      "element": "경로",
+      "description": "다음 홉과 수렴 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "거리 벡터",
+        "링크 상태"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "이웃과 목적지 거리 교환",
+          "링크 상태를 영역에 전파"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "이웃과 목적지 거리 교환"
+  ],
+  "limitations": [
+    "실제 선택에는 정책·관리 거리·다중 경로 처리도 반영될 수 있다."
+  ],
+  "mnemonic": "토거링경",
+  "mnemonicDetail": [
+    "토폴로지",
+    "거리 벡터",
+    "링크 상태",
+    "경로"
+  ],
+  "drawingSteps": [
+    "토폴로지 ? 거리 벡터",
+    "토폴로지 ? 링크 상태",
+    "거리 벡터 ? 경로",
+    "링크 상태 ? 경로",
+    "RIP는 이웃이 알린 홉 수를, OSPF는 영역의 링크 상태 데이터베이스와 SPF를 이용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "라우팅 알고리즘(Routing Protocol, 거리벡터, 링크상태)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 14
+}

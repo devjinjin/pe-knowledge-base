@@ -1,0 +1,97 @@
+{
+  "id": "DB-023",
+  "sourceId": "DB-023",
+  "domain": "DB",
+  "title": "NoSQL 데이터모델링 패턴",
+  "english": "NoSQL Data Modeling Patterns",
+  "definition": "읽기·쓰기 접근 패턴을 기준으로 임베딩, 참조, 복제, 집계 구조를 선택하는 설계 기법.",
+  "sourceDefinition": "읽기·쓰기 접근 패턴을 기준으로 임베딩, 참조, 복제, 집계 구조를 선택하는 설계 기법.",
+  "background": "읽기·쓰기 빈도",
+  "purpose": "일관성·크기 한도",
+  "summary": "주문 당시의 배송지는 주문 문서에 넣고, 수시로 바뀌는 고객 프로필은 별도 참조할 수 있다.",
+  "keywords": [
+    "질의 요구",
+    "임베딩",
+    "참조",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "NoSQL 데이터모델링 패턴 구성도",
+      "file": "architecture.svg",
+      "alt": "질의 요구 ? 임베딩 / 질의 요구 ? 참조 / 임베딩 ? 검증 / 참조 ? 검증 / 따라 해 보는 예: 주문 당시의 배송지는 주문 문서에 넣고, 수시로 바뀌는 고객 프로필은 별도 참조할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "질의 요구",
+      "description": "읽기·쓰기 빈도"
+    },
+    {
+      "category": "02",
+      "element": "임베딩",
+      "description": "함께 읽는 데이터"
+    },
+    {
+      "category": "03",
+      "element": "참조",
+      "description": "별도로 변경되는 데이터"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "일관성·크기 한도"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "임베딩",
+        "참조"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "한 번 읽어 관련 데이터 확보",
+          "공유 데이터 변경을 한 곳에서 관리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "한 번 읽어 관련 데이터 확보"
+  ],
+  "limitations": [
+    "중복 값의 갱신 규칙과 무한히 성장하는 배열 크기를 고려한다."
+  ],
+  "mnemonic": "질임참검",
+  "mnemonicDetail": [
+    "질의 요구",
+    "임베딩",
+    "참조",
+    "검증"
+  ],
+  "drawingSteps": [
+    "질의 요구 ? 임베딩",
+    "질의 요구 ? 참조",
+    "임베딩 ? 검증",
+    "참조 ? 검증",
+    "주문 당시의 배송지는 주문 문서에 넣고, 수시로 바뀌는 고객 프로필은 별도 참조할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "NoSQL 데이터모델링 패턴",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

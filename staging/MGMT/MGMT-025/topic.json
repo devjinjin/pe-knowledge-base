@@ -1,0 +1,121 @@
+{
+  "id": "MGMT-025",
+  "sourceId": "MGMT-025",
+  "domain": "MGMT",
+  "title": "ISMP",
+  "english": "Information System Master Plan",
+  "definition": "구축 대상 정보시스템의 업무·기술 요구를 구체화하고 목표 구조, 범위, 사업비와 추진 방안을 수립한다.",
+  "sourceDefinition": "구축 대상 정보시스템의 업무·기술 요구를 구체화하고 목표 구조, 범위, 사업비와 추진 방안을 수립한다.",
+  "background": "사업 목표·대상 기준 설정",
+  "purpose": "비용·일정·발주 준비",
+  "summary": "민원 시스템 재구축에서 응답시간, 데이터 이관, 인증·연계 요건을 정의해 구축비 산정에 반영한다.",
+  "keywords": [
+    "범위",
+    "분석",
+    "설계",
+    "이행"
+  ],
+  "diagrams": [
+    {
+      "title": "ISMP 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 시스템 요구를 구축·발주 근거로 구체화 / 사업 범위 → 기능 요구 / 비기능 요구 / 기능 요구와 비기능 요구 → 목표 구조 → 이행 방안 / 사업 범위 — 대상 업무와 외부 연계 확정 / 기능 요구 — 업무 흐름·예외와 데이터 규칙 / 비기능 요구 — 성능·보안·전환·가용성 / 목표 구조 — 요구별 구성과 검증 조건 / 이행 방안 — 비용·추진 일정·발주 범위 / 요구가 목표 구조와 산정 근거, 인수 기준까지 추적되는지 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "사업 목표·대상 기준 설정"
+    },
+    {
+      "category": "02",
+      "element": "분석",
+      "description": "현황·이해관계자 요구 수집"
+    },
+    {
+      "category": "03",
+      "element": "설계",
+      "description": "요건·목표구조·전환 정의"
+    },
+    {
+      "category": "04",
+      "element": "이행",
+      "description": "비용·일정·발주 준비"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ISP",
+        "ISMP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "조직 수준의 정보화 방향",
+          "구축 범위와 상세 요구의 근거"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "조직 수준의 정보화 방향"
+  ],
+  "limitations": [
+    "근거가 약한 요구나 산정은 가정으로 드러내고 추적 가능한 식별자를 부여한다."
+  ],
+  "mnemonic": "범분설이",
+  "mnemonicDetail": [
+    "범위",
+    "분석",
+    "설계",
+    "이행"
+  ],
+  "drawingSteps": [
+    "대상 시스템 요구를 구축·발주 근거로 구체화",
+    "사업 범위 → 기능 요구 / 비기능 요구",
+    "기능 요구와 비기능 요구 → 목표 구조 → 이행 방안",
+    "사업 범위 — 대상 업무와 외부 연계 확정",
+    "기능 요구 — 업무 흐름·예외와 데이터 규칙",
+    "비기능 요구 — 성능·보안·전환·가용성",
+    "목표 구조 — 요구별 구성과 검증 조건",
+    "이행 방안 — 비용·추진 일정·발주 범위",
+    "요구가 목표 구조와 산정 근거, 인수 기준까지 추적되는지 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "ISMP",
+      "type": "user-request"
+    },
+    {
+      "title": "NIA ISP·ISMP 수립 공통가이드",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=28088&cbIdx=99835&parentSeq=28088",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "ISP 및 ISMP 수립 공통가이드",
+    "ISP",
+    "정보시스템 하드웨어 규모산정 지침",
+    "정보화 투자관리 가이드"
+  ],
+  "relatedSourceIds": [
+    "MGMT-023",
+    "MGMT-024",
+    "MGMT-026",
+    "MGMT-031"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: NIA ISP·ISMP 제9판 일부개정. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 25
+}

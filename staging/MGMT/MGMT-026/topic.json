@@ -1,0 +1,121 @@
+{
+  "id": "MGMT-026",
+  "sourceId": "MGMT-026",
+  "domain": "MGMT",
+  "title": "정보시스템 하드웨어 규모산정 지침",
+  "english": "Guideline for Hardware Sizing of Information Systems",
+  "definition": "TTAK.KO-10.0292/R3는 업무 부하와 서비스 조건을 바탕으로 서버·저장공간 등 목표 자원의 규모를 산정하도록 안내한다.",
+  "sourceDefinition": "TTAK.KO-10.0292/R3는 업무 부하와 서비스 조건을 바탕으로 서버·저장공간 등 목표 자원의 규모를 산정하도록 안내한다.",
+  "background": "피크·동시 사용자 예측",
+  "purpose": "부하 시험과 근거 보정",
+  "summary": "피크 거래량과 성장률을 넣어 서버 규모를 산정하고 노드 하나가 없어도 목표를 충족하는지 시험한다.",
+  "keywords": [
+    "업무량",
+    "기준",
+    "산정",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "정보시스템 하드웨어 규모산정 지침 구성도",
+      "file": "architecture.svg",
+      "alt": "자원 부하 모델과 피크 조건을 규모로 환산 / 업무량 가정 → 처리 자원 / 저장·보호 용량 / 처리 자원와 저장·보호 용량 → 통합 규모 → 부하 검증 / 업무량 가정 — 피크 처리량·성장률과 운영 시간 / 처리 자원 — OLTP·웹 부하와 CPU 기준 / 저장·보호 용량 — 증가율·복제·백업량 산정 / 통합 규모 — 여유율·이중화·장애 조건 반영 / 부하 검증 — 응답시간·포화·복구 여유 확인 / 업무량이 평소와 피크에서 다르면 피크·장애 조건을 각각 검증한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "업무량",
+      "description": "피크·동시 사용자 예측"
+    },
+    {
+      "category": "02",
+      "element": "기준",
+      "description": "OLTP·웹 성능 근거 확인"
+    },
+    {
+      "category": "03",
+      "element": "산정",
+      "description": "성장·장애·여유 반영"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "부하 시험과 근거 보정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "추정",
+        "검증"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "업무량과 성능 기준을 사용",
+          "실제 부하와 처리량을 관측"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "업무량과 성능 기준을 사용"
+  ],
+  "limitations": [
+    "벤치마크 조건, 이중화 가정, 라이선스와 클라우드 탄력성의 영향을 확인한다."
+  ],
+  "mnemonic": "업기산검",
+  "mnemonicDetail": [
+    "업무량",
+    "기준",
+    "산정",
+    "검증"
+  ],
+  "drawingSteps": [
+    "자원 부하 모델과 피크 조건을 규모로 환산",
+    "업무량 가정 → 처리 자원 / 저장·보호 용량",
+    "처리 자원와 저장·보호 용량 → 통합 규모 → 부하 검증",
+    "업무량 가정 — 피크 처리량·성장률과 운영 시간",
+    "처리 자원 — OLTP·웹 부하와 CPU 기준",
+    "저장·보호 용량 — 증가율·복제·백업량 산정",
+    "통합 규모 — 여유율·이중화·장애 조건 반영",
+    "부하 검증 — 응답시간·포화·복구 여유 확인",
+    "업무량이 평소와 피크에서 다르면 피크·장애 조건을 각각 검증한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "정보시스템 하드웨어 규모산정 지침",
+      "type": "user-request"
+    },
+    {
+      "title": "TTA 정보시스템 하드웨어 규모산정 지침 개정 이력",
+      "url": "https://committee.tta.or.kr/data/standard_view.jsp?commit_code=PG423&nowSu=1&pk_num=TTAK.KO-10.0292%2FR1",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "ISP 및 ISMP 수립 공통가이드",
+    "ISP",
+    "ISMP",
+    "정보화 투자관리 가이드"
+  ],
+  "relatedSourceIds": [
+    "MGMT-023",
+    "MGMT-024",
+    "MGMT-025",
+    "MGMT-031"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: TTA 하드웨어 규모산정 지침 개정 이력. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 26
+}

@@ -1,0 +1,96 @@
+{
+  "id": "DB-066",
+  "sourceId": "DB-066",
+  "domain": "DB",
+  "title": "데이터 리니지",
+  "english": "Data Lineage",
+  "definition": "자료가 어디에서 왔고 어떤 변환을 거쳐 어떤 결과에 사용됐는지 계보를 기록하는 활동.",
+  "sourceDefinition": "자료가 어디에서 왔고 어떤 변환을 거쳐 어떤 결과에 사용됐는지 계보를 기록하는 활동.",
+  "background": "데이터셋·필드·버전",
+  "purpose": "하류 사용처 검색",
+  "summary": "월 매출 지표가 주문 테이블과 환불 테이블, 환율 변환 작업에 의존한다는 사실을 기록하면 원천 스키마 변경의 영향을 추적할 수 있다.",
+  "keywords": [
+    "원천",
+    "변환",
+    "산출",
+    "영향"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 리니지 구성도",
+      "file": "architecture.svg",
+      "alt": "원천 ? 변환 / 변환 ? 산출 / 산출 ? 영향 / 따라 해 보는 예: 월 매출 지표가 주문 테이블과 환불 테이블, 환율 변환 작업에 의존한다는 사실을 기록하면 원천 스키마 변경의 영향을 추적할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "원천",
+      "description": "데이터셋·필드·버전"
+    },
+    {
+      "category": "02",
+      "element": "변환",
+      "description": "쿼리·작업·실행"
+    },
+    {
+      "category": "03",
+      "element": "산출",
+      "description": "테이블·지표"
+    },
+    {
+      "category": "04",
+      "element": "영향",
+      "description": "하류 사용처 검색"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "상류 추적",
+        "하류 추적"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "결과의 원천과 변환 확인",
+          "원천 변경에 영향받는 사용처 확인"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "결과의 원천과 변환 확인"
+  ],
+  "limitations": [
+    "동적 SQL과 수동 작업이 자동 수집에서 빠질 수 있어 검증과 예외 기록이 필요하다."
+  ],
+  "mnemonic": "원변산영",
+  "mnemonicDetail": [
+    "원천",
+    "변환",
+    "산출",
+    "영향"
+  ],
+  "drawingSteps": [
+    "원천 ? 변환",
+    "변환 ? 산출",
+    "산출 ? 영향",
+    "월 매출 지표가 주문 테이블과 환불 테이블, 환율 변환 작업에 의존한다는 사실을 기록하면 원천 스키마 변경의 영향을 추적할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터 리니지",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

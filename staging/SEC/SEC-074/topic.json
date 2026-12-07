@@ -1,0 +1,104 @@
+{
+  "id": "SEC-074",
+  "sourceId": "SEC-074",
+  "domain": "SEC",
+  "title": "ISO/IEC 27017:2026",
+  "english": "Cloud Services Information Security Controls",
+  "definition": "클라우드 서비스 제공자와 고객의 역할을 기준으로 클라우드 정보보호 통제 적용을 안내하는 국제표준이다.",
+  "sourceDefinition": "클라우드 서비스 제공자와 고객의 역할을 기준으로 클라우드 정보보호 통제 적용을 안내하는 국제표준이다.",
+  "background": "고객·제공자 책임 확인",
+  "purpose": "계약·운영 증거 확인",
+  "summary": "가상 환경에서 제공자의 격리 책임과 고객의 권한 관리 책임을 문서로 명시한다.",
+  "keywords": [
+    "경계",
+    "고객 통제",
+    "제공자 통제",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC 27017:2026 구성도",
+      "file": "architecture.svg",
+      "alt": "경계 ? 고객 통제 / 경계 ? 제공자 통제 / 고객 통제 ? 검증 / 제공자 통제 ? 검증 / 적용 예시: 가상 환경에서 제공자의 격리 책임과 고객의 권한 관리 책임을 문서로 명시한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "경계",
+      "description": "고객·제공자 책임 확인"
+    },
+    {
+      "category": "02",
+      "element": "고객 통제",
+      "description": "계정·데이터 설정"
+    },
+    {
+      "category": "03",
+      "element": "제공자 통제",
+      "description": "서비스 기반 보호"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "계약·운영 증거 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "27017",
+        "27018"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "클라우드 정보보호 통제",
+          "공용 클라우드 PII 처리 보호"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "클라우드 정보보호 통제"
+  ],
+  "limitations": [
+    "서비스 모델과 계약상의 책임 분담을 실제 구성 및 운영 증거와 대조한다."
+  ],
+  "mnemonic": "경고제검",
+  "mnemonicDetail": [
+    "경계",
+    "고객 통제",
+    "제공자 통제",
+    "검증"
+  ],
+  "drawingSteps": [
+    "경계 ? 고객 통제",
+    "경계 ? 제공자 통제",
+    "고객 통제 ? 검증",
+    "제공자 통제 ? 검증",
+    "가상 환경에서 제공자의 격리 책임과 고객의 권한 관리 책임을 문서로 명시한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "ISO/IEC 27017:2026",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO/IEC 27017",
+      "url": "https://www.iso.org/standard/27017",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

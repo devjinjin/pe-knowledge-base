@@ -1,0 +1,96 @@
+{
+  "id": "SEC-053",
+  "sourceId": "SEC-053",
+  "domain": "SEC",
+  "title": "핑거프린팅",
+  "english": "Digital Fingerprinting",
+  "definition": "콘텐츠의 특징이나 배포본별 식별값으로 대상을 인식·비교하거나 출처 추적을 돕는 기술.",
+  "sourceDefinition": "콘텐츠의 특징이나 배포본별 식별값으로 대상을 인식·비교하거나 출처 추적을 돕는 기술.",
+  "background": "콘텐츠 또는 배포본",
+  "purpose": "동일성 근거 또는 추적",
+  "summary": "콘텐츠 지문은 기존 영상과 유사한 자료를 찾는 데 쓰인다. 배포본마다 다른 표식을 삽입하는 구매자 지문은 유출본 추적에 쓰인다.",
+  "keywords": [
+    "대상 선택",
+    "특징 추출",
+    "비교",
+    "결과"
+  ],
+  "diagrams": [
+    {
+      "title": "핑거프린팅 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 선택 ? 특징 추출 / 특징 추출 ? 비교 / 비교 ? 결과 / 적용 예시: 콘텐츠 지문은 기존 영상과 유사한 자료를 찾는 데 쓰인다. 배포본마다 다른 표식을 삽입하는 구매자 지문은 유출본 추적에 쓰인다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상 선택",
+      "description": "콘텐츠 또는 배포본"
+    },
+    {
+      "category": "02",
+      "element": "특징 추출",
+      "description": "강건한 식별값"
+    },
+    {
+      "category": "03",
+      "element": "비교",
+      "description": "후보와 임계값 대조"
+    },
+    {
+      "category": "04",
+      "element": "결과",
+      "description": "동일성 근거 또는 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "콘텐츠 지문",
+        "배포본 지문"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "자료 특징에서 식별값 계산",
+          "복사본을 서로 다르게 식별"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "자료 특징에서 식별값 계산"
+  ],
+  "limitations": [
+    "정규화·변환·오탐과 활용 목적에 따라 설계가 달라진다."
+  ],
+  "mnemonic": "대특비결",
+  "mnemonicDetail": [
+    "대상 선택",
+    "특징 추출",
+    "비교",
+    "결과"
+  ],
+  "drawingSteps": [
+    "대상 선택 ? 특징 추출",
+    "특징 추출 ? 비교",
+    "비교 ? 결과",
+    "콘텐츠 지문은 기존 영상과 유사한 자료를 찾는 데 쓰인다. 배포본마다 다른 표식을 삽입하는 구매자 지문은 유출본 추적에 쓰인다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "핑거프린팅",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

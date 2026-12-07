@@ -1,0 +1,98 @@
+{
+  "id": "PM-001",
+  "sourceId": "PM-001",
+  "domain": "PM",
+  "title": "경제성 분석 기법",
+  "english": "Economic Analysis",
+  "definition": "사업 대안의 비용과 편익을 동일 기간·시점으로 환산하고 투자 타당성을 비교한다.",
+  "sourceDefinition": "사업 대안의 비용과 편익을 동일 기간·시점으로 환산하고 투자 타당성을 비교한다.",
+  "background": "초기비용과 연간 편익 추정",
+  "purpose": "주요 가정 변화 점검",
+  "summary": "초기비용 100, 1년 후 편익 121, 할인율 10%이면 NPV는 121÷1.1−100=10이다.",
+  "keywords": [
+    "현금흐름",
+    "할인",
+    "비교",
+    "민감도"
+  ],
+  "diagrams": [
+    {
+      "title": "경제성 분석 기법 구성도",
+      "file": "architecture.svg",
+      "alt": "현금흐름 ? 할인 / 할인 ? 비교 / 비교 ? 민감도 / 적용 예시: 초기비용 100, 1년 후 편익 121, 할인율 10%이면 NPV는 121÷1.1−100=10이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "현금흐름",
+      "description": "초기비용과 연간 편익 추정"
+    },
+    {
+      "category": "02",
+      "element": "할인",
+      "description": "할인율로 현재가치 산정"
+    },
+    {
+      "category": "03",
+      "element": "비교",
+      "description": "NPV·IRR·B/C 평가"
+    },
+    {
+      "category": "04",
+      "element": "민감도",
+      "description": "주요 가정 변화 점검"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "NPV",
+        "IRR"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "금액 단위의 순현재가치",
+          "NPV가 0이 되는 할인율"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "금액 단위의 순현재가치"
+  ],
+  "limitations": [
+    "투자 규모와 현금흐름 패턴이 다르면 IRR 순위와 NPV 순위가 다를 수 있다."
+  ],
+  "mnemonic": "현할비민",
+  "mnemonicDetail": [
+    "현금흐름",
+    "할인",
+    "비교",
+    "민감도"
+  ],
+  "drawingSteps": [
+    "현금흐름 ? 할인",
+    "할인 ? 비교",
+    "비교 ? 민감도",
+    "초기비용 100, 1년 후 편익 121, 할인율 10%이면 NPV는 121÷1.1−100=10이다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "경제성 분석 기법",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 1
+}

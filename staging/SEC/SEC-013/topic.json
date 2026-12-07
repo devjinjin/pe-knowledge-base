@@ -1,0 +1,97 @@
+{
+  "id": "SEC-013",
+  "sourceId": "SEC-013",
+  "domain": "SEC",
+  "title": "딥보이스 피싱",
+  "english": "Deepvoice Phishing",
+  "definition": "합성 음성으로 신뢰하는 사람을 사칭해 송금·정보 공개와 같은 업무 행동을 유도하는 사기.",
+  "sourceDefinition": "합성 음성으로 신뢰하는 사람을 사칭해 송금·정보 공개와 같은 업무 행동을 유도하는 사기.",
+  "background": "긴급·비밀 요구",
+  "purpose": "보류·신고·증거 보존",
+  "summary": "상사 목소리로 들려도 계좌 변경이나 송금은 기존에 등록된 연락처와 다중 승인으로 확인한다.",
+  "keywords": [
+    "음성 요청",
+    "업무 판정",
+    "독립 확인",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "딥보이스 피싱 구성도",
+      "file": "architecture.svg",
+      "alt": "음성 요청 ? 업무 판정 / 업무 판정 ? 독립 확인 / 독립 확인 ? 대응 / 이상 신고 후 승인 규칙과 업무 기준 갱신 / 상사 목소리로 들려도 계좌 변경이나 송금은 기존에 등록된 연락처와 다중 승인으로 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "음성 요청",
+      "description": "긴급·비밀 요구"
+    },
+    {
+      "category": "02",
+      "element": "업무 판정",
+      "description": "민감 조치 여부"
+    },
+    {
+      "category": "03",
+      "element": "독립 확인",
+      "description": "등록 번호·별도 경로"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "보류·신고·증거 보존"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "음성 탐지",
+        "독립된 업무 확인"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "합성 가능성의 신호",
+          "요청의 진위와 권한 검증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "합성 가능성의 신호"
+  ],
+  "limitations": [
+    "탐지기는 오탐과 미탐이 있어 음성의 자연스러움을 안전 판단 기준으로 삼지 않는다."
+  ],
+  "mnemonic": "음업독대",
+  "mnemonicDetail": [
+    "음성 요청",
+    "업무 판정",
+    "독립 확인",
+    "대응"
+  ],
+  "drawingSteps": [
+    "음성 요청 ? 업무 판정",
+    "업무 판정 ? 독립 확인",
+    "독립 확인 ? 대응",
+    "이상 신고 후 승인 규칙과 업무 기준 갱신",
+    "상사 목소리로 들려도 계좌 변경이나 송금은 기존에 등록된 연락처와 다중 승인으로 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "딥보이스 피싱",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

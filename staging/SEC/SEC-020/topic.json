@@ -1,0 +1,96 @@
+{
+  "id": "SEC-020",
+  "sourceId": "SEC-020",
+  "domain": "SEC",
+  "title": "부채널 공격",
+  "english": "Side-Channel Attack",
+  "definition": "알고리즘의 논리 결과와 함께 발생하는 시간·전력·캐시 등의 물리·구현 신호에서 비밀 정보를 추정하는 위협.",
+  "sourceDefinition": "알고리즘의 논리 결과와 함께 발생하는 시간·전력·캐시 등의 물리·구현 신호에서 비밀 정보를 추정하는 위협.",
+  "background": "민감 연산",
+  "purpose": "일정 시간·마스킹·격리",
+  "summary": "비밀값에 따라 처리가 달라지는 암호 구현은 완료 시간에 정보가 섞일 수 있다. 검증된 일정 시간 구현을 우선 사용한다.",
+  "keywords": [
+    "구현 실행",
+    "부수 신호",
+    "위험 평가",
+    "완화"
+  ],
+  "diagrams": [
+    {
+      "title": "부채널 공격 구성도",
+      "file": "architecture.svg",
+      "alt": "구현 실행 ? 부수 신호 / 부수 신호 ? 위험 평가 / 위험 평가 ? 완화 / 적용 예시: 비밀값에 따라 처리가 달라지는 암호 구현은 완료 시간에 정보가 섞일 수 있다. 검증된 일정 시간 구현을 우선 사용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "구현 실행",
+      "description": "민감 연산"
+    },
+    {
+      "category": "02",
+      "element": "부수 신호",
+      "description": "시간·전력 등"
+    },
+    {
+      "category": "03",
+      "element": "위험 평가",
+      "description": "누출 가능성 검증"
+    },
+    {
+      "category": "04",
+      "element": "완화",
+      "description": "일정 시간·마스킹·격리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "암호 분석",
+        "부채널 평가"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "수학적 구조와 공격 모델",
+          "특정 구현에서 발생하는 부수 정보"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "수학적 구조와 공격 모델"
+  ],
+  "limitations": [
+    "한 신호의 누출을 막아도 다른 신호까지 차단된다고 볼 수 없다."
+  ],
+  "mnemonic": "구부위완",
+  "mnemonicDetail": [
+    "구현 실행",
+    "부수 신호",
+    "위험 평가",
+    "완화"
+  ],
+  "drawingSteps": [
+    "구현 실행 ? 부수 신호",
+    "부수 신호 ? 위험 평가",
+    "위험 평가 ? 완화",
+    "비밀값에 따라 처리가 달라지는 암호 구현은 완료 시간에 정보가 섞일 수 있다. 검증된 일정 시간 구현을 우선 사용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "부채널 공격",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

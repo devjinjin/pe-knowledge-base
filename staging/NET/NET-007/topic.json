@@ -1,0 +1,99 @@
+{
+  "id": "NET-007",
+  "sourceId": "NET-007",
+  "domain": "NET",
+  "title": "TCP 와 UDP 비교",
+  "english": "TCP vs UDP",
+  "definition": "TCP는 연결형 신뢰적 바이트 스트림을, UDP는 메시지 경계를 유지하는 비연결형 데이터그램을 제공한다.",
+  "sourceDefinition": "TCP는 연결형 신뢰적 바이트 스트림을, UDP는 메시지 경계를 유지하는 비연결형 데이터그램을 제공한다.",
+  "background": "전달·지연 조건 결정",
+  "purpose": "필요한 기능 위치 결정",
+  "summary": "파일 전송은 신뢰적인 스트림을 활용하고 실시간 미디어는 늦은 패킷을 버리는 정책을 응용에서 적용할 수 있다.",
+  "keywords": [
+    "응용 요구",
+    "TCP",
+    "UDP",
+    "선택"
+  ],
+  "diagrams": [
+    {
+      "title": "TCP 와 UDP 비교 구성도",
+      "file": "architecture.svg",
+      "alt": "응용 요구 ? TCP / 응용 요구 ? UDP / TCP ? 선택 / UDP ? 선택 / 적용 예시: 파일 전송은 신뢰적인 스트림을 활용하고 실시간 미디어는 늦은 패킷을 버리는 정책을 응용에서 적용할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "응용 요구",
+      "description": "전달·지연 조건 결정"
+    },
+    {
+      "category": "02",
+      "element": "TCP",
+      "description": "순서·재전송·흐름 제어"
+    },
+    {
+      "category": "03",
+      "element": "UDP",
+      "description": "데이터그램과 체크섬"
+    },
+    {
+      "category": "04",
+      "element": "선택",
+      "description": "필요한 기능 위치 결정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "TCP",
+        "UDP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "전송 계층이 신뢰성과 순서 제공",
+          "필요한 신뢰성을 상위 계층이 구현"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "전송 계층이 신뢰성과 순서 제공"
+  ],
+  "limitations": [
+    "UDP 위에 QUIC처럼 신뢰성과 혼잡 제어를 추가하는 프로토콜도 있다."
+  ],
+  "mnemonic": "응TU선",
+  "mnemonicDetail": [
+    "응용 요구",
+    "TCP",
+    "UDP",
+    "선택"
+  ],
+  "drawingSteps": [
+    "응용 요구 ? TCP",
+    "응용 요구 ? UDP",
+    "TCP ? 선택",
+    "UDP ? 선택",
+    "파일 전송은 신뢰적인 스트림을 활용하고 실시간 미디어는 늦은 패킷을 버리는 정책을 응용에서 적용할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "TCP 와 UDP 비교",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 7
+}

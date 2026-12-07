@@ -1,0 +1,105 @@
+{
+  "id": "NET-002",
+  "sourceId": "NET-002",
+  "domain": "NET",
+  "title": "OSI 7 Layer (ISO 7498)",
+  "english": "OSI Basic Reference Model",
+  "definition": "ISO/IEC 7498-1의 7계층 참조 모델은 통신 기능을 물리·데이터링크·네트워크·전송·세션·표현·응용으로 분리한다.",
+  "sourceDefinition": "ISO/IEC 7498-1의 7계층 참조 모델은 통신 기능을 물리·데이터링크·네트워크·전송·세션·표현·응용으로 분리한다.",
+  "background": "응용·표현·세션",
+  "purpose": "링크 프레임과 물리 신호",
+  "summary": "송신 측은 하위 계층으로 내려가며 캡슐화하고 수신 측은 반대로 계층별 정보를 처리한다.",
+  "keywords": [
+    "상위 계층",
+    "전송 계층",
+    "네트워크",
+    "하위 계층"
+  ],
+  "diagrams": [
+    {
+      "title": "OSI 7 Layer (ISO 7498) 구성도",
+      "file": "architecture.svg",
+      "alt": "송신 측 응용 계층에서 물리 계층 방향으로 처리한다. / 물리 매체로 신호를 전달한다. / 수신 측은 물리 계층부터 상위 계층까지 역순으로 처리한다. / 송신 측은 하위 계층으로 내려가며 캡슐화하고 수신 측은 반대로 계층별 정보를 처리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "상위 계층",
+      "description": "응용·표현·세션"
+    },
+    {
+      "category": "02",
+      "element": "전송 계층",
+      "description": "종단 간 전달"
+    },
+    {
+      "category": "03",
+      "element": "네트워크",
+      "description": "논리 주소와 경로"
+    },
+    {
+      "category": "04",
+      "element": "하위 계층",
+      "description": "링크 프레임과 물리 신호"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "서비스",
+        "프로토콜"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "인접 상·하위 계층의 이용 관계",
+          "양 끝 같은 계층의 통신 규칙"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "인접 상·하위 계층의 이용 관계"
+  ],
+  "limitations": [
+    "인터넷 프로토콜 스택과 OSI 계층은 일대일로 대응하지 않을 수 있다."
+  ],
+  "mnemonic": "상전네하",
+  "mnemonicDetail": [
+    "상위 계층",
+    "전송 계층",
+    "네트워크",
+    "하위 계층"
+  ],
+  "drawingSteps": [
+    "송신 측 응용 계층에서 물리 계층 방향으로 처리한다.",
+    "물리 매체로 신호를 전달한다.",
+    "수신 측은 물리 계층부터 상위 계층까지 역순으로 처리한다.",
+    "송신 측은 하위 계층으로 내려가며 캡슐화하고 수신 측은 반대로 계층별 정보를 처리한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "OSI 7 Layer (ISO 7498)",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO/IEC 7498-1",
+      "url": "https://www.iso.org/standard/20269.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 2
+}

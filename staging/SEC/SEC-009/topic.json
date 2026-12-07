@@ -1,0 +1,96 @@
+{
+  "id": "SEC-009",
+  "sourceId": "SEC-009",
+  "domain": "SEC",
+  "title": "동형 암호",
+  "english": "Homomorphic Encryption",
+  "definition": "암호문에 연산을 적용하고 복호하면 대응하는 평문 연산 결과를 얻는 암호 방식.",
+  "sourceDefinition": "암호문에 연산을 적용하고 복호하면 대응하는 평문 연산 결과를 얻는 암호 방식.",
+  "background": "암호화",
+  "purpose": "키로 결과 복호",
+  "summary": "의뢰자가 암호화한 수치를 외부 계산 서비스에 주고, 서비스가 암호화된 합을 반환하면 의뢰자만 합을 읽을 수 있다.",
+  "keywords": [
+    "데이터 소유자",
+    "계산자",
+    "암호화 결과",
+    "소유자"
+  ],
+  "diagrams": [
+    {
+      "title": "동형 암호 구성도",
+      "file": "architecture.svg",
+      "alt": "데이터 소유자 ? 계산자 / 계산자 ? 암호화 결과 / 암호화 결과 ? 소유자 / 적용 예시: 의뢰자가 암호화한 수치를 외부 계산 서비스에 주고, 서비스가 암호화된 합을 반환하면 의뢰자만 합을 읽을 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "데이터 소유자",
+      "description": "암호화"
+    },
+    {
+      "category": "02",
+      "element": "계산자",
+      "description": "암호문 연산"
+    },
+    {
+      "category": "03",
+      "element": "암호화 결과",
+      "description": "내용이 가려진 산출물"
+    },
+    {
+      "category": "04",
+      "element": "소유자",
+      "description": "키로 결과 복호"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "부분 동형",
+        "완전 동형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "제한된 종류의 연산",
+          "일반적인 회로 평가를 지원"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "제한된 종류의 연산"
+  ],
+  "limitations": [
+    "계산량·밀문 크기·노이즈와 수치 근사 오차를 평가해야 한다."
+  ],
+  "mnemonic": "데계암소",
+  "mnemonicDetail": [
+    "데이터 소유자",
+    "계산자",
+    "암호화 결과",
+    "소유자"
+  ],
+  "drawingSteps": [
+    "데이터 소유자 ? 계산자",
+    "계산자 ? 암호화 결과",
+    "암호화 결과 ? 소유자",
+    "의뢰자가 암호화한 수치를 외부 계산 서비스에 주고, 서비스가 암호화된 합을 반환하면 의뢰자만 합을 읽을 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "동형 암호",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

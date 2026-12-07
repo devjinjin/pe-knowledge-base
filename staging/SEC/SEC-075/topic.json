@@ -1,0 +1,97 @@
+{
+  "id": "SEC-075",
+  "sourceId": "SEC-075",
+  "domain": "SEC",
+  "title": "개인정보 프라이버시 8원칙",
+  "english": "OECD Privacy Guidelines Principles",
+  "definition": "OECD 지침은 수집제한·정보정확성·목적명시·이용제한·안전보호·공개·개인참여·책임성의 8원칙을 제시한다.",
+  "sourceDefinition": "OECD 지침은 수집제한·정보정확성·목적명시·이용제한·안전보호·공개·개인참여·책임성의 8원칙을 제시한다.",
+  "background": "수집제한·정보정확성",
+  "purpose": "공개·개인참여",
+  "summary": "기관은 필요한 정보만 수집하고 목적을 알리며 열람·정정 요청을 처리하고 책임자를 지정한다.",
+  "keywords": [
+    "수집",
+    "처리",
+    "보호",
+    "권리"
+  ],
+  "diagrams": [
+    {
+      "title": "개인정보 프라이버시 8원칙 구성도",
+      "file": "architecture.svg",
+      "alt": "수집 ? 처리 / 수집 ? 보호 / 처리 ? 권리 / 보호 ? 권리 / 적용 예시: 기관은 필요한 정보만 수집하고 목적을 알리며 열람·정정 요청을 처리하고 책임자를 지정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수집",
+      "description": "수집제한·정보정확성"
+    },
+    {
+      "category": "02",
+      "element": "처리",
+      "description": "목적명시·이용제한"
+    },
+    {
+      "category": "03",
+      "element": "보호",
+      "description": "안전보호·책임성"
+    },
+    {
+      "category": "04",
+      "element": "권리",
+      "description": "공개·개인참여"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "목적명시",
+        "이용제한"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "이용 목적을 지정하는 원칙",
+          "정해진 목적 외 이용을 제한하는 원칙"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "이용 목적을 지정하는 원칙"
+  ],
+  "limitations": [
+    "OECD 원칙을 국내법 적용 근거와 개별 사업 처리 근거에 연결해 검토한다."
+  ],
+  "mnemonic": "수처보권",
+  "mnemonicDetail": [
+    "수집",
+    "처리",
+    "보호",
+    "권리"
+  ],
+  "drawingSteps": [
+    "수집 ? 처리",
+    "수집 ? 보호",
+    "처리 ? 권리",
+    "보호 ? 권리",
+    "기관은 필요한 정보만 수집하고 목적을 알리며 열람·정정 요청을 처리하고 책임자를 지정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "개인정보 프라이버시 8원칙",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "SEC-093",
+  "sourceId": "SEC-093",
+  "domain": "SEC",
+  "title": "사이버 보안 성숙도 모델 인증(CMMC)",
+  "english": "Cybersecurity Maturity Model Certification",
+  "definition": "미국 국방부 계약 정보의 보호 수준을 계약과 정보 유형에 따라 평가하는 프로그램이다.",
+  "sourceDefinition": "미국 국방부 계약 정보의 보호 수준을 계약과 정보 유형에 따라 평가하는 프로그램이다.",
+  "background": "FCI·CUI 처리 자산 식별",
+  "purpose": "상태 확인과 개선 추적",
+  "summary": "CUI를 처리하는 협력사는 계약이 지정한 평가 경로를 확인하고 범위 내 시스템의 보호 조치 증거를 정리한다.",
+  "keywords": [
+    "범위",
+    "요건",
+    "평가",
+    "유지"
+  ],
+  "diagrams": [
+    {
+      "title": "사이버 보안 성숙도 모델 인증(CMMC) 구성도",
+      "file": "architecture.svg",
+      "alt": "범위 ? 요건 / 요건 ? 평가 / 평가 ? 유지 / 적용 예시: CUI를 처리하는 협력사는 계약이 지정한 평가 경로를 확인하고 범위 내 시스템의 보호 조치 증거를 정리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "FCI·CUI 처리 자산 식별"
+    },
+    {
+      "category": "02",
+      "element": "요건",
+      "description": "계약 지정 레벨 확인"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "요구사항과 증거 확인"
+    },
+    {
+      "category": "04",
+      "element": "유지",
+      "description": "상태 확인과 개선 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "레벨 1",
+        "레벨 2·3"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "FCI 기본 보호",
+          "CUI 보호 및 추가 요구"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "FCI 기본 보호"
+  ],
+  "limitations": [
+    "자가·제3자·정부 평가 구분과 도입 일정은 계약 및 현행 규정을 확인한다."
+  ],
+  "mnemonic": "범요평유",
+  "mnemonicDetail": [
+    "범위",
+    "요건",
+    "평가",
+    "유지"
+  ],
+  "drawingSteps": [
+    "범위 ? 요건",
+    "요건 ? 평가",
+    "평가 ? 유지",
+    "CUI를 처리하는 협력사는 계약이 지정한 평가 경로를 확인하고 범위 내 시스템의 보호 조치 증거를 정리한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "사이버 보안 성숙도 모델 인증(CMMC)",
+      "type": "user-request"
+    },
+    {
+      "title": "미국 국방부 CMMC",
+      "url": "https://dodcio.defense.gov/CMMC/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

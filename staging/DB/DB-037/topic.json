@@ -1,0 +1,96 @@
+{
+  "id": "DB-037",
+  "sourceId": "DB-037",
+  "domain": "DB",
+  "title": "데이터 품질",
+  "english": "Data Quality",
+  "definition": "데이터가 지정된 목적과 요구 조건에 맞는 정도.",
+  "sourceDefinition": "데이터가 지정된 목적과 요구 조건에 맞는 정도.",
+  "background": "기준과 허용값",
+  "purpose": "수정·재측정",
+  "summary": "배송 주소의 우편번호가 모두 들어 있어도 실제 주소와 다르면 완전성은 높지만 정확성은 낮다.",
+  "keywords": [
+    "사용 목적",
+    "측정",
+    "판정",
+    "개선"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 품질 구성도",
+      "file": "architecture.svg",
+      "alt": "사용 목적 ? 측정 / 측정 ? 판정 / 판정 ? 개선 / 따라 해 보는 예: 배송 주소의 우편번호가 모두 들어 있어도 실제 주소와 다르면 완전성은 높지만 정확성은 낮다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사용 목적",
+      "description": "기준과 허용값"
+    },
+    {
+      "category": "02",
+      "element": "측정",
+      "description": "정확성·완전성·적시성 등"
+    },
+    {
+      "category": "03",
+      "element": "판정",
+      "description": "오류와 원인 구분"
+    },
+    {
+      "category": "04",
+      "element": "개선",
+      "description": "수정·재측정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "정확성",
+        "완전성"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "실제 값과 일치",
+          "필요한 항목이 포함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "실제 값과 일치"
+  ],
+  "limitations": [
+    "품질 차원과 임계값은 업무에 따라 달라진다."
+  ],
+  "mnemonic": "사측판개",
+  "mnemonicDetail": [
+    "사용 목적",
+    "측정",
+    "판정",
+    "개선"
+  ],
+  "drawingSteps": [
+    "사용 목적 ? 측정",
+    "측정 ? 판정",
+    "판정 ? 개선",
+    "배송 주소의 우편번호가 모두 들어 있어도 실제 주소와 다르면 완전성은 높지만 정확성은 낮다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터 품질",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

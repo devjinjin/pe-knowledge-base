@@ -1,0 +1,98 @@
+{
+  "id": "NET-023",
+  "sourceId": "NET-023",
+  "domain": "NET",
+  "title": "다중화(Multiplexing)",
+  "english": "Multiplexing",
+  "definition": "여러 채널을 시간·주파수·파장·코드 등으로 분리해 공통 매체를 공유하고 수신 측에서 분리한다.",
+  "sourceDefinition": "여러 채널을 시간·주파수·파장·코드 등으로 분리해 공통 매체를 공유하고 수신 측에서 분리한다.",
+  "background": "서로 다른 채널 결합",
+  "purpose": "규칙별로 원래 채널 복원",
+  "summary": "광섬유 WDM은 여러 파장의 신호를 한 광섬유에 실은 뒤 수신단에서 파장별로 분리한다.",
+  "keywords": [
+    "입력",
+    "구분",
+    "공유",
+    "분리"
+  ],
+  "diagrams": [
+    {
+      "title": "다중화(Multiplexing) 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 구분 / 구분 ? 공유 / 공유 ? 분리 / 적용 예시: 광섬유 WDM은 여러 파장의 신호를 한 광섬유에 실은 뒤 수신단에서 파장별로 분리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "서로 다른 채널 결합"
+    },
+    {
+      "category": "02",
+      "element": "구분",
+      "description": "슬롯·대역·파장·코드 할당"
+    },
+    {
+      "category": "03",
+      "element": "공유",
+      "description": "단일 매체로 동시 전달"
+    },
+    {
+      "category": "04",
+      "element": "분리",
+      "description": "규칙별로 원래 채널 복원"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "TDM",
+        "FDM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "시간 슬롯을 분할",
+          "주파수 대역을 분할"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "시간 슬롯을 분할"
+  ],
+  "limitations": [
+    "동기화, 보호대역, 수신 분리 비용과 채널별 혼선을 고려한다."
+  ],
+  "mnemonic": "입구공분",
+  "mnemonicDetail": [
+    "입력",
+    "구분",
+    "공유",
+    "분리"
+  ],
+  "drawingSteps": [
+    "입력 ? 구분",
+    "구분 ? 공유",
+    "공유 ? 분리",
+    "광섬유 WDM은 여러 파장의 신호를 한 광섬유에 실은 뒤 수신단에서 파장별로 분리한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "다중화(Multiplexing)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 23
+}

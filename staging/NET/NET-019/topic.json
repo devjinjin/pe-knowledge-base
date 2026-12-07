@@ -1,0 +1,99 @@
+{
+  "id": "NET-019",
+  "sourceId": "NET-019",
+  "domain": "NET",
+  "title": "CSMA/CA",
+  "english": "Carrier Sense Multiple Access with Collision Avoidance",
+  "definition": "무선 LAN에서 송신 전 채널 감지와 랜덤 백오프로 충돌 가능성을 줄이고 ACK로 전달 여부를 확인한다.",
+  "sourceDefinition": "무선 LAN에서 송신 전 채널 감지와 랜덤 백오프로 충돌 가능성을 줄이고 ACK로 전달 여부를 확인한다.",
+  "background": "물리·가상 채널 확인",
+  "purpose": "ACK 또는 재시도",
+  "summary": "채널이 다시 사용 중이면 백오프 계수를 멈췄다가 유휴 조건을 만족한 뒤 이어서 감소시킨다.",
+  "keywords": [
+    "감지",
+    "경쟁",
+    "전송",
+    "판단"
+  ],
+  "diagrams": [
+    {
+      "title": "CSMA/CA 구성도",
+      "file": "architecture.svg",
+      "alt": "감지 ? 경쟁 / 경쟁 ? 전송 / 전송 ? 판단 / ACK 실패 시 백오프 후 재시도 · 채널이 사용 중이면 계수 정지 / 채널이 다시 사용 중이면 백오프 계수를 멈췄다가 유휴 조건을 만족한 뒤 이어서 감소시킨다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "감지",
+      "description": "물리·가상 채널 확인"
+    },
+    {
+      "category": "02",
+      "element": "경쟁",
+      "description": "백오프·매체 점유 확인"
+    },
+    {
+      "category": "03",
+      "element": "전송",
+      "description": "프레임과 필요 시 RTS/CTS"
+    },
+    {
+      "category": "04",
+      "element": "판단",
+      "description": "ACK 또는 재시도"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CA",
+        "CD"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "송신 전에 충돌 가능성 완화",
+          "송신 중 발생한 충돌을 감지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "송신 전에 충돌 가능성 완화"
+  ],
+  "limitations": [
+    "숨은 단말, 간섭 및 ACK 손실은 여전히 발생할 수 있다."
+  ],
+  "mnemonic": "감경전판",
+  "mnemonicDetail": [
+    "감지",
+    "경쟁",
+    "전송",
+    "판단"
+  ],
+  "drawingSteps": [
+    "감지 ? 경쟁",
+    "경쟁 ? 전송",
+    "전송 ? 판단",
+    "ACK 실패 시 백오프 후 재시도 · 채널이 사용 중이면 계수 정지",
+    "채널이 다시 사용 중이면 백오프 계수를 멈췄다가 유휴 조건을 만족한 뒤 이어서 감소시킨다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "CSMA/CA",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 19
+}

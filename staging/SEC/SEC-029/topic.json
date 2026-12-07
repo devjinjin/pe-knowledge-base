@@ -1,0 +1,97 @@
+{
+  "id": "SEC-029",
+  "sourceId": "SEC-029",
+  "domain": "SEC",
+  "title": "SSRF(Server-Side Request Forgery)",
+  "english": "Server-Side Request Forgery",
+  "definition": "사용자 영향 아래 서버의 외부 요청이 허용되지 않은 목적지에 도달하도록 유도되는 위험.",
+  "sourceDefinition": "사용자 영향 아래 서버의 외부 요청이 허용되지 않은 목적지에 도달하도록 유도되는 위험.",
+  "background": "필요한 대상만 접수",
+  "purpose": "위반 요청 추적",
+  "summary": "사용자 URL을 읽는 기능은 제품이 허용하는 대상을 좁히고 주소 해석·재지정 후에도 대상 정책을 재검사한다.",
+  "keywords": [
+    "업무 요청",
+    "대상 검증",
+    "네트워크 통제",
+    "거절·기록"
+  ],
+  "diagrams": [
+    {
+      "title": "SSRF(Server-Side Request Forgery) 구성도",
+      "file": "architecture.svg",
+      "alt": "요청 대상의 정책 검증 / 허용 시 송신 경계 통과 및 응답 / 불일치 시 호출 없이 차단·기록 / 재지정이 있으면 새 대상에 같은 조건 적용 / 사용자 URL을 읽는 기능은 제품이 허용하는 대상을 좁히고 주소 해석·재지정 후에도 대상 정책을 재검사한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "업무 요청",
+      "description": "필요한 대상만 접수"
+    },
+    {
+      "category": "02",
+      "element": "대상 검증",
+      "description": "허용 도메인·프로토콜"
+    },
+    {
+      "category": "03",
+      "element": "네트워크 통제",
+      "description": "내부 접근과 송신 제한"
+    },
+    {
+      "category": "04",
+      "element": "거절·기록",
+      "description": "위반 요청 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "입력 검증",
+        "송신 제어"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "업무상 허용 대상을 확인",
+          "실행 환경에서 실제 접근을 제한"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "업무상 허용 대상을 확인"
+  ],
+  "limitations": [
+    "입력 검사만으로 주소 해석이나 재지정 뒤 경로를 모두 보호하기 어렵다."
+  ],
+  "mnemonic": "업대네거",
+  "mnemonicDetail": [
+    "업무 요청",
+    "대상 검증",
+    "네트워크 통제",
+    "거절·기록"
+  ],
+  "drawingSteps": [
+    "요청 대상의 정책 검증",
+    "허용 시 송신 경계 통과 및 응답",
+    "불일치 시 호출 없이 차단·기록",
+    "재지정이 있으면 새 대상에 같은 조건 적용",
+    "사용자 URL을 읽는 기능은 제품이 허용하는 대상을 좁히고 주소 해석·재지정 후에도 대상 정책을 재검사한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "SSRF(Server-Side Request Forgery)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

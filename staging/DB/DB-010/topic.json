@@ -1,0 +1,97 @@
+{
+  "id": "DB-010",
+  "sourceId": "DB-010",
+  "domain": "DB",
+  "title": "암스트롱 공리",
+  "english": "Armstrong’s Axioms",
+  "definition": "주어진 함수적 종속성에서 새 종속성을 건전하고 완전하게 도출하는 추론 규칙.",
+  "sourceDefinition": "주어진 함수적 종속성에서 새 종속성을 건전하고 완전하게 도출하는 추론 규칙.",
+  "background": "업무 종속 집합",
+  "purpose": "X→Z와 속성 폐포",
+  "summary": "X→Y와 Y→Z가 주어지면 이행으로 X→Z를 얻는다. X→Y의 양변에 W를 추가하면 XW→YW가 성립한다.",
+  "keywords": [
+    "주어진 FD",
+    "반사·증강",
+    "이행",
+    "도출"
+  ],
+  "diagrams": [
+    {
+      "title": "암스트롱 공리 구성도",
+      "file": "architecture.svg",
+      "alt": "주어진 FD ? 반사·증강 / 주어진 FD ? 이행 / 반사·증강 ? 도출 / 이행 ? 도출 / 따라 해 보는 예: X→Y와 Y→Z가 주어지면 이행으로 X→Z를 얻는다. X→Y의 양변에 W를 추가하면 XW→YW가 성립한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "주어진 FD",
+      "description": "업무 종속 집합"
+    },
+    {
+      "category": "02",
+      "element": "반사·증강",
+      "description": "부분집합과 공통 속성"
+    },
+    {
+      "category": "03",
+      "element": "이행",
+      "description": "X→Y, Y→Z"
+    },
+    {
+      "category": "04",
+      "element": "도출",
+      "description": "X→Z와 속성 폐포"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "반사",
+        "증강"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "Y⊆X이면 X→Y",
+          "X→Y이면 XW→YW"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "Y⊆X이면 X→Y"
+  ],
+  "limitations": [
+    "증강은 양변에 같은 속성을 붙인다. 원래 규칙의 방향을 뒤집을 수는 없다."
+  ],
+  "mnemonic": "주반이도",
+  "mnemonicDetail": [
+    "주어진 FD",
+    "반사·증강",
+    "이행",
+    "도출"
+  ],
+  "drawingSteps": [
+    "주어진 FD ? 반사·증강",
+    "주어진 FD ? 이행",
+    "반사·증강 ? 도출",
+    "이행 ? 도출",
+    "X→Y와 Y→Z가 주어지면 이행으로 X→Z를 얻는다. X→Y의 양변에 W를 추가하면 XW→YW가 성립한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "암스트롱 공리",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

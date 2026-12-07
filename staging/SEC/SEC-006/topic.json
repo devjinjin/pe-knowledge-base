@@ -1,0 +1,96 @@
+{
+  "id": "SEC-006",
+  "sourceId": "SEC-006",
+  "domain": "SEC",
+  "title": "디피-헬만 알고리즘",
+  "english": "Diffie–Hellman Key Agreement",
+  "definition": "당사자가 공개 값을 교환해 공통 비밀을 합의하고 이를 세션 키 도출에 사용하는 기법.",
+  "sourceDefinition": "당사자가 공개 값을 교환해 공통 비밀을 합의하고 이를 세션 키 도출에 사용하는 기법.",
+  "background": "자신의 비밀값과 공개값",
+  "purpose": "공유 비밀을 세션 키로 도출",
+  "summary": "TLS에서 인증된 임시 DH 계열 합의는 통신 당사자를 확인하고 세션별 키를 도출하는 데 쓰인다.",
+  "keywords": [
+    "당사자 A",
+    "당사자 B",
+    "합의",
+    "KDF"
+  ],
+  "diagrams": [
+    {
+      "title": "디피-헬만 알고리즘 구성도",
+      "file": "architecture.svg",
+      "alt": "양쪽은 개인값을 보관하고 공개값만 교환 / 각자의 개인값과 상대 공개값으로 동일 공유값 계산 / 공유값에서 KDF로 세션 키 유도 / TLS에서 인증된 임시 DH 계열 합의는 통신 당사자를 확인하고 세션별 키를 도출하는 데 쓰인다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "당사자 A",
+      "description": "자신의 비밀값과 공개값"
+    },
+    {
+      "category": "02",
+      "element": "당사자 B",
+      "description": "자신의 비밀값과 공개값"
+    },
+    {
+      "category": "03",
+      "element": "합의",
+      "description": "상대 공개값과 자신의 비밀값 사용"
+    },
+    {
+      "category": "04",
+      "element": "KDF",
+      "description": "공유 비밀을 세션 키로 도출"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "DH",
+        "디지털 서명"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "키 합의",
+          "상대와 교환 문맥 인증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "키 합의"
+  ],
+  "limitations": [
+    "기본 DH만 쓰면 상대를 인증하지 못한다. 공개 값 검증과 적합한 그룹·프로토콜이 필요하다."
+  ],
+  "mnemonic": "당당합K",
+  "mnemonicDetail": [
+    "당사자 A",
+    "당사자 B",
+    "합의",
+    "KDF"
+  ],
+  "drawingSteps": [
+    "양쪽은 개인값을 보관하고 공개값만 교환",
+    "각자의 개인값과 상대 공개값으로 동일 공유값 계산",
+    "공유값에서 KDF로 세션 키 유도",
+    "TLS에서 인증된 임시 DH 계열 합의는 통신 당사자를 확인하고 세션별 키를 도출하는 데 쓰인다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "디피-헬만 알고리즘",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

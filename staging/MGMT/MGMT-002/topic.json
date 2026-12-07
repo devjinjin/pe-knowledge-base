@@ -1,0 +1,117 @@
+{
+  "id": "MGMT-002",
+  "sourceId": "MGMT-002",
+  "domain": "MGMT",
+  "title": "ITIL",
+  "english": "ITIL Framework",
+  "definition": "디지털 제품과 서비스의 가치 창출을 위해 조직 운영과 서비스 관리 관행을 안내하는 프레임워크다. PeopleCert는 Version 5를 단계적으로 출시하고 있다.",
+  "sourceDefinition": "디지털 제품과 서비스의 가치 창출을 위해 조직 운영과 서비스 관리 관행을 안내하는 프레임워크다. PeopleCert는 Version 5를 단계적으로 출시하고 있다.",
+  "background": "이해관계자 수요와 결과",
+  "purpose": "성과를 관측하고 환류",
+  "summary": "반복 장애를 신속히 복구하는 활동과 원인 제거 활동을 연결하고, 사용자 영향이 실제로 줄었는지 확인한다.",
+  "keywords": [
+    "가치",
+    "관리 관행",
+    "제품·서비스",
+    "개선"
+  ],
+  "diagrams": [
+    {
+      "title": "ITIL 구성도",
+      "file": "architecture.svg",
+      "alt": "제품·서비스 관행이 수요를 성과로 전환 / 수요와 기회 → 제품·서비스 설계 / 운영·지원 관행 / 제품·서비스 설계와 운영·지원 관행 → 가치 측정 → 개선 투자 / 수요와 기회 — 고객이 원하는 결과 식별 / 제품·서비스 설계 — 가치·경험·제공 방식 결정 / 운영·지원 관행 — 변경·장애·요청의 영향 통제 / 가치 측정 — 서비스 성과와 이용 경험 검토 / 개선 투자 — 증거로 다음 변경 우선화 / PeopleCert Version 5의 제품·서비스 통합 관점을 학습용으로 재구성했다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "가치",
+      "description": "이해관계자 수요와 결과"
+    },
+    {
+      "category": "02",
+      "element": "관리 관행",
+      "description": "운영·지원·변경"
+    },
+    {
+      "category": "03",
+      "element": "제품·서비스",
+      "description": "수명주기 연계"
+    },
+    {
+      "category": "04",
+      "element": "개선",
+      "description": "성과를 관측하고 환류"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ITIL",
+        "ISO/IEC 20000-1"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "서비스 관리의 좋은 관행",
+          "서비스 관리체계 요구사항"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "서비스 관리의 좋은 관행"
+  ],
+  "limitations": [
+    "Version 5 안내와 ITIL 4의 모델·용어를 판본별로 확인해 인용한다."
+  ],
+  "mnemonic": "가관제개",
+  "mnemonicDetail": [
+    "가치",
+    "관리 관행",
+    "제품·서비스",
+    "개선"
+  ],
+  "drawingSteps": [
+    "제품·서비스 관행이 수요를 성과로 전환",
+    "수요와 기회 → 제품·서비스 설계 / 운영·지원 관행",
+    "제품·서비스 설계와 운영·지원 관행 → 가치 측정 → 개선 투자",
+    "수요와 기회 — 고객이 원하는 결과 식별",
+    "제품·서비스 설계 — 가치·경험·제공 방식 결정",
+    "운영·지원 관행 — 변경·장애·요청의 영향 통제",
+    "가치 측정 — 서비스 성과와 이용 경험 검토",
+    "개선 투자 — 증거로 다음 변경 우선화",
+    "PeopleCert Version 5의 제품·서비스 통합 관점을 학습용으로 재구성했다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "ITIL",
+      "type": "user-request"
+    },
+    {
+      "title": "PeopleCert ITIL (Version 5)",
+      "url": "https://www.peoplecert.org/itil-version-5-explained",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "ITSM",
+    "SLM"
+  ],
+  "relatedSourceIds": [
+    "MGMT-003",
+    "MGMT-004"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: PeopleCert ITIL Version 5 소개. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 2
+}

@@ -1,0 +1,99 @@
+{
+  "id": "PM-026",
+  "sourceId": "PM-026",
+  "domain": "PM",
+  "title": "감리/PMO 비교표",
+  "english": "IS Audit and Project Management Office",
+  "definition": "정보시스템 감리는 사업 산출물과 수행의 객관적 검토를, PMO는 발주·수행 조직의 사업 관리 지원과 통합 조정을 담당한다.",
+  "sourceDefinition": "정보시스템 감리는 사업 산출물과 수행의 객관적 검토를, PMO는 발주·수행 조직의 사업 관리 지원과 통합 조정을 담당한다.",
+  "background": "일정·품질·산출물 기준",
+  "purpose": "근거와 개선 요구 추적",
+  "summary": "PMO가 이행 일정과 위험을 추적하고 감리인은 의뢰 범위대로 증거를 검토해 보완 의견을 제시한다.",
+  "keywords": [
+    "사업",
+    "감리",
+    "PMO",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "감리/PMO 비교표 구성도",
+      "file": "architecture.svg",
+      "alt": "사업 ? 감리 / 사업 ? PMO / 감리 ? 환류 / PMO ? 환류 / 적용 예시: PMO가 이행 일정과 위험을 추적하고 감리인은 의뢰 범위대로 증거를 검토해 보완 의견을 제시한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사업",
+      "description": "일정·품질·산출물 기준"
+    },
+    {
+      "category": "02",
+      "element": "감리",
+      "description": "독립 관점 검토와 시정"
+    },
+    {
+      "category": "03",
+      "element": "PMO",
+      "description": "계획·진척·위험 조정"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "근거와 개선 요구 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "감리",
+        "PMO"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "독립 평가와 시정 요구",
+          "프로젝트 운영의 관리 지원"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "독립 평가와 시정 요구"
+  ],
+  "limitations": [
+    "공공 사업의 구체적 범위와 역할 분리는 계약·관련 지침을 확인한다."
+  ],
+  "mnemonic": "사감P환",
+  "mnemonicDetail": [
+    "사업",
+    "감리",
+    "PMO",
+    "환류"
+  ],
+  "drawingSteps": [
+    "사업 ? 감리",
+    "사업 ? PMO",
+    "감리 ? 환류",
+    "PMO ? 환류",
+    "PMO가 이행 일정과 위험을 추적하고 감리인은 의뢰 범위대로 증거를 검토해 보완 의견을 제시한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "감리/PMO 비교표",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 26
+}

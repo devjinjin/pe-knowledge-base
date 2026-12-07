@@ -1,0 +1,99 @@
+{
+  "id": "PM-030",
+  "sourceId": "PM-030",
+  "domain": "PM",
+  "title": "XP (eXtreme Programming)",
+  "english": "Extreme Programming",
+  "definition": "짧은 피드백과 기술 실천으로 변화에 대응하고 제품 품질을 유지하는 애자일 개발 방법이다.",
+  "sourceDefinition": "짧은 피드백과 기술 실천으로 변화에 대응하고 제품 품질을 유지하는 애자일 개발 방법이다.",
+  "background": "작은 스토리와 기준 합의",
+  "purpose": "작은 릴리스와 피드백",
+  "summary": "짧은 인수 기준의 기능을 테스트로 표현하고 작은 변경을 통합한 뒤 고객 피드백을 적용한다.",
+  "keywords": [
+    "요구",
+    "개발",
+    "통합",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "XP (eXtreme Programming) 구성도",
+      "file": "architecture.svg",
+      "alt": "요구 ? 개발 / 개발 ? 통합 / 통합 ? 검증 / 고객 피드백을 다음 스토리·테스트에 반영 / 짧은 인수 기준의 기능을 테스트로 표현하고 작은 변경을 통합한 뒤 고객 피드백을 적용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구",
+      "description": "작은 스토리와 기준 합의"
+    },
+    {
+      "category": "02",
+      "element": "개발",
+      "description": "테스트 우선·짝 프로그래밍"
+    },
+    {
+      "category": "03",
+      "element": "통합",
+      "description": "지속적 통합·리팩터링"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "작은 릴리스와 피드백"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Scrum",
+        "XP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "경험적 제품 관리 프레임워크",
+          "소프트웨어 개발 실천을 강조"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "경험적 제품 관리 프레임워크"
+  ],
+  "limitations": [
+    "자동화 테스트 기반과 지속 가능한 속도를 확보해야 실천 부담을 관리할 수 있다."
+  ],
+  "mnemonic": "요개통검",
+  "mnemonicDetail": [
+    "요구",
+    "개발",
+    "통합",
+    "검증"
+  ],
+  "drawingSteps": [
+    "요구 ? 개발",
+    "개발 ? 통합",
+    "통합 ? 검증",
+    "고객 피드백을 다음 스토리·테스트에 반영",
+    "짧은 인수 기준의 기능을 테스트로 표현하고 작은 변경을 통합한 뒤 고객 피드백을 적용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "XP (eXtreme Programming)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 30
+}

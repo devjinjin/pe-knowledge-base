@@ -1,0 +1,103 @@
+{
+  "id": "SEC-034",
+  "sourceId": "SEC-034",
+  "domain": "SEC",
+  "title": "PbD 인증제도",
+  "english": "Privacy by Design Certification",
+  "definition": "제품·솔루션에 개인정보보호 중심 설계가 구현됐는지 평가하는 인증 제도.",
+  "sourceDefinition": "제품·솔루션에 개인정보보호 중심 설계가 구현됐는지 평가하는 인증 제도.",
+  "background": "제품과 개인정보 기능",
+  "purpose": "평가 범위 내 인증",
+  "summary": "개인정보위의 2026년 공개 모집은 IT 제품과 업무 솔루션을 대상으로 한 시범인증을 안내했다.",
+  "keywords": [
+    "신청 범위",
+    "평가",
+    "보완",
+    "판정"
+  ],
+  "diagrams": [
+    {
+      "title": "PbD 인증제도 구성도",
+      "file": "architecture.svg",
+      "alt": "신청 범위 ? 평가 / 평가 ? 보완 / 보완 ? 판정 / 적용 예시: 개인정보위의 2026년 공개 모집은 IT 제품과 업무 솔루션을 대상으로 한 시범인증을 안내했다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "신청 범위",
+      "description": "제품과 개인정보 기능"
+    },
+    {
+      "category": "02",
+      "element": "평가",
+      "description": "설계·작동 증거"
+    },
+    {
+      "category": "03",
+      "element": "보완",
+      "description": "발견 사항 수정·확인"
+    },
+    {
+      "category": "04",
+      "element": "판정",
+      "description": "평가 범위 내 인증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "PbD",
+        "PbD 인증"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "개인정보 보호의 설계 원칙",
+          "제품이나 솔루션에 적용한 증거 평가"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "개인정보 보호의 설계 원칙"
+  ],
+  "limitations": [
+    "대상·평가 항목·법제화 여부는 해당 연도의 공식 공고를 확인한다."
+  ],
+  "mnemonic": "신평보판",
+  "mnemonicDetail": [
+    "신청 범위",
+    "평가",
+    "보완",
+    "판정"
+  ],
+  "drawingSteps": [
+    "신청 범위 ? 평가",
+    "평가 ? 보완",
+    "보완 ? 판정",
+    "개인정보위의 2026년 공개 모집은 IT 제품과 업무 솔루션을 대상으로 한 시범인증을 안내했다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "PbD 인증제도",
+      "type": "user-request"
+    },
+    {
+      "title": "개인정보보호위원회 PbD 시범인증",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12135",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

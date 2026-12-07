@@ -1,0 +1,96 @@
+{
+  "id": "SEC-024",
+  "sourceId": "SEC-024",
+  "domain": "SEC",
+  "title": "DRDoS",
+  "english": "Distributed Reflection Denial of Service",
+  "definition": "여러 반사 서버의 응답이 한 피해 주소로 집중되는 분산 서비스 거부 유형.",
+  "sourceDefinition": "여러 반사 서버의 응답이 한 피해 주소로 집중되는 분산 서비스 거부 유형.",
+  "background": "예상 밖 트래픽",
+  "purpose": "정상 요청과 분리",
+  "summary": "서버의 요청 기록과 일치하지 않는 다량의 외부 응답이 보이면 회선 사업자와 함께 정상 트래픽을 보존하며 완화한다.",
+  "keywords": [
+    "외부 반사 응답",
+    "피해 지점",
+    "방어",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "DRDoS 구성도",
+      "file": "architecture.svg",
+      "alt": "외부 반사 응답 ? 피해 지점 / 피해 지점 ? 방어 / 방어 ? 검증 / 적용 예시: 서버의 요청 기록과 일치하지 않는 다량의 외부 응답이 보이면 회선 사업자와 함께 정상 트래픽을 보존하며 완화한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "외부 반사 응답",
+      "description": "예상 밖 트래픽"
+    },
+    {
+      "category": "02",
+      "element": "피해 지점",
+      "description": "회선·자원 압박"
+    },
+    {
+      "category": "03",
+      "element": "방어",
+      "description": "상단 필터·위조 출발지 차단"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "정상 요청과 분리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "직접 DDoS",
+        "DRDoS"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "발신지가 피해자에게 직접 송신",
+          "중간 서버의 응답이 피해자에게 집중"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "발신지가 피해자에게 직접 송신"
+  ],
+  "limitations": [
+    "피해지 가까이에서만 필터링하면 이미 회선이 포화될 수 있다."
+  ],
+  "mnemonic": "외피방검",
+  "mnemonicDetail": [
+    "외부 반사 응답",
+    "피해 지점",
+    "방어",
+    "검증"
+  ],
+  "drawingSteps": [
+    "외부 반사 응답 ? 피해 지점",
+    "피해 지점 ? 방어",
+    "방어 ? 검증",
+    "서버의 요청 기록과 일치하지 않는 다량의 외부 응답이 보이면 회선 사업자와 함께 정상 트래픽을 보존하며 완화한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "DRDoS",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

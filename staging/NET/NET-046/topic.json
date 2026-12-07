@@ -1,0 +1,105 @@
+{
+  "id": "NET-046",
+  "sourceId": "NET-046",
+  "domain": "NET",
+  "title": "무선 충전 기술",
+  "english": "Wireless Power Transfer",
+  "definition": "송신기와 수신기 사이의 전자기 결합으로 에너지를 전달하고 수신단에서 정류·전력 제어로 배터리를 충전한다.",
+  "sourceDefinition": "송신기와 수신기 사이의 전자기 결합으로 에너지를 전달하고 수신단에서 정류·전력 제어로 배터리를 충전한다.",
+  "background": "코일 구동과 전력 협상",
+  "purpose": "온도·이물과 전력 한도",
+  "summary": "Qi 계열 충전기는 정렬 상태를 확인하고 금속 이물이나 과열이 감지되면 출력을 낮추거나 정지한다.",
+  "keywords": [
+    "송신",
+    "결합",
+    "수신",
+    "보호"
+  ],
+  "diagrams": [
+    {
+      "title": "무선 충전 기술 구성도",
+      "file": "architecture.svg",
+      "alt": "송신 ? 결합 / 결합 ? 수신 / 수신 ? 보호 / 적용 예시: Qi 계열 충전기는 정렬 상태를 확인하고 금속 이물이나 과열이 감지되면 출력을 낮추거나 정지한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "송신",
+      "description": "코일 구동과 전력 협상"
+    },
+    {
+      "category": "02",
+      "element": "결합",
+      "description": "유도·공진으로 에너지 전달"
+    },
+    {
+      "category": "03",
+      "element": "수신",
+      "description": "정류와 충전 제어"
+    },
+    {
+      "category": "04",
+      "element": "보호",
+      "description": "온도·이물과 전력 한도"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "유도 방식",
+        "공진 방식"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "근접한 코일 결합 중심",
+          "공진 조건을 활용해 결합"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "근접한 코일 결합 중심"
+  ],
+  "limitations": [
+    "거리·정렬·부하에 따라 효율이 달라지며 기기와 충전기의 호환성이 필요하다."
+  ],
+  "mnemonic": "송결수보",
+  "mnemonicDetail": [
+    "송신",
+    "결합",
+    "수신",
+    "보호"
+  ],
+  "drawingSteps": [
+    "송신 ? 결합",
+    "결합 ? 수신",
+    "수신 ? 보호",
+    "Qi 계열 충전기는 정렬 상태를 확인하고 금속 이물이나 과열이 감지되면 출력을 낮추거나 정지한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "무선 충전 기술",
+      "type": "user-request"
+    },
+    {
+      "title": "Wireless Power Consortium",
+      "url": "https://www.wirelesspowerconsortium.com/standards/qi-wireless-charging/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 46
+}

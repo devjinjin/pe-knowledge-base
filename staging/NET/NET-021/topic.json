@@ -1,0 +1,98 @@
+{
+  "id": "NET-021",
+  "sourceId": "NET-021",
+  "domain": "NET",
+  "title": "해밍코드(Hamming code)",
+  "english": "Hamming Code",
+  "definition": "서로 다른 비트 위치 조합을 검사하는 패리티를 사용해 신드롬으로 단일 비트 오류 위치를 찾는다.",
+  "sourceDefinition": "서로 다른 비트 위치 조합을 검사하는 패리티를 사용해 신드롬으로 단일 비트 오류 위치를 찾는다.",
+  "background": "1·2·4 위치에 패리티",
+  "purpose": "단일 오류 가정에서 반전",
+  "summary": "짝수 패리티 해밍(7,4)에서 검사 결과가 이진수 101이면 단일 오류 가정하에 5번 비트를 반전한다.",
+  "keywords": [
+    "배치",
+    "부호화",
+    "검사",
+    "정정"
+  ],
+  "diagrams": [
+    {
+      "title": "해밍코드(Hamming code) 구성도",
+      "file": "architecture.svg",
+      "alt": "배치 ? 부호화 / 부호화 ? 검사 / 검사 ? 정정 / 적용 예시: 짝수 패리티 해밍(7,4)에서 검사 결과가 이진수 101이면 단일 오류 가정하에 5번 비트를 반전한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "배치",
+      "description": "1·2·4 위치에 패리티"
+    },
+    {
+      "category": "02",
+      "element": "부호화",
+      "description": "각 검사 집합의 패리티"
+    },
+    {
+      "category": "03",
+      "element": "검사",
+      "description": "수신값에서 신드롬 계산"
+    },
+    {
+      "category": "04",
+      "element": "정정",
+      "description": "단일 오류 가정에서 반전"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "기본 해밍",
+        "확장 해밍"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "단일 비트 오류 정정",
+          "전체 패리티로 SECDED 지원"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "단일 비트 오류 정정"
+  ],
+  "limitations": [
+    "기본 해밍에서 다중 오류를 단일 오류로 잘못 정정할 수 있다."
+  ],
+  "mnemonic": "배부검정",
+  "mnemonicDetail": [
+    "배치",
+    "부호화",
+    "검사",
+    "정정"
+  ],
+  "drawingSteps": [
+    "배치 ? 부호화",
+    "부호화 ? 검사",
+    "검사 ? 정정",
+    "짝수 패리티 해밍(7,4)에서 검사 결과가 이진수 101이면 단일 오류 가정하에 5번 비트를 반전한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "해밍코드(Hamming code)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 21
+}

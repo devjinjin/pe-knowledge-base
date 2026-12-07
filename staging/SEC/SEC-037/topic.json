@@ -1,0 +1,103 @@
+{
+  "id": "SEC-037",
+  "sourceId": "SEC-037",
+  "domain": "SEC",
+  "title": "Secure Software Development Framework(SSDF)",
+  "english": "NIST SSDF",
+  "definition": "소프트웨어 생명주기에 적용할 보안 개발 실천 항목을 정리한 NIST 프레임워크.",
+  "sourceDefinition": "소프트웨어 생명주기에 적용할 보안 개발 실천 항목을 정리한 NIST 프레임워크.",
+  "background": "조직 준비",
+  "purpose": "취약점 대응",
+  "summary": "공식 목록에서 SSDF 1.1은 최종본이고 1.2는 초안으로 확인된다. 배포물 무결성과 취약점 대응 증거를 실천 항목에 연결할 수 있다.",
+  "keywords": [
+    "PO",
+    "PS",
+    "PW",
+    "RV"
+  ],
+  "diagrams": [
+    {
+      "title": "Secure Software Development Framework(SSDF) 구성도",
+      "file": "architecture.svg",
+      "alt": "PO ? PS / PS ? PW / PW ? RV / 적용 예시: 공식 목록에서 SSDF 1.1은 최종본이고 1.2는 초안으로 확인된다. 배포물 무결성과 취약점 대응 증거를 실천 항목에 연결할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "PO",
+      "description": "조직 준비"
+    },
+    {
+      "category": "02",
+      "element": "PS",
+      "description": "소프트웨어 보호"
+    },
+    {
+      "category": "03",
+      "element": "PW",
+      "description": "안전한 소프트웨어 생산"
+    },
+    {
+      "category": "04",
+      "element": "RV",
+      "description": "취약점 대응"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SSDF",
+        "DevSecOps"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "안전한 개발 실천 지침",
+          "개발·운영에 통제를 연결하는 운영 접근"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "안전한 개발 실천 지침"
+  ],
+  "limitations": [
+    "문서의 발행 상태와 조직의 적용 범위를 구분하고 표준만으로 인증을 주장하지 않는다."
+  ],
+  "mnemonic": "PPPR",
+  "mnemonicDetail": [
+    "PO",
+    "PS",
+    "PW",
+    "RV"
+  ],
+  "drawingSteps": [
+    "PO ? PS",
+    "PS ? PW",
+    "PW ? RV",
+    "공식 목록에서 SSDF 1.1은 최종본이고 1.2는 초안으로 확인된다. 배포물 무결성과 취약점 대응 증거를 실천 항목에 연결할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "Secure Software Development Framework(SSDF)",
+      "type": "user-request"
+    },
+    {
+      "title": "NIST SSDF 발행 목록",
+      "url": "https://csrc.nist.gov/Projects/ssdf/publications",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "DB-026",
+  "sourceId": "DB-026",
+  "domain": "DB",
+  "title": "NewSQL",
+  "english": "NewSQL",
+  "definition": "관계형 SQL·트랜잭션을 유지하면서 분산 환경에서 수평 확장을 지향하는 DB 계열.",
+  "sourceDefinition": "관계형 SQL·트랜잭션을 유지하면서 분산 환경에서 수평 확장을 지향하는 DB 계열.",
+  "background": "관계·거래 유지",
+  "purpose": "결과 병합·확정",
+  "summary": "여러 노드에서 주문 데이터를 처리하면서 SQL과 다중 행 트랜잭션을 제공하는 시스템을 예로 들 수 있다.",
+  "keywords": [
+    "SQL 요청",
+    "분산 계획",
+    "복제·합의",
+    "응답"
+  ],
+  "diagrams": [
+    {
+      "title": "NewSQL 구성도",
+      "file": "architecture.svg",
+      "alt": "SQL 요청 ? 분산 계획 / 분산 계획 ? 복제·합의 / 복제·합의 ? 응답 / 따라 해 보는 예: 여러 노드에서 주문 데이터를 처리하면서 SQL과 다중 행 트랜잭션을 제공하는 시스템을 예로 들 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "SQL 요청",
+      "description": "관계·거래 유지"
+    },
+    {
+      "category": "02",
+      "element": "분산 계획",
+      "description": "노드별 연산"
+    },
+    {
+      "category": "03",
+      "element": "복제·합의",
+      "description": "내구성과 가용성"
+    },
+    {
+      "category": "04",
+      "element": "응답",
+      "description": "결과 병합·확정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "NewSQL",
+        "전통 단일 노드 RDBMS"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "분산 확장과 관계형 계약",
+          "한 인스턴스 중심 처리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분산 확장과 관계형 계약"
+  ],
+  "limitations": [
+    "광역 네트워크 합의와 교차 샤드 쓰기에 지연 비용이 따른다."
+  ],
+  "mnemonic": "S분복응",
+  "mnemonicDetail": [
+    "SQL 요청",
+    "분산 계획",
+    "복제·합의",
+    "응답"
+  ],
+  "drawingSteps": [
+    "SQL 요청 ? 분산 계획",
+    "분산 계획 ? 복제·합의",
+    "복제·합의 ? 응답",
+    "여러 노드에서 주문 데이터를 처리하면서 SQL과 다중 행 트랜잭션을 제공하는 시스템을 예로 들 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "NewSQL",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

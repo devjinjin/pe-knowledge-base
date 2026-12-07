@@ -1,0 +1,106 @@
+{
+  "id": "NET-039",
+  "sourceId": "NET-039",
+  "domain": "NET",
+  "title": "ISAC(Integrated Sensing and Communication)",
+  "english": "Integrated Sensing and Communication",
+  "definition": "통신과 감지 기능이 파형·스펙트럼·장비를 공유하거나 연동해 데이터 전송과 주변 상태 측정을 함께 지원한다.",
+  "sourceDefinition": "통신과 감지 기능이 파형·스펙트럼·장비를 공유하거나 연동해 데이터 전송과 주변 상태 측정을 함께 지원한다.",
+  "background": "공유 파형과 자원 할당",
+  "purpose": "목적별 결과와 지표 확인",
+  "summary": "기지국이 사용자 데이터를 전달하면서 반사 신호를 처리하여 주변 이동체의 거리를 추정하는 구성을 검토한다.",
+  "keywords": [
+    "신호",
+    "통신",
+    "센싱",
+    "융합"
+  ],
+  "diagrams": [
+    {
+      "title": "ISAC(Integrated Sensing and Communication) 구성도",
+      "file": "architecture.svg",
+      "alt": "신호 ? 통신 / 신호 ? 센싱 / 통신 ? 융합 / 센싱 ? 융합 / 적용 예시: 기지국이 사용자 데이터를 전달하면서 반사 신호를 처리하여 주변 이동체의 거리를 추정하는 구성을 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "신호",
+      "description": "공유 파형과 자원 할당"
+    },
+    {
+      "category": "02",
+      "element": "통신",
+      "description": "수신 데이터 복조"
+    },
+    {
+      "category": "03",
+      "element": "센싱",
+      "description": "반사 신호에서 특성 추정"
+    },
+    {
+      "category": "04",
+      "element": "융합",
+      "description": "목적별 결과와 지표 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "통신 성능",
+        "센싱 성능"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "처리량·오류율 등",
+          "탐지율·거리 분해능 등"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "처리량·오류율 등"
+  ],
+  "limitations": [
+    "통신과 센싱의 자원 경쟁, 클러터, 데이터 보호를 함께 평가한다."
+  ],
+  "mnemonic": "신통센융",
+  "mnemonicDetail": [
+    "신호",
+    "통신",
+    "센싱",
+    "융합"
+  ],
+  "drawingSteps": [
+    "신호 ? 통신",
+    "신호 ? 센싱",
+    "통신 ? 융합",
+    "센싱 ? 융합",
+    "기지국이 사용자 데이터를 전달하면서 반사 신호를 처리하여 주변 이동체의 거리를 추정하는 구성을 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "ISAC(Integrated Sensing and Communication)",
+      "type": "user-request"
+    },
+    {
+      "title": "ITU-R M.2160",
+      "url": "https://www.itu.int/rec/R-REC-M.2160/en",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 39
+}

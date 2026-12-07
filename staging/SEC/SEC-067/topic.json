@@ -1,0 +1,96 @@
+{
+  "id": "SEC-067",
+  "sourceId": "SEC-067",
+  "domain": "SEC",
+  "title": "오펜시브 AI",
+  "english": "Offensive AI",
+  "definition": "AI가 위협 행위를 보조하는 위험과 조직이 승인된 범위에서 방어 통제를 검증하는 활용을 함께 다룬다.",
+  "sourceDefinition": "AI가 위협 행위를 보조하는 위험과 조직이 승인된 범위에서 방어 통제를 검증하는 활용을 함께 다룬다.",
+  "background": "모델·도구 권한 목록화",
+  "purpose": "권한 경계·관측 강화",
+  "summary": "보안 담당자는 승인된 평가에서 AI 도구의 과도한 권한과 민감정보 접근 기록을 점검한다.",
+  "keywords": [
+    "자산",
+    "위협",
+    "검증",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "오펜시브 AI 구성도",
+      "file": "architecture.svg",
+      "alt": "자산 ? 위협 / 위협 ? 검증 / 검증 ? 대응 / 적용 예시: 보안 담당자는 승인된 평가에서 AI 도구의 과도한 권한과 민감정보 접근 기록을 점검한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "자산",
+      "description": "모델·도구 권한 목록화"
+    },
+    {
+      "category": "02",
+      "element": "위협",
+      "description": "자동화와 오용 경로 분류"
+    },
+    {
+      "category": "03",
+      "element": "검증",
+      "description": "통제된 방어 평가"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "권한 경계·관측 강화"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "위협 분석",
+        "방어 검증"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "잠재 오용 경로 조사",
+          "범위와 성공 기준에 따라 평가"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "잠재 오용 경로 조사"
+  ],
+  "limitations": [
+    "평가 근거와 운영 권한을 분리하고 결과의 재현성과 오탐을 점검한다."
+  ],
+  "mnemonic": "자위검대",
+  "mnemonicDetail": [
+    "자산",
+    "위협",
+    "검증",
+    "대응"
+  ],
+  "drawingSteps": [
+    "자산 ? 위협",
+    "위협 ? 검증",
+    "검증 ? 대응",
+    "보안 담당자는 승인된 평가에서 AI 도구의 과도한 권한과 민감정보 접근 기록을 점검한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "오펜시브 AI",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

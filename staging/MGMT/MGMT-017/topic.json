@@ -1,0 +1,112 @@
+{
+  "id": "MGMT-017",
+  "sourceId": "MGMT-017",
+  "domain": "MGMT",
+  "title": "가치사슬",
+  "english": "Value Chain",
+  "definition": "제품과 서비스의 가치를 만드는 주활동·지원활동과 그 연결을 분석해 원가 우위 또는 차별화 기회를 찾는다.",
+  "sourceDefinition": "제품과 서비스의 가치를 만드는 주활동·지원활동과 그 연결을 분석해 원가 우위 또는 차별화 기회를 찾는다.",
+  "background": "인프라·인사·기술·조달",
+  "purpose": "마진과 개선 지점 도출",
+  "summary": "반품 데이터를 서비스에서 생산으로 환류해 결함 원인을 개선하면 고객 경험과 품질비용을 같이 개선할 수 있다.",
+  "keywords": [
+    "지원활동",
+    "주활동",
+    "연결",
+    "판단"
+  ],
+  "diagrams": [
+    {
+      "title": "가치사슬 구성도",
+      "file": "architecture.svg",
+      "alt": "지원활동이 주활동 전반의 원가와 차별화를 지원 / 지원활동: 기업 인프라 · 인적자원관리 · 기술개발 · 조달 / 주활동: 입고 물류 → 운영·생산 → 출고 물류 → 마케팅·판매 → 서비스 / 지원활동이 모든 주활동에 기여하며, 활동 사이 연결과 가치 대비 총비용을 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "지원활동",
+      "description": "인프라·인사·기술·조달"
+    },
+    {
+      "category": "02",
+      "element": "주활동",
+      "description": "물류·운영·판매·서비스"
+    },
+    {
+      "category": "03",
+      "element": "연결",
+      "description": "활동 간 인계·비용 분석"
+    },
+    {
+      "category": "04",
+      "element": "판단",
+      "description": "마진과 개선 지점 도출"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "가치사슬",
+        "공급망"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "활동이 만드는 가치와 비용",
+          "조직 사이 공급·흐름 조정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "활동이 만드는 가치와 비용"
+  ],
+  "limitations": [
+    "산업 특성에 맞춰 활동 경계를 정의하고 전체 가치에 대한 영향을 검토한다."
+  ],
+  "mnemonic": "지주연판",
+  "mnemonicDetail": [
+    "지원활동",
+    "주활동",
+    "연결",
+    "판단"
+  ],
+  "drawingSteps": [
+    "지원활동이 주활동 전반의 원가와 차별화를 지원",
+    "지원활동: 기업 인프라 · 인적자원관리 · 기술개발 · 조달",
+    "주활동: 입고 물류 → 운영·생산 → 출고 물류 → 마케팅·판매 → 서비스",
+    "지원활동이 모든 주활동에 기여하며, 활동 사이 연결과 가치 대비 총비용을 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "가치사슬",
+      "type": "user-request"
+    },
+    {
+      "title": "Harvard Business School ISC — The Value Chain",
+      "url": "https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-value-chain.aspx",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "환경분석",
+    "BCG Matrix",
+    "Ansoff Matrix"
+  ],
+  "relatedSourceIds": [
+    "MGMT-016",
+    "MGMT-018",
+    "MGMT-019"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: Harvard Business School ISC — The Value Chain. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 17
+}

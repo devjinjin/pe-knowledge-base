@@ -1,0 +1,97 @@
+{
+  "id": "DB-043",
+  "sourceId": "DB-043",
+  "domain": "DB",
+  "title": "데이터 분석 준비도",
+  "english": "Analytics Readiness",
+  "definition": "조직이 분석을 시작하거나 확대하는 데 필요한 데이터·인력·환경·업무 조건의 구비 정도.",
+  "sourceDefinition": "조직이 분석을 시작하거나 확대하는 데 필요한 데이터·인력·환경·업무 조건의 구비 정도.",
+  "background": "분석 수요 정의",
+  "purpose": "우선 개선과제",
+  "summary": "로그가 충분해도 고객 식별자 정합성, 승인 권한이나 분석 인력이 없으면 고객 분석의 준비도가 낮을 수 있다.",
+  "keywords": [
+    "업무 목표",
+    "기반 상태",
+    "인력·조직",
+    "격차"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 분석 준비도 구성도",
+      "file": "architecture.svg",
+      "alt": "업무 목표 ? 기반 상태 / 업무 목표 ? 인력·조직 / 기반 상태 ? 격차 / 인력·조직 ? 격차 / 따라 해 보는 예: 로그가 충분해도 고객 식별자 정합성, 승인 권한이나 분석 인력이 없으면 고객 분석의 준비도가 낮을 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "업무 목표",
+      "description": "분석 수요 정의"
+    },
+    {
+      "category": "02",
+      "element": "기반 상태",
+      "description": "데이터·도구 접근"
+    },
+    {
+      "category": "03",
+      "element": "인력·조직",
+      "description": "역량과 책임"
+    },
+    {
+      "category": "04",
+      "element": "격차",
+      "description": "우선 개선과제"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "준비도",
+        "성숙도"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "시작에 필요한 조건의 상태",
+          "실제 운영 역량의 발전 수준"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "시작에 필요한 조건의 상태"
+  ],
+  "limitations": [
+    "점수는 평가표·평가 시점·업무 범위를 함께 제시해야 한다."
+  ],
+  "mnemonic": "업기인격",
+  "mnemonicDetail": [
+    "업무 목표",
+    "기반 상태",
+    "인력·조직",
+    "격차"
+  ],
+  "drawingSteps": [
+    "업무 목표 ? 기반 상태",
+    "업무 목표 ? 인력·조직",
+    "기반 상태 ? 격차",
+    "인력·조직 ? 격차",
+    "로그가 충분해도 고객 식별자 정합성, 승인 권한이나 분석 인력이 없으면 고객 분석의 준비도가 낮을 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터 분석 준비도",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

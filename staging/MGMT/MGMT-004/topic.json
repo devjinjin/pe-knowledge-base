@@ -1,0 +1,116 @@
+{
+  "id": "MGMT-004",
+  "sourceId": "MGMT-004",
+  "domain": "MGMT",
+  "title": "SLM",
+  "english": "Service Level Management",
+  "definition": "서비스 제공자와 이용자가 목표·측정 방법을 합의하고 서비스 실적과 개선을 관리한다.",
+  "sourceDefinition": "서비스 제공자와 이용자가 목표·측정 방법을 합의하고 서비스 실적과 개선을 관리한다.",
+  "background": "이용자 기대와 중요도",
+  "purpose": "미달 원인과 개선 합의",
+  "summary": "월 가용성 99.9%를 약속할 때 측정 대상, 제외 시간, 장애 시각과 통지 방법을 합의한다.",
+  "keywords": [
+    "요구",
+    "합의",
+    "측정",
+    "검토"
+  ],
+  "diagrams": [
+    {
+      "title": "SLM 구성도",
+      "file": "architecture.svg",
+      "alt": "서비스 목표와 실적을 반복해서 조정 / 고객 요구 — 가용성·응답·경험 기준 → 서비스 수준 합의 — SLA·목표·측정 창 설정 → 측정과 보고 — 실적·위반·제외 사유 → 검토 및 개선 — 차이 원인과 개선 책임 / 수요 또는 실적 변화 시 수준·측정 기준을 다시 합의 / 월 목표 99.9%는 장애의 집계 범위와 측정 주기를 함께 정해야 비교할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구",
+      "description": "이용자 기대와 중요도"
+    },
+    {
+      "category": "02",
+      "element": "합의",
+      "description": "SLA 목표·산식 명시"
+    },
+    {
+      "category": "03",
+      "element": "측정",
+      "description": "장애·응답·가용성 확인"
+    },
+    {
+      "category": "04",
+      "element": "검토",
+      "description": "미달 원인과 개선 합의"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SLA",
+        "SLO"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "이용자와 합의한 서비스 수준",
+          "가용성 같은 구체적 수준 목표"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "이용자와 합의한 서비스 수준"
+  ],
+  "limitations": [
+    "평균값이 꼬리 지연과 장애 집중을 숨길 수 있어 지표 정의와 자원 경계를 확인한다."
+  ],
+  "mnemonic": "요합측검",
+  "mnemonicDetail": [
+    "요구",
+    "합의",
+    "측정",
+    "검토"
+  ],
+  "drawingSteps": [
+    "서비스 목표와 실적을 반복해서 조정",
+    "고객 요구 — 가용성·응답·경험 기준 → 서비스 수준 합의 — SLA·목표·측정 창 설정 → 측정과 보고 — 실적·위반·제외 사유 → 검토 및 개선 — 차이 원인과 개선 책임",
+    "수요 또는 실적 변화 시 수준·측정 기준을 다시 합의",
+    "월 목표 99.9%는 장애의 집계 범위와 측정 주기를 함께 정해야 비교할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "SLM",
+      "type": "user-request"
+    },
+    {
+      "title": "행정기관 및 공공기관 정보시스템 안정성 고시",
+      "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000277792",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "PeopleCert ITIL Version 5 소개",
+      "url": "https://www.peoplecert.org/itil-version-5-explained",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "ITIL",
+    "ITSM"
+  ],
+  "relatedSourceIds": [
+    "MGMT-002",
+    "MGMT-003"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: 행정기관 및 공공기관 정보시스템 안정성 고시 / PeopleCert ITIL Version 5 소개. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 4
+}

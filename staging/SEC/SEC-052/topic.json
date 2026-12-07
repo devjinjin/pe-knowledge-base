@@ -1,0 +1,96 @@
+{
+  "id": "SEC-052",
+  "sourceId": "SEC-052",
+  "domain": "SEC",
+  "title": "디지털 워터마킹",
+  "english": "Digital Watermarking",
+  "definition": "디지털 콘텐츠에 사람이 보거나 검출기가 읽을 수 있는 표식을 넣어 저작권·출처 확인을 돕는 기술.",
+  "sourceDefinition": "디지털 콘텐츠에 사람이 보거나 검출기가 읽을 수 있는 표식을 넣어 저작권·출처 확인을 돕는 기술.",
+  "background": "표식의 목적 정의",
+  "purpose": "신뢰도와 오탐 검토",
+  "summary": "이미지에 제작자를 나타내는 표식을 넣고 압축 후에도 검출되는지 확인한다.",
+  "keywords": [
+    "원본",
+    "삽입",
+    "배포",
+    "검출"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 워터마킹 구성도",
+      "file": "architecture.svg",
+      "alt": "원본 ? 삽입 / 삽입 ? 배포 / 배포 ? 검출 / 적용 예시: 이미지에 제작자를 나타내는 표식을 넣고 압축 후에도 검출되는지 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "원본",
+      "description": "표식의 목적 정의"
+    },
+    {
+      "category": "02",
+      "element": "삽입",
+      "description": "가시·비가시 선택"
+    },
+    {
+      "category": "03",
+      "element": "배포",
+      "description": "변환·편집 가능"
+    },
+    {
+      "category": "04",
+      "element": "검출",
+      "description": "신뢰도와 오탐 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "가시 표시",
+        "비가시 표시"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "사람이 즉시 식별",
+          "별도 검출로 신호 확인"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "사람이 즉시 식별"
+  ],
+  "limitations": [
+    "미검출이 미표시를 증명하지 않으며 변환 후의 보존성과 위조 가능성을 평가한다."
+  ],
+  "mnemonic": "원삽배검",
+  "mnemonicDetail": [
+    "원본",
+    "삽입",
+    "배포",
+    "검출"
+  ],
+  "drawingSteps": [
+    "원본 ? 삽입",
+    "삽입 ? 배포",
+    "배포 ? 검출",
+    "이미지에 제작자를 나타내는 표식을 넣고 압축 후에도 검출되는지 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "디지털 워터마킹",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

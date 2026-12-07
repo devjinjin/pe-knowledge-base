@@ -1,0 +1,117 @@
+{
+  "id": "MGMT-018",
+  "sourceId": "MGMT-018",
+  "domain": "MGMT",
+  "title": "BCG Matrix",
+  "english": "BCG Growth-Share Matrix",
+  "definition": "시장 성장률과 상대 시장점유율을 기준으로 사업을 분류하고 투자·유지·회수 자원 배분 가설을 세운다.",
+  "sourceDefinition": "시장 성장률과 상대 시장점유율을 기준으로 사업을 분류하고 투자·유지·회수 자원 배분 가설을 세운다.",
+  "background": "성장률·상대점유율",
+  "purpose": "현금흐름·시너지 검토",
+  "summary": "고성장·저점유율 사업은 물음표로 분류하고 추가 투자로 점유율을 올릴 수 있는지 평가한다.",
+  "keywords": [
+    "축 설정",
+    "고성장",
+    "저성장",
+    "선택"
+  ],
+  "diagrams": [
+    {
+      "title": "BCG Matrix 구성도",
+      "file": "architecture.svg",
+      "alt": "시장 성장률과 상대 점유율로 포트폴리오 판단 / 시장 성장률 / 상대 시장점유율 / 스타 — 고성장·고점유율, 우위 유지 / 물음표 — 고성장·저점유율, 선택 투자 / 캐시카우 — 저성장·고점유율, 현금 기여 / 도그 — 저성장·저점유율, 회수·재편 검토 / 상대 점유율은 비교 경쟁자를 정해 계산하고, 사분면을 투자 결론의 출발점으로 사용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "축 설정",
+      "description": "성장률·상대점유율"
+    },
+    {
+      "category": "02",
+      "element": "고성장",
+      "description": "스타와 물음표 분류"
+    },
+    {
+      "category": "03",
+      "element": "저성장",
+      "description": "캐시카우와 도그 구분"
+    },
+    {
+      "category": "04",
+      "element": "선택",
+      "description": "현금흐름·시너지 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "스타",
+        "캐시카우"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "고성장·고점유율",
+          "저성장·고점유율"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "고성장·고점유율"
+  ],
+  "limitations": [
+    "시장 정의와 기준값에 결과가 민감하며 성장률과 점유율만으로 전략을 확정하기 어렵다."
+  ],
+  "mnemonic": "축고저선",
+  "mnemonicDetail": [
+    "축 설정",
+    "고성장",
+    "저성장",
+    "선택"
+  ],
+  "drawingSteps": [
+    "시장 성장률과 상대 점유율로 포트폴리오 판단",
+    "시장 성장률 / 상대 시장점유율",
+    "스타 — 고성장·고점유율, 우위 유지",
+    "물음표 — 고성장·저점유율, 선택 투자",
+    "캐시카우 — 저성장·고점유율, 현금 기여",
+    "도그 — 저성장·저점유율, 회수·재편 검토",
+    "상대 점유율은 비교 경쟁자를 정해 계산하고, 사분면을 투자 결론의 출발점으로 사용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "BCG Matrix",
+      "type": "user-request"
+    },
+    {
+      "title": "BCG The Product Portfolio",
+      "url": "https://web-assets.bcg.com/img-src/BCG_The_Product_Portfolio_tcm9-139921.pdf",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "환경분석",
+    "가치사슬",
+    "Ansoff Matrix"
+  ],
+  "relatedSourceIds": [
+    "MGMT-016",
+    "MGMT-017",
+    "MGMT-019"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다.",
+    "구성도 참고 자료: BCG — The Product Portfolio. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 18
+}

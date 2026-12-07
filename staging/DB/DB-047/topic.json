@@ -1,0 +1,96 @@
+{
+  "id": "DB-047",
+  "sourceId": "DB-047",
+  "domain": "DB",
+  "title": "확증적 데이터 분석",
+  "english": "Confirmatory Data Analysis",
+  "definition": "사전에 정한 가설·분석 방식·판정 기준에 따라 증거를 평가하는 분석.",
+  "sourceDefinition": "사전에 정한 가설·분석 방식·판정 기준에 따라 증거를 평가하는 분석.",
+  "background": "효과와 대립가설 명시",
+  "purpose": "가정·한계 기록",
+  "summary": "새 추천 방식의 전환율 차이를 검정하기 전에 지표, 유의수준, 표본 종료 기준과 분석 계획을 정한다.",
+  "keywords": [
+    "사전 가설",
+    "설계",
+    "검정",
+    "해석"
+  ],
+  "diagrams": [
+    {
+      "title": "확증적 데이터 분석 구성도",
+      "file": "architecture.svg",
+      "alt": "사전 가설 ? 설계 / 설계 ? 검정 / 검정 ? 해석 / 따라 해 보는 예: 새 추천 방식의 전환율 차이를 검정하기 전에 지표, 유의수준, 표본 종료 기준과 분석 계획을 정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사전 가설",
+      "description": "효과와 대립가설 명시"
+    },
+    {
+      "category": "02",
+      "element": "설계",
+      "description": "표본·검정 규칙 지정"
+    },
+    {
+      "category": "03",
+      "element": "검정",
+      "description": "효과와 불확실성 계산"
+    },
+    {
+      "category": "04",
+      "element": "해석",
+      "description": "가정·한계 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "확증 분석",
+        "탐색 분석"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "가설과 규칙을 먼저 정함",
+          "결과에서 패턴을 찾아 가설을 만듦"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "가설과 규칙을 먼저 정함"
+  ],
+  "limitations": [
+    "다중비교와 사후 표본 선택을 고려하고 효과 크기와 신뢰구간을 제시한다."
+  ],
+  "mnemonic": "사설검해",
+  "mnemonicDetail": [
+    "사전 가설",
+    "설계",
+    "검정",
+    "해석"
+  ],
+  "drawingSteps": [
+    "사전 가설 ? 설계",
+    "설계 ? 검정",
+    "검정 ? 해석",
+    "새 추천 방식의 전환율 차이를 검정하기 전에 지표, 유의수준, 표본 종료 기준과 분석 계획을 정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "확증적 데이터 분석",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

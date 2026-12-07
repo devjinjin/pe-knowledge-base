@@ -1,0 +1,99 @@
+{
+  "id": "PM-003",
+  "sourceId": "PM-003",
+  "domain": "PM",
+  "title": "범위관리",
+  "english": "Project Scope Management",
+  "definition": "포함할 작업과 제외할 작업을 정의하고 산출물의 인수 및 범위 변경을 통제한다.",
+  "sourceDefinition": "포함할 작업과 제외할 작업을 정의하고 산출물의 인수 및 범위 변경을 통제한다.",
+  "background": "이해관계자 기대와 조건",
+  "purpose": "인수와 변경 영향 검토",
+  "summary": "보고서가 승인 범위에 있지만 다국어 출력이 제외됐다면 별도 변경으로 비용과 일정을 평가한다.",
+  "keywords": [
+    "요구",
+    "정의",
+    "분해",
+    "통제"
+  ],
+  "diagrams": [
+    {
+      "title": "범위관리 구성도",
+      "file": "architecture.svg",
+      "alt": "요구 ? 정의 / 정의 ? 분해 / 분해 ? 통제 / 변경 승인 시 범위 기준선 및 WBS 갱신 / 보고서가 승인 범위에 있지만 다국어 출력이 제외됐다면 별도 변경으로 비용과 일정을 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구",
+      "description": "이해관계자 기대와 조건"
+    },
+    {
+      "category": "02",
+      "element": "정의",
+      "description": "범위와 제외 항목 명시"
+    },
+    {
+      "category": "03",
+      "element": "분해",
+      "description": "WBS와 사전 생성"
+    },
+    {
+      "category": "04",
+      "element": "통제",
+      "description": "인수와 변경 영향 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "제품 범위",
+        "프로젝트 범위"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "제품의 기능·특성",
+          "제품을 인도할 작업"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "제품의 기능·특성"
+  ],
+  "limitations": [
+    "완료 판단에 필요한 인수 기준과 제외 범위를 구체적으로 기록한다."
+  ],
+  "mnemonic": "요정분통",
+  "mnemonicDetail": [
+    "요구",
+    "정의",
+    "분해",
+    "통제"
+  ],
+  "drawingSteps": [
+    "요구 ? 정의",
+    "정의 ? 분해",
+    "분해 ? 통제",
+    "변경 승인 시 범위 기준선 및 WBS 갱신",
+    "보고서가 승인 범위에 있지만 다국어 출력이 제외됐다면 별도 변경으로 비용과 일정을 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "범위관리",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 3
+}

@@ -1,0 +1,99 @@
+{
+  "id": "PM-017",
+  "sourceId": "PM-017",
+  "domain": "PM",
+  "title": "동기부여 이론",
+  "english": "Motivation Theories",
+  "definition": "구성원의 욕구·기대·공정성 인식이 행동에 미치는 영향을 이해하고 업무 설계와 보상을 개선한다.",
+  "sourceDefinition": "구성원의 욕구·기대·공정성 인식이 행동에 미치는 영향을 이해하고 업무 설계와 보상을 개선한다.",
+  "background": "욕구와 기대 차이 파악",
+  "purpose": "개입 효과 관찰",
+  "summary": "급여·환경 불만을 해소하고, 성취에 대한 인정과 의사결정 자율성을 보완한다.",
+  "keywords": [
+    "진단",
+    "내용이론",
+    "과정이론",
+    "실행"
+  ],
+  "diagrams": [
+    {
+      "title": "동기부여 이론 구성도",
+      "file": "architecture.svg",
+      "alt": "진단 ? 내용이론 / 진단 ? 과정이론 / 내용이론 ? 실행 / 과정이론 ? 실행 / 적용 예시: 급여·환경 불만을 해소하고, 성취에 대한 인정과 의사결정 자율성을 보완한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "진단",
+      "description": "욕구와 기대 차이 파악"
+    },
+    {
+      "category": "02",
+      "element": "내용이론",
+      "description": "욕구·위생과 동기 구분"
+    },
+    {
+      "category": "03",
+      "element": "과정이론",
+      "description": "기대·공정성 구조 확인"
+    },
+    {
+      "category": "04",
+      "element": "실행",
+      "description": "개입 효과 관찰"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "허즈버그",
+        "브룸"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "위생요인과 동기요인 구분",
+          "기대·수단성·유인가로 설명"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "위생요인과 동기요인 구분"
+  ],
+  "limitations": [
+    "한 이론으로 개인차와 문화 차이를 설명하기 어려워 개입 전후를 확인한다."
+  ],
+  "mnemonic": "진내과실",
+  "mnemonicDetail": [
+    "진단",
+    "내용이론",
+    "과정이론",
+    "실행"
+  ],
+  "drawingSteps": [
+    "진단 ? 내용이론",
+    "진단 ? 과정이론",
+    "내용이론 ? 실행",
+    "과정이론 ? 실행",
+    "급여·환경 불만을 해소하고, 성취에 대한 인정과 의사결정 자율성을 보완한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "동기부여 이론",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 17
+}

@@ -1,0 +1,105 @@
+{
+  "id": "NET-017",
+  "sourceId": "NET-017",
+  "domain": "NET",
+  "title": "RARP(Reverse Address Resolution Protocol)",
+  "english": "Reverse Address Resolution Protocol",
+  "definition": "부팅 호스트가 자신의 링크 주소를 기준으로 서버에게 IPv4 주소를 요청하는 레거시 방식이다.",
+  "sourceDefinition": "부팅 호스트가 자신의 링크 주소를 기준으로 서버에게 IPv4 주소를 요청하는 레거시 방식이다.",
+  "background": "자신의 MAC을 알고 시작",
+  "purpose": "응답의 IPv4 주소 사용",
+  "summary": "디스크가 없는 단말이 부팅 중 MAC을 보내면 같은 링크의 RARP 서버가 등록 IP를 알려준다.",
+  "keywords": [
+    "부팅",
+    "요청",
+    "조회",
+    "설정"
+  ],
+  "diagrams": [
+    {
+      "title": "RARP(Reverse Address Resolution Protocol) 구성도",
+      "file": "architecture.svg",
+      "alt": "부팅 ? 요청 / 요청 ? 조회 / 조회 ? 설정 / 적용 예시: 디스크가 없는 단말이 부팅 중 MAC을 보내면 같은 링크의 RARP 서버가 등록 IP를 알려준다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "부팅",
+      "description": "자신의 MAC을 알고 시작"
+    },
+    {
+      "category": "02",
+      "element": "요청",
+      "description": "같은 링크에 RARP 송신"
+    },
+    {
+      "category": "03",
+      "element": "조회",
+      "description": "서버의 MAC·IP 표 확인"
+    },
+    {
+      "category": "04",
+      "element": "설정",
+      "description": "응답의 IPv4 주소 사용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ARP",
+        "RARP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "IP로 MAC을 조회",
+          "자기 MAC으로 자기 IP 조회"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "IP로 MAC을 조회"
+  ],
+  "limitations": [
+    "게이트웨이·DNS 등 유연한 설정이 부족해 BOOTP와 DHCP로 대체됐다."
+  ],
+  "mnemonic": "부요조설",
+  "mnemonicDetail": [
+    "부팅",
+    "요청",
+    "조회",
+    "설정"
+  ],
+  "drawingSteps": [
+    "부팅 ? 요청",
+    "요청 ? 조회",
+    "조회 ? 설정",
+    "디스크가 없는 단말이 부팅 중 MAC을 보내면 같은 링크의 RARP 서버가 등록 IP를 알려준다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "RARP(Reverse Address Resolution Protocol)",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 903",
+      "url": "https://www.rfc-editor.org/rfc/rfc903.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 17
+}

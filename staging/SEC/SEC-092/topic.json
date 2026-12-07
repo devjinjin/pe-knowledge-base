@@ -1,0 +1,103 @@
+{
+  "id": "SEC-092",
+  "sourceId": "SEC-092",
+  "domain": "SEC",
+  "title": "정보보호 공시제도",
+  "english": "Information Security Disclosure",
+  "definition": "기업의 정보보호 투자·인력·인증·평가·활동 현황을 정해진 기준에 따라 공개하는 국내 제도다.",
+  "sourceDefinition": "기업의 정보보호 투자·인력·인증·평가·활동 현황을 정해진 기준에 따라 공개하는 국내 제도다.",
+  "background": "의무·자율 적용 확인",
+  "purpose": "포털 등록과 보완",
+  "summary": "기업은 IT 지출과 보안 지출의 산정 범위를 구분하고 전담 인력 수치의 근거를 유지한다.",
+  "keywords": [
+    "대상",
+    "집계",
+    "검증",
+    "공개"
+  ],
+  "diagrams": [
+    {
+      "title": "정보보호 공시제도 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 ? 집계 / 집계 ? 검증 / 검증 ? 공개 / 적용 예시: 기업은 IT 지출과 보안 지출의 산정 범위를 구분하고 전담 인력 수치의 근거를 유지한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "의무·자율 적용 확인"
+    },
+    {
+      "category": "02",
+      "element": "집계",
+      "description": "투자·인력·활동 자료"
+    },
+    {
+      "category": "03",
+      "element": "검증",
+      "description": "기준과 증빙 대조"
+    },
+    {
+      "category": "04",
+      "element": "공개",
+      "description": "포털 등록과 보완"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "공시",
+        "인증"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정해진 현황 공개",
+          "관리체계 적합성 심사"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정해진 현황 공개"
+  ],
+  "limitations": [
+    "해당 연도의 의무 대상, 기한, 집계 규칙을 KISA 포털과 현행 법령에서 확인한다."
+  ],
+  "mnemonic": "대집검공",
+  "mnemonicDetail": [
+    "대상",
+    "집계",
+    "검증",
+    "공개"
+  ],
+  "drawingSteps": [
+    "대상 ? 집계",
+    "집계 ? 검증",
+    "검증 ? 공개",
+    "기업은 IT 지출과 보안 지출의 산정 범위를 구분하고 전담 인력 수치의 근거를 유지한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "정보보호 공시제도",
+      "type": "user-request"
+    },
+    {
+      "title": "KISA 정보보호 공시제도",
+      "url": "https://safe.kisa.or.kr/kr/subPage.do?menuNo=204924",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "PM-010",
+  "sourceId": "PM-010",
+  "domain": "PM",
+  "title": "CCM (Critical Chain Management)",
+  "english": "Critical Chain Method",
+  "definition": "활동 의존성과 자원 제약을 함께 반영해 임계사슬을 정하고 버퍼 소비로 납기 위험을 관리한다.",
+  "sourceDefinition": "활동 의존성과 자원 제약을 함께 반영해 임계사슬을 정하고 버퍼 소비로 납기 위험을 관리한다.",
+  "background": "작업 의존관계 연결",
+  "purpose": "진척 대비 소비 추적",
+  "summary": "한 명의 DBA가 병렬 작업 두 개를 맡으면 순서를 조정하고 합류 경로와 종료에 버퍼를 둔다.",
+  "keywords": [
+    "네트워크",
+    "자원",
+    "버퍼",
+    "통제"
+  ],
+  "diagrams": [
+    {
+      "title": "CCM (Critical Chain Management) 구성도",
+      "file": "architecture.svg",
+      "alt": "네트워크 ? 자원 / 자원 ? 버퍼 / 버퍼 ? 통제 / 적용 예시: 한 명의 DBA가 병렬 작업 두 개를 맡으면 순서를 조정하고 합류 경로와 종료에 버퍼를 둔다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "네트워크",
+      "description": "작업 의존관계 연결"
+    },
+    {
+      "category": "02",
+      "element": "자원",
+      "description": "동시 투입 충돌 해소"
+    },
+    {
+      "category": "03",
+      "element": "버퍼",
+      "description": "프로젝트·피딩 버퍼 배치"
+    },
+    {
+      "category": "04",
+      "element": "통제",
+      "description": "진척 대비 소비 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CPM",
+        "CCM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "선후 관계와 경로 기간 계산",
+          "자원 제약과 집계 버퍼 관리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "선후 관계와 경로 기간 계산"
+  ],
+  "limitations": [
+    "버퍼가 진척보다 빠르게 줄어드는지 추적하고 운영 목적과 계산법을 합의한다."
+  ],
+  "mnemonic": "네자버통",
+  "mnemonicDetail": [
+    "네트워크",
+    "자원",
+    "버퍼",
+    "통제"
+  ],
+  "drawingSteps": [
+    "네트워크 ? 자원",
+    "자원 ? 버퍼",
+    "버퍼 ? 통제",
+    "한 명의 DBA가 병렬 작업 두 개를 맡으면 순서를 조정하고 합류 경로와 종료에 버퍼를 둔다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "CCM (Critical Chain Management)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 10
+}

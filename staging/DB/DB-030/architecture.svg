@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 678" role="img" aria-labelledby="title">
+<title id="title">JOIN 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">JOIN 구성도</text>
+<path d="M274 153.0L466 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M274 235.0L466 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M689 194.0L881 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="122.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="143.0" text-anchor="middle" font-size="17">왼쪽 입력</text>
+<text x="164" y="162.0" text-anchor="middle" font-size="13">고객</text>
+<rect x="54" y="204.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="164" y="225.0" text-anchor="middle" font-size="17">오른쪽 입력</text>
+<text x="164" y="244.0" text-anchor="middle" font-size="13">주문</text>
+<rect x="469" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="579" y="184.0" text-anchor="middle" font-size="17">조건</text>
+<text x="579" y="203.0" text-anchor="middle" font-size="13">고객 ID 일치</text>
+<rect x="884" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="994" y="184.0" text-anchor="middle" font-size="17">출력</text>
+<text x="994" y="203.0" text-anchor="middle" font-size="13">일치 행 또는 NULL 확장</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">따라 해 보는 예</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">고객 A에 주문 2건, B에 주문이 없으면 INNER JOIN은 A의 2행만, LEFT JOIN은 B의 NULL 확장 행까지 반환한다.</text>
+</g>
+
+<g role="group" aria-label="고객–주문 조인의 실제 반환 행" font-family="Malgun Gothic, sans-serif" fill="#334155" text-anchor="middle">
+<rect y="465" width="1150" height="213" fill="#f8f8f8"/>
+<text x="575" y="491" font-size="19">고객–주문 조인의 실제 반환 행</text>
+<rect x="48" y="505" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="306" y="525" font-size="15">고객 입력</text>
+<text x="306" y="544" font-size="13">A · B</text>
+<text x="306" y="558" font-size="13">두 고객 모두 왼쪽에 존재</text>
+<rect x="585" y="505" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="843" y="525" font-size="15">주문 입력</text>
+<text x="843" y="544" font-size="13">(A, 주문1) · (A, 주문2)</text>
+<text x="843" y="558" font-size="13">고객 B와 일치하는 주문은 없음</text>
+<rect x="48" y="584" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="306" y="604" font-size="15">INNER JOIN</text>
+<text x="306" y="623" font-size="13">(A, 주문1) · (A, 주문2)</text>
+<text x="306" y="637" font-size="13">일치하는 두 행만 반환</text>
+<rect x="585" y="584" width="516" height="73" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="843" y="604" font-size="15">LEFT JOIN</text>
+<text x="843" y="623" font-size="13">(A, 주문1) · (A, 주문2) · (B, NULL)</text>
+<text x="843" y="637" font-size="13">B는 주문 열을 NULL로 확장</text>
+</g>
+</svg>

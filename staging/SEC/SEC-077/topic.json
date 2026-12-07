@@ -1,0 +1,96 @@
+{
+  "id": "SEC-077",
+  "sourceId": "SEC-077",
+  "domain": "SEC",
+  "title": "위험분석 방법론",
+  "english": "Information Security Risk Analysis",
+  "definition": "자산의 위협과 취약점에 따른 영향·발생 가능성을 평가해 통제와 잔여위험의 우선순위를 정한다.",
+  "sourceDefinition": "자산의 위협과 취약점에 따른 영향·발생 가능성을 평가해 통제와 잔여위험의 우선순위를 정한다.",
+  "background": "자산·자산가치 정의",
+  "purpose": "완화·회피·이전·수용",
+  "summary": "중요 정보 유출 시나리오를 평가하고 접근 통제로 낮아진 잔여위험을 책임자가 검토한다.",
+  "keywords": [
+    "범위",
+    "시나리오",
+    "산정",
+    "처리"
+  ],
+  "diagrams": [
+    {
+      "title": "위험분석 방법론 구성도",
+      "file": "architecture.svg",
+      "alt": "범위 ? 시나리오 / 시나리오 ? 산정 / 산정 ? 처리 / 적용 예시: 중요 정보 유출 시나리오를 평가하고 접근 통제로 낮아진 잔여위험을 책임자가 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "자산·자산가치 정의"
+    },
+    {
+      "category": "02",
+      "element": "시나리오",
+      "description": "위협과 취약점 연결"
+    },
+    {
+      "category": "03",
+      "element": "산정",
+      "description": "가능성·영향과 통제 효과"
+    },
+    {
+      "category": "04",
+      "element": "처리",
+      "description": "완화·회피·이전·수용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "정성 분석",
+        "정량 분석"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기준에 따른 등급 평가",
+          "확률·손실을 수치화"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기준에 따른 등급 평가"
+  ],
+  "limitations": [
+    "가정과 데이터 품질을 기록하고 등급 또는 수치가 주는 정밀도의 한계를 고려한다."
+  ],
+  "mnemonic": "범시산처",
+  "mnemonicDetail": [
+    "범위",
+    "시나리오",
+    "산정",
+    "처리"
+  ],
+  "drawingSteps": [
+    "범위 ? 시나리오",
+    "시나리오 ? 산정",
+    "산정 ? 처리",
+    "중요 정보 유출 시나리오를 평가하고 접근 통제로 낮아진 잔여위험을 책임자가 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "위험분석 방법론",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

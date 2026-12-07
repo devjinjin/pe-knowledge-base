@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">차세대 SIEM 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">차세대 SIEM 구성도</text>
+<path d="M274 194.0L327 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M550 194.0L603 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 194.0L879 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">수집</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">계정·단말·네트워크 로그</text>
+<rect x="330" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="440" y="184.0" text-anchor="middle" font-size="17">정규화</text>
+<text x="440" y="203.0" text-anchor="middle" font-size="13">시간·계정 식별자 정합</text>
+<rect x="606" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="716" y="184.0" text-anchor="middle" font-size="17">탐지</text>
+<text x="716" y="203.0" text-anchor="middle" font-size="13">규칙·행동 이상 연계</text>
+<rect x="882" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="992" y="184.0" text-anchor="middle" font-size="17">조사</text>
+<text x="992" y="203.0" text-anchor="middle" font-size="13">사건 묶음과 대응 판단</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">권한 상승과 새로운 기기 로그인을 동일 계정 사건으로 묶고 분석가가 정당한 변경인지 확인한다.</text>
+</g>
+</svg>

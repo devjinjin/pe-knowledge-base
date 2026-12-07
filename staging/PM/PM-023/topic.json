@@ -1,0 +1,98 @@
+{
+  "id": "PM-023",
+  "sourceId": "PM-023",
+  "domain": "PM",
+  "title": "EMV(Expected Monetary Value)",
+  "english": "Expected Monetary Value",
+  "definition": "상호 배타적으로 발생하는 결과의 확률에 금전 효과를 곱해 합산한 기대금액이다.",
+  "sourceDefinition": "상호 배타적으로 발생하는 결과의 확률에 금전 효과를 곱해 합산한 기대금액이다.",
+  "background": "결과와 부호 구분",
+  "purpose": "대안·위험허용도 검토",
+  "summary": "30% 확률로 100만 원 손실이고 나머지는 손실이 없으면 단일 위험의 EMV는 −30만 원이다.",
+  "keywords": [
+    "시나리오",
+    "수치",
+    "기대값",
+    "비교"
+  ],
+  "diagrams": [
+    {
+      "title": "EMV(Expected Monetary Value) 구성도",
+      "file": "architecture.svg",
+      "alt": "시나리오 ? 수치 / 수치 ? 기대값 / 기대값 ? 비교 / 적용 예시: 30% 확률로 100만 원 손실이고 나머지는 손실이 없으면 단일 위험의 EMV는 −30만 원이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "시나리오",
+      "description": "결과와 부호 구분"
+    },
+    {
+      "category": "02",
+      "element": "수치",
+      "description": "확률·금전효과 산정"
+    },
+    {
+      "category": "03",
+      "element": "기대값",
+      "description": "확률×효과 합산"
+    },
+    {
+      "category": "04",
+      "element": "비교",
+      "description": "대안·위험허용도 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "기대금액",
+        "최악 손실"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "장기 평균에 해당하는 값",
+          "단일 사건의 최대 영향"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "장기 평균에 해당하는 값"
+  ],
+  "limitations": [
+    "기대금액이 같아도 손실 분포와 꼬리 위험이 다를 수 있다."
+  ],
+  "mnemonic": "시수기비",
+  "mnemonicDetail": [
+    "시나리오",
+    "수치",
+    "기대값",
+    "비교"
+  ],
+  "drawingSteps": [
+    "시나리오 ? 수치",
+    "수치 ? 기대값",
+    "기대값 ? 비교",
+    "30% 확률로 100만 원 손실이고 나머지는 손실이 없으면 단일 위험의 EMV는 −30만 원이다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "EMV(Expected Monetary Value)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 23
+}

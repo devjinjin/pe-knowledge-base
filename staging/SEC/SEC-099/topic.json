@@ -1,0 +1,97 @@
+{
+  "id": "SEC-099",
+  "sourceId": "SEC-099",
+  "domain": "SEC",
+  "title": "클라우드 컴퓨팅 취약점 및 대응기술",
+  "english": "Cloud Computing Security Risks and Controls",
+  "definition": "공유 책임하에서 구성 오류·과다 권한·비밀 노출·워크로드 침해를 예방하고 탐지한다.",
+  "sourceDefinition": "공유 책임하에서 구성 오류·과다 권한·비밀 노출·워크로드 침해를 예방하고 탐지한다.",
+  "background": "서비스 모델별 책임 분리",
+  "purpose": "수정·격리와 증거 보존",
+  "summary": "공개 저장소를 발견하면 알려진 접근 경로를 확인하고 공개 권한을 회수하며 이용 이력을 조사한다.",
+  "keywords": [
+    "경계",
+    "구성",
+    "실행",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "클라우드 컴퓨팅 취약점 및 대응기술 구성도",
+      "file": "architecture.svg",
+      "alt": "경계 ? 구성 / 경계 ? 실행 / 구성 ? 대응 / 실행 ? 대응 / 적용 예시: 공개 저장소를 발견하면 알려진 접근 경로를 확인하고 공개 권한을 회수하며 이용 이력을 조사한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "경계",
+      "description": "서비스 모델별 책임 분리"
+    },
+    {
+      "category": "02",
+      "element": "구성",
+      "description": "공개·암호화·권한 확인"
+    },
+    {
+      "category": "03",
+      "element": "실행",
+      "description": "워크로드·계정 이상 탐지"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "수정·격리와 증거 보존"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CSPM",
+        "CWPP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "설정과 정책 상태 검사",
+          "실행 워크로드 보호"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "설정과 정책 상태 검사"
+  ],
+  "limitations": [
+    "애플리케이션 인가와 공급자 계약·로깅 범위를 함께 확인한다."
+  ],
+  "mnemonic": "경구실대",
+  "mnemonicDetail": [
+    "경계",
+    "구성",
+    "실행",
+    "대응"
+  ],
+  "drawingSteps": [
+    "경계 ? 구성",
+    "경계 ? 실행",
+    "구성 ? 대응",
+    "실행 ? 대응",
+    "공개 저장소를 발견하면 알려진 접근 경로를 확인하고 공개 권한을 회수하며 이용 이력을 조사한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "클라우드 컴퓨팅 취약점 및 대응기술",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

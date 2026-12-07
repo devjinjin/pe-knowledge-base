@@ -1,0 +1,106 @@
+{
+  "id": "NET-040",
+  "sourceId": "NET-040",
+  "domain": "NET",
+  "title": "디지털 트윈 네트워크(Digital Twin Network)",
+  "english": "Digital Twin Network",
+  "definition": "운영망의 상태와 토폴로지를 가상 모델과 동기화하여 변경 영향과 정책을 검증한다.",
+  "sourceDefinition": "운영망의 상태와 토폴로지를 가상 모델과 동기화하여 변경 영향과 정책을 검증한다.",
+  "background": "토폴로지·상태 관측",
+  "purpose": "승인 후 적용·영향 관찰",
+  "summary": "링크 장애를 트윈에서 가정해 대체 경로 용량을 확인한 뒤 운영망에서 소규모로 적용한다.",
+  "keywords": [
+    "실망",
+    "동기화",
+    "트윈",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 트윈 네트워크(Digital Twin Network) 구성도",
+      "file": "architecture.svg",
+      "alt": "실망 ? 동기화 / 동기화 ? 트윈 / 트윈 ? 검증 / 운영 관측을 트윈에 다시 동기화 / 링크 장애를 트윈에서 가정해 대체 경로 용량을 확인한 뒤 운영망에서 소규모로 적용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "실망",
+      "description": "토폴로지·상태 관측"
+    },
+    {
+      "category": "02",
+      "element": "동기화",
+      "description": "데이터 시간과 버전 확인"
+    },
+    {
+      "category": "03",
+      "element": "트윈",
+      "description": "모델에서 변경 가정 시험"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "승인 후 적용·영향 관찰"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "에뮬레이션",
+        "트윈"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정해진 환경 모사",
+          "운영 대상과 상태 연계"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정해진 환경 모사"
+  ],
+  "limitations": [
+    "동기화 지연과 모델 오차 때문에 실제 망에서 관찰과 롤백을 준비한다."
+  ],
+  "mnemonic": "실동트검",
+  "mnemonicDetail": [
+    "실망",
+    "동기화",
+    "트윈",
+    "검증"
+  ],
+  "drawingSteps": [
+    "실망 ? 동기화",
+    "동기화 ? 트윈",
+    "트윈 ? 검증",
+    "운영 관측을 트윈에 다시 동기화",
+    "링크 장애를 트윈에서 가정해 대체 경로 용량을 확인한 뒤 운영망에서 소규모로 적용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "디지털 트윈 네트워크(Digital Twin Network)",
+      "type": "user-request"
+    },
+    {
+      "title": "IRTF Network Digital Twin 개념 및 참조 아키텍처 초안",
+      "url": "https://datatracker.ietf.org/doc/draft-irtf-nmrg-network-digital-twin-arch/",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 40
+}

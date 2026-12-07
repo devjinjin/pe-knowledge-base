@@ -1,0 +1,96 @@
+{
+  "id": "SEC-023",
+  "sourceId": "SEC-023",
+  "domain": "SEC",
+  "title": "DoS",
+  "english": "Denial of Service",
+  "definition": "서비스 자원이나 기능을 고갈·방해해 정상 요청의 이용을 어렵게 만드는 위협.",
+  "sourceDefinition": "서비스 자원이나 기능을 고갈·방해해 정상 요청의 이용을 어렵게 만드는 위협.",
+  "background": "트래픽·자원량",
+  "purpose": "정상 요청 우선",
+  "summary": "요청량이나 동시성이 평소 범위를 넘고 백엔드의 큐와 오류율이 함께 증가하는지 확인한 후 한도와 우회 경로를 적용한다.",
+  "keywords": [
+    "정상 기준선",
+    "과부하 감지",
+    "완화",
+    "복구"
+  ],
+  "diagrams": [
+    {
+      "title": "DoS 구성도",
+      "file": "architecture.svg",
+      "alt": "정상 기준선 ? 과부하 감지 / 과부하 감지 ? 완화 / 완화 ? 복구 / 적용 예시: 요청량이나 동시성이 평소 범위를 넘고 백엔드의 큐와 오류율이 함께 증가하는지 확인한 후 한도와 우회 경로를 적용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정상 기준선",
+      "description": "트래픽·자원량"
+    },
+    {
+      "category": "02",
+      "element": "과부하 감지",
+      "description": "처리량·오류율"
+    },
+    {
+      "category": "03",
+      "element": "완화",
+      "description": "한도·격리·상단 필터"
+    },
+    {
+      "category": "04",
+      "element": "복구",
+      "description": "정상 요청 우선"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "DoS",
+        "DDoS"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "서비스 가용성 저하가 목표",
+          "여러 발신 지점에서 분산된 요청"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "서비스 가용성 저하가 목표"
+  ],
+  "limitations": [
+    "공격과 실제 이용자 폭증은 증상이 비슷해 임계값만으로 구분하기 어렵다."
+  ],
+  "mnemonic": "정과완복",
+  "mnemonicDetail": [
+    "정상 기준선",
+    "과부하 감지",
+    "완화",
+    "복구"
+  ],
+  "drawingSteps": [
+    "정상 기준선 ? 과부하 감지",
+    "과부하 감지 ? 완화",
+    "완화 ? 복구",
+    "요청량이나 동시성이 평소 범위를 넘고 백엔드의 큐와 오류율이 함께 증가하는지 확인한 후 한도와 우회 경로를 적용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "DoS",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

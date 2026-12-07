@@ -1,0 +1,103 @@
+{
+  "id": "SEC-078",
+  "sourceId": "SEC-078",
+  "domain": "SEC",
+  "title": "IEC 62443",
+  "english": "Industrial Automation and Control Systems Security",
+  "definition": "산업 자동화·제어 시스템의 보안을 조직 운영, 시스템 설계, 제품 개발과 구성요소 요구사항에 걸쳐 다루는 표준군이다.",
+  "sourceDefinition": "산업 자동화·제어 시스템의 보안을 조직 운영, 시스템 설계, 제품 개발과 구성요소 요구사항에 걸쳐 다루는 표준군이다.",
+  "background": "설비와 안전 영향 식별",
+  "purpose": "목표 보안 수준과 대조",
+  "summary": "생산 셀의 제어기와 업무망을 다른 구역으로 두고 승인된 통신만 통과하도록 설계한다.",
+  "keywords": [
+    "자산",
+    "구역",
+    "통신 경로",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "IEC 62443 구성도",
+      "file": "architecture.svg",
+      "alt": "자산 ? 구역 / 구역 ? 통신 경로 / 통신 경로 ? 검증 / 적용 예시: 생산 셀의 제어기와 업무망을 다른 구역으로 두고 승인된 통신만 통과하도록 설계한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "자산",
+      "description": "설비와 안전 영향 식별"
+    },
+    {
+      "category": "02",
+      "element": "구역",
+      "description": "유사한 위험 자산 그룹화"
+    },
+    {
+      "category": "03",
+      "element": "통신 경로",
+      "description": "구역 간 통신 통제"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "목표 보안 수준과 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Zone",
+        "Conduit"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "공통 보안 요건의 자산 묶음",
+          "구역 사이 통신 경로와 통제"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "공통 보안 요건의 자산 묶음"
+  ],
+  "limitations": [
+    "공장 정지와 안전 영향 때문에 조치의 검증 및 변경 절차가 중요하다."
+  ],
+  "mnemonic": "자구통검",
+  "mnemonicDetail": [
+    "자산",
+    "구역",
+    "통신 경로",
+    "검증"
+  ],
+  "drawingSteps": [
+    "자산 ? 구역",
+    "구역 ? 통신 경로",
+    "통신 경로 ? 검증",
+    "생산 셀의 제어기와 업무망을 다른 구역으로 두고 승인된 통신만 통과하도록 설계한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "IEC 62443",
+      "type": "user-request"
+    },
+    {
+      "title": "ISA/IEC 62443 표준군",
+      "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

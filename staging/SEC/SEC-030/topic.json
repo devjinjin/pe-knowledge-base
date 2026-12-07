@@ -1,0 +1,96 @@
+{
+  "id": "SEC-030",
+  "sourceId": "SEC-030",
+  "domain": "SEC",
+  "title": "SW 난독화",
+  "english": "Software Obfuscation",
+  "definition": "프로그램의 기능을 유지하면서 내부 구현을 이해하거나 재구성하기 어렵게 만드는 변환 기법.",
+  "sourceDefinition": "프로그램의 기능을 유지하면서 내부 구현을 이해하거나 재구성하기 어렵게 만드는 변환 기법.",
+  "background": "기능과 보호 범위",
+  "purpose": "디버그·지원 정책",
+  "summary": "배포 코드의 이름과 내부 표현을 바꾸더라도 인증 판단과 비밀키를 클라이언트 코드에 신뢰해서는 안 된다.",
+  "keywords": [
+    "원본 코드",
+    "변환",
+    "검증",
+    "배포"
+  ],
+  "diagrams": [
+    {
+      "title": "SW 난독화 구성도",
+      "file": "architecture.svg",
+      "alt": "원본 코드 ? 변환 / 변환 ? 검증 / 검증 ? 배포 / 적용 예시: 배포 코드의 이름과 내부 표현을 바꾸더라도 인증 판단과 비밀키를 클라이언트 코드에 신뢰해서는 안 된다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "원본 코드",
+      "description": "기능과 보호 범위"
+    },
+    {
+      "category": "02",
+      "element": "변환",
+      "description": "이름·제어 흐름 표현 변경"
+    },
+    {
+      "category": "03",
+      "element": "검증",
+      "description": "동일 동작과 성능 확인"
+    },
+    {
+      "category": "04",
+      "element": "배포",
+      "description": "디버그·지원 정책"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "난독화",
+        "암호화"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "코드 해석 비용 증가",
+          "키로 데이터 기밀성 보호"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "코드 해석 비용 증가"
+  ],
+  "limitations": [
+    "역분석을 어렵게 할 뿐 비밀의 안전한 저장이나 강제 권한 통제를 제공하지 않는다."
+  ],
+  "mnemonic": "원변검배",
+  "mnemonicDetail": [
+    "원본 코드",
+    "변환",
+    "검증",
+    "배포"
+  ],
+  "drawingSteps": [
+    "원본 코드 ? 변환",
+    "변환 ? 검증",
+    "검증 ? 배포",
+    "배포 코드의 이름과 내부 표현을 바꾸더라도 인증 판단과 비밀키를 클라이언트 코드에 신뢰해서는 안 된다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "SW 난독화",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

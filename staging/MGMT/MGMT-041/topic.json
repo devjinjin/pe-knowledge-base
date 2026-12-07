@@ -1,0 +1,106 @@
+{
+  "id": "MGMT-041",
+  "sourceId": "MGMT-041",
+  "domain": "MGMT",
+  "title": "그로스 해킹",
+  "english": "Growth Hacking",
+  "definition": "제품 사용 데이터를 바탕으로 성장 병목을 찾고 작은 실험으로 획득·활성·유지 등의 개선을 검증한다.",
+  "sourceDefinition": "제품 사용 데이터를 바탕으로 성장 병목을 찾고 작은 실험으로 획득·활성·유지 등의 개선을 검증한다.",
+  "background": "제품 퍼널의 병목 측정",
+  "purpose": "확대·중단·재실험",
+  "summary": "첫 사용 완료율이 낮으면 안내 단계를 줄이는 가설을 A/B로 비교하고 문의와 이탈의 부작용을 함께 측정한다.",
+  "keywords": [
+    "분석",
+    "가설",
+    "실험",
+    "판단"
+  ],
+  "diagrams": [
+    {
+      "title": "그로스 해킹 구성도",
+      "file": "architecture.svg",
+      "alt": "성장 실험에서 확대와 재검증을 구분 / 병목·가설 — 전환·유지 지표 선정 → 대조 실험 — 기준군과 변경 조건 비교 → 판정 — 효과·부작용·표본 확인 / 기준 충족: 확대 적용 — 개선 및 안전 기준 충족 / 근거 부족 또는 실패: 중단·조정 — 효과 부족 또는 부작용 / 표본과 영향을 검토하고 다음 가설을 설계 / 전환율 상승과 이탈·민원 증가가 함께 나타나면 확대 판단을 보류한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분석",
+      "description": "제품 퍼널의 병목 측정"
+    },
+    {
+      "category": "02",
+      "element": "가설",
+      "description": "원인·성공과 안전 지표"
+    },
+    {
+      "category": "03",
+      "element": "실험",
+      "description": "대조군과 변경 적용"
+    },
+    {
+      "category": "04",
+      "element": "판단",
+      "description": "확대·중단·재실험"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "획득",
+        "유지"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "신규 고객이 유입되는 단계",
+          "유입 후 반복 사용·복귀"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "신규 고객이 유입되는 단계"
+  ],
+  "limitations": [
+    "표본 부족, 여러 지표 반복 검정과 단기 전환 편향을 확인한다."
+  ],
+  "mnemonic": "분가실판",
+  "mnemonicDetail": [
+    "분석",
+    "가설",
+    "실험",
+    "판단"
+  ],
+  "drawingSteps": [
+    "성장 실험에서 확대와 재검증을 구분",
+    "병목·가설 — 전환·유지 지표 선정 → 대조 실험 — 기준군과 변경 조건 비교 → 판정 — 효과·부작용·표본 확인",
+    "기준 충족: 확대 적용 — 개선 및 안전 기준 충족",
+    "근거 부족 또는 실패: 중단·조정 — 효과 부족 또는 부작용",
+    "표본과 영향을 검토하고 다음 가설을 설계",
+    "전환율 상승과 이탈·민원 증가가 함께 나타나면 확대 판단을 보류한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "그로스 해킹",
+      "type": "user-request"
+    },
+    {
+      "title": "Microsoft Research — Trustworthy Experimentation",
+      "url": "https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-pre-experiment-stage/",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: Microsoft Research — Trustworthy Experimentation. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 41
+}

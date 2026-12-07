@@ -1,0 +1,98 @@
+{
+  "id": "NET-022",
+  "sourceId": "NET-022",
+  "domain": "NET",
+  "title": "CRC(Cyclic Redundancy Check)",
+  "english": "Cyclic Redundancy Check",
+  "definition": "비트열을 GF(2) 다항식으로 보아 생성 다항식으로 나눈 나머지를 오류 검출용으로 붙인다.",
+  "sourceDefinition": "비트열을 GF(2) 다항식으로 보아 생성 다항식으로 나눈 나머지를 오류 검출용으로 붙인다.",
+  "background": "데이터에 차수만큼 0 추가",
+  "purpose": "수신 코드워드 나머지 확인",
+  "summary": "초기·최종 XOR 없는 학습 예에서 데이터 1101과 생성다항식 1011을 쓰면 나머지 001을 붙인다.",
+  "keywords": [
+    "입력",
+    "나눗셈",
+    "송신",
+    "검사"
+  ],
+  "diagrams": [
+    {
+      "title": "CRC(Cyclic Redundancy Check) 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 나눗셈 / 나눗셈 ? 송신 / 송신 ? 검사 / 적용 예시: 초기·최종 XOR 없는 학습 예에서 데이터 1101과 생성다항식 1011을 쓰면 나머지 001을 붙인다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "데이터에 차수만큼 0 추가"
+    },
+    {
+      "category": "02",
+      "element": "나눗셈",
+      "description": "XOR로 나머지 계산"
+    },
+    {
+      "category": "03",
+      "element": "송신",
+      "description": "나머지 붙여 코드워드 생성"
+    },
+    {
+      "category": "04",
+      "element": "검사",
+      "description": "수신 코드워드 나머지 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CRC",
+        "MAC"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "버스트 오류 검출에 활용",
+          "공유키로 무결성과 출처 인증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "버스트 오류 검출에 활용"
+  ],
+  "limitations": [
+    "검출 성능은 생성 다항식과 길이에 의존하며 0 나머지가 무오류를 보장하지 않는다."
+  ],
+  "mnemonic": "입나송검",
+  "mnemonicDetail": [
+    "입력",
+    "나눗셈",
+    "송신",
+    "검사"
+  ],
+  "drawingSteps": [
+    "입력 ? 나눗셈",
+    "나눗셈 ? 송신",
+    "송신 ? 검사",
+    "초기·최종 XOR 없는 학습 예에서 데이터 1101과 생성다항식 1011을 쓰면 나머지 001을 붙인다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "CRC(Cyclic Redundancy Check)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 22
+}

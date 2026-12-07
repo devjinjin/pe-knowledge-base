@@ -1,0 +1,99 @@
+{
+  "id": "NET-008",
+  "sourceId": "NET-008",
+  "domain": "NET",
+  "title": "Sliding Window & 네이글(Nagle's) 알고리즘",
+  "english": "Sliding Window and Nagle Algorithm",
+  "definition": "슬라이딩 윈도는 확인 없이 보낼 수 있는 범위를 조절하고 네이글 알고리즘은 미확인 데이터가 있을 때 작은 송신을 모은다.",
+  "sourceDefinition": "슬라이딩 윈도는 확인 없이 보낼 수 있는 범위를 조절하고 네이글 알고리즘은 미확인 데이터가 있을 때 작은 송신을 모은다.",
+  "background": "대기 자료 길이 확인",
+  "purpose": "전송 또는 ACK까지 대기",
+  "summary": "작은 쓰기가 연속될 때 미확인 데이터가 남으면 ACK 도착이나 최대 세그먼트 크기 충족까지 보류할 수 있다.",
+  "keywords": [
+    "송신 버퍼",
+    "윈도",
+    "집계",
+    "송신"
+  ],
+  "diagrams": [
+    {
+      "title": "Sliding Window & 네이글(Nagle's) 알고리즘 구성도",
+      "file": "architecture.svg",
+      "alt": "송신 버퍼 ? 윈도 / 송신 버퍼 ? 집계 / 윈도 ? 송신 / 집계 ? 송신 / 적용 예시: 작은 쓰기가 연속될 때 미확인 데이터가 남으면 ACK 도착이나 최대 세그먼트 크기 충족까지 보류할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "송신 버퍼",
+      "description": "대기 자료 길이 확인"
+    },
+    {
+      "category": "02",
+      "element": "윈도",
+      "description": "ACK와 가용 전송량 확인"
+    },
+    {
+      "category": "03",
+      "element": "집계",
+      "description": "작은 쓰기와 미확인 검사"
+    },
+    {
+      "category": "04",
+      "element": "송신",
+      "description": "전송 또는 ACK까지 대기"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "윈도",
+        "Nagle"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "전송 중 바이트 범위 관리",
+          "작은 세그먼트 송신 억제"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "전송 중 바이트 범위 관리"
+  ],
+  "limitations": [
+    "지연 ACK와 함께 쓰면 응답 지연이 생길 수 있어 저지연 요구에서는 측정이 필요하다."
+  ],
+  "mnemonic": "송윈집송",
+  "mnemonicDetail": [
+    "송신 버퍼",
+    "윈도",
+    "집계",
+    "송신"
+  ],
+  "drawingSteps": [
+    "송신 버퍼 ? 윈도",
+    "송신 버퍼 ? 집계",
+    "윈도 ? 송신",
+    "집계 ? 송신",
+    "작은 쓰기가 연속될 때 미확인 데이터가 남으면 ACK 도착이나 최대 세그먼트 크기 충족까지 보류할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "Sliding Window & 네이글(Nagle's) 알고리즘",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 8
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SEC-038",
+  "sourceId": "SEC-038",
+  "domain": "SEC",
+  "title": "DNS 싱크홀",
+  "english": "DNS Sinkhole",
+  "definition": "악성으로 판정된 도메인에 대한 질의를 통제된 응답으로 바꿔 접속을 차단하거나 관측하는 방어 기술.",
+  "sourceDefinition": "악성으로 판정된 도메인에 대한 질의를 통제된 응답으로 바꿔 접속을 차단하거나 관측하는 방어 기술.",
+  "background": "관리 리졸버 사용",
+  "purpose": "정상 해석",
+  "summary": "관리망의 리졸버가 이미 확인된 악성 도메인을 찾는 단말을 기록하고, 연결이 차단됐는지 추가 확인한다.",
+  "keywords": [
+    "DNS 질의",
+    "정책 확인",
+    "위험 도메인",
+    "일반 도메인"
+  ],
+  "diagrams": [
+    {
+      "title": "DNS 싱크홀 구성도",
+      "file": "architecture.svg",
+      "alt": "DNS 질의 ? 정책 확인 / 정책 확인 ? 위험 도메인 (차단 목록 일치) / 정책 확인 ? 일반 도메인 (일치 항목 없음) / 관리망의 리졸버가 이미 확인된 악성 도메인을 찾는 단말을 기록하고, 연결이 차단됐는지 추가 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "DNS 질의",
+      "description": "관리 리졸버 사용"
+    },
+    {
+      "category": "02",
+      "element": "정책 확인",
+      "description": "차단 목록·예외"
+    },
+    {
+      "category": "03",
+      "element": "위험 도메인",
+      "description": "통제 응답·로그"
+    },
+    {
+      "category": "04",
+      "element": "일반 도메인",
+      "description": "정상 해석"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "싱크홀",
+        "DNSSEC"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정책에 따라 DNS 응답 변경",
+          "DNS 데이터의 서명 검증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정책에 따라 DNS 응답 변경"
+  ],
+  "limitations": [
+    "직접 IP 연결이나 다른 리졸버를 쓰는 트래픽은 별도 통제가 필요하다."
+  ],
+  "mnemonic": "D정위일",
+  "mnemonicDetail": [
+    "DNS 질의",
+    "정책 확인",
+    "위험 도메인",
+    "일반 도메인"
+  ],
+  "drawingSteps": [
+    "DNS 질의 ? 정책 확인",
+    "정책 확인 ? 위험 도메인 (차단 목록 일치)",
+    "정책 확인 ? 일반 도메인 (일치 항목 없음)",
+    "관리망의 리졸버가 이미 확인된 악성 도메인을 찾는 단말을 기록하고, 연결이 차단됐는지 추가 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "DNS 싱크홀",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

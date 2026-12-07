@@ -1,0 +1,103 @@
+{
+  "id": "SEC-082",
+  "sourceId": "SEC-082",
+  "domain": "SEC",
+  "title": "ISO/IEC 20889",
+  "english": "Privacy Enhancing Data De-identification Terminology and Classification",
+  "definition": "비식별화 기법의 용어와 분류를 체계화하고 데이터의 비식별 처리 및 재식별 위험 논의에 공통 기준을 제공한다.",
+  "sourceDefinition": "비식별화 기법의 용어와 분류를 체계화하고 데이터의 비식별 처리 및 재식별 위험 논의에 공통 기준을 제공한다.",
+  "background": "식별자·준식별자 분류",
+  "purpose": "분석 품질과 위험 균형",
+  "summary": "지역과 연령을 큰 범주로 묶은 뒤 외부 공개자료와 결합해 개인이 구별될 가능성을 검토한다.",
+  "keywords": [
+    "데이터",
+    "변환",
+    "위험",
+    "효용"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC 20889 구성도",
+      "file": "architecture.svg",
+      "alt": "데이터 ? 변환 / 변환 ? 위험 / 위험 ? 효용 / 적용 예시: 지역과 연령을 큰 범주로 묶은 뒤 외부 공개자료와 결합해 개인이 구별될 가능성을 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "데이터",
+      "description": "식별자·준식별자 분류"
+    },
+    {
+      "category": "02",
+      "element": "변환",
+      "description": "억제·일반화 등 선택"
+    },
+    {
+      "category": "03",
+      "element": "위험",
+      "description": "다른 자료 연계 가능성"
+    },
+    {
+      "category": "04",
+      "element": "효용",
+      "description": "분석 품질과 위험 균형"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "억제",
+        "일반화"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "특정 값을 제거",
+          "값을 더 넓은 범주로 표현"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "특정 값을 제거"
+  ],
+  "limitations": [
+    "특정 기법의 사용만으로 익명성이나 법률상 지위를 확정하기 어렵다."
+  ],
+  "mnemonic": "데변위효",
+  "mnemonicDetail": [
+    "데이터",
+    "변환",
+    "위험",
+    "효용"
+  ],
+  "drawingSteps": [
+    "데이터 ? 변환",
+    "변환 ? 위험",
+    "위험 ? 효용",
+    "지역과 연령을 큰 범주로 묶은 뒤 외부 공개자료와 결합해 개인이 구별될 가능성을 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "ISO/IEC 20889",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO/IEC 20889:2018",
+      "url": "https://www.iso.org/standard/69373.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

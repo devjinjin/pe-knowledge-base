@@ -1,0 +1,103 @@
+{
+  "id": "SEC-055",
+  "sourceId": "SEC-055",
+  "domain": "SEC",
+  "title": "생체정보 보호 안내서",
+  "english": "Biometric Information Protection Guide",
+  "definition": "개인정보보호위원회 2024년 12월 공개 안내서에서 생체정보 수집부터 파기까지 단계별 보호조치를 설명한다.",
+  "sourceDefinition": "개인정보보호위원회 2024년 12월 공개 안내서에서 생체정보 수집부터 파기까지 단계별 보호조치를 설명한다.",
+  "background": "목적·필요성·근거 검토",
+  "purpose": "보유기간 만료 시 파기",
+  "summary": "기관은 얼굴 인증 서비스에서 원본을 별도 보관할 필요가 있는지 등록 설계 단계에서 검토한다.",
+  "keywords": [
+    "수집",
+    "생성",
+    "운영",
+    "종료"
+  ],
+  "diagrams": [
+    {
+      "title": "생체정보 보호 안내서 구성도",
+      "file": "architecture.svg",
+      "alt": "수집 ? 생성 / 생성 ? 운영 / 운영 ? 종료 / 적용 예시: 기관은 얼굴 인증 서비스에서 원본을 별도 보관할 필요가 있는지 등록 설계 단계에서 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수집",
+      "description": "목적·필요성·근거 검토"
+    },
+    {
+      "category": "02",
+      "element": "생성",
+      "description": "원본과 특징정보 구분"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "암호화·접근권한 제한"
+    },
+    {
+      "category": "04",
+      "element": "종료",
+      "description": "보유기간 만료 시 파기"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "원본정보",
+        "특징정보"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "센서로 얻은 영상·음성 등",
+          "비교를 위해 추출한 특징"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "센서로 얻은 영상·음성 등"
+  ],
+  "limitations": [
+    "구체적 적법 근거와 민감정보 처리 요건은 용도와 처리 방식에 따라 확인한다."
+  ],
+  "mnemonic": "수생운종",
+  "mnemonicDetail": [
+    "수집",
+    "생성",
+    "운영",
+    "종료"
+  ],
+  "drawingSteps": [
+    "수집 ? 생성",
+    "생성 ? 운영",
+    "운영 ? 종료",
+    "기관은 얼굴 인증 서비스에서 원본을 별도 보관할 필요가 있는지 등록 설계 단계에서 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "생체정보 보호 안내서",
+      "type": "user-request"
+    },
+    {
+      "title": "개인정보보호위원회 생체정보 보호 안내서",
+      "url": "https://www.privacy.go.kr/front/bbs/bbsView.do?bbsNo=BBSMSTR_000000000049&bbscttNo=20781",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

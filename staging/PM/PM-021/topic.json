@@ -1,0 +1,98 @@
+{
+  "id": "PM-021",
+  "sourceId": "PM-021",
+  "domain": "PM",
+  "title": "정성적 위험 분석",
+  "english": "Qualitative Risk Analysis",
+  "definition": "가능성과 영향 등 상대 등급을 적용해 위험 처리 우선순위를 결정한다.",
+  "sourceDefinition": "가능성과 영향 등 상대 등급을 적용해 위험 처리 우선순위를 결정한다.",
+  "background": "위험·원인·목표 파악",
+  "purpose": "우선 대응·추가 분석",
+  "summary": "발생 가능성 중간, 영향 높음으로 평가된 위험을 우선 관리하고 근거와 담당자를 기록한다.",
+  "keywords": [
+    "등록",
+    "평가",
+    "정렬",
+    "결정"
+  ],
+  "diagrams": [
+    {
+      "title": "정성적 위험 분석 구성도",
+      "file": "architecture.svg",
+      "alt": "등록 ? 평가 / 평가 ? 정렬 / 정렬 ? 결정 / 적용 예시: 발생 가능성 중간, 영향 높음으로 평가된 위험을 우선 관리하고 근거와 담당자를 기록한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "등록",
+      "description": "위험·원인·목표 파악"
+    },
+    {
+      "category": "02",
+      "element": "평가",
+      "description": "가능성·영향 등급 부여"
+    },
+    {
+      "category": "03",
+      "element": "정렬",
+      "description": "매트릭스와 긴급성 평가"
+    },
+    {
+      "category": "04",
+      "element": "결정",
+      "description": "우선 대응·추가 분석"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "정성",
+        "정량"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "등급과 우선순위 산정",
+          "분포·수치로 목표 영향 추정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "등급과 우선순위 산정"
+  ],
+  "limitations": [
+    "등급 기준과 판단 근거를 통일하고 상대 등급을 임의의 정밀한 확률로 해석하지 않는다."
+  ],
+  "mnemonic": "등평정결",
+  "mnemonicDetail": [
+    "등록",
+    "평가",
+    "정렬",
+    "결정"
+  ],
+  "drawingSteps": [
+    "등록 ? 평가",
+    "평가 ? 정렬",
+    "정렬 ? 결정",
+    "발생 가능성 중간, 영향 높음으로 평가된 위험을 우선 관리하고 근거와 담당자를 기록한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "정성적 위험 분석",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 21
+}

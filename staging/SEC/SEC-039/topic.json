@@ -1,0 +1,96 @@
+{
+  "id": "SEC-039",
+  "sourceId": "SEC-039",
+  "domain": "SEC",
+  "title": "DNSSEC",
+  "english": "Domain Name System Security Extensions",
+  "definition": "서명과 신뢰 체인으로 DNS 응답 데이터의 출처와 무결성을 검증하는 확장.",
+  "sourceDefinition": "서명과 신뢰 체인으로 DNS 응답 데이터의 출처와 무결성을 검증하는 확장.",
+  "background": "RRset과 서명",
+  "purpose": "정상·실패 구분",
+  "summary": "검증 리졸버는 상위 영역의 DS와 하위 DNSKEY의 연결을 확인하고 응답 레코드 집합의 서명을 검증한다.",
+  "keywords": [
+    "서명된 영역",
+    "신뢰 연결",
+    "검증",
+    "판정"
+  ],
+  "diagrams": [
+    {
+      "title": "DNSSEC 구성도",
+      "file": "architecture.svg",
+      "alt": "서명된 영역 ? 신뢰 연결 / 신뢰 연결 ? 검증 / 검증 ? 판정 / 적용 예시: 검증 리졸버는 상위 영역의 DS와 하위 DNSKEY의 연결을 확인하고 응답 레코드 집합의 서명을 검증한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "서명된 영역",
+      "description": "RRset과 서명"
+    },
+    {
+      "category": "02",
+      "element": "신뢰 연결",
+      "description": "DS와 DNSKEY"
+    },
+    {
+      "category": "03",
+      "element": "검증",
+      "description": "신뢰 앵커부터 대조"
+    },
+    {
+      "category": "04",
+      "element": "판정",
+      "description": "정상·실패 구분"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "DNSSEC",
+        "DoT·DoH"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "데이터 출처·무결성",
+          "지정한 구간의 DNS 전송을 암호화"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "데이터 출처·무결성"
+  ],
+  "limitations": [
+    "DNSSEC 자체는 질의 내용의 기밀성을 제공하지 않는다."
+  ],
+  "mnemonic": "서신검판",
+  "mnemonicDetail": [
+    "서명된 영역",
+    "신뢰 연결",
+    "검증",
+    "판정"
+  ],
+  "drawingSteps": [
+    "서명된 영역 ? 신뢰 연결",
+    "신뢰 연결 ? 검증",
+    "검증 ? 판정",
+    "검증 리졸버는 상위 영역의 DS와 하위 DNSKEY의 연결을 확인하고 응답 레코드 집합의 서명을 검증한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "DNSSEC",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

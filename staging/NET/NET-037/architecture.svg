@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">인텐트 기반 네트워킹(Intent-Based Networking) 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">인텐트 기반 네트워킹(Intent-Based Networking) 구성도</text>
+<path d="M274 194.0L327 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M550 194.0L603 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 194.0L879 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">인텐트</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">원하는 결과·제약 표현</text>
+<rect x="330" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="440" y="184.0" text-anchor="middle" font-size="17">변환</text>
+<text x="440" y="203.0" text-anchor="middle" font-size="13">정책·설정과 충돌 검증</text>
+<rect x="606" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="716" y="184.0" text-anchor="middle" font-size="17">적용</text>
+<text x="716" y="203.0" text-anchor="middle" font-size="13">장비에 단계적 배포</text>
+<rect x="882" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="992" y="184.0" text-anchor="middle" font-size="17">보증</text>
+<text x="992" y="203.0" text-anchor="middle" font-size="13">상태 비교와 시정·보고</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">서비스 구간 분리 의도를 ACL 등으로 변환하고 관측된 연결 상태를 대조해 불일치를 탐지한다.</text>
+<path d="M992 225V282H164V229" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/><text x="578.0" y="305" text-anchor="middle" font-size="15">불일치 시 인텐트·정책을 다시 검증</text></g>
+</svg>

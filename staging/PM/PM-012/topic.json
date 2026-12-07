@@ -1,0 +1,105 @@
+{
+  "id": "PM-012",
+  "sourceId": "PM-012",
+  "domain": "PM",
+  "title": "EVM(획득 가치 관리)",
+  "english": "Earned Value Management",
+  "definition": "계획가치 PV, 획득가치 EV, 실제원가 AC를 같은 기준일에 비교하여 일정과 비용 성과를 측정한다.",
+  "sourceDefinition": "계획가치 PV, 획득가치 EV, 실제원가 AC를 같은 기준일에 비교하여 일정과 비용 성과를 측정한다.",
+  "background": "그날까지 계획한 가치",
+  "purpose": "SPI·CPI와 편차 산정",
+  "summary": "PV 100, EV 80, AC 90이면 SV=−20, CV=−10, SPI=0.80, CPI≈0.89다.",
+  "keywords": [
+    "PV",
+    "EV",
+    "AC",
+    "판정"
+  ],
+  "diagrams": [
+    {
+      "title": "EVM(획득 가치 관리) 구성도",
+      "file": "architecture.svg",
+      "alt": "PV ? 판정 / EV ? 판정 / AC ? 판정 / 적용 예시: PV 100, EV 80, AC 90이면 SV=−20, CV=−10, SPI=0.80, CPI≈0.89다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "PV",
+      "description": "그날까지 계획한 가치"
+    },
+    {
+      "category": "02",
+      "element": "EV",
+      "description": "완료 작업의 기준선 가치"
+    },
+    {
+      "category": "03",
+      "element": "AC",
+      "description": "같은 작업의 실제 비용"
+    },
+    {
+      "category": "04",
+      "element": "판정",
+      "description": "SPI·CPI와 편차 산정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SPI=EV÷PV",
+        "CPI=EV÷AC"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "계획 대비 가치 진척",
+          "비용 대비 획득가치"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "계획 대비 가치 진척"
+  ],
+  "limitations": [
+    "가치 기준 일정 편차는 달력 지연 일수가 아니며 기준선과 완료 산정 방식이 중요하다."
+  ],
+  "mnemonic": "PEA판",
+  "mnemonicDetail": [
+    "PV",
+    "EV",
+    "AC",
+    "판정"
+  ],
+  "drawingSteps": [
+    "PV ? 판정",
+    "EV ? 판정",
+    "AC ? 판정",
+    "PV 100, EV 80, AC 90이면 SV=−20, CV=−10, SPI=0.80, CPI≈0.89다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "EVM(획득 가치 관리)",
+      "type": "user-request"
+    },
+    {
+      "title": "DOE Earned Value Management",
+      "url": "https://www.energy.gov/em/earned-value-management",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 12
+}

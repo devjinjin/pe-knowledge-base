@@ -1,0 +1,96 @@
+{
+  "id": "SEC-007",
+  "sourceId": "SEC-007",
+  "domain": "SEC",
+  "title": "블록 암호화",
+  "english": "Block Cipher Encryption",
+  "definition": "고정 길이 블록의 키 기반 변환을 모드와 결합해 긴 메시지를 보호하는 방식.",
+  "sourceDefinition": "고정 길이 블록의 키 기반 변환을 모드와 결합해 긴 메시지를 보호하는 방식.",
+  "background": "블록 또는 스트림 입력",
+  "purpose": "암호문·인증 태그",
+  "summary": "AES는 128비트 블록을 처리한다. AES-GCM 같은 인증암호 모드는 암호문과 태그를 만들며 같은 키에서 논스를 재사용하면 안 된다.",
+  "keywords": [
+    "평문",
+    "AES 등",
+    "운용 모드",
+    "출력"
+  ],
+  "diagrams": [
+    {
+      "title": "블록 암호화 구성도",
+      "file": "architecture.svg",
+      "alt": "평문 ? AES 등 / AES 등 ? 운용 모드 / 운용 모드 ? 출력 / 적용 예시: AES는 128비트 블록을 처리한다. AES-GCM 같은 인증암호 모드는 암호문과 태그를 만들며 같은 키에서 논스를 재사용하면 안 된다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "평문",
+      "description": "블록 또는 스트림 입력"
+    },
+    {
+      "category": "02",
+      "element": "AES 등",
+      "description": "키 기반 블록 변환"
+    },
+    {
+      "category": "03",
+      "element": "운용 모드",
+      "description": "논스·IV와 처리 방식"
+    },
+    {
+      "category": "04",
+      "element": "출력",
+      "description": "암호문·인증 태그"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "블록 암호",
+        "운용 모드"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "고정 크기 원시 변환",
+          "메시지 전체에 적용하는 규칙"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "고정 크기 원시 변환"
+  ],
+  "limitations": [
+    "ECB는 같은 평문 블록의 반복을 드러낼 수 있다. 모드의 논스·패딩·검증 요구를 지킨다."
+  ],
+  "mnemonic": "평A운출",
+  "mnemonicDetail": [
+    "평문",
+    "AES 등",
+    "운용 모드",
+    "출력"
+  ],
+  "drawingSteps": [
+    "평문 ? AES 등",
+    "AES 등 ? 운용 모드",
+    "운용 모드 ? 출력",
+    "AES는 128비트 블록을 처리한다. AES-GCM 같은 인증암호 모드는 암호문과 태그를 만들며 같은 키에서 논스를 재사용하면 안 된다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "블록 암호화",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "MGMT-034",
+  "sourceId": "MGMT-034",
+  "domain": "MGMT",
+  "title": "BSC",
+  "english": "Balanced Scorecard",
+  "definition": "전략을 재무·고객·내부 프로세스·학습과 성장 관점의 목표와 지표로 연결하는 성과관리 체계다.",
+  "sourceDefinition": "전략을 재무·고객·내부 프로세스·학습과 성장 관점의 목표와 지표로 연결하는 성과관리 체계다.",
+  "background": "인력과 조직역량",
+  "purpose": "수익·비용 성과",
+  "summary": "교육과 업무 개선이 처리시간, 고객 만족도, 운영 비용에 어떤 경로로 기여하는지 지표를 연결한다.",
+  "keywords": [
+    "학습·성장",
+    "프로세스",
+    "고객",
+    "재무"
+  ],
+  "diagrams": [
+    {
+      "title": "BSC 구성도",
+      "file": "architecture.svg",
+      "alt": "전략지도에서 성과 가설을 검증 / 학습과 성장 — 담당자 교육·역량 보강 → 내부 프로세스 — 처리시간·재작업 감소 → 고객 — 응답성과 만족도 개선 → 재무 — 운영비·수익에 기여 / 화살표는 검증할 전략 가설이다. 수치 변화가 원인임을 자동으로 증명하지 않는다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "학습·성장",
+      "description": "인력과 조직역량"
+    },
+    {
+      "category": "02",
+      "element": "프로세스",
+      "description": "실행 품질·효율"
+    },
+    {
+      "category": "03",
+      "element": "고객",
+      "description": "경험과 가치 전달"
+    },
+    {
+      "category": "04",
+      "element": "재무",
+      "description": "수익·비용 성과"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "선행지표",
+        "후행지표"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "향후 결과의 조건 관측",
+          "이미 달성한 결과 관측"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "향후 결과의 조건 관측"
+  ],
+  "limitations": [
+    "관점 간 연결은 가설이므로 데이터로 검증하고 사업 목적에 맞게 해석한다."
+  ],
+  "mnemonic": "학프고재",
+  "mnemonicDetail": [
+    "학습·성장",
+    "프로세스",
+    "고객",
+    "재무"
+  ],
+  "drawingSteps": [
+    "전략지도에서 성과 가설을 검증",
+    "학습과 성장 — 담당자 교육·역량 보강 → 내부 프로세스 — 처리시간·재작업 감소 → 고객 — 응답성과 만족도 개선 → 재무 — 운영비·수익에 기여",
+    "화살표는 검증할 전략 가설이다. 수치 변화가 원인임을 자동으로 증명하지 않는다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "BSC",
+      "type": "user-request"
+    },
+    {
+      "title": "Kaplan·Norton — Putting the Balanced Scorecard to Work",
+      "url": "https://fenix.iseg.ulisboa.pt/downloadFile/281608120752637/Kaplan%20Norton%20%281993%29.pdf",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "OKR",
+    "IT-BSC"
+  ],
+  "relatedSourceIds": [
+    "MGMT-033",
+    "MGMT-035"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: Kaplan·Norton — Putting the Balanced Scorecard to Work. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 34
+}

@@ -1,0 +1,97 @@
+{
+  "id": "SEC-063",
+  "sourceId": "SEC-063",
+  "domain": "SEC",
+  "title": "WAAP",
+  "english": "Web Application and API Protection",
+  "definition": "웹·API 트래픽에서 취약점 공격, 비정상 봇, 애플리케이션 계층 부하를 탐지하거나 완화한다.",
+  "sourceDefinition": "웹·API 트래픽에서 취약점 공격, 비정상 봇, 애플리케이션 계층 부하를 탐지하거나 완화한다.",
+  "background": "웹·API 요청 유입",
+  "purpose": "허용·완화·차단 기록",
+  "summary": "가격 조회 요청이 명세와 일치해도 동일 주체의 호출이 한도를 넘으면 제한한다.",
+  "keywords": [
+    "요청",
+    "웹 검사",
+    "API 검사",
+    "집행"
+  ],
+  "diagrams": [
+    {
+      "title": "WAAP 구성도",
+      "file": "architecture.svg",
+      "alt": "요청 ? 웹 검사 / 요청 ? API 검사 / 웹 검사 ? 집행 / API 검사 ? 집행 / 적용 예시: 가격 조회 요청이 명세와 일치해도 동일 주체의 호출이 한도를 넘으면 제한한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요청",
+      "description": "웹·API 요청 유입"
+    },
+    {
+      "category": "02",
+      "element": "웹 검사",
+      "description": "입력·행동 규칙 평가"
+    },
+    {
+      "category": "03",
+      "element": "API 검사",
+      "description": "스키마·한도 확인"
+    },
+    {
+      "category": "04",
+      "element": "집행",
+      "description": "허용·완화·차단 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "WAF",
+        "WAAP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "웹 요청 규칙 중심",
+          "API·봇·부하 방어도 통합"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "웹 요청 규칙 중심"
+  ],
+  "limitations": [
+    "서비스 자체의 객체 단위 인가와 비즈니스 규칙 검증이 필요하다."
+  ],
+  "mnemonic": "요웹A집",
+  "mnemonicDetail": [
+    "요청",
+    "웹 검사",
+    "API 검사",
+    "집행"
+  ],
+  "drawingSteps": [
+    "요청 ? 웹 검사",
+    "요청 ? API 검사",
+    "웹 검사 ? 집행",
+    "API 검사 ? 집행",
+    "가격 조회 요청이 명세와 일치해도 동일 주체의 호출이 한도를 넘으면 제한한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "WAAP",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

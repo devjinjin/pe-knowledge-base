@@ -1,0 +1,96 @@
+{
+  "id": "SEC-054",
+  "sourceId": "SEC-054",
+  "domain": "SEC",
+  "title": "생체인증(텔레바이오 인증)",
+  "english": "Biometric Authentication",
+  "definition": "원격 환경에서 생체 특징의 유사도와 제시 공격 탐지 결과를 근거로 등록 사용자 여부를 판단한다.",
+  "sourceDefinition": "원격 환경에서 생체 특징의 유사도와 제시 공격 탐지 결과를 근거로 등록 사용자 여부를 판단한다.",
+  "background": "특징 템플릿과 계정 결합",
+  "purpose": "통과 또는 대체 절차",
+  "summary": "원격 얼굴 인증에서 대조가 통과해도 생체 탐지에 실패하면 재시도나 대체 인증을 제공한다.",
+  "keywords": [
+    "등록",
+    "획득",
+    "대조",
+    "결정"
+  ],
+  "diagrams": [
+    {
+      "title": "생체인증(텔레바이오 인증) 구성도",
+      "file": "architecture.svg",
+      "alt": "등록 ? 대조 / 획득 ? 대조 / 대조 ? 결정 / 적용 예시: 원격 얼굴 인증에서 대조가 통과해도 생체 탐지에 실패하면 재시도나 대체 인증을 제공한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "등록",
+      "description": "특징 템플릿과 계정 결합"
+    },
+    {
+      "category": "02",
+      "element": "획득",
+      "description": "센서 입력과 생체 탐지"
+    },
+    {
+      "category": "03",
+      "element": "대조",
+      "description": "유사도와 임계값 비교"
+    },
+    {
+      "category": "04",
+      "element": "결정",
+      "description": "통과 또는 대체 절차"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "검증 1:1",
+        "식별 1:N"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "특정 계정과 비교",
+          "후보 집합에서 검색"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "특정 계정과 비교"
+  ],
+  "limitations": [
+    "센서·집단별 오수락률과 오거부율을 측정하고 유출 시 재발급이 어려운 템플릿을 보호한다."
+  ],
+  "mnemonic": "등획대결",
+  "mnemonicDetail": [
+    "등록",
+    "획득",
+    "대조",
+    "결정"
+  ],
+  "drawingSteps": [
+    "등록 ? 대조",
+    "획득 ? 대조",
+    "대조 ? 결정",
+    "원격 얼굴 인증에서 대조가 통과해도 생체 탐지에 실패하면 재시도나 대체 인증을 제공한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "생체인증(텔레바이오 인증)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

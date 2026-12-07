@@ -1,0 +1,96 @@
+{
+  "id": "SEC-059",
+  "sourceId": "SEC-059",
+  "domain": "SEC",
+  "title": "차세대 SIEM",
+  "english": "Next-generation SIEM",
+  "definition": "로그 수집·정규화·상관분석에 행동 분석과 사건 조사·자동화 연계를 결합한 보안 분석 체계다.",
+  "sourceDefinition": "로그 수집·정규화·상관분석에 행동 분석과 사건 조사·자동화 연계를 결합한 보안 분석 체계다.",
+  "background": "계정·단말·네트워크 로그",
+  "purpose": "사건 묶음과 대응 판단",
+  "summary": "권한 상승과 새로운 기기 로그인을 동일 계정 사건으로 묶고 분석가가 정당한 변경인지 확인한다.",
+  "keywords": [
+    "수집",
+    "정규화",
+    "탐지",
+    "조사"
+  ],
+  "diagrams": [
+    {
+      "title": "차세대 SIEM 구성도",
+      "file": "architecture.svg",
+      "alt": "수집 ? 정규화 / 정규화 ? 탐지 / 탐지 ? 조사 / 적용 예시: 권한 상승과 새로운 기기 로그인을 동일 계정 사건으로 묶고 분석가가 정당한 변경인지 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수집",
+      "description": "계정·단말·네트워크 로그"
+    },
+    {
+      "category": "02",
+      "element": "정규화",
+      "description": "시간·계정 식별자 정합"
+    },
+    {
+      "category": "03",
+      "element": "탐지",
+      "description": "규칙·행동 이상 연계"
+    },
+    {
+      "category": "04",
+      "element": "조사",
+      "description": "사건 묶음과 대응 판단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SIEM",
+        "SOAR"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "로그와 상관분석 중심",
+          "대응 절차 실행·연계 중심"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "로그와 상관분석 중심"
+  ],
+  "limitations": [
+    "시계 오차, 누락, 오탐, 과도한 보존 비용을 관리한다."
+  ],
+  "mnemonic": "수정탐조",
+  "mnemonicDetail": [
+    "수집",
+    "정규화",
+    "탐지",
+    "조사"
+  ],
+  "drawingSteps": [
+    "수집 ? 정규화",
+    "정규화 ? 탐지",
+    "탐지 ? 조사",
+    "권한 상승과 새로운 기기 로그인을 동일 계정 사건으로 묶고 분석가가 정당한 변경인지 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "차세대 SIEM",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,106 @@
+{
+  "id": "NET-025",
+  "sourceId": "NET-025",
+  "domain": "NET",
+  "title": "O-RAN",
+  "english": "Open Radio Access Network",
+  "definition": "O-RAN Alliance의 개방형 RAN 구조는 표준 인터페이스와 RIC를 활용해 분리된 기능의 상호운용과 제어를 지원한다.",
+  "sourceDefinition": "O-RAN Alliance의 개방형 RAN 구조는 표준 인터페이스와 RIC를 활용해 분리된 기능의 상호운용과 제어를 지원한다.",
+  "background": "무선·저계층 처리",
+  "purpose": "관리·오케스트레이션",
+  "summary": "SMO의 Non-RT RIC가 A1 정책을 Near-RT RIC에 전달하고, Near-RT RIC가 E2를 통해 RAN 노드를 제어한다.",
+  "keywords": [
+    "O-RU",
+    "O-DU·O-CU",
+    "RIC",
+    "SMO"
+  ],
+  "diagrams": [
+    {
+      "title": "O-RAN 구성도",
+      "file": "architecture.svg",
+      "alt": "O-RU → O-DU는 Open Fronthaul / O-DU → O-CU는 F1 / Non-RT RIC → Near-RT RIC는 A1 / Near-RT RIC는 E2 노드와 관측·제어 정보를 교환 / SMO의 Non-RT RIC가 A1 정책을 Near-RT RIC에 전달하고, Near-RT RIC가 E2를 통해 RAN 노드를 제어한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "O-RU",
+      "description": "무선·저계층 처리"
+    },
+    {
+      "category": "02",
+      "element": "O-DU·O-CU",
+      "description": "분리된 기저대역 처리"
+    },
+    {
+      "category": "03",
+      "element": "RIC",
+      "description": "정책 및 제어 최적화"
+    },
+    {
+      "category": "04",
+      "element": "SMO",
+      "description": "관리·오케스트레이션"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Open Fronthaul",
+        "E2"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "O-RU와 O-DU 연결",
+          "Near-RT RIC와 E2 노드 연결"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "O-RU와 O-DU 연결"
+  ],
+  "limitations": [
+    "개방 인터페이스 명세 외에 멀티벤더 조합 시험, 버전 호환, 보안과 지연을 검증한다."
+  ],
+  "mnemonic": "OORS",
+  "mnemonicDetail": [
+    "O-RU",
+    "O-DU·O-CU",
+    "RIC",
+    "SMO"
+  ],
+  "drawingSteps": [
+    "O-RU → O-DU는 Open Fronthaul",
+    "O-DU → O-CU는 F1",
+    "Non-RT RIC → Near-RT RIC는 A1",
+    "Near-RT RIC는 E2 노드와 관측·제어 정보를 교환",
+    "SMO의 Non-RT RIC가 A1 정책을 Near-RT RIC에 전달하고, Near-RT RIC가 E2를 통해 RAN 노드를 제어한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "O-RAN",
+      "type": "user-request"
+    },
+    {
+      "title": "O-RAN Alliance Specifications",
+      "url": "https://www.o-ran.org/specifications",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 25
+}

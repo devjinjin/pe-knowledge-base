@@ -1,0 +1,96 @@
+{
+  "id": "SEC-095",
+  "sourceId": "SEC-095",
+  "domain": "SEC",
+  "title": "안티 포렌식",
+  "english": "Anti-Forensics",
+  "definition": "조사에서 증거의 가용성·온전성·맥락을 훼손하는 위험을 다루며 독립 증거를 대조해 의심을 검증한다.",
+  "sourceDefinition": "조사에서 증거의 가용성·온전성·맥락을 훼손하는 위험을 다루며 독립 증거를 대조해 의심을 검증한다.",
+  "background": "기록 공백·불일치 식별",
+  "purpose": "대안 설명과 확신도 기록",
+  "summary": "단말 로그의 공백을 발견하면 중앙 보존 로그와 접속 기록을 대조해 수집 장애인지 조사한다.",
+  "keywords": [
+    "이상",
+    "보존",
+    "대조",
+    "보고"
+  ],
+  "diagrams": [
+    {
+      "title": "안티 포렌식 구성도",
+      "file": "architecture.svg",
+      "alt": "이상 ? 보존 / 보존 ? 대조 / 대조 ? 보고 / 적용 예시: 단말 로그의 공백을 발견하면 중앙 보존 로그와 접속 기록을 대조해 수집 장애인지 조사한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "이상",
+      "description": "기록 공백·불일치 식별"
+    },
+    {
+      "category": "02",
+      "element": "보존",
+      "description": "원본과 별도 원천 확보"
+    },
+    {
+      "category": "03",
+      "element": "대조",
+      "description": "시간·이벤트·검증값 확인"
+    },
+    {
+      "category": "04",
+      "element": "보고",
+      "description": "대안 설명과 확신도 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "단일 원천",
+        "독립 원천"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "공백 해석의 근거 부족",
+          "서로 다른 증거로 교차 검증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "공백 해석의 근거 부족"
+  ],
+  "limitations": [
+    "로그 공백만으로 의도적 훼손 여부를 단정하기 어렵다."
+  ],
+  "mnemonic": "이보대보",
+  "mnemonicDetail": [
+    "이상",
+    "보존",
+    "대조",
+    "보고"
+  ],
+  "drawingSteps": [
+    "이상 ? 보존",
+    "보존 ? 대조",
+    "대조 ? 보고",
+    "단말 로그의 공백을 발견하면 중앙 보존 로그와 접속 기록을 대조해 수집 장애인지 조사한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "안티 포렌식",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 678" role="img" aria-labelledby="title">
+<title id="title">FP-Growth 알고리즘 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">FP-Growth 알고리즘 구성도</text>
+<path d="M274 194.0L327 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M550 194.0L603 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 194.0L879 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">빈도 집계</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">비빈발 항목 제거</text>
+<rect x="330" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="440" y="184.0" text-anchor="middle" font-size="17">FP-트리</text>
+<text x="440" y="203.0" text-anchor="middle" font-size="13">전역 빈도 순서로 삽입</text>
+<rect x="606" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="716" y="184.0" text-anchor="middle" font-size="17">조건부 기반</text>
+<text x="716" y="203.0" text-anchor="middle" font-size="13">접미 항목의 접두 경로 수집</text>
+<rect x="882" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="992" y="184.0" text-anchor="middle" font-size="17">패턴 성장</text>
+<text x="992" y="203.0" text-anchor="middle" font-size="13">조건부 트리 재귀</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">따라 해 보는 예</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">같은 접두사 A,B를 가진 거래는 트리의 A→B 경로를 공유하고 카운트를 누적한다. C를 접미로 고르면 C까지의 접두 경로로 조건부 패턴을</text>
+<text x="575" y="406" text-anchor="middle" font-size="15">마이닝한다.</text>
+</g>
+
+<g role="group" aria-label="세 거래의 접두 경로 압축과 C 조건부 패턴" font-family="Malgun Gothic, sans-serif" fill="#334155" text-anchor="middle">
+<rect y="465" width="1150" height="213" fill="#f8f8f8"/>
+<text x="575" y="491" font-size="19">세 거래의 접두 경로 압축과 C 조건부 패턴</text>
+<rect x="48" y="505" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="306" y="525" font-size="15">거래</text>
+<text x="306" y="544" font-size="13">T1={A,B}, T2={A,B,C}, T3={A,C}</text>
+<text x="306" y="558" font-size="13">최소 출현 2, 순서는 A → B → C</text>
+<rect x="585" y="505" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="843" y="525" font-size="15">FP-트리</text>
+<text x="843" y="544" font-size="13">루트 → A:3 → B:2 → C:1</text>
+<text x="843" y="558" font-size="13">A의 다른 자식 C:1도 보존</text>
+<rect x="48" y="584" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="306" y="604" font-size="15">C의 조건부 기반</text>
+<text x="306" y="623" font-size="13">[A,B]:1, [A]:1</text>
+<text x="306" y="637" font-size="13">C를 제외한 접두 경로와 횟수를 모음</text>
+<rect x="585" y="584" width="516" height="73" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="843" y="604" font-size="15">결과</text>
+<text x="843" y="623" font-size="13">A:2, B:1 → 빈발 {A,C}</text>
+<text x="843" y="637" font-size="13">B가 포함된 C 패턴은 기준 미달</text>
+</g>
+</svg>

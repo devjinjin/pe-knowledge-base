@@ -1,0 +1,104 @@
+{
+  "id": "SEC-085",
+  "sourceId": "SEC-085",
+  "domain": "SEC",
+  "title": "제로트러스트 가이드라인 2.0",
+  "english": "Korea Zero Trust Guideline 2.0",
+  "definition": "접근 요청마다 계정·기기·자원·환경 증거를 평가하고 최소권한과 지속 검증을 적용하는 국내 도입 지침이다.",
+  "sourceDefinition": "접근 요청마다 계정·기기·자원·환경 증거를 평가하고 최소권한과 지속 검증을 적용하는 국내 도입 지침이다.",
+  "background": "사용자·장치·자원 상태",
+  "purpose": "변경 시 정책 재평가",
+  "summary": "인증된 관리자라도 단말 보안 상태가 기준에 미달하면 민감 자원 접근이 제한된다.",
+  "keywords": [
+    "신호",
+    "정책 결정",
+    "정책 집행",
+    "관찰"
+  ],
+  "diagrams": [
+    {
+      "title": "제로트러스트 가이드라인 2.0 구성도",
+      "file": "architecture.svg",
+      "alt": "신호 ? 정책 결정 / 정책 결정 ? 정책 집행 / 정책 집행 ? 관찰 / 적용 예시: 인증된 관리자라도 단말 보안 상태가 기준에 미달하면 민감 자원 접근이 제한된다. / 신호 변경 시 재평가"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "신호",
+      "description": "사용자·장치·자원 상태"
+    },
+    {
+      "category": "02",
+      "element": "정책 결정",
+      "description": "최소권한과 맥락 평가"
+    },
+    {
+      "category": "03",
+      "element": "정책 집행",
+      "description": "세션 허용·제한"
+    },
+    {
+      "category": "04",
+      "element": "관찰",
+      "description": "변경 시 정책 재평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "결정 지점",
+        "집행 지점"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "요청에 대한 정책 판정",
+          "접근 경로에서 판정 적용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "요청에 대한 정책 판정"
+  ],
+  "limitations": [
+    "업무별 정책 예외와 장애 시 운영 절차를 정하고 성숙도를 점검한다."
+  ],
+  "mnemonic": "신정정관",
+  "mnemonicDetail": [
+    "신호",
+    "정책 결정",
+    "정책 집행",
+    "관찰"
+  ],
+  "drawingSteps": [
+    "신호 ? 정책 결정",
+    "정책 결정 ? 정책 집행",
+    "정책 집행 ? 관찰",
+    "신호 변경 시 재평가",
+    "인증된 관리자라도 단말 보안 상태가 기준에 미달하면 민감 자원 접근이 제한된다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "제로트러스트 가이드라인 2.0",
+      "type": "user-request"
+    },
+    {
+      "title": "KISA 제로트러스트 자료실",
+      "url": "https://www.kisa.or.kr/2060204?page=1",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

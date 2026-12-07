@@ -1,0 +1,105 @@
+{
+  "id": "NET-012",
+  "sourceId": "NET-012",
+  "domain": "NET",
+  "title": "DHCP(Dynamic Host Configuration Protocol)",
+  "english": "Dynamic Host Configuration Protocol",
+  "definition": "DHCPv4는 IP 주소와 게이트웨이·DNS 등 옵션을 임대하며 초기 배정은 일반적으로 DORA 교환으로 진행된다.",
+  "sourceDefinition": "DHCPv4는 IP 주소와 게이트웨이·DNS 등 옵션을 임대하며 초기 배정은 일반적으로 DORA 교환으로 진행된다.",
+  "background": "서버 탐색",
+  "purpose": "임대 승인과 옵션 반영",
+  "summary": "서버가 다른 서브넷에 있으면 릴레이가 배정 요청을 전달하고 클라이언트는 임대 만료 전 갱신을 시도한다.",
+  "keywords": [
+    "Discover",
+    "Offer",
+    "Request",
+    "ACK"
+  ],
+  "diagrams": [
+    {
+      "title": "DHCP(Dynamic Host Configuration Protocol) 구성도",
+      "file": "architecture.svg",
+      "alt": "Discover ? Offer / Offer ? Request / Request ? ACK / 적용 예시: 서버가 다른 서브넷에 있으면 릴레이가 배정 요청을 전달하고 클라이언트는 임대 만료 전 갱신을 시도한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "Discover",
+      "description": "서버 탐색"
+    },
+    {
+      "category": "02",
+      "element": "Offer",
+      "description": "주소와 옵션 제안"
+    },
+    {
+      "category": "03",
+      "element": "Request",
+      "description": "제안 선택 및 요청"
+    },
+    {
+      "category": "04",
+      "element": "ACK",
+      "description": "임대 승인과 옵션 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "DHCPv4",
+        "DHCPv6"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "DORA와 IPv4 임대",
+          "Solicit 등 별도 절차와 옵션"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "DORA와 IPv4 임대"
+  ],
+  "limitations": [
+    "IPv6 기본 게이트웨이는 보통 라우터 광고로 학습하며 주소 충돌과 비인가 서버를 관리한다."
+  ],
+  "mnemonic": "DORA",
+  "mnemonicDetail": [
+    "Discover",
+    "Offer",
+    "Request",
+    "ACK"
+  ],
+  "drawingSteps": [
+    "Discover ? Offer",
+    "Offer ? Request",
+    "Request ? ACK",
+    "서버가 다른 서브넷에 있으면 릴레이가 배정 요청을 전달하고 클라이언트는 임대 만료 전 갱신을 시도한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "DHCP(Dynamic Host Configuration Protocol)",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 2131",
+      "url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 12
+}

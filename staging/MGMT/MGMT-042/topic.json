@@ -1,0 +1,109 @@
+{
+  "id": "MGMT-042",
+  "sourceId": "MGMT-042",
+  "domain": "MGMT",
+  "title": "시빅 해킹",
+  "english": "Civic Hacking",
+  "definition": "시민·공공기관·개발자가 공개데이터와 허가된 디지털 도구를 활용해 지역사회 문제의 해결책을 공동 제작하는 활동이다.",
+  "sourceDefinition": "시민·공공기관·개발자가 공개데이터와 허가된 디지털 도구를 활용해 지역사회 문제의 해결책을 공동 제작하는 활동이다.",
+  "background": "시민 문제와 이해관계자",
+  "purpose": "담당자·지표·유지 관리",
+  "summary": "휠체어 이용자와 함께 공개 지도 데이터의 이동 경로를 점검하고 장벽 신고 시제품을 검증한다.",
+  "keywords": [
+    "발굴",
+    "데이터",
+    "공동제작",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "시빅 해킹 구성도",
+      "file": "architecture.svg",
+      "alt": "시민 문제와 공공데이터 활용을 시범 운영으로 연결 / 공공 문제 → 데이터·허가 / 공동 설계 / 데이터·허가와 공동 설계 → 시제품 시험 → 운영 이관 / 공공 문제 — 시민과 현장 요구를 조사 / 데이터·허가 — 공개 데이터와 이용조건 확인 / 공동 설계 — 접근성·취약 집단 요구 반영 / 시제품 시험 — 시민 검증과 결과 개선 / 운영 이관 — 유지 담당·성과·공개 범위 / 공개데이터로 안전한 경로를 시각화하고 시민 검증 후 유지·수정 책임을 정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "발굴",
+      "description": "시민 문제와 이해관계자"
+    },
+    {
+      "category": "02",
+      "element": "데이터",
+      "description": "공개 API·이용조건 확인"
+    },
+    {
+      "category": "03",
+      "element": "공동제작",
+      "description": "시제품·접근성 검증"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "담당자·지표·유지 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "해커톤",
+        "시빅 해킹"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "짧은 기간의 협업 실험",
+          "문제 정의부터 지속 운영까지 확장 가능"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "짧은 기간의 협업 실험"
+  ],
+  "limitations": [
+    "공공데이터 라이선스, 민감 위치정보, 정보 접근성과 결과물의 유지 책임을 검토한다."
+  ],
+  "mnemonic": "발데공운",
+  "mnemonicDetail": [
+    "발굴",
+    "데이터",
+    "공동제작",
+    "운영"
+  ],
+  "drawingSteps": [
+    "시민 문제와 공공데이터 활용을 시범 운영으로 연결",
+    "공공 문제 → 데이터·허가 / 공동 설계",
+    "데이터·허가와 공동 설계 → 시제품 시험 → 운영 이관",
+    "공공 문제 — 시민과 현장 요구를 조사",
+    "데이터·허가 — 공개 데이터와 이용조건 확인",
+    "공동 설계 — 접근성·취약 집단 요구 반영",
+    "시제품 시험 — 시민 검증과 결과 개선",
+    "운영 이관 — 유지 담당·성과·공개 범위",
+    "공개데이터로 안전한 경로를 시각화하고 시민 검증 후 유지·수정 책임을 정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "시빅 해킹",
+      "type": "user-request"
+    },
+    {
+      "title": "OECD — Citizen Participation and Emerging Technologies",
+      "url": "https://www.oecd.org/en/publications/tackling-civic-participation-challenges-with-emerging-technologies_ec2ca9a2-en/full-report/component-7.html",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: OECD — Citizen Participation and Emerging Technologies. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 42
+}

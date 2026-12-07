@@ -1,0 +1,96 @@
+{
+  "id": "SEC-004",
+  "sourceId": "SEC-004",
+  "domain": "SEC",
+  "title": "해시 솔트",
+  "english": "Password Salt",
+  "definition": "비밀번호마다 다른 난수를 비밀번호 유도함수의 입력에 넣어 같은 비밀번호의 저장 결과도 달라지게 하는 값.",
+  "sourceDefinition": "비밀번호마다 다른 난수를 비밀번호 유도함수의 입력에 넣어 같은 비밀번호의 저장 결과도 달라지게 하는 값.",
+  "background": "비밀 입력",
+  "purpose": "솔트·설정·검증값",
+  "summary": "두 계정이 같은 비밀번호를 써도 서로 다른 솔트를 쓰면 저장된 검증값은 달라진다. 검증에는 함께 저장한 솔트를 다시 사용한다.",
+  "keywords": [
+    "사용자 비밀번호",
+    "솔트",
+    "비밀번호 KDF",
+    "저장"
+  ],
+  "diagrams": [
+    {
+      "title": "해시 솔트 구성도",
+      "file": "architecture.svg",
+      "alt": "사용자 비밀번호 ? 비밀번호 KDF / 솔트 ? 비밀번호 KDF / 비밀번호 KDF ? 저장 / 적용 예시: 두 계정이 같은 비밀번호를 써도 서로 다른 솔트를 쓰면 저장된 검증값은 달라진다. 검증에는 함께 저장한 솔트를 다시 사용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사용자 비밀번호",
+      "description": "비밀 입력"
+    },
+    {
+      "category": "02",
+      "element": "솔트",
+      "description": "사용자별 무작위 값"
+    },
+    {
+      "category": "03",
+      "element": "비밀번호 KDF",
+      "description": "두 입력과 비용 사용"
+    },
+    {
+      "category": "04",
+      "element": "저장",
+      "description": "솔트·설정·검증값"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "솔트",
+        "페퍼"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "보통 공개 저장하는 개별 난수",
+          "전체 또는 일부 계정에 적용하는 별도 비밀"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "보통 공개 저장하는 개별 난수"
+  ],
+  "limitations": [
+    "솔트는 단일 계정의 추측 비용을 크게 올리지 않는다. 적절한 KDF와 함께 사용한다."
+  ],
+  "mnemonic": "사솔비저",
+  "mnemonicDetail": [
+    "사용자 비밀번호",
+    "솔트",
+    "비밀번호 KDF",
+    "저장"
+  ],
+  "drawingSteps": [
+    "사용자 비밀번호 ? 비밀번호 KDF",
+    "솔트 ? 비밀번호 KDF",
+    "비밀번호 KDF ? 저장",
+    "두 계정이 같은 비밀번호를 써도 서로 다른 솔트를 쓰면 저장된 검증값은 달라진다. 검증에는 함께 저장한 솔트를 다시 사용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "해시 솔트",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

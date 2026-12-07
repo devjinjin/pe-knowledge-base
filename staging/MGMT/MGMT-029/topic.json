@@ -1,0 +1,117 @@
+{
+  "id": "MGMT-029",
+  "sourceId": "MGMT-029",
+  "domain": "MGMT",
+  "title": "IT 투자성과 평가",
+  "english": "IT Investment Performance Evaluation",
+  "definition": "IT 투자로 기대한 효과와 투입 원가를 투자 전후에 측정하고 개선·확대·중단의 근거로 활용한다.",
+  "sourceDefinition": "IT 투자로 기대한 효과와 투입 원가를 투자 전후에 측정하고 개선·확대·중단의 근거로 활용한다.",
+  "background": "기준선·목표·책임 설정",
+  "purpose": "실적과 기대 차이 개선",
+  "summary": "자동화 도입 전후 처리시간과 운영비를 비교하면서 처리량 변화, 전환 비용 및 서비스 오류를 함께 분석한다.",
+  "keywords": [
+    "기준",
+    "재무",
+    "비재무",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "IT 투자성과 평가 구성도",
+      "file": "architecture.svg",
+      "alt": "사전 투자 가설과 사후 실적을 같은 기준으로 비교 / 사전 평가: 사전 기준선 — 기존 운영비·품질 기록 → 가치 가설 — 재무·비재무 목표 지정 → 투자 승인 — 대안과 예상 성과 평가 / 사후 평가: 실적 관측 — 동일 기간·기준의 비용과 편익 → 차이 분석 — 다른 변화·계절 효과 구분 → 환류 — 확대·재설계·중단 근거 / 비교 기준이 바뀌면 원래 기준과 새 기준을 함께 기록 / 사후 지표가 좋아져도 사업 외 영향과 혜택 중복을 구분해야 한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기준",
+      "description": "기준선·목표·책임 설정"
+    },
+    {
+      "category": "02",
+      "element": "재무",
+      "description": "TCO·ROI·NPV 산정"
+    },
+    {
+      "category": "03",
+      "element": "비재무",
+      "description": "품질·생산성·공공성"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "실적과 기대 차이 개선"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "사전평가",
+        "사후평가"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "대안과 기대 효과 검토",
+          "실제 비용과 실현 성과 검증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "대안과 기대 효과 검토"
+  ],
+  "limitations": [
+    "외생 변화와 계절 효과를 고려하고 혜택을 여러 사업에 중복 계상하지 않는다."
+  ],
+  "mnemonic": "기재비환",
+  "mnemonicDetail": [
+    "기준",
+    "재무",
+    "비재무",
+    "환류"
+  ],
+  "drawingSteps": [
+    "사전 투자 가설과 사후 실적을 같은 기준으로 비교",
+    "사전 평가: 사전 기준선 — 기존 운영비·품질 기록 → 가치 가설 — 재무·비재무 목표 지정 → 투자 승인 — 대안과 예상 성과 평가",
+    "사후 평가: 실적 관측 — 동일 기간·기준의 비용과 편익 → 차이 분석 — 다른 변화·계절 효과 구분 → 환류 — 확대·재설계·중단 근거",
+    "비교 기준이 바뀌면 원래 기준과 새 기준을 함께 기록",
+    "사후 지표가 좋아져도 사업 외 영향과 혜택 중복을 구분해야 한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "IT 투자성과 평가",
+      "type": "user-request"
+    },
+    {
+      "title": "HM Treasury — Magenta Book",
+      "url": "https://www.gov.uk/government/publications/the-magenta-book",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "HM Treasury — The Green Book 2026",
+      "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "기술 가치 평가",
+    "정보화 투자관리 가이드"
+  ],
+  "relatedSourceIds": [
+    "MGMT-030",
+    "MGMT-031"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: HM Treasury — Magenta Book / HM Treasury — The Green Book 2026. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 29
+}

@@ -1,0 +1,98 @@
+{
+  "id": "PM-004",
+  "sourceId": "PM-004",
+  "domain": "PM",
+  "title": "요구사항 수집기법",
+  "english": "Requirements Elicitation",
+  "definition": "이해관계자·업무·자료에서 요구를 발견하고 상충 사항을 검증하여 합의 가능한 목록으로 정리한다.",
+  "sourceDefinition": "이해관계자·업무·자료에서 요구를 발견하고 상충 사항을 검증하여 합의 가능한 목록으로 정리한다.",
+  "background": "이해관계자와 업무 확인",
+  "purpose": "우선순위와 근거 기록",
+  "summary": "상담 화면은 관찰로 우회 작업을 찾고 프로토타입으로 단축 절차를 검증한다.",
+  "keywords": [
+    "대상",
+    "수집",
+    "정제",
+    "합의"
+  ],
+  "diagrams": [
+    {
+      "title": "요구사항 수집기법 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 ? 수집 / 수집 ? 정제 / 정제 ? 합의 / 적용 예시: 상담 화면은 관찰로 우회 작업을 찾고 프로토타입으로 단축 절차를 검증한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "이해관계자와 업무 확인"
+    },
+    {
+      "category": "02",
+      "element": "수집",
+      "description": "인터뷰·관찰·설문 선택"
+    },
+    {
+      "category": "03",
+      "element": "정제",
+      "description": "워크숍·시제품으로 확인"
+    },
+    {
+      "category": "04",
+      "element": "합의",
+      "description": "우선순위와 근거 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "인터뷰",
+        "설문"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "맥락과 이유를 깊게 파악",
+          "많은 응답자의 공통 경향 파악"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "맥락과 이유를 깊게 파악"
+  ],
+  "limitations": [
+    "표본 편향과 말로 표현하지 않은 요구를 여러 기법으로 교차 확인한다."
+  ],
+  "mnemonic": "대수정합",
+  "mnemonicDetail": [
+    "대상",
+    "수집",
+    "정제",
+    "합의"
+  ],
+  "drawingSteps": [
+    "대상 ? 수집",
+    "수집 ? 정제",
+    "정제 ? 합의",
+    "상담 화면은 관찰로 우회 작업을 찾고 프로토타입으로 단축 절차를 검증한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "요구사항 수집기법",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 4
+}

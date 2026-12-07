@@ -1,0 +1,97 @@
+{
+  "id": "SEC-070",
+  "sourceId": "SEC-070",
+  "domain": "SEC",
+  "title": "사이버 레질리언스",
+  "english": "Cyber Resilience",
+  "definition": "사이버 사고 중 핵심 기능을 지속하고 허용 시간과 데이터 손실 범위 안에서 복구하는 역량이다.",
+  "sourceDefinition": "사이버 사고 중 핵심 기능을 지속하고 허용 시간과 데이터 손실 범위 안에서 복구하는 역량이다.",
+  "background": "핵심 기능·RTO·RPO 정의",
+  "purpose": "훈련·사고 결과 반영",
+  "summary": "업무 앱이 중단되면 수동 절차를 유지하고 복제본의 무결성을 확인한 뒤 복원한다.",
+  "keywords": [
+    "준비",
+    "흡수",
+    "복구",
+    "적응"
+  ],
+  "diagrams": [
+    {
+      "title": "사이버 레질리언스 구성도",
+      "file": "architecture.svg",
+      "alt": "준비 ? 흡수 / 흡수 ? 복구 / 복구 ? 적응 / 복구 훈련 결과로 연속성 계획 갱신 / 업무 앱이 중단되면 수동 절차를 유지하고 복제본의 무결성을 확인한 뒤 복원한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "준비",
+      "description": "핵심 기능·RTO·RPO 정의"
+    },
+    {
+      "category": "02",
+      "element": "흡수",
+      "description": "격리와 기능 저하 운영"
+    },
+    {
+      "category": "03",
+      "element": "복구",
+      "description": "검증된 상태로 복원"
+    },
+    {
+      "category": "04",
+      "element": "적응",
+      "description": "훈련·사고 결과 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "RTO",
+        "RPO"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "허용 복구 시간",
+          "허용 데이터 손실 시점"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "허용 복구 시간"
+  ],
+  "limitations": [
+    "백업 성공과 실제 복구 가능성은 복원 훈련에서 따로 검증한다."
+  ],
+  "mnemonic": "준흡복적",
+  "mnemonicDetail": [
+    "준비",
+    "흡수",
+    "복구",
+    "적응"
+  ],
+  "drawingSteps": [
+    "준비 ? 흡수",
+    "흡수 ? 복구",
+    "복구 ? 적응",
+    "복구 훈련 결과로 연속성 계획 갱신",
+    "업무 앱이 중단되면 수동 절차를 유지하고 복제본의 무결성을 확인한 뒤 복원한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "사이버 레질리언스",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

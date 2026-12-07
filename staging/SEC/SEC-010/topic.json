@@ -1,0 +1,96 @@
+{
+  "id": "SEC-010",
+  "sourceId": "SEC-010",
+  "domain": "SEC",
+  "title": "암호 분석 공격 기법",
+  "english": "Cryptanalysis Attack Models",
+  "definition": "공격자가 관측·질의할 수 있는 정보와 목표에 따라 암호의 안전성을 평가하는 모델.",
+  "sourceDefinition": "공격자가 관측·질의할 수 있는 정보와 목표에 따라 암호의 안전성을 평가하는 모델.",
+  "background": "암호문·평문 접근 범위",
+  "purpose": "적합한 표준·구현 검증",
+  "summary": "기지 평문 모델은 알려진 평문과 대응 암호문을 가정하고, 선택 평문 모델은 공격자가 질의할 평문을 선택할 수 있다고 가정한다.",
+  "keywords": [
+    "모델 정의",
+    "공격자 능력",
+    "목표",
+    "방어 평가"
+  ],
+  "diagrams": [
+    {
+      "title": "암호 분석 공격 기법 구성도",
+      "file": "architecture.svg",
+      "alt": "모델 정의 ? 공격자 능력 / 공격자 능력 ? 목표 / 목표 ? 방어 평가 / 적용 예시: 기지 평문 모델은 알려진 평문과 대응 암호문을 가정하고, 선택 평문 모델은 공격자가 질의할 평문을 선택할 수 있다고 가정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "모델 정의",
+      "description": "암호문·평문 접근 범위"
+    },
+    {
+      "category": "02",
+      "element": "공격자 능력",
+      "description": "선택 질의 가능 여부"
+    },
+    {
+      "category": "03",
+      "element": "목표",
+      "description": "구별·키 추정 등"
+    },
+    {
+      "category": "04",
+      "element": "방어 평가",
+      "description": "적합한 표준·구현 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "기지 평문",
+        "선택 평문"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "이미 주어진 쌍을 관측",
+          "암호화할 입력을 선택할 수 있다고 가정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "이미 주어진 쌍을 관측"
+  ],
+  "limitations": [
+    "수학적 암호 분석과 구현·프로토콜 취약점 평가는 공격 모델이 다르다."
+  ],
+  "mnemonic": "모공목방",
+  "mnemonicDetail": [
+    "모델 정의",
+    "공격자 능력",
+    "목표",
+    "방어 평가"
+  ],
+  "drawingSteps": [
+    "모델 정의 ? 공격자 능력",
+    "공격자 능력 ? 목표",
+    "목표 ? 방어 평가",
+    "기지 평문 모델은 알려진 평문과 대응 암호문을 가정하고, 선택 평문 모델은 공격자가 질의할 평문을 선택할 수 있다고 가정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "암호 분석 공격 기법",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SEC-076",
+  "sourceId": "SEC-076",
+  "domain": "SEC",
+  "title": "개인정보 보호기술",
+  "english": "Privacy-Enhancing Technologies",
+  "definition": "개인정보 수집·처리·전송·공개 단계에서 재식별과 무단 이용을 줄이는 기술을 위험에 맞춰 적용한다.",
+  "sourceDefinition": "개인정보 수집·처리·전송·공개 단계에서 재식별과 무단 이용을 줄이는 기술을 위험에 맞춰 적용한다.",
+  "background": "최소 필드와 검증",
+  "purpose": "재식별·효용 검증",
+  "summary": "통계 공개가 목적이면 원시 자료 보관 권한을 제한하고 공개값의 징표 노출을 평가한다.",
+  "keywords": [
+    "수집",
+    "처리",
+    "공개",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "개인정보 보호기술 구성도",
+      "file": "architecture.svg",
+      "alt": "수집 ? 처리 / 처리 ? 공개 / 공개 ? 평가 / 적용 예시: 통계 공개가 목적이면 원시 자료 보관 권한을 제한하고 공개값의 징표 노출을 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수집",
+      "description": "최소 필드와 검증"
+    },
+    {
+      "category": "02",
+      "element": "처리",
+      "description": "암호화·가명화·권한"
+    },
+    {
+      "category": "03",
+      "element": "공개",
+      "description": "집계·차등 프라이버시"
+    },
+    {
+      "category": "04",
+      "element": "평가",
+      "description": "재식별·효용 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "가명처리",
+        "차등 프라이버시"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "추가정보 분리와 접근 통제",
+          "개별 기여 추론을 수학적으로 제한"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "추가정보 분리와 접근 통제"
+  ],
+  "limitations": [
+    "각 기술의 위협 모델, 적용 목적, 남는 위험과 운영비가 다르다."
+  ],
+  "mnemonic": "수처공평",
+  "mnemonicDetail": [
+    "수집",
+    "처리",
+    "공개",
+    "평가"
+  ],
+  "drawingSteps": [
+    "수집 ? 처리",
+    "처리 ? 공개",
+    "공개 ? 평가",
+    "통계 공개가 목적이면 원시 자료 보관 권한을 제한하고 공개값의 징표 노출을 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "개인정보 보호기술",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

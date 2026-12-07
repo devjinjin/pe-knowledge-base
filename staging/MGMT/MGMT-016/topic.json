@@ -1,0 +1,123 @@
+{
+  "id": "MGMT-016",
+  "sourceId": "MGMT-016",
+  "domain": "MGMT",
+  "title": "환경분석",
+  "english": "Strategic Environmental Analysis",
+  "definition": "거시·산업 환경과 내부 역량을 함께 평가해 전략 선택에 영향을 주는 기회·위협·강점·약점을 도출한다.",
+  "sourceDefinition": "거시·산업 환경과 내부 역량을 함께 평가해 전략 선택에 영향을 주는 기회·위협·강점·약점을 도출한다.",
+  "background": "사업 단위·기간 정의",
+  "purpose": "SWOT으로 대안 도출",
+  "summary": "규제 변경과 신규 경쟁자는 외부에서, 자체 데이터 품질과 개발 역량은 내부에서 평가한다.",
+  "keywords": [
+    "범위",
+    "외부",
+    "내부",
+    "종합"
+  ],
+  "diagrams": [
+    {
+      "title": "환경분석 구성도",
+      "file": "architecture.svg",
+      "alt": "외부 기회·위협과 내부 역량을 교차 검토 / 전략 질문 → 외부 환경 / 내부 환경 / 외부 환경와 내부 환경 → SWOT 종합 → 대안 결정 / 전략 질문 — 시장·사업·기간을 명확히 정의 / 외부 환경 — PESTEL과 산업 경쟁 압력 / 내부 환경 — 자원·역량·비용과 격차 / SWOT 종합 — 근거를 전략 조합으로 연결 / 대안 결정 — 효과·비용·불확실성 비교 / 규제 변화를 기회로 볼지 위협으로 볼지는 내부 대응 역량과 함께 판단한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "사업 단위·기간 정의"
+    },
+    {
+      "category": "02",
+      "element": "외부",
+      "description": "PESTEL·5 Forces 분석"
+    },
+    {
+      "category": "03",
+      "element": "내부",
+      "description": "역량·자원·비용 분석"
+    },
+    {
+      "category": "04",
+      "element": "종합",
+      "description": "SWOT으로 대안 도출"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "PESTEL",
+        "5 Forces"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "거시 환경 변화 분석",
+          "산업의 경쟁 압력 분석"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "거시 환경 변화 분석"
+  ],
+  "limitations": [
+    "관찰 사실과 해석을 구별하고 가정·출처·시점을 기록한다."
+  ],
+  "mnemonic": "범외내종",
+  "mnemonicDetail": [
+    "범위",
+    "외부",
+    "내부",
+    "종합"
+  ],
+  "drawingSteps": [
+    "외부 기회·위협과 내부 역량을 교차 검토",
+    "전략 질문 → 외부 환경 / 내부 환경",
+    "외부 환경와 내부 환경 → SWOT 종합 → 대안 결정",
+    "전략 질문 — 시장·사업·기간을 명확히 정의",
+    "외부 환경 — PESTEL과 산업 경쟁 압력",
+    "내부 환경 — 자원·역량·비용과 격차",
+    "SWOT 종합 — 근거를 전략 조합으로 연결",
+    "대안 결정 — 효과·비용·불확실성 비교",
+    "규제 변화를 기회로 볼지 위협으로 볼지는 내부 대응 역량과 함께 판단한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "환경분석",
+      "type": "user-request"
+    },
+    {
+      "title": "Harvard Business School ISC — Strategy Explained",
+      "url": "https://www.isc.hbs.edu/strategy/Pages/strategy-explained.aspx",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "CIPD — PESTLE Analysis",
+      "url": "https://prod.cipd.org/en/knowledge/factsheets/pestle-analysis-factsheet/",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "가치사슬",
+    "BCG Matrix",
+    "Ansoff Matrix"
+  ],
+  "relatedSourceIds": [
+    "MGMT-017",
+    "MGMT-018",
+    "MGMT-019"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: Harvard Business School ISC — Strategy Explained / CIPD — PESTLE Analysis. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 16
+}

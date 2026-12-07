@@ -1,0 +1,103 @@
+{
+  "id": "SEC-012",
+  "sourceId": "SEC-012",
+  "domain": "SEC",
+  "title": "포스트 양자 암호",
+  "english": "Post-Quantum Cryptography",
+  "definition": "양자 컴퓨터를 고려한 공격 모델에서도 안전하도록 설계된 고전적 암호 알고리즘.",
+  "sourceDefinition": "양자 컴퓨터를 고려한 공격 모델에서도 안전하도록 설계된 고전적 암호 알고리즘.",
+  "background": "장기 비밀과 서명 식별",
+  "purpose": "키·인증서·프로토콜 전환",
+  "summary": "NIST 표준 가운데 ML-KEM은 키 캡슐화, ML-DSA와 SLH-DSA는 디지털 서명에 쓰인다.",
+  "keywords": [
+    "암호 자산 조사",
+    "표준 선택",
+    "통합 시험",
+    "이행"
+  ],
+  "diagrams": [
+    {
+      "title": "포스트 양자 암호 구성도",
+      "file": "architecture.svg",
+      "alt": "암호 자산 조사 ? 표준 선택 / 표준 선택 ? 통합 시험 / 통합 시험 ? 이행 / 적용 예시: NIST 표준 가운데 ML-KEM은 키 캡슐화, ML-DSA와 SLH-DSA는 디지털 서명에 쓰인다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "암호 자산 조사",
+      "description": "장기 비밀과 서명 식별"
+    },
+    {
+      "category": "02",
+      "element": "표준 선택",
+      "description": "키 합의·서명 구분"
+    },
+    {
+      "category": "03",
+      "element": "통합 시험",
+      "description": "크기·지연·호환성"
+    },
+    {
+      "category": "04",
+      "element": "이행",
+      "description": "키·인증서·프로토콜 전환"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ML-KEM",
+        "ML-DSA"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "공유 키 도출",
+          "메시지·데이터에 디지털 서명"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "공유 키 도출"
+  ],
+  "limitations": [
+    "레거시 호환성과 메시지 크기, 구현 검증을 함께 고려해 전환한다."
+  ],
+  "mnemonic": "암표통이",
+  "mnemonicDetail": [
+    "암호 자산 조사",
+    "표준 선택",
+    "통합 시험",
+    "이행"
+  ],
+  "drawingSteps": [
+    "암호 자산 조사 ? 표준 선택",
+    "표준 선택 ? 통합 시험",
+    "통합 시험 ? 이행",
+    "NIST 표준 가운데 ML-KEM은 키 캡슐화, ML-DSA와 SLH-DSA는 디지털 서명에 쓰인다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "포스트 양자 암호",
+      "type": "user-request"
+    },
+    {
+      "title": "NIST PQC",
+      "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

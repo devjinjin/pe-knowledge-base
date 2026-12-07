@@ -1,0 +1,103 @@
+{
+  "id": "SEC-036",
+  "sourceId": "SEC-036",
+  "domain": "SEC",
+  "title": "가명정보 처리 가이드라인",
+  "english": "Pseudonymized Data Guidelines",
+  "definition": "가명정보의 적법한 목적, 적정 처리, 결합과 안전조치를 안내하는 국내 실무 자료.",
+  "sourceDefinition": "가명정보의 적법한 목적, 적정 처리, 결합과 안전조치를 안내하는 국내 실무 자료.",
+  "background": "처리 근거와 필요한 범위",
+  "purpose": "별도 보관·기록·파기",
+  "summary": "개인정보위의 2026년 3월 공개 가이드라인을 바탕으로 처리 목적과 결합 여부부터 정하고, 적정성과 재식별 위험을 평가한다.",
+  "keywords": [
+    "목적 검토",
+    "위험 평가",
+    "가명처리",
+    "관리"
+  ],
+  "diagrams": [
+    {
+      "title": "가명정보 처리 가이드라인 구성도",
+      "file": "architecture.svg",
+      "alt": "목적 검토 ? 위험 평가 / 위험 평가 ? 가명처리 / 가명처리 ? 관리 / 적용 예시: 개인정보위의 2026년 3월 공개 가이드라인을 바탕으로 처리 목적과 결합 여부부터 정하고, 적정성과 재식별 위험을 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "목적 검토",
+      "description": "처리 근거와 필요한 범위"
+    },
+    {
+      "category": "02",
+      "element": "위험 평가",
+      "description": "자료와 사용 환경"
+    },
+    {
+      "category": "03",
+      "element": "가명처리",
+      "description": "적정성 확인"
+    },
+    {
+      "category": "04",
+      "element": "관리",
+      "description": "별도 보관·기록·파기"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "가명처리",
+        "안전관리"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "자료를 변환하고 위험을 줄임",
+          "추가 정보와 이용 환경 통제"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "자료를 변환하고 위험을 줄임"
+  ],
+  "limitations": [
+    "목적, 제공·결합 조건과 조치는 현행 법령 및 적용 자료를 확인한다."
+  ],
+  "mnemonic": "목위가관",
+  "mnemonicDetail": [
+    "목적 검토",
+    "위험 평가",
+    "가명처리",
+    "관리"
+  ],
+  "drawingSteps": [
+    "목적 검토 ? 위험 평가",
+    "위험 평가 ? 가명처리",
+    "가명처리 ? 관리",
+    "개인정보위의 2026년 3월 공개 가이드라인을 바탕으로 처리 목적과 결합 여부부터 정하고, 적정성과 재식별 위험을 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "가명정보 처리 가이드라인",
+      "type": "user-request"
+    },
+    {
+      "title": "개인정보보호위원회 현행 안내서",
+      "url": "https://www.privacy.go.kr/front/bbs/bbsList.do?bbsNo=BBSMSTR_000000000049",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "NET-032",
+  "sourceId": "NET-032",
+  "domain": "NET",
+  "title": "CDN(Contents Delivery Network)",
+  "english": "Content Delivery Network",
+  "definition": "사용자 가까이의 엣지 노드에서 콘텐츠를 응답하고 캐시 미스 시 상위 캐시나 원본을 조회한다.",
+  "sourceDefinition": "사용자 가까이의 엣지 노드에서 콘텐츠를 응답하고 캐시 미스 시 상위 캐시나 원본을 조회한다.",
+  "background": "DNS·애니캐스트 등으로 유도",
+  "purpose": "응답과 캐시 정책 적용",
+  "summary": "정적 이미지 요청이 서울 엣지에 도착하면 캐시 적중 시 즉시 반환하고 미스면 원본에서 가져온다.",
+  "keywords": [
+    "요청",
+    "엣지",
+    "원본",
+    "전달"
+  ],
+  "diagrams": [
+    {
+      "title": "CDN(Contents Delivery Network) 구성도",
+      "file": "architecture.svg",
+      "alt": "엣지에서 캐시 키·유효성 확인 / 히트면 저장 응답 반환 / 미스면 상위 캐시 또는 원본 응답을 받아 정책에 따라 보관하고 제공 / 정적 이미지 요청이 서울 엣지에 도착하면 캐시 적중 시 즉시 반환하고 미스면 원본에서 가져온다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요청",
+      "description": "DNS·애니캐스트 등으로 유도"
+    },
+    {
+      "category": "02",
+      "element": "엣지",
+      "description": "캐시 키와 유효성 확인"
+    },
+    {
+      "category": "03",
+      "element": "원본",
+      "description": "미스 시 상위나 원본 요청"
+    },
+    {
+      "category": "04",
+      "element": "전달",
+      "description": "응답과 캐시 정책 적용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "히트",
+        "미스"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "저장된 유효 응답 제공",
+          "상위 캐시 또는 원본 조회"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "저장된 유효 응답 제공"
+  ],
+  "limitations": [
+    "개인화 응답의 캐시 키 분리 및 무효화·TTL·원본 장애를 관리한다."
+  ],
+  "mnemonic": "요엣원전",
+  "mnemonicDetail": [
+    "요청",
+    "엣지",
+    "원본",
+    "전달"
+  ],
+  "drawingSteps": [
+    "엣지에서 캐시 키·유효성 확인",
+    "히트면 저장 응답 반환",
+    "미스면 상위 캐시 또는 원본 응답을 받아 정책에 따라 보관하고 제공",
+    "정적 이미지 요청이 서울 엣지에 도착하면 캐시 적중 시 즉시 반환하고 미스면 원본에서 가져온다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "CDN(Contents Delivery Network)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 32
+}

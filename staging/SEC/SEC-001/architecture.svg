@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 465" role="img" aria-labelledby="title">
+<title id="title">암호화 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">암호화 구성도</text>
+<path d="M274 194.0L327 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M550 194.0L603 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 194.0L879 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">평문·키</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">보호할 자료와 키</text>
+<rect x="330" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="440" y="184.0" text-anchor="middle" font-size="17">암호화</text>
+<text x="440" y="203.0" text-anchor="middle" font-size="13">알고리즘·모드 적용</text>
+<rect x="606" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="716" y="184.0" text-anchor="middle" font-size="17">전달·저장</text>
+<text x="716" y="203.0" text-anchor="middle" font-size="13">암호문과 파라미터</text>
+<rect x="882" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="992" y="184.0" text-anchor="middle" font-size="17">복호·검증</text>
+<text x="992" y="203.0" text-anchor="middle" font-size="13">인가된 키로 복원</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">적용 예시</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">저장 파일의 보호에는 암호화와 별도 키 관리가 필요하다. 인증암호는 복호 전에 변조 여부도 확인한다.</text>
+</g>
+</svg>

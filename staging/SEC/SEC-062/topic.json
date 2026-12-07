@@ -1,0 +1,96 @@
+{
+  "id": "SEC-062",
+  "sourceId": "SEC-062",
+  "domain": "SEC",
+  "title": "HNDL 공격",
+  "english": "Harvest Now, Decrypt Later",
+  "definition": "현재 수집된 암호문이 향후 양자컴퓨터 등으로 취약해질 경우 장기 비밀이 노출되는 위험이다.",
+  "sourceDefinition": "현재 수집된 암호문이 향후 양자컴퓨터 등으로 취약해질 경우 장기 비밀이 노출되는 위험이다.",
+  "background": "비밀 유지 기간 산정",
+  "purpose": "PQC 적용 우선순위 결정",
+  "summary": "10년 비밀 유지가 필요한 자료는 키 교환 전환 기간과 데이터 수명을 비교해 우선 보호한다.",
+  "keywords": [
+    "자산",
+    "노출",
+    "평가",
+    "전환"
+  ],
+  "diagrams": [
+    {
+      "title": "HNDL 공격 구성도",
+      "file": "architecture.svg",
+      "alt": "자산 ? 평가 / 노출 ? 평가 / 평가 ? 전환 / 적용 예시: 10년 비밀 유지가 필요한 자료는 키 교환 전환 기간과 데이터 수명을 비교해 우선 보호한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "자산",
+      "description": "비밀 유지 기간 산정"
+    },
+    {
+      "category": "02",
+      "element": "노출",
+      "description": "장기 저장 암호문 파악"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "키 교환과 전환 기간 비교"
+    },
+    {
+      "category": "04",
+      "element": "전환",
+      "description": "PQC 적용 우선순위 결정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "전송 보호",
+        "저장 보호"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "키 합의·교환 평가",
+          "데이터 키와 래핑도 평가"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "키 합의·교환 평가"
+  ],
+  "limitations": [
+    "향후 양자 역량의 시점은 불확실하므로 전환 유연성과 자산 목록이 중요하다."
+  ],
+  "mnemonic": "자노평전",
+  "mnemonicDetail": [
+    "자산",
+    "노출",
+    "평가",
+    "전환"
+  ],
+  "drawingSteps": [
+    "자산 ? 평가",
+    "노출 ? 평가",
+    "평가 ? 전환",
+    "10년 비밀 유지가 필요한 자료는 키 교환 전환 기간과 데이터 수명을 비교해 우선 보호한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "HNDL 공격",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "PM-008",
+  "sourceId": "PM-008",
+  "domain": "PM",
+  "title": "활동기간 산정기법",
+  "english": "Activity Duration Estimating",
+  "definition": "작업량·가용 자원·생산성을 토대로 일정 활동의 소요 기간과 불확실성을 추정한다.",
+  "sourceDefinition": "작업량·가용 자원·생산성을 토대로 일정 활동의 소요 기간과 불확실성을 추정한다.",
+  "background": "작업량·자원·달력 확인",
+  "purpose": "가정·기간·범위 기록",
+  "summary": "낙관 4일, 최빈 7일, 비관 16일이면 PERT 가중치 (4+4×7+16)÷6으로 8일이다.",
+  "keywords": [
+    "입력",
+    "참조",
+    "불확실성",
+    "결과"
+  ],
+  "diagrams": [
+    {
+      "title": "활동기간 산정기법 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 참조 / 입력 ? 불확실성 / 참조 ? 결과 / 불확실성 ? 결과 / 적용 예시: 낙관 4일, 최빈 7일, 비관 16일이면 PERT 가중치 (4+4×7+16)÷6으로 8일이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "작업량·자원·달력 확인"
+    },
+    {
+      "category": "02",
+      "element": "참조",
+      "description": "유사·모수 산정 적용"
+    },
+    {
+      "category": "03",
+      "element": "불확실성",
+      "description": "낙관·기준·비관값"
+    },
+    {
+      "category": "04",
+      "element": "결과",
+      "description": "가정·기간·범위 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "유사 산정",
+        "모수 산정"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "과거 유사 작업 참조",
+          "수량과 단위 생산성 활용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "과거 유사 작업 참조"
+  ],
+  "limitations": [
+    "노력 공수와 달력 기간을 구분하고 공유 자원과 휴무를 반영한다."
+  ],
+  "mnemonic": "입참불결",
+  "mnemonicDetail": [
+    "입력",
+    "참조",
+    "불확실성",
+    "결과"
+  ],
+  "drawingSteps": [
+    "입력 ? 참조",
+    "입력 ? 불확실성",
+    "참조 ? 결과",
+    "불확실성 ? 결과",
+    "낙관 4일, 최빈 7일, 비관 16일이면 PERT 가중치 (4+4×7+16)÷6으로 8일이다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "활동기간 산정기법",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 8
+}

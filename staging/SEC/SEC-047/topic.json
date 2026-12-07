@@ -1,0 +1,103 @@
+{
+  "id": "SEC-047",
+  "sourceId": "SEC-047",
+  "domain": "SEC",
+  "title": "클라우드 보안인증 등급(CSAP)",
+  "english": "Cloud Security Assurance Program",
+  "definition": "국내 공공분야에서 사용하는 클라우드 서비스의 보안통제 충족 여부를 평가하는 인증 제도.",
+  "sourceDefinition": "국내 공공분야에서 사용하는 클라우드 서비스의 보안통제 충족 여부를 평가하는 인증 제도.",
+  "background": "요구 등급·서비스 유형 확인",
+  "purpose": "요구와 보유 인증 대조",
+  "summary": "공공기관은 업무와 데이터의 특성에 맞는 요구를 정하고 해당 서비스의 인증 범위·등급·유효 여부를 확인한다.",
+  "keywords": [
+    "공공 업무",
+    "인증 범위",
+    "평가·보완",
+    "도입 판단"
+  ],
+  "diagrams": [
+    {
+      "title": "클라우드 보안인증 등급(CSAP) 구성도",
+      "file": "architecture.svg",
+      "alt": "공공 업무 ? 인증 범위 / 인증 범위 ? 평가·보완 / 평가·보완 ? 도입 판단 / 적용 예시: 공공기관은 업무와 데이터의 특성에 맞는 요구를 정하고 해당 서비스의 인증 범위·등급·유효 여부를 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "공공 업무",
+      "description": "요구 등급·서비스 유형 확인"
+    },
+    {
+      "category": "02",
+      "element": "인증 범위",
+      "description": "서비스와 환경 검증"
+    },
+    {
+      "category": "03",
+      "element": "평가·보완",
+      "description": "기준별 증거"
+    },
+    {
+      "category": "04",
+      "element": "도입 판단",
+      "description": "요구와 보유 인증 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "등급제",
+        "서비스 유형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "데이터·시스템 중요도에 따른 상·중·하 체계",
+          "IaaS·SaaS 등 평가 대상의 구분"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "데이터·시스템 중요도에 따른 상·중·하 체계"
+  ],
+  "limitations": [
+    "세부 적용 시기와 신청 유형은 최신 고시와 인증기관 안내로 확인한다."
+  ],
+  "mnemonic": "공인평도",
+  "mnemonicDetail": [
+    "공공 업무",
+    "인증 범위",
+    "평가·보완",
+    "도입 판단"
+  ],
+  "drawingSteps": [
+    "공공 업무 ? 인증 범위",
+    "인증 범위 ? 평가·보완",
+    "평가·보완 ? 도입 판단",
+    "공공기관은 업무와 데이터의 특성에 맞는 요구를 정하고 해당 서비스의 인증 범위·등급·유효 여부를 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "클라우드 보안인증 등급(CSAP)",
+      "type": "user-request"
+    },
+    {
+      "title": "KISA ISMS·CSAP 공식 포털",
+      "url": "https://isms.kisa.or.kr/",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

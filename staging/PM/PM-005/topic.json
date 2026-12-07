@@ -1,0 +1,98 @@
+{
+  "id": "PM-005",
+  "sourceId": "PM-005",
+  "domain": "PM",
+  "title": "요구사항 명세서 SRS",
+  "english": "Software Requirements Specification",
+  "definition": "소프트웨어 기능, 품질속성, 인터페이스와 제약을 검증 가능한 요구사항으로 명세한 문서다.",
+  "sourceDefinition": "소프트웨어 기능, 품질속성, 인터페이스와 제약을 검증 가능한 요구사항으로 명세한 문서다.",
+  "background": "요구와 업무 목표 검토",
+  "purpose": "요구 ID와 시험 연결",
+  "summary": "빠른 조회라는 요구를 동시 사용자 100명에서 95백분위 응답 2초 이내로 정량화한다.",
+  "keywords": [
+    "입력",
+    "명세",
+    "검증",
+    "추적"
+  ],
+  "diagrams": [
+    {
+      "title": "요구사항 명세서 SRS 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 명세 / 명세 ? 검증 / 검증 ? 추적 / 적용 예시: 빠른 조회라는 요구를 동시 사용자 100명에서 95백분위 응답 2초 이내로 정량화한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "요구와 업무 목표 검토"
+    },
+    {
+      "category": "02",
+      "element": "명세",
+      "description": "기능·품질·제약 분류"
+    },
+    {
+      "category": "03",
+      "element": "검증",
+      "description": "명확성·시험 가능성 확인"
+    },
+    {
+      "category": "04",
+      "element": "추적",
+      "description": "요구 ID와 시험 연결"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SRS",
+        "설계 명세"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "시스템이 충족할 요구",
+          "구현 구조와 의사결정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "시스템이 충족할 요구"
+  ],
+  "limitations": [
+    "서로 충돌하는 요구와 측정 환경·예외를 확인하고 변경 이력을 유지한다."
+  ],
+  "mnemonic": "입명검추",
+  "mnemonicDetail": [
+    "입력",
+    "명세",
+    "검증",
+    "추적"
+  ],
+  "drawingSteps": [
+    "입력 ? 명세",
+    "명세 ? 검증",
+    "검증 ? 추적",
+    "빠른 조회라는 요구를 동시 사용자 100명에서 95백분위 응답 2초 이내로 정량화한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "요구사항 명세서 SRS",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 5
+}

@@ -1,0 +1,97 @@
+{
+  "id": "PM-018",
+  "sourceId": "PM-018",
+  "domain": "PM",
+  "title": "터크만 팀 개발 5단계",
+  "english": "Tuckman Stages of Group Development",
+  "definition": "팀 형성·갈등·규범·성과·해산의 변화를 설명하고 단계별 리더십 개입을 선택하는 모델이다.",
+  "sourceDefinition": "팀 형성·갈등·규범·성과·해산의 변화를 설명하고 단계별 리더십 개입을 선택하는 모델이다.",
+  "background": "역할 탐색과 의견 충돌",
+  "purpose": "인계·회고와 종료",
+  "summary": "팀원이 늘어 일하는 방식의 충돌이 재발하면 운영 규칙을 다시 합의한다.",
+  "keywords": [
+    "형성·갈등",
+    "규범",
+    "성과",
+    "해산"
+  ],
+  "diagrams": [
+    {
+      "title": "터크만 팀 개발 5단계 구성도",
+      "file": "architecture.svg",
+      "alt": "형성 → 갈등 → 규범 → 성과 → 해산 / 구성 변화에 따라 역할과 운영 규칙을 다시 합의 / 팀원이 늘어 일하는 방식의 충돌이 재발하면 운영 규칙을 다시 합의한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "형성·갈등",
+      "description": "역할 탐색과 의견 충돌"
+    },
+    {
+      "category": "02",
+      "element": "규범",
+      "description": "팀 규칙과 책임 합의"
+    },
+    {
+      "category": "03",
+      "element": "성과",
+      "description": "자율 협력과 공동 결과"
+    },
+    {
+      "category": "04",
+      "element": "해산",
+      "description": "인계·회고와 종료"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "갈등",
+        "규범"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기준과 역할을 두고 대립",
+          "합의된 방식으로 협업"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기준과 역할을 두고 대립"
+  ],
+  "limitations": [
+    "팀 구성과 환경 변화에 따라 이전 단계로 돌아가거나 단계가 겹칠 수 있다."
+  ],
+  "mnemonic": "형규성해",
+  "mnemonicDetail": [
+    "형성·갈등",
+    "규범",
+    "성과",
+    "해산"
+  ],
+  "drawingSteps": [
+    "형성 → 갈등 → 규범 → 성과 → 해산",
+    "구성 변화에 따라 역할과 운영 규칙을 다시 합의",
+    "팀원이 늘어 일하는 방식의 충돌이 재발하면 운영 규칙을 다시 합의한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "터크만 팀 개발 5단계",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 18
+}

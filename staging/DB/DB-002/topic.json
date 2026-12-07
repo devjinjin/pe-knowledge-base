@@ -1,0 +1,103 @@
+{
+  "id": "DB-002",
+  "sourceId": "DB-002",
+  "domain": "DB",
+  "title": "Isolation Level(격리레벨)",
+  "english": "Isolation Level",
+  "definition": "동시 트랜잭션 사이에 어떤 읽기·쓰기 이상 현상을 허용할지 정하는 수준.",
+  "sourceDefinition": "동시 트랜잭션 사이에 어떤 읽기·쓰기 이상 현상을 허용할지 정하는 수준.",
+  "background": "T1과 T2",
+  "purpose": "직렬 실행과 동등",
+  "summary": "표준 수준은 READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE이다. 더티 읽기는 미커밋 값, 비반복 읽기는 동일 행 값 변화, 팬텀은 같은 조건의 행 집합 변화다.",
+  "keywords": [
+    "동시 거래",
+    "읽기 규칙",
+    "허용 현상",
+    "직렬 가능"
+  ],
+  "diagrams": [
+    {
+      "title": "Isolation Level(격리레벨) 구성도",
+      "file": "architecture.svg",
+      "alt": "동시 거래 ? 읽기 규칙 / 읽기 규칙 ? 허용 현상 / 읽기 규칙 ? 직렬 가능 / 따라 해 보는 예: 표준 수준은 READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE이다. 더티 읽기는 미커밋 값, 비반복 읽기는 동일 행 값 변화, 팬텀은 같은 조건의 행 집합 변화다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "동시 거래",
+      "description": "T1과 T2"
+    },
+    {
+      "category": "02",
+      "element": "읽기 규칙",
+      "description": "가시 버전·잠금"
+    },
+    {
+      "category": "03",
+      "element": "허용 현상",
+      "description": "더티·비반복·팬텀"
+    },
+    {
+      "category": "04",
+      "element": "직렬 가능",
+      "description": "직렬 실행과 동등"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "READ COMMITTED",
+        "SERIALIZABLE"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "커밋한 데이터만 읽음",
+          "성공한 거래가 직렬 실행과 동등"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "커밋한 데이터만 읽음"
+  ],
+  "limitations": [
+    "수준의 구현과 이상 방지 범위는 DBMS마다 다르다. 직렬화 실패는 재시도가 필요할 수 있다."
+  ],
+  "mnemonic": "동읽허직",
+  "mnemonicDetail": [
+    "동시 거래",
+    "읽기 규칙",
+    "허용 현상",
+    "직렬 가능"
+  ],
+  "drawingSteps": [
+    "동시 거래 ? 읽기 규칙",
+    "읽기 규칙 ? 허용 현상",
+    "읽기 규칙 ? 직렬 가능",
+    "표준 수준은 READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE이다. 더티 읽기는 미커밋 값, 비반복 읽기는 동일 행 값 변화, 팬텀은 같은 조건의 행 집합 변화다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "Isolation Level(격리레벨)",
+      "type": "user-request"
+    },
+    {
+      "title": "PostgreSQL — Transaction Isolation",
+      "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+      "type": "external-reference",
+      "scope": "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다.",
+    "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

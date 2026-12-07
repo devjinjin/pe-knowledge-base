@@ -1,0 +1,111 @@
+{
+  "id": "MGMT-028",
+  "sourceId": "MGMT-028",
+  "domain": "MGMT",
+  "title": "기술수용 주기",
+  "english": "Technology Adoption Lifecycle",
+  "definition": "혁신 수용자가 혁신가, 조기수용자, 조기다수, 후기다수, 지각수용자로 확산되는 양상을 설명한다.",
+  "sourceDefinition": "혁신 수용자가 혁신가, 조기수용자, 조기다수, 후기다수, 지각수용자로 확산되는 양상을 설명한다.",
+  "background": "혁신가와 조기수용자",
+  "purpose": "강한 필요에 따라 수용",
+  "summary": "기술 애호가에게는 신기능이 매력적이고 조기다수에는 레퍼런스와 운영 지원이 도입 근거가 된다.",
+  "keywords": [
+    "선도",
+    "확산",
+    "성숙",
+    "후발"
+  ],
+  "diagrams": [
+    {
+      "title": "기술수용 주기 구성도",
+      "file": "architecture.svg",
+      "alt": "수용자 집단과 시장 확산의 차이 / 혁신가 — 새 기술 자체에 관심 / 조기수용자 — 변화와 경쟁 우위 기대 / 조기다수 — 검증과 레퍼런스 요구 / 후기다수 — 표준·가격·지원 강조 / 지각수용자 — 필요·환경 변화로 도입 / 분포는 개념도이며, 조기수용자와 주류 사이의 캐즘은 별도의 시장 전략 관점이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "선도",
+      "description": "혁신가와 조기수용자"
+    },
+    {
+      "category": "02",
+      "element": "확산",
+      "description": "조기다수의 실용 요구"
+    },
+    {
+      "category": "03",
+      "element": "성숙",
+      "description": "후기다수의 표준 기대"
+    },
+    {
+      "category": "04",
+      "element": "후발",
+      "description": "강한 필요에 따라 수용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "수용 주기",
+        "캐즘"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "시장 집단별 도입 순서",
+          "조기수용과 주류 시장 사이 격차"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "시장 집단별 도입 순서"
+  ],
+  "limitations": [
+    "확산 속도는 시장과 기술에 따라 다르며 모든 혁신이 주류 단계로 진행하지 않는다."
+  ],
+  "mnemonic": "선확성후",
+  "mnemonicDetail": [
+    "선도",
+    "확산",
+    "성숙",
+    "후발"
+  ],
+  "drawingSteps": [
+    "수용자 집단과 시장 확산의 차이",
+    "혁신가 — 새 기술 자체에 관심",
+    "조기수용자 — 변화와 경쟁 우위 기대",
+    "조기다수 — 검증과 레퍼런스 요구",
+    "후기다수 — 표준·가격·지원 강조",
+    "지각수용자 — 필요·환경 변화로 도입",
+    "분포는 개념도이며, 조기수용자와 주류 사이의 캐즘은 별도의 시장 전략 관점이다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "기술수용 주기",
+      "type": "user-request"
+    },
+    {
+      "title": "OpenStax — Stages in the Consumer Adoption Process for New Products",
+      "url": "https://openstax.org/books/principles-marketing/pages/10-5-stages-in-the-consumer-adoption-process-for-new-products",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "TRL"
+  ],
+  "relatedSourceIds": [
+    "MGMT-027"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: OpenStax — Stages in the Consumer Adoption Process for New Products. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 28
+}

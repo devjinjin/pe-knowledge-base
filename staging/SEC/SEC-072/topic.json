@@ -1,0 +1,96 @@
+{
+  "id": "SEC-072",
+  "sourceId": "SEC-072",
+  "domain": "SEC",
+  "title": "영지식증명",
+  "english": "Zero-Knowledge Proof",
+  "definition": "증명자가 비밀 증인을 공개하지 않으면서 공개 명제가 참임을 검증자에게 확인시키는 암호 프로토콜이다.",
+  "sourceDefinition": "증명자가 비밀 증인을 공개하지 않으면서 공개 명제가 참임을 검증자에게 확인시키는 암호 프로토콜이다.",
+  "background": "공개 조건 명시",
+  "purpose": "공개 입력으로 판정",
+  "summary": "사용자는 생년월일 전체 대신 해당 연령 조건을 충족한다는 증명을 제시할 수 있다.",
+  "keywords": [
+    "명제",
+    "증인",
+    "생성",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "영지식증명 구성도",
+      "file": "architecture.svg",
+      "alt": "명제 ? 생성 / 증인 ? 생성 / 생성 ? 검증 / 적용 예시: 사용자는 생년월일 전체 대신 해당 연령 조건을 충족한다는 증명을 제시할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "명제",
+      "description": "공개 조건 명시"
+    },
+    {
+      "category": "02",
+      "element": "증인",
+      "description": "비공개 자료 보유"
+    },
+    {
+      "category": "03",
+      "element": "생성",
+      "description": "조건을 만족하는 증명"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "공개 입력으로 판정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "완전성",
+        "건전성"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "올바른 증명 수락",
+          "거짓 명제 수락을 제한"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "올바른 증명 수락"
+  ],
+  "limitations": [
+    "신뢰 설정, 구현 비용, 공개 명제 자체의 정보 노출을 평가한다."
+  ],
+  "mnemonic": "명증생검",
+  "mnemonicDetail": [
+    "명제",
+    "증인",
+    "생성",
+    "검증"
+  ],
+  "drawingSteps": [
+    "명제 ? 생성",
+    "증인 ? 생성",
+    "생성 ? 검증",
+    "사용자는 생년월일 전체 대신 해당 연령 조건을 충족한다는 증명을 제시할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "영지식증명",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

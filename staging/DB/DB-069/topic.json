@@ -1,0 +1,103 @@
+{
+  "id": "DB-069",
+  "sourceId": "DB-069",
+  "domain": "DB",
+  "title": "데이터 파운드리(Data Foundry)",
+  "english": "Data Foundry",
+  "definition": "원천 데이터를 특정 활용 목적에 맞게 수집·가공·검증하여 재사용 가능한 공급물로 만드는 생산 체계.",
+  "sourceDefinition": "원천 데이터를 특정 활용 목적에 맞게 수집·가공·검증하여 재사용 가능한 공급물로 만드는 생산 체계.",
+  "background": "목적·품질·권리",
+  "purpose": "버전·계약·피드백",
+  "summary": "산업 문서의 AI 학습·평가 데이터를 수집하고 개인정보를 처리한 뒤 라벨·품질을 점검해 버전과 검수 이력을 제공하는 사례가 있다.",
+  "keywords": [
+    "수요 정의",
+    "원천 확보",
+    "가공과 평가",
+    "공급"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 파운드리(Data Foundry) 구성도",
+      "file": "architecture.svg",
+      "alt": "수요 정의 ? 원천 확보 / 원천 확보 ? 가공과 평가 / 가공과 평가 ? 공급 / 따라 해 보는 예: 산업 문서의 AI 학습·평가 데이터를 수집하고 개인정보를 처리한 뒤 라벨·품질을 점검해 버전과 검수 이력을 제공하는 사례가 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수요 정의",
+      "description": "목적·품질·권리"
+    },
+    {
+      "category": "02",
+      "element": "원천 확보",
+      "description": "수집·생성·정제"
+    },
+    {
+      "category": "03",
+      "element": "가공과 평가",
+      "description": "라벨·검증·이력"
+    },
+    {
+      "category": "04",
+      "element": "공급",
+      "description": "버전·계약·피드백"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "데이터 파운드리",
+        "데이터 거래 플랫폼"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "목적별 데이터의 가공과 제조",
+          "제공자와 소비자의 교환 지원"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "목적별 데이터의 가공과 제조"
+  ],
+  "limitations": [
+    "산업에서 쓰는 개념으로 조직마다 서비스 범위가 다르며 사용권과 품질 재현성이 중요하다."
+  ],
+  "mnemonic": "수원가공",
+  "mnemonicDetail": [
+    "수요 정의",
+    "원천 확보",
+    "가공과 평가",
+    "공급"
+  ],
+  "drawingSteps": [
+    "수요 정의 ? 원천 확보",
+    "원천 확보 ? 가공과 평가",
+    "가공과 평가 ? 공급",
+    "산업 문서의 AI 학습·평가 데이터를 수집하고 개인정보를 처리한 뒤 라벨·품질을 점검해 버전과 검수 이력을 제공하는 사례가 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터 파운드리(Data Foundry)",
+      "type": "user-request"
+    },
+    {
+      "title": "KISTEP — 데이터 파운드리로 재편되는 산업 질서와 글로벌 동향",
+      "url": "https://www.kistep.re.kr/gpsBoardDownload.es?board_se=issue&list_no=49155&seq=1",
+      "type": "external-reference",
+      "scope": "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다.",
+    "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

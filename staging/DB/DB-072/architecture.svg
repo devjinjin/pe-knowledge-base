@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 678" role="img" aria-labelledby="title">
+<title id="title">Apriori 알고리즘 구성도</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="465" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="575" y="36" text-anchor="middle" font-size="22">Apriori 알고리즘 구성도</text>
+<path d="M274 194.0L327 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M550 194.0L603 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M826 194.0L879 194.0" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="854.0" y="183.0" font-size="12" text-anchor="middle" fill="#334155" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">실제 계수</text>
+<rect x="54" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="164" y="184.0" text-anchor="middle" font-size="17">L₁</text>
+<text x="164" y="203.0" text-anchor="middle" font-size="13">빈발 단일 항목</text>
+<rect x="330" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="440" y="184.0" text-anchor="middle" font-size="17">후보 Cₖ</text>
+<text x="440" y="203.0" text-anchor="middle" font-size="13">Lₖ₋₁을 조인</text>
+<rect x="606" y="163.0" width="220" height="62" rx="7" fill="#e8eaed" stroke="#64748b"/>
+<text x="716" y="184.0" text-anchor="middle" font-size="17">가지치기</text>
+<text x="716" y="203.0" text-anchor="middle" font-size="13">비빈발 부분집합 제외</text>
+<rect x="882" y="163.0" width="220" height="62" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="992" y="184.0" text-anchor="middle" font-size="17">계수·종료</text>
+<text x="992" y="203.0" text-anchor="middle" font-size="13">Lₖ가 비면 중단</text>
+<rect x="54" y="338" width="1050" height="104" rx="7" fill="#e0efee" stroke="#64748b"/>
+<text x="575" y="362" text-anchor="middle" font-size="16">따라 해 보는 예</text>
+<text x="575" y="387" text-anchor="middle" font-size="15">AB와 AC가 빈발해도 BC가 비빈발이면 ABC의 지지도는 BC보다 클 수 없으므로 세 항목 후보에서 제외한다.</text>
+</g>
+
+<g role="group" aria-label="최소 출현 횟수 2에서 후보를 만드는 예" font-family="Malgun Gothic, sans-serif" fill="#334155" text-anchor="middle">
+<rect y="465" width="1150" height="213" fill="#f8f8f8"/>
+<text x="575" y="491" font-size="19">최소 출현 횟수 2에서 후보를 만드는 예</text>
+<rect x="48" y="505" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="306" y="525" font-size="15">거래</text>
+<text x="306" y="544" font-size="13">T1={A,B}, T2={A,C}, T3={A,B,C}</text>
+<text x="306" y="558" font-size="13">A=3, B=2, C=2 → 빈발 단일 항목</text>
+<rect x="585" y="505" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="843" y="525" font-size="15">2항목 계수</text>
+<text x="843" y="544" font-size="13">AB=2, AC=2, BC=1</text>
+<text x="843" y="558" font-size="13">AB·AC를 남기고 BC를 제거</text>
+<rect x="48" y="584" width="516" height="73" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="306" y="604" font-size="15">3항목 후보</text>
+<text x="306" y="623" font-size="13">ABC의 부분집합 중 BC가 탈락</text>
+<text x="306" y="637" font-size="13">실제 지지도를 세기 전에 ABC 제거</text>
+<rect x="585" y="584" width="516" height="73" rx="6" fill="#e0efee" stroke="#64748b"/>
+<text x="843" y="604" font-size="15">정지</text>
+<text x="843" y="623" font-size="13">더 큰 빈발 집합 없음</text>
+<text x="843" y="637" font-size="13">결과: A·B·C·AB·AC</text>
+</g>
+</svg>

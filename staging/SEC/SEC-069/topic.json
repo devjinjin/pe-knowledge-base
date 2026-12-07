@@ -1,0 +1,96 @@
+{
+  "id": "SEC-069",
+  "sourceId": "SEC-069",
+  "domain": "SEC",
+  "title": "디지털 면역 시스템",
+  "english": "Digital Immune System",
+  "definition": "관측·지속 검증·복구 자동화로 소프트웨어 장애와 보안 이상을 줄이고 운영 피드백을 설계에 반영한다.",
+  "sourceDefinition": "관측·지속 검증·복구 자동화로 소프트웨어 장애와 보안 이상을 줄이고 운영 피드백을 설계에 반영한다.",
+  "background": "상태·경보 기준 설정",
+  "purpose": "사건 영향과 지표 반영",
+  "summary": "변경 직후 오류율이 임계값을 넘으면 승인된 정책에 따라 롤백하고 테스트 시나리오를 보강한다.",
+  "keywords": [
+    "관측",
+    "예방 검증",
+    "대응",
+    "개선"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 면역 시스템 구성도",
+      "file": "architecture.svg",
+      "alt": "관측 ? 대응 / 예방 검증 ? 대응 / 대응 ? 개선 / 적용 예시: 변경 직후 오류율이 임계값을 넘으면 승인된 정책에 따라 롤백하고 테스트 시나리오를 보강한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "관측",
+      "description": "상태·경보 기준 설정"
+    },
+    {
+      "category": "02",
+      "element": "예방 검증",
+      "description": "테스트와 장애 실험"
+    },
+    {
+      "category": "03",
+      "element": "대응",
+      "description": "자동 격리·롤백 판단"
+    },
+    {
+      "category": "04",
+      "element": "개선",
+      "description": "사건 영향과 지표 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "관측성",
+        "복구 자동화"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "시스템 상태 이해",
+          "정해진 조건에서 상태 회복"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "시스템 상태 이해"
+  ],
+  "limitations": [
+    "자동 조치가 연쇄 장애를 일으키지 않도록 한도와 중단 조건을 둔다."
+  ],
+  "mnemonic": "관예대개",
+  "mnemonicDetail": [
+    "관측",
+    "예방 검증",
+    "대응",
+    "개선"
+  ],
+  "drawingSteps": [
+    "관측 ? 대응",
+    "예방 검증 ? 대응",
+    "대응 ? 개선",
+    "변경 직후 오류율이 임계값을 넘으면 승인된 정책에 따라 롤백하고 테스트 시나리오를 보강한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "디지털 면역 시스템",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

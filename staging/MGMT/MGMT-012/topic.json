@@ -1,0 +1,121 @@
+{
+  "id": "MGMT-012",
+  "sourceId": "MGMT-012",
+  "domain": "MGMT",
+  "title": "정보시스템 등급제",
+  "english": "Public Information System Classification",
+  "definition": "공공 정보시스템의 장애가 국민 안전·생활과 행정에 미치는 영향에 따라 등급을 산정하고 관리 기준을 차등 적용한다.",
+  "sourceDefinition": "공공 정보시스템의 장애가 국민 안전·생활과 행정에 미치는 영향에 따라 등급을 산정하고 관리 기준을 차등 적용한다.",
+  "background": "서비스와 영향 범위 확인",
+  "purpose": "등급별 통보·대응·복구",
+  "summary": "재난안전 업무 시스템은 국민 영향과 대체 가능성을 평가하여 심의를 거친 뒤 등급에 맞는 장애 대응 절차를 적용한다.",
+  "keywords": [
+    "대상",
+    "산정",
+    "심의",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "정보시스템 등급제 구성도",
+      "file": "architecture.svg",
+      "alt": "공공 정보시스템 등급의 산정·확정·운영 / 대상 조사 — 대민·기관 업무와 장애 영향 → 등급 산정 — 국민 영향과 고시 기준 적용 → 심의·확정 — 근거 검토와 변경·확정 → 차등 관리 — 보고·대응·복구 요구 반영 / 업무와 서비스 영향이 변하면 재산정 및 심의 / 기관이 자체 산정한 결과와 심의를 거쳐 확정된 등급을 구분한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "서비스와 영향 범위 확인"
+    },
+    {
+      "category": "02",
+      "element": "산정",
+      "description": "고시 별표 기준 적용"
+    },
+    {
+      "category": "03",
+      "element": "심의",
+      "description": "산정 검토·변경·확정"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "등급별 통보·대응·복구"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "등급 산정",
+        "등급 관리"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "영향과 중요도 구분",
+          "확정 결과에 맞춘 대비·운영"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "영향과 중요도 구분"
+  ],
+  "limitations": [
+    "2026년 안정성 고시의 등급 명칭과 대상별 요건을 기존 등급 관행과 구분한다."
+  ],
+  "mnemonic": "대산심운",
+  "mnemonicDetail": [
+    "대상",
+    "산정",
+    "심의",
+    "운영"
+  ],
+  "drawingSteps": [
+    "공공 정보시스템 등급의 산정·확정·운영",
+    "대상 조사 — 대민·기관 업무와 장애 영향 → 등급 산정 — 국민 영향과 고시 기준 적용 → 심의·확정 — 근거 검토와 변경·확정 → 차등 관리 — 보고·대응·복구 요구 반영",
+    "업무와 서비스 영향이 변하면 재산정 및 심의",
+    "기관이 자체 산정한 결과와 심의를 거쳐 확정된 등급을 구분한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "정보시스템 등급제",
+      "type": "user-request"
+    },
+    {
+      "title": "행정기관 및 공공기관 정보시스템 안정성 고시",
+      "url": "https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000277792",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "행정기관 및 공공기관 정보시스템 안정성 고시",
+      "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000277792",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "행정안전부 — 공공 정보시스템 등급 재조정",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=129047",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "디지털 안전 3법"
+  ],
+  "relatedSourceIds": [
+    "MGMT-011"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: 행정기관 및 공공기관 정보시스템 안정성 고시 / 행정안전부 — 공공 정보시스템 등급 재조정. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 12
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SEC-045",
+  "sourceId": "SEC-045",
+  "domain": "SEC",
+  "title": "SASE",
+  "english": "Secure Access Service Edge",
+  "definition": "광역망 연결과 클라우드 제공 보안 기능을 결합해 사용자의 서비스 접근을 통제하는 아키텍처.",
+  "sourceDefinition": "광역망 연결과 클라우드 제공 보안 기능을 결합해 사용자의 서비스 접근을 통제하는 아키텍처.",
+  "background": "위치·상태",
+  "purpose": "허용 경로만 연결",
+  "summary": "지사와 원격 이용자가 같은 접근 정책으로 SaaS와 내부 앱에 접속하고, 접점에서 사용자와 단말 상태를 확인한다.",
+  "keywords": [
+    "사용자·단말",
+    "엣지 접점",
+    "보안 기능",
+    "서비스"
+  ],
+  "diagrams": [
+    {
+      "title": "SASE 구성도",
+      "file": "architecture.svg",
+      "alt": "사용자·단말 ? 엣지 접점 / 엣지 접점 ? 보안 기능 / 보안 기능 ? 서비스 / 적용 예시: 지사와 원격 이용자가 같은 접근 정책으로 SaaS와 내부 앱에 접속하고, 접점에서 사용자와 단말 상태를 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사용자·단말",
+      "description": "위치·상태"
+    },
+    {
+      "category": "02",
+      "element": "엣지 접점",
+      "description": "연결과 정책 적용"
+    },
+    {
+      "category": "03",
+      "element": "보안 기능",
+      "description": "웹·클라우드·사설 앱"
+    },
+    {
+      "category": "04",
+      "element": "서비스",
+      "description": "허용 경로만 연결"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SASE",
+        "SSE"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "네트워크 연결과 보안을 결합",
+          "보안 서비스 요소에 초점"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "네트워크 연결과 보안을 결합"
+  ],
+  "limitations": [
+    "지연, 접점 위치, 로깅 관할과 장애 대체 경로를 검증해야 한다."
+  ],
+  "mnemonic": "사엣보서",
+  "mnemonicDetail": [
+    "사용자·단말",
+    "엣지 접점",
+    "보안 기능",
+    "서비스"
+  ],
+  "drawingSteps": [
+    "사용자·단말 ? 엣지 접점",
+    "엣지 접점 ? 보안 기능",
+    "보안 기능 ? 서비스",
+    "지사와 원격 이용자가 같은 접근 정책으로 SaaS와 내부 앱에 접속하고, 접점에서 사용자와 단말 상태를 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "SASE",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "MGMT-013",
+  "sourceId": "MGMT-013",
+  "domain": "MGMT",
+  "title": "IT 거버넌스",
+  "english": "Governance of IT",
+  "definition": "조직의 통치기구가 IT 사용이 전략·가치·위험·책무에 부합하도록 의사결정 방향과 감독 체계를 운영한다.",
+  "sourceDefinition": "조직의 통치기구가 IT 사용이 전략·가치·위험·책무에 부합하도록 의사결정 방향과 감독 체계를 운영한다.",
+  "background": "이해관계자·위험·성과 검토",
+  "purpose": "결과와 규정 준수 확인",
+  "summary": "이사회가 클라우드 전환 위험과 기대효과를 평가하고 기준을 정하면 경영진이 실행한 뒤 성과를 보고한다.",
+  "keywords": [
+    "평가",
+    "지시",
+    "관리",
+    "감독"
+  ],
+  "diagrams": [
+    {
+      "title": "IT 거버넌스 구성도",
+      "file": "architecture.svg",
+      "alt": "거버넌스의 결정과 관리의 실행 / 통치기구: 평가 — 전략·IT 기회·위험 검토 → 지시 — 정책·우선순위·권한 결정 → 감독 — 성과와 준수 판단 / 관리 조직: 계획 — 필요 자원·일정·통제 수립 → 구축·운영 — 결정된 정책을 업무에 적용 → 보고 — 성과·위험·예외 증거 제공 / 실행 성과와 예외는 상위 감독으로 보고 / 경영진이 실행하고 통치기구가 결정과 성과에 대한 감독을 수행한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "평가",
+      "description": "이해관계자·위험·성과 검토"
+    },
+    {
+      "category": "02",
+      "element": "지시",
+      "description": "정책·투자와 책임 명확화"
+    },
+    {
+      "category": "03",
+      "element": "관리",
+      "description": "계획·구현·운영 수행"
+    },
+    {
+      "category": "04",
+      "element": "감독",
+      "description": "결과와 규정 준수 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "거버넌스",
+        "관리"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "평가·지시·감독",
+          "계획·실행·일상 통제"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "평가·지시·감독"
+  ],
+  "limitations": [
+    "의사결정 권한, 예외 승인, 실제 결과의 보고 주기와 책임을 명확히 한다."
+  ],
+  "mnemonic": "평지관감",
+  "mnemonicDetail": [
+    "평가",
+    "지시",
+    "관리",
+    "감독"
+  ],
+  "drawingSteps": [
+    "거버넌스의 결정과 관리의 실행",
+    "통치기구: 평가 — 전략·IT 기회·위험 검토 → 지시 — 정책·우선순위·권한 결정 → 감독 — 성과와 준수 판단",
+    "관리 조직: 계획 — 필요 자원·일정·통제 수립 → 구축·운영 — 결정된 정책을 업무에 적용 → 보고 — 성과·위험·예외 증거 제공",
+    "실행 성과와 예외는 상위 감독으로 보고",
+    "경영진이 실행하고 통치기구가 결정과 성과에 대한 감독을 수행한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "IT 거버넌스",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO/IEC JTC 1/SC 40 — 38500 개정 비교",
+      "url": "https://committee.iso.org/sites/jtc1sc40/home/projects/wg-1/published-wg1/content-left-area/isoiec-sc-40-wg-1-develops-the-s/white-paper-on-the-differences-b.html",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "ISO/IEC 38500:2024",
+    "IT-Compliance"
+  ],
+  "relatedSourceIds": [
+    "MGMT-014",
+    "MGMT-015"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: ISO/IEC JTC 1/SC 40 — 38500 개정 비교. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 13
+}

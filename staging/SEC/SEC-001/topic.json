@@ -1,0 +1,96 @@
+{
+  "id": "SEC-001",
+  "sourceId": "SEC-001",
+  "domain": "SEC",
+  "title": "암호화",
+  "english": "Encryption",
+  "definition": "키를 사용해 평문을 암호문으로 변환하여 인가되지 않은 열람을 어렵게 하는 기술.",
+  "sourceDefinition": "키를 사용해 평문을 암호문으로 변환하여 인가되지 않은 열람을 어렵게 하는 기술.",
+  "background": "보호할 자료와 키",
+  "purpose": "인가된 키로 복원",
+  "summary": "저장 파일의 보호에는 암호화와 별도 키 관리가 필요하다. 인증암호는 복호 전에 변조 여부도 확인한다.",
+  "keywords": [
+    "평문·키",
+    "암호화",
+    "전달·저장",
+    "복호·검증"
+  ],
+  "diagrams": [
+    {
+      "title": "암호화 구성도",
+      "file": "architecture.svg",
+      "alt": "평문·키 ? 암호화 / 암호화 ? 전달·저장 / 전달·저장 ? 복호·검증 / 적용 예시: 저장 파일의 보호에는 암호화와 별도 키 관리가 필요하다. 인증암호는 복호 전에 변조 여부도 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "평문·키",
+      "description": "보호할 자료와 키"
+    },
+    {
+      "category": "02",
+      "element": "암호화",
+      "description": "알고리즘·모드 적용"
+    },
+    {
+      "category": "03",
+      "element": "전달·저장",
+      "description": "암호문과 파라미터"
+    },
+    {
+      "category": "04",
+      "element": "복호·검증",
+      "description": "인가된 키로 복원"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "대칭키",
+        "공개키"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "같은 비밀키를 공유",
+          "공개키와 개인키 쌍을 이용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "같은 비밀키를 공유"
+  ],
+  "limitations": [
+    "암호화만으로 접근통제·키 보호·무결성이 모두 해결되지는 않는다."
+  ],
+  "mnemonic": "평암전복",
+  "mnemonicDetail": [
+    "평문·키",
+    "암호화",
+    "전달·저장",
+    "복호·검증"
+  ],
+  "drawingSteps": [
+    "평문·키 ? 암호화",
+    "암호화 ? 전달·저장",
+    "전달·저장 ? 복호·검증",
+    "저장 파일의 보호에는 암호화와 별도 키 관리가 필요하다. 인증암호는 복호 전에 변조 여부도 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "암호화",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

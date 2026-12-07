@@ -1,0 +1,96 @@
+{
+  "id": "SEC-086",
+  "sourceId": "SEC-086",
+  "domain": "SEC",
+  "title": "SDP(Software Defined Perimeter)",
+  "english": "Software Defined Perimeter",
+  "definition": "승인된 주체와 장치에만 특정 애플리케이션 접근 경로를 동적으로 제공하는 접근 아키텍처다.",
+  "sourceDefinition": "승인된 주체와 장치에만 특정 애플리케이션 접근 경로를 동적으로 제공하는 접근 아키텍처다.",
+  "background": "계정과 단말 증거 제시",
+  "purpose": "허용 앱만 접근",
+  "summary": "협력사는 검증된 장치에서 지정 앱 하나에만 접속하고 다른 내부 서비스로 연결되지 않는다.",
+  "keywords": [
+    "요청",
+    "제어기",
+    "게이트웨이",
+    "자원"
+  ],
+  "diagrams": [
+    {
+      "title": "SDP(Software Defined Perimeter) 구성도",
+      "file": "architecture.svg",
+      "alt": "요청 ? 제어기 / 제어기 ? 게이트웨이 / 게이트웨이 ? 자원 / 적용 예시: 협력사는 검증된 장치에서 지정 앱 하나에만 접속하고 다른 내부 서비스로 연결되지 않는다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요청",
+      "description": "계정과 단말 증거 제시"
+    },
+    {
+      "category": "02",
+      "element": "제어기",
+      "description": "자원 단위 정책 확인"
+    },
+    {
+      "category": "03",
+      "element": "게이트웨이",
+      "description": "승인된 세션 연결"
+    },
+    {
+      "category": "04",
+      "element": "자원",
+      "description": "허용 앱만 접근"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "IP 기반 VPN",
+        "SDP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "주로 네트워크 경로 제공",
+          "주체와 앱 단위 접근 경로"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "주로 네트워크 경로 제공"
+  ],
+  "limitations": [
+    "제어기 가용성과 기존 프로토콜 연동, 세션 종료를 관리한다."
+  ],
+  "mnemonic": "요제게자",
+  "mnemonicDetail": [
+    "요청",
+    "제어기",
+    "게이트웨이",
+    "자원"
+  ],
+  "drawingSteps": [
+    "요청 ? 제어기",
+    "제어기 ? 게이트웨이",
+    "게이트웨이 ? 자원",
+    "협력사는 검증된 장치에서 지정 앱 하나에만 접속하고 다른 내부 서비스로 연결되지 않는다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "SDP(Software Defined Perimeter)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

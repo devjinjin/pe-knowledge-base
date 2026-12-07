@@ -1,0 +1,97 @@
+{
+  "id": "DB-036",
+  "sourceId": "DB-036",
+  "domain": "DB",
+  "title": "데이터 거버넌스",
+  "english": "Data Governance",
+  "definition": "데이터의 사용·보호·품질에 대한 결정권·책임·정책을 정해 집행하는 체계.",
+  "sourceDefinition": "데이터의 사용·보호·품질에 대한 결정권·책임·정책을 정해 집행하는 체계.",
+  "background": "정책·책임 지정",
+  "purpose": "증거와 예외 추적",
+  "summary": "매출 데이터의 정의 변경은 담당 오너가 승인하고, 운영자는 계보·지표 영향과 예외 이력을 기록한다.",
+  "keywords": [
+    "의사결정",
+    "데이터 오너",
+    "스튜어드·운영",
+    "감사"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 거버넌스 구성도",
+      "file": "architecture.svg",
+      "alt": "의사결정 ? 데이터 오너 / 의사결정 ? 스튜어드·운영 / 데이터 오너 ? 감사 / 스튜어드·운영 ? 감사 / 따라 해 보는 예: 매출 데이터의 정의 변경은 담당 오너가 승인하고, 운영자는 계보·지표 영향과 예외 이력을 기록한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "의사결정",
+      "description": "정책·책임 지정"
+    },
+    {
+      "category": "02",
+      "element": "데이터 오너",
+      "description": "정의·사용 판단"
+    },
+    {
+      "category": "03",
+      "element": "스튜어드·운영",
+      "description": "품질·변경 집행"
+    },
+    {
+      "category": "04",
+      "element": "감사",
+      "description": "증거와 예외 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "거버넌스",
+        "데이터 관리"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "원칙·권한·책임",
+          "정해진 원칙의 실행"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "원칙·권한·책임"
+  ],
+  "limitations": [
+    "조직도만 두면 집행 효과가 약하다. 승인·예외·개선 경로를 연결해야 한다."
+  ],
+  "mnemonic": "의데스감",
+  "mnemonicDetail": [
+    "의사결정",
+    "데이터 오너",
+    "스튜어드·운영",
+    "감사"
+  ],
+  "drawingSteps": [
+    "의사결정 ? 데이터 오너",
+    "의사결정 ? 스튜어드·운영",
+    "데이터 오너 ? 감사",
+    "스튜어드·운영 ? 감사",
+    "매출 데이터의 정의 변경은 담당 오너가 승인하고, 운영자는 계보·지표 영향과 예외 이력을 기록한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터 거버넌스",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

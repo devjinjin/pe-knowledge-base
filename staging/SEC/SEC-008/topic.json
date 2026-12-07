@@ -1,0 +1,96 @@
+{
+  "id": "SEC-008",
+  "sourceId": "SEC-008",
+  "domain": "SEC",
+  "title": "암호학적 보안 강도",
+  "english": "Cryptographic Security Strength",
+  "definition": "가정한 공격 모델에서 암호를 깨는 데 필요한 작업량을 비트 단위로 나타낸 값.",
+  "sourceDefinition": "가정한 공격 모델에서 암호를 깨는 데 필요한 작업량을 비트 단위로 나타낸 값.",
+  "background": "키·곡선·해시 선택",
+  "purpose": "전환 계획 수립",
+  "summary": "서로 다른 공개키·대칭키 알고리즘의 키 길이는 같은 보안 강도를 뜻하지 않는다. 강도는 예상되는 최선의 공격을 기준으로 평가한다.",
+  "keywords": [
+    "알고리즘·파라미터",
+    "공격 모델",
+    "추정 비용",
+    "수명 판단"
+  ],
+  "diagrams": [
+    {
+      "title": "암호학적 보안 강도 구성도",
+      "file": "architecture.svg",
+      "alt": "알고리즘·파라미터 ? 공격 모델 / 공격 모델 ? 추정 비용 / 추정 비용 ? 수명 판단 / 적용 예시: 서로 다른 공개키·대칭키 알고리즘의 키 길이는 같은 보안 강도를 뜻하지 않는다. 강도는 예상되는 최선의 공격을 기준으로 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "알고리즘·파라미터",
+      "description": "키·곡선·해시 선택"
+    },
+    {
+      "category": "02",
+      "element": "공격 모델",
+      "description": "고전·양자 등"
+    },
+    {
+      "category": "03",
+      "element": "추정 비용",
+      "description": "약 2ˢ 작업"
+    },
+    {
+      "category": "04",
+      "element": "수명 판단",
+      "description": "전환 계획 수립"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "키 길이",
+        "보안 강도"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "표현에 필요한 비트 수",
+          "추정되는 공격 작업량의 로그 척도"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "표현에 필요한 비트 수"
+  ],
+  "limitations": [
+    "구현 오류, 키 유출, 프로토콜 결함이 있으면 이론값을 달성하지 못한다."
+  ],
+  "mnemonic": "알공추수",
+  "mnemonicDetail": [
+    "알고리즘·파라미터",
+    "공격 모델",
+    "추정 비용",
+    "수명 판단"
+  ],
+  "drawingSteps": [
+    "알고리즘·파라미터 ? 공격 모델",
+    "공격 모델 ? 추정 비용",
+    "추정 비용 ? 수명 판단",
+    "서로 다른 공개키·대칭키 알고리즘의 키 길이는 같은 보안 강도를 뜻하지 않는다. 강도는 예상되는 최선의 공격을 기준으로 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "암호학적 보안 강도",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

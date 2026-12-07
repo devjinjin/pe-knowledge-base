@@ -1,0 +1,113 @@
+{
+  "id": "MGMT-040",
+  "sourceId": "MGMT-040",
+  "domain": "MGMT",
+  "title": "의도 경제",
+  "english": "Intention Economy",
+  "definition": "이용자가 원하는 결과와 조건을 표현하면 공급자가 제안하는 시장 구상이다. 생성형 AI에서는 추론된 의도를 수집·상품화하는 위험까지 논의한다.",
+  "sourceDefinition": "이용자가 원하는 결과와 조건을 표현하면 공급자가 제안하는 시장 구상이다. 생성형 AI에서는 추론된 의도를 수집·상품화하는 위험까지 논의한다.",
+  "background": "목적·예산·기간 표현",
+  "purpose": "이용자 승인·철회 보장",
+  "summary": "이용자가 배송일과 예산을 명시하면 에이전트가 제안을 비교하고 조건을 충족하는 후보를 제시한다.",
+  "keywords": [
+    "의도",
+    "위임",
+    "비교",
+    "선택"
+  ],
+  "diagrams": [
+    {
+      "title": "의도 경제 구성도",
+      "file": "architecture.svg",
+      "alt": "명시적 의도 활용과 추론·상품화 위험 비교 / 이용자 주도 경로: 이용자가 조건 명시 — 목적·예산·기간 설정 → 대안 비교 — 공급자 제안과 이해상충 확인 → 선택·철회 — 이용자가 승인 권한 유지 / 추론 기반 경로: 행동 정보 수집 — 대화·클릭에서 선호 추론 → 분류·예측 — 의도 추정값을 제안·광고에 반영 → 통제 확인 — 목적·동의·이의 제기 / 명시적 요청과 시스템의 추론을 따로 표시 / 사용자 통제, 추론의 정밀도, 조작 가능성과 정보 사용 범위를 함께 분석한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "의도",
+      "description": "목적·예산·기간 표현"
+    },
+    {
+      "category": "02",
+      "element": "위임",
+      "description": "공개 범위와 동의 확인"
+    },
+    {
+      "category": "03",
+      "element": "비교",
+      "description": "대안 제안과 이해상충 평가"
+    },
+    {
+      "category": "04",
+      "element": "선택",
+      "description": "이용자 승인·철회 보장"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "주의 경제",
+        "의도 경제"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "이용자의 관심과 노출 중심",
+          "명시되거나 추론된 의사결정 신호 중심"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "이용자의 관심과 노출 중심"
+  ],
+  "limitations": [
+    "명시적 요청을 분석하는 것과 민감한 의도를 추론·판매하는 것은 동의 및 책임 구조가 다르다."
+  ],
+  "mnemonic": "의위비선",
+  "mnemonicDetail": [
+    "의도",
+    "위임",
+    "비교",
+    "선택"
+  ],
+  "drawingSteps": [
+    "명시적 의도 활용과 추론·상품화 위험 비교",
+    "이용자 주도 경로: 이용자가 조건 명시 — 목적·예산·기간 설정 → 대안 비교 — 공급자 제안과 이해상충 확인 → 선택·철회 — 이용자가 승인 권한 유지",
+    "추론 기반 경로: 행동 정보 수집 — 대화·클릭에서 선호 추론 → 분류·예측 — 의도 추정값을 제안·광고에 반영 → 통제 확인 — 목적·동의·이의 제기",
+    "명시적 요청과 시스템의 추론을 따로 표시",
+    "사용자 통제, 추론의 정밀도, 조작 가능성과 정보 사용 범위를 함께 분석한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "의도 경제",
+      "type": "user-request"
+    },
+    {
+      "title": "University of Cambridge 의도 경제 연구",
+      "url": "https://www.cam.ac.uk/research/news/coming-ai-driven-economy-will-sell-your-decisions-before-you-take-them-researchers-warn",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "서비타이제이션",
+    "프로토콜 결제"
+  ],
+  "relatedSourceIds": [
+    "MGMT-038",
+    "MGMT-039"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: University of Cambridge — Intention economy. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 40
+}

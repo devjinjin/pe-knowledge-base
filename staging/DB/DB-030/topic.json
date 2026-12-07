@@ -1,0 +1,101 @@
+{
+  "id": "DB-030",
+  "sourceId": "DB-030",
+  "domain": "DB",
+  "title": "JOIN",
+  "english": "Join",
+  "definition": "둘 이상의 관계에서 조인 조건에 맞는 행을 연결해 결과를 만드는 연산.",
+  "sourceDefinition": "둘 이상의 관계에서 조인 조건에 맞는 행을 연결해 결과를 만드는 연산.",
+  "background": "고객",
+  "purpose": "일치 행 또는 NULL 확장",
+  "summary": "고객 A에 주문 2건, B에 주문이 없으면 INNER JOIN은 A의 2행만, LEFT JOIN은 B의 NULL 확장 행까지 반환한다.",
+  "keywords": [
+    "왼쪽 입력",
+    "오른쪽 입력",
+    "조건",
+    "출력"
+  ],
+  "diagrams": [
+    {
+      "title": "JOIN 구성도",
+      "file": "architecture.svg",
+      "alt": "왼쪽 입력 ? 조건 / 오른쪽 입력 ? 조건 / 조건 ? 출력 / 따라 해 보는 예: 고객 A에 주문 2건, B에 주문이 없으면 INNER JOIN은 A의 2행만, LEFT JOIN은 B의 NULL 확장 행까지 반환한다. / 고객–주문 조인의 실제 반환 행 / 고객 입력: A · B / 두 고객 모두 왼쪽에 존재 / 주문 입력: (A, 주문1) · (A, 주문2) / 고객 B와 일치하는 주문은 없음 / INNER JOIN: (A, 주문1) · (A, 주문2) / 일치하는 두 행만 반환 / LEFT JOIN: (A, 주문1) · (A, 주문2) · (B, NULL) / B는 주문 열을 NULL로 확장"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "왼쪽 입력",
+      "description": "고객"
+    },
+    {
+      "category": "02",
+      "element": "오른쪽 입력",
+      "description": "주문"
+    },
+    {
+      "category": "03",
+      "element": "조건",
+      "description": "고객 ID 일치"
+    },
+    {
+      "category": "04",
+      "element": "출력",
+      "description": "일치 행 또는 NULL 확장"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "INNER JOIN",
+        "LEFT JOIN"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "조건에 맞는 조합만",
+          "일치가 없어도 왼쪽 행 유지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "조건에 맞는 조합만"
+  ],
+  "limitations": [
+    "조인 키가 양쪽에서 중복되면 행 수가 곱처럼 늘 수 있다. 외부 조인 뒤 WHERE 조건도 확인한다."
+  ],
+  "mnemonic": "왼오조출",
+  "mnemonicDetail": [
+    "왼쪽 입력",
+    "오른쪽 입력",
+    "조건",
+    "출력"
+  ],
+  "drawingSteps": [
+    "왼쪽 입력 ? 조건",
+    "오른쪽 입력 ? 조건",
+    "조건 ? 출력",
+    "고객 A에 주문 2건, B에 주문이 없으면 INNER JOIN은 A의 2행만, LEFT JOIN은 B의 NULL 확장 행까지 반환한다.",
+    "고객–주문 조인의 실제 반환 행",
+    "고객 입력: A · B / 두 고객 모두 왼쪽에 존재",
+    "주문 입력: (A, 주문1) · (A, 주문2) / 고객 B와 일치하는 주문은 없음",
+    "INNER JOIN: (A, 주문1) · (A, 주문2) / 일치하는 두 행만 반환",
+    "LEFT JOIN: (A, 주문1) · (A, 주문2) · (B, NULL) / B는 주문 열을 NULL로 확장"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "JOIN",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

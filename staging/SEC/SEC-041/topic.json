@@ -1,0 +1,96 @@
+{
+  "id": "SEC-041",
+  "sourceId": "SEC-041",
+  "domain": "SEC",
+  "title": "TLS/SSL",
+  "english": "Transport Layer Security",
+  "definition": "전송 중 데이터의 기밀성과 무결성, 통신 상대 인증을 제공하는 TLS 계열 보안 프로토콜.",
+  "sourceDefinition": "전송 중 데이터의 기밀성과 무결성, 통신 상대 인증을 제공하는 TLS 계열 보안 프로토콜.",
+  "background": "이름과 인증서 검증",
+  "purpose": "검증 오류 연결 중단",
+  "summary": "HTTPS에서 브라우저는 인증서에 대상 이름이 맞는지 검사하고 비밀을 합의해 레코드를 보호한다. SSL은 폐기된 선행 프로토콜이다.",
+  "keywords": [
+    "서버 인증",
+    "핸드셰이크",
+    "레코드 보호",
+    "실패"
+  ],
+  "diagrams": [
+    {
+      "title": "TLS/SSL 구성도",
+      "file": "architecture.svg",
+      "alt": "서버 인증 ? 핸드셰이크 / 핸드셰이크 ? 레코드 보호 (인증·협상 성공) / 핸드셰이크 ? 실패 (검증 실패) / HTTPS에서 브라우저는 인증서에 대상 이름이 맞는지 검사하고 비밀을 합의해 레코드를 보호한다. SSL은 폐기된 선행 프로토콜이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "서버 인증",
+      "description": "이름과 인증서 검증"
+    },
+    {
+      "category": "02",
+      "element": "핸드셰이크",
+      "description": "버전·키 합의"
+    },
+    {
+      "category": "03",
+      "element": "레코드 보호",
+      "description": "대칭키 인증암호"
+    },
+    {
+      "category": "04",
+      "element": "실패",
+      "description": "검증 오류 연결 중단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "TLS",
+        "SSL"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "암호화·무결성·인증을 제공",
+          "현재 연결에 쓰지 않는 구식 선행 방식"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "암호화·무결성·인증을 제공"
+  ],
+  "limitations": [
+    "인증서 경고를 무시하면 통신 상대를 신뢰할 근거가 약해진다."
+  ],
+  "mnemonic": "서핸레실",
+  "mnemonicDetail": [
+    "서버 인증",
+    "핸드셰이크",
+    "레코드 보호",
+    "실패"
+  ],
+  "drawingSteps": [
+    "서버 인증 ? 핸드셰이크",
+    "핸드셰이크 ? 레코드 보호 (인증·협상 성공)",
+    "핸드셰이크 ? 실패 (검증 실패)",
+    "HTTPS에서 브라우저는 인증서에 대상 이름이 맞는지 검사하고 비밀을 합의해 레코드를 보호한다. SSL은 폐기된 선행 프로토콜이다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "TLS/SSL",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

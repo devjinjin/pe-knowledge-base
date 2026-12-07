@@ -1,0 +1,122 @@
+{
+  "id": "MGMT-022",
+  "sourceId": "MGMT-022",
+  "domain": "MGMT",
+  "title": "LISS",
+  "english": "Linearly Independent Spanning Set (Strategy Analysis Usage)",
+  "definition": "국내 기술사 학습 문맥에서 중복이 적고 의사결정 영향이 큰 핵심 논점을 선별해 제한된 분석 자원을 배분하는 접근이다.",
+  "sourceDefinition": "국내 기술사 학습 문맥에서 중복이 적고 의사결정 영향이 큰 핵심 논점을 선별해 제한된 분석 자원을 배분하는 접근이다.",
+  "background": "문제의 후보 요인 나열",
+  "purpose": "핵심만 채택하고 제외 기록",
+  "summary": "도입 판단에서 보안·비용·운영 역량을 핵심으로 선정하고 제외한 사용성 지표는 후속 검토로 남긴다.",
+  "keywords": [
+    "논점",
+    "독립",
+    "핵심",
+    "선택"
+  ],
+  "diagrams": [
+    {
+      "title": "LISS 구성도",
+      "file": "architecture.svg",
+      "alt": "독립성과 중요도로 후보 논점을 선별 / 후보 논점 → 중복·종속 / 독립·핵심 / 중복·종속와 독립·핵심 → 선택 근거 → 검토 범위 / 후보 논점 — 사업 목적과 분석 기준 정의 / 중복·종속 — 유사 논점은 통합 또는 제거 / 독립·핵심 — 판단을 바꾸는 논점을 선별 / 선택 근거 — 남긴 논점과 보류 이유를 기록 / 검토 범위 — 제외 가정과 재검토 조건 합의 / 기술사 학습 문헌의 용례이며, 예시는 핵심 집중과 제외 근거 기록을 보여준다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "논점",
+      "description": "문제의 후보 요인 나열"
+    },
+    {
+      "category": "02",
+      "element": "독립",
+      "description": "중복·종속 항목 통합"
+    },
+    {
+      "category": "03",
+      "element": "핵심",
+      "description": "영향과 대응 가능성 평가"
+    },
+    {
+      "category": "04",
+      "element": "선택",
+      "description": "핵심만 채택하고 제외 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "MECE",
+        "LISS 학습 용례"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정의된 전체 범위를 빠짐없이 분류",
+          "분석 대상을 핵심으로 좁힘"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정의된 전체 범위를 빠짐없이 분류"
+  ],
+  "limitations": [
+    "정식 표준 용어보다 학습 문헌의 용례에 가깝다. 제외한 항목과 재검토 기준을 기록한다."
+  ],
+  "mnemonic": "논독핵선",
+  "mnemonicDetail": [
+    "논점",
+    "독립",
+    "핵심",
+    "선택"
+  ],
+  "drawingSteps": [
+    "독립성과 중요도로 후보 논점을 선별",
+    "후보 논점 → 중복·종속 / 독립·핵심",
+    "중복·종속와 독립·핵심 → 선택 근거 → 검토 범위",
+    "후보 논점 — 사업 목적과 분석 기준 정의",
+    "중복·종속 — 유사 논점은 통합 또는 제거",
+    "독립·핵심 — 판단을 바꾸는 논점을 선별",
+    "선택 근거 — 남긴 논점과 보류 이유를 기록",
+    "검토 범위 — 제외 가정과 재검토 조건 합의",
+    "기술사 학습 문헌의 용례이며, 예시는 핵심 집중과 제외 근거 기록을 보여준다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "LISS",
+      "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 LISS 용어 참고",
+      "url": "https://blog.gillilab.com/devpe/it-strategy/linearly-independent-spanning-set",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "KPC 기술사회 — MECE와 LISS",
+      "url": "https://www.youtube.com/watch?v=UzoxJVkorNY",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "MECE"
+  ],
+  "relatedSourceIds": [
+    "MGMT-021"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "국내 학습 자료의 용례를 확인했다. 공식 표준의 정의로 인용하지 않는다.",
+    "구성도 참고 자료: KPC 기술사회 — MECE와 LISS / 길리랩 LISS 학습 용례. 도표의 관계·분류 기준에 적용했다.",
+    "LISS는 국내 기술사 학습 용례를 대조했고 정식 표준 명칭으로 해석하지 않았다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 22
+}

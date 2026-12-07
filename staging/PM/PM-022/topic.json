@@ -1,0 +1,98 @@
+{
+  "id": "PM-022",
+  "sourceId": "PM-022",
+  "domain": "PM",
+  "title": "정량적 위험 분석",
+  "english": "Quantitative Risk Analysis",
+  "definition": "가능성·손실·기간의 수치와 분포를 사용해 전체 목표에 대한 위험과 변동성을 추정한다.",
+  "sourceDefinition": "가능성·손실·기간의 수치와 분포를 사용해 전체 목표에 대한 위험과 변동성을 추정한다.",
+  "background": "비용·일정 변수 정의",
+  "purpose": "달성확률과 예비비 검토",
+  "summary": "일정 활동의 기간 분포를 적용해 계약일 내 완료 확률과 P80 대비 기간을 산정한다.",
+  "keywords": [
+    "모델",
+    "입력",
+    "분석",
+    "출력"
+  ],
+  "diagrams": [
+    {
+      "title": "정량적 위험 분석 구성도",
+      "file": "architecture.svg",
+      "alt": "모델 ? 입력 / 입력 ? 분석 / 분석 ? 출력 / 적용 예시: 일정 활동의 기간 분포를 적용해 계약일 내 완료 확률과 P80 대비 기간을 산정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "모델",
+      "description": "비용·일정 변수 정의"
+    },
+    {
+      "category": "02",
+      "element": "입력",
+      "description": "분포와 의존성 추정"
+    },
+    {
+      "category": "03",
+      "element": "분석",
+      "description": "시뮬레이션·의사결정나무"
+    },
+    {
+      "category": "04",
+      "element": "출력",
+      "description": "달성확률과 예비비 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "민감도 분석",
+        "시뮬레이션"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "변수 영향도 비교",
+          "입력 변동에 따른 결과 분포"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "변수 영향도 비교"
+  ],
+  "limitations": [
+    "분포·상관·과거 자료의 가정과 결과 민감도를 함께 보고한다."
+  ],
+  "mnemonic": "모입분출",
+  "mnemonicDetail": [
+    "모델",
+    "입력",
+    "분석",
+    "출력"
+  ],
+  "drawingSteps": [
+    "모델 ? 입력",
+    "입력 ? 분석",
+    "분석 ? 출력",
+    "일정 활동의 기간 분포를 적용해 계약일 내 완료 확률과 P80 대비 기간을 산정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "정량적 위험 분석",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 22
+}

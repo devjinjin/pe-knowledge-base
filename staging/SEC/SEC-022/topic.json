@@ -1,0 +1,96 @@
+{
+  "id": "SEC-022",
+  "sourceId": "SEC-022",
+  "domain": "SEC",
+  "title": "공급망 공격",
+  "english": "Supply Chain Attack",
+  "definition": "개발 의존성, 빌드, 배포 또는 공급자를 통해 최종 시스템에 위험이 전달되는 공격 유형.",
+  "sourceDefinition": "개발 의존성, 빌드, 배포 또는 공급자를 통해 최종 시스템에 위험이 전달되는 공격 유형.",
+  "background": "코드·패키지·공급자",
+  "purpose": "의존성·사고 감시",
+  "summary": "설치되는 라이브러리의 버전과 출처를 기준선으로 관리하고 배포물 서명과 빌드 증거를 검증한다.",
+  "keywords": [
+    "입력 자산",
+    "빌드",
+    "배포",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "공급망 공격 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 자산 ? 빌드 / 빌드 ? 배포 / 배포 ? 운영 / 적용 예시: 설치되는 라이브러리의 버전과 출처를 기준선으로 관리하고 배포물 서명과 빌드 증거를 검증한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력 자산",
+      "description": "코드·패키지·공급자"
+    },
+    {
+      "category": "02",
+      "element": "빌드",
+      "description": "격리·출처 증명"
+    },
+    {
+      "category": "03",
+      "element": "배포",
+      "description": "무결성·서명 검증"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "의존성·사고 감시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SBOM",
+        "출처 증명"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "포함 구성요소를 식별",
+          "특정 산출물이 어떻게 빌드됐는지 확인"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "포함 구성요소를 식별"
+  ],
+  "limitations": [
+    "공급망의 간접 의존성과 자동 업데이트 경로도 포함해서 점검한다."
+  ],
+  "mnemonic": "입빌배운",
+  "mnemonicDetail": [
+    "입력 자산",
+    "빌드",
+    "배포",
+    "운영"
+  ],
+  "drawingSteps": [
+    "입력 자산 ? 빌드",
+    "빌드 ? 배포",
+    "배포 ? 운영",
+    "설치되는 라이브러리의 버전과 출처를 기준선으로 관리하고 배포물 서명과 빌드 증거를 검증한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "공급망 공격",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

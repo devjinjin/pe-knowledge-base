@@ -1,0 +1,124 @@
+{
+  "id": "MGMT-007",
+  "sourceId": "MGMT-007",
+  "domain": "MGMT",
+  "title": "MBCO, MTPD, MAO",
+  "english": "Minimum Business Continuity Objective, Maximum Tolerable Period of Disruption, Maximum Acceptable Outage",
+  "definition": "MBCO는 중단 중 허용할 최소 제공 수준이다. MTPD와 MAO는 중단 영향이 허용 한계에 이르는 최대 시간을 나타내는 용어로 활용된다.",
+  "sourceDefinition": "MBCO는 중단 중 허용할 최소 제공 수준이다. MTPD와 MAO는 중단 영향이 허용 한계에 이르는 최대 시간을 나타내는 용어로 활용된다.",
+  "background": "중단 영향의 변화 평가",
+  "purpose": "한계 전 복구 목표 확정",
+  "summary": "평상 처리량의 40%를 4시간 안에 복구하고 중단 허용 한계를 8시간으로 잡으면 40%는 MBCO, 4시간은 RTO다.",
+  "keywords": [
+    "BIA",
+    "MBCO",
+    "MTPD·MAO",
+    "RTO"
+  ],
+  "diagrams": [
+    {
+      "title": "MBCO, MTPD, MAO 구성도",
+      "file": "architecture.svg",
+      "alt": "업무 수준과 시간 한계를 별도 축에서 판정 / 중단 발생 — 업무 제공량 감소 / RTO 4시간 — 최소 제공 수준 회복 / MTPD·MAO 8시간 — 허용 중단 한계 / MBCO 40% — 대체 운영의 최소 처리량 / 예시: 4시간 내 40% 제공을 목표로 하고 8시간 전에 중단의 허용 한계를 관리한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "BIA",
+      "description": "중단 영향의 변화 평가"
+    },
+    {
+      "category": "02",
+      "element": "MBCO",
+      "description": "대체 운영의 최저 목표"
+    },
+    {
+      "category": "03",
+      "element": "MTPD·MAO",
+      "description": "허용 중단 한계 설정"
+    },
+    {
+      "category": "04",
+      "element": "RTO",
+      "description": "한계 전 복구 목표 확정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "MBCO",
+        "MTPD·MAO"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "서비스 수준 또는 처리량 기준",
+          "중단의 최대 시간 기준"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "서비스 수준 또는 처리량 기준"
+  ],
+  "limitations": [
+    "문서별 용어 체계를 확인하고 구성 자원의 복구 목표를 업무 한계보다 이르게 정한다."
+  ],
+  "mnemonic": "BMMR",
+  "mnemonicDetail": [
+    "BIA",
+    "MBCO",
+    "MTPD·MAO",
+    "RTO"
+  ],
+  "drawingSteps": [
+    "업무 수준과 시간 한계를 별도 축에서 판정",
+    "중단 발생 — 업무 제공량 감소",
+    "RTO 4시간 — 최소 제공 수준 회복",
+    "MTPD·MAO 8시간 — 허용 중단 한계",
+    "MBCO 40% — 대체 운영의 최소 처리량",
+    "예시: 4시간 내 40% 제공을 목표로 하고 8시간 전에 중단의 허용 한계를 관리한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "MBCO, MTPD, MAO",
+      "type": "user-request"
+    },
+    {
+      "title": "BCI Good Practice Guidelines — MTPD와 MBCO",
+      "url": "https://www.thebci.org/static/cf455e45-b2c2-4a44-b77da7c99fd6df77/BCI-GPG-2018-Edition.pdf#page=45",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "NIST SP 800-34 Rev. 1",
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "BCP",
+    "BIA",
+    "DRS",
+    "DRaaS",
+    "ISO 22301"
+  ],
+  "relatedSourceIds": [
+    "MGMT-005",
+    "MGMT-006",
+    "MGMT-008",
+    "MGMT-009",
+    "MGMT-010"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: BCI Good Practice Guidelines — MTPD와 MBCO / NIST SP 800-34 Rev. 1. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 7
+}

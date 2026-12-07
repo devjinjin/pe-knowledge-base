@@ -1,0 +1,97 @@
+{
+  "id": "DB-032",
+  "sourceId": "DB-032",
+  "domain": "DB",
+  "title": "쿼리오프로딩",
+  "english": "Query Offloading",
+  "definition": "특정 쿼리를 주 처리계 밖의 복제본·분석 엔진 또는 별도 실행 계층에 넘기는 방식.",
+  "sourceDefinition": "특정 쿼리를 주 처리계 밖의 복제본·분석 엔진 또는 별도 실행 계층에 넘기는 방식.",
+  "background": "쓰기·읽기·분석",
+  "purpose": "신선도와 부하 확인",
+  "summary": "정산용 대량 집계를 복제본으로 보내 주 DB 부하를 줄일 수 있다. 복제 지연 동안 방금 쓴 값은 보이지 않을 수 있다.",
+  "keywords": [
+    "요청 분류",
+    "주 DB",
+    "오프로딩 대상",
+    "결과"
+  ],
+  "diagrams": [
+    {
+      "title": "쿼리오프로딩 구성도",
+      "file": "architecture.svg",
+      "alt": "요청 분류 ? 주 DB (원천 접근) / 요청 분류 ? 오프로딩 대상 (읽기·집계) / 주 DB ? 결과 / 오프로딩 대상 ? 결과 / 따라 해 보는 예: 정산용 대량 집계를 복제본으로 보내 주 DB 부하를 줄일 수 있다. 복제 지연 동안 방금 쓴 값은 보이지 않을 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요청 분류",
+      "description": "쓰기·읽기·분석"
+    },
+    {
+      "category": "02",
+      "element": "주 DB",
+      "description": "쓰기·최신 읽기"
+    },
+    {
+      "category": "03",
+      "element": "오프로딩 대상",
+      "description": "읽기 복제본·분석계"
+    },
+    {
+      "category": "04",
+      "element": "결과",
+      "description": "신선도와 부하 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "오프로딩",
+        "푸시다운"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "다른 실행 계층으로 작업 이동",
+          "처리 연산을 데이터 가까이 전달"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "다른 실행 계층으로 작업 이동"
+  ],
+  "limitations": [
+    "복제 지연과 일관성이 필요한 읽기의 라우팅 규칙이 필요하다."
+  ],
+  "mnemonic": "요주오결",
+  "mnemonicDetail": [
+    "요청 분류",
+    "주 DB",
+    "오프로딩 대상",
+    "결과"
+  ],
+  "drawingSteps": [
+    "요청 분류 ? 주 DB (원천 접근)",
+    "요청 분류 ? 오프로딩 대상 (읽기·집계)",
+    "주 DB ? 결과",
+    "오프로딩 대상 ? 결과",
+    "정산용 대량 집계를 복제본으로 보내 주 DB 부하를 줄일 수 있다. 복제 지연 동안 방금 쓴 값은 보이지 않을 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "쿼리오프로딩",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

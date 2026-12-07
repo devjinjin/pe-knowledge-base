@@ -1,0 +1,96 @@
+{
+  "id": "SEC-019",
+  "sourceId": "SEC-019",
+  "domain": "SEC",
+  "title": "BPF(Berkeley Packet Filter) Door",
+  "english": "BPFDoor Defensive Analysis",
+  "definition": "패킷 필터 기능을 악용한 리눅스 백도어 계열 위협으로, 일반적인 리스닝 포트 관측만으로 놓칠 수 있다.",
+  "sourceDefinition": "패킷 필터 기능을 악용한 리눅스 백도어 계열 위협으로, 일반적인 리스닝 포트 관측만으로 놓칠 수 있다.",
+  "background": "승인 프로세스·필터 목록",
+  "purpose": "격리·포렌식·신뢰 이미지 복구",
+  "summary": "서버에 낯선 패킷 필터가 보이면 프로세스 소유자, 등록 경로, 정상 관측 도구 목록과 기간별 이력을 비교한다.",
+  "keywords": [
+    "서버 기준선",
+    "탐지",
+    "확인",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "BPF(Berkeley Packet Filter) Door 구성도",
+      "file": "architecture.svg",
+      "alt": "서버 기준선 ? 탐지 / 탐지 ? 확인 / 확인 ? 대응 / 적용 예시: 서버에 낯선 패킷 필터가 보이면 프로세스 소유자, 등록 경로, 정상 관측 도구 목록과 기간별 이력을 비교한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "서버 기준선",
+      "description": "승인 프로세스·필터 목록"
+    },
+    {
+      "category": "02",
+      "element": "탐지",
+      "description": "필터와 프로세스 맥락 조사"
+    },
+    {
+      "category": "03",
+      "element": "확인",
+      "description": "승인 변경·무결성 증거 대조"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "격리·포렌식·신뢰 이미지 복구"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "BPF",
+        "BPFDoor"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "합법적 패킷 필터·관측 기반",
+          "이를 악용하는 위협 이름"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "합법적 패킷 필터·관측 기반"
+  ],
+  "limitations": [
+    "정상 모니터링 제품도 필터를 사용하므로 단일 신호로 침해를 확정하지 않는다."
+  ],
+  "mnemonic": "서탐확대",
+  "mnemonicDetail": [
+    "서버 기준선",
+    "탐지",
+    "확인",
+    "대응"
+  ],
+  "drawingSteps": [
+    "서버 기준선 ? 탐지",
+    "탐지 ? 확인",
+    "확인 ? 대응",
+    "서버에 낯선 패킷 필터가 보이면 프로세스 소유자, 등록 경로, 정상 관측 도구 목록과 기간별 이력을 비교한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "BPF(Berkeley Packet Filter) Door",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "SEC-091",
+  "sourceId": "SEC-091",
+  "domain": "SEC",
+  "title": "ISMS-P",
+  "english": "Personal Information and Information Security Management System",
+  "definition": "정보보호 및 개인정보보호 관리체계 인증은 관리체계, 보호대책, 개인정보 처리 단계별 요건의 운영 적합성을 심사한다.",
+  "sourceDefinition": "정보보호 및 개인정보보호 관리체계 인증은 관리체계, 보호대책, 개인정보 처리 단계별 요건의 운영 적합성을 심사한다.",
+  "background": "서비스·자산·개인정보 정의",
+  "purpose": "증거 확인·보완 조치",
+  "summary": "서비스 정책과 함께 계정 권한 검토 기록, 개인정보 파기 증적 등을 심사에서 확인한다.",
+  "keywords": [
+    "범위",
+    "관리",
+    "통제",
+    "심사"
+  ],
+  "diagrams": [
+    {
+      "title": "ISMS-P 구성도",
+      "file": "architecture.svg",
+      "alt": "범위 ? 관리 / 관리 ? 통제 / 통제 ? 심사 / 심사 보완 사항을 통제와 증빙에 반영 / 서비스 정책과 함께 계정 권한 검토 기록, 개인정보 파기 증적 등을 심사에서 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "서비스·자산·개인정보 정의"
+    },
+    {
+      "category": "02",
+      "element": "관리",
+      "description": "위험평가·정책·책임 적용"
+    },
+    {
+      "category": "03",
+      "element": "통제",
+      "description": "보호대책과 처리단계 운영"
+    },
+    {
+      "category": "04",
+      "element": "심사",
+      "description": "증거 확인·보완 조치"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ISMS",
+        "ISMS-P"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정보보호 관리체계",
+          "개인정보 처리 단계 요건 추가"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정보보호 관리체계"
+  ],
+  "limitations": [
+    "신규 서비스와 변경 사항을 인증 범위 및 운영 증거에 반영한다."
+  ],
+  "mnemonic": "범관통심",
+  "mnemonicDetail": [
+    "범위",
+    "관리",
+    "통제",
+    "심사"
+  ],
+  "drawingSteps": [
+    "범위 ? 관리",
+    "관리 ? 통제",
+    "통제 ? 심사",
+    "심사 보완 사항을 통제와 증빙에 반영",
+    "서비스 정책과 함께 계정 권한 검토 기록, 개인정보 파기 증적 등을 심사에서 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "ISMS-P",
+      "type": "user-request"
+    },
+    {
+      "title": "KISA ISMS-P",
+      "url": "https://isms.kisa.or.kr/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

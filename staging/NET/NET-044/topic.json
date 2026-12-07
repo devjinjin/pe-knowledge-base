@@ -1,0 +1,105 @@
+{
+  "id": "NET-044",
+  "sourceId": "NET-044",
+  "domain": "NET",
+  "title": "IoT Matter",
+  "english": "Matter Smart Home Interoperability",
+  "definition": "CSA의 Matter는 IP 기반 스마트홈 응용 계층 규격으로 기기 발견·등록·보안 세션과 공통 데이터 모델을 제공한다.",
+  "sourceDefinition": "CSA의 Matter는 IP 기반 스마트홈 응용 계층 규격으로 기기 발견·등록·보안 세션과 공통 데이터 모델을 제공한다.",
+  "background": "코드로 기기와 소유권 확인",
+  "purpose": "권한 있는 컨트롤러 사용",
+  "summary": "등록한 Thread 전구를 IP 경계 라우터를 통해 호환 컨트롤러에서 제어한다.",
+  "keywords": [
+    "등록",
+    "전송",
+    "모델",
+    "제어"
+  ],
+  "diagrams": [
+    {
+      "title": "IoT Matter 구성도",
+      "file": "architecture.svg",
+      "alt": "등록 ? 전송 / 전송 ? 모델 / 모델 ? 제어 / 적용 예시: 등록한 Thread 전구를 IP 경계 라우터를 통해 호환 컨트롤러에서 제어한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "등록",
+      "description": "코드로 기기와 소유권 확인"
+    },
+    {
+      "category": "02",
+      "element": "전송",
+      "description": "Wi-Fi·Thread·Ethernet"
+    },
+    {
+      "category": "03",
+      "element": "모델",
+      "description": "표준 명령과 속성 정의"
+    },
+    {
+      "category": "04",
+      "element": "제어",
+      "description": "권한 있는 컨트롤러 사용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Matter",
+        "Thread"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "응용 계층 호환성",
+          "저전력 IP 메시 네트워크"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "응용 계층 호환성"
+  ],
+  "limitations": [
+    "제품이 지원하는 장치 유형과 기능, 국외 접근 시 필요한 컨트롤러를 확인한다."
+  ],
+  "mnemonic": "등전모제",
+  "mnemonicDetail": [
+    "등록",
+    "전송",
+    "모델",
+    "제어"
+  ],
+  "drawingSteps": [
+    "등록 ? 전송",
+    "전송 ? 모델",
+    "모델 ? 제어",
+    "등록한 Thread 전구를 IP 경계 라우터를 통해 호환 컨트롤러에서 제어한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "IoT Matter",
+      "type": "user-request"
+    },
+    {
+      "title": "Connectivity Standards Alliance Matter",
+      "url": "https://csa-iot.org/all-solutions/matter/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 44
+}

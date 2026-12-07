@@ -1,0 +1,103 @@
+{
+  "id": "DB-058",
+  "sourceId": "DB-058",
+  "domain": "DB",
+  "title": "아파치 카프카",
+  "english": "Apache Kafka",
+  "definition": "생산자와 소비자가 파티션에 기록된 내구성 있는 이벤트 로그로 데이터를 교환하는 플랫폼.",
+  "sourceDefinition": "생산자와 소비자가 파티션에 기록된 내구성 있는 이벤트 로그로 데이터를 교환하는 플랫폼.",
+  "background": "키와 이벤트 발행",
+  "purpose": "위치 기록·재처리",
+  "summary": "같은 키를 같은 파티션으로 보내면 파티션 수준에서 기록 순서를 활용할 수 있다. 다른 소비자 그룹은 각자의 오프셋으로 같은 로그를 읽는다.",
+  "keywords": [
+    "생산자",
+    "토픽 파티션",
+    "소비자 그룹",
+    "오프셋"
+  ],
+  "diagrams": [
+    {
+      "title": "아파치 카프카 구성도",
+      "file": "architecture.svg",
+      "alt": "생산자 ? 토픽 파티션 / 토픽 파티션 ? 소비자 그룹 / 소비자 그룹 ? 오프셋 / 따라 해 보는 예: 같은 키를 같은 파티션으로 보내면 파티션 수준에서 기록 순서를 활용할 수 있다. 다른 소비자 그룹은 각자의 오프셋으로 같은 로그를 읽는다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "생산자",
+      "description": "키와 이벤트 발행"
+    },
+    {
+      "category": "02",
+      "element": "토픽 파티션",
+      "description": "순서 있는 로그"
+    },
+    {
+      "category": "03",
+      "element": "소비자 그룹",
+      "description": "파티션 할당"
+    },
+    {
+      "category": "04",
+      "element": "오프셋",
+      "description": "위치 기록·재처리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "파티션",
+        "소비자 그룹"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "병렬 처리와 순서의 단위",
+          "처리 부하와 읽기 상태의 단위"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "병렬 처리와 순서의 단위"
+  ],
+  "limitations": [
+    "전체 토픽의 전역 순서와 모든 후속 부작용의 정확히 한 번 처리는 자동으로 보장되지 않는다."
+  ],
+  "mnemonic": "생토소오",
+  "mnemonicDetail": [
+    "생산자",
+    "토픽 파티션",
+    "소비자 그룹",
+    "오프셋"
+  ],
+  "drawingSteps": [
+    "생산자 ? 토픽 파티션",
+    "토픽 파티션 ? 소비자 그룹",
+    "소비자 그룹 ? 오프셋",
+    "같은 키를 같은 파티션으로 보내면 파티션 수준에서 기록 순서를 활용할 수 있다. 다른 소비자 그룹은 각자의 오프셋으로 같은 로그를 읽는다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "아파치 카프카",
+      "type": "user-request"
+    },
+    {
+      "title": "Apache Kafka — Introduction",
+      "url": "https://kafka.apache.org/documentation/",
+      "type": "external-reference",
+      "scope": "파티션 내부의 기록 순서와 소비자의 처리 관계를 확인했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다.",
+    "파티션 내부의 기록 순서와 소비자의 처리 관계를 확인했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

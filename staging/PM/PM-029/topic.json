@@ -1,0 +1,100 @@
+{
+  "id": "PM-029",
+  "sourceId": "PM-029",
+  "domain": "PM",
+  "title": "번다운차트 (Burn Down Chart)",
+  "english": "Burndown Chart",
+  "definition": "시간에 따른 남은 작업량을 시각화해 목표 마감 가능성과 범위 변화의 영향을 확인한다.",
+  "sourceDefinition": "시간에 따른 남은 작업량을 시각화해 목표 마감 가능성과 범위 변화의 영향을 확인한다.",
+  "background": "기간과 남은 작업량 정의",
+  "purpose": "변화 원인과 대응 확인",
+  "summary": "스프린트 시작 40점에서 5일차 남은 26점을 이상선 20점과 비교하고 범위 변동과 작업 분할을 확인한다.",
+  "keywords": [
+    "초기",
+    "기준",
+    "관측",
+    "판단"
+  ],
+  "diagrams": [
+    {
+      "title": "번다운차트 (Burn Down Chart) 구성도",
+      "file": "architecture.svg",
+      "alt": "0일 40점에서 10일 0점인 이상선과 비교한다. 5일차 실제 잔량 26점은 이상선 20점보다 6점 많다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "초기",
+      "description": "기간과 남은 작업량 정의"
+    },
+    {
+      "category": "02",
+      "element": "기준",
+      "description": "기대 감소선 표시"
+    },
+    {
+      "category": "03",
+      "element": "관측",
+      "description": "날짜별 실제 잔량 집계"
+    },
+    {
+      "category": "04",
+      "element": "판단",
+      "description": "변화 원인과 대응 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "번다운",
+        "번업"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "남은 작업량을 추적",
+          "완료량과 전체 범위를 분리 표시"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "남은 작업량을 추적"
+  ],
+  "limitations": [
+    "잔량은 추가 범위와 완료 처리가 함께 영향을 주므로 곡선만으로 지연 원인을 단정하기 어렵다."
+  ],
+  "mnemonic": "초기관판",
+  "mnemonicDetail": [
+    "초기",
+    "기준",
+    "관측",
+    "판단"
+  ],
+  "drawingSteps": [
+    "초기 ? 기준",
+    "초기 ? 관측",
+    "기준 ? 판단",
+    "관측 ? 판단",
+    "스프린트 시작 40점에서 5일차 남은 26점을 이상선 20점과 비교하고 범위 변동과 작업 분할을 확인한다.",
+    "0일 40점에서 10일 0점인 이상선과 비교한다. 5일차 실제 잔량 26점은 이상선 20점보다 6점 많다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "번다운차트 (Burn Down Chart)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 29
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SEC-058",
+  "sourceId": "SEC-058",
+  "domain": "SEC",
+  "title": "공격 표면 관리",
+  "english": "Attack Surface Management",
+  "definition": "내외부에 노출된 자산과 서비스를 지속적으로 발견하고 소유자와 개선 우선순위를 관리한다.",
+  "sourceDefinition": "내외부에 노출된 자산과 서비스를 지속적으로 발견하고 소유자와 개선 우선순위를 관리한다.",
+  "background": "도메인·클라우드 자산 수집",
+  "purpose": "조치 후 재확인",
+  "summary": "잊힌 검증용 API를 찾아 담당 팀을 확인하고 외부 접근 제한 이후 다시 노출을 점검한다.",
+  "keywords": [
+    "발견",
+    "귀속",
+    "우선순위",
+    "개선 검증"
+  ],
+  "diagrams": [
+    {
+      "title": "공격 표면 관리 구성도",
+      "file": "architecture.svg",
+      "alt": "발견 ? 귀속 / 귀속 ? 우선순위 / 우선순위 ? 개선 검증 / 적용 예시: 잊힌 검증용 API를 찾아 담당 팀을 확인하고 외부 접근 제한 이후 다시 노출을 점검한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "발견",
+      "description": "도메인·클라우드 자산 수집"
+    },
+    {
+      "category": "02",
+      "element": "귀속",
+      "description": "소유자와 서비스 확인"
+    },
+    {
+      "category": "03",
+      "element": "우선순위",
+      "description": "노출·중요도 결합"
+    },
+    {
+      "category": "04",
+      "element": "개선 검증",
+      "description": "조치 후 재확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "EASM",
+        "ASM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "외부 노출 자산 중심",
+          "범위에 따라 내부·외부 포함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "외부 노출 자산 중심"
+  ],
+  "limitations": [
+    "발견 누락과 오귀속에 대비해 구성 관리 자료와 결과를 대조한다."
+  ],
+  "mnemonic": "발귀우개",
+  "mnemonicDetail": [
+    "발견",
+    "귀속",
+    "우선순위",
+    "개선 검증"
+  ],
+  "drawingSteps": [
+    "발견 ? 귀속",
+    "귀속 ? 우선순위",
+    "우선순위 ? 개선 검증",
+    "잊힌 검증용 API를 찾아 담당 팀을 확인하고 외부 접근 제한 이후 다시 노출을 점검한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "공격 표면 관리",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

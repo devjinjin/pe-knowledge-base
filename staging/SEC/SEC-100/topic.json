@@ -1,0 +1,96 @@
+{
+  "id": "SEC-100",
+  "sourceId": "SEC-100",
+  "domain": "SEC",
+  "title": "디지털 트윈의 보안 취약점 및 대응방안",
+  "english": "Digital Twin Security",
+  "definition": "물리 자산과 가상 모델 사이 데이터·명령의 무결성, 접근 권한, 동기화 상태를 보호한다.",
+  "sourceDefinition": "물리 자산과 가상 모델 사이 데이터·명령의 무결성, 접근 권한, 동기화 상태를 보호한다.",
+  "background": "센서와 제어 경계",
+  "purpose": "승인·안전 조건 확인",
+  "summary": "물리 설비와 트윈의 상태가 허용 오차를 넘으면 자동 제어를 중단하고 운영자가 동기화를 검증한다.",
+  "keywords": [
+    "물리 자산",
+    "동기화",
+    "가상 모델",
+    "명령 경계"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 트윈의 보안 취약점 및 대응방안 구성도",
+      "file": "architecture.svg",
+      "alt": "물리 자산 ? 동기화 / 동기화 ? 가상 모델 / 가상 모델 ? 명령 경계 / 적용 예시: 물리 설비와 트윈의 상태가 허용 오차를 넘으면 자동 제어를 중단하고 운영자가 동기화를 검증한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "물리 자산",
+      "description": "센서와 제어 경계"
+    },
+    {
+      "category": "02",
+      "element": "동기화",
+      "description": "출처·시간·온전성 확인"
+    },
+    {
+      "category": "03",
+      "element": "가상 모델",
+      "description": "버전·권한 검증"
+    },
+    {
+      "category": "04",
+      "element": "명령 경계",
+      "description": "승인·안전 조건 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "단방향 관측",
+        "양방향 제어"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "상태·데이터 실시간 반영",
+          "명령 오용에 대한 별도 통제"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "상태·데이터 실시간 반영"
+  ],
+  "limitations": [
+    "오래된 센서 상태와 모델 드리프트가 정상 제어 판단을 왜곡할 수 있다."
+  ],
+  "mnemonic": "물동가명",
+  "mnemonicDetail": [
+    "물리 자산",
+    "동기화",
+    "가상 모델",
+    "명령 경계"
+  ],
+  "drawingSteps": [
+    "물리 자산 ? 동기화",
+    "동기화 ? 가상 모델",
+    "가상 모델 ? 명령 경계",
+    "물리 설비와 트윈의 상태가 허용 오차를 넘으면 자동 제어를 중단하고 운영자가 동기화를 검증한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "디지털 트윈의 보안 취약점 및 대응방안",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

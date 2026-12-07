@@ -1,0 +1,98 @@
+{
+  "id": "PM-024",
+  "sourceId": "PM-024",
+  "domain": "PM",
+  "title": "몬테카를로 시뮬레이션",
+  "english": "Monte Carlo Simulation",
+  "definition": "입력 분포에서 반복 표본을 추출하여 프로젝트 종료일이나 비용의 결과 분포를 추정한다.",
+  "sourceDefinition": "입력 분포에서 반복 표본을 추출하여 프로젝트 종료일이나 비용의 결과 분포를 추정한다.",
+  "background": "일정·비용 변수와 관계",
+  "purpose": "P50·P80과 한도 비교",
+  "summary": "완료일들의 80백분위가 6월 20일이면 모델상 약 80%가 그날까지 완료된다.",
+  "keywords": [
+    "모델",
+    "표본",
+    "집계",
+    "판단"
+  ],
+  "diagrams": [
+    {
+      "title": "몬테카를로 시뮬레이션 구성도",
+      "file": "architecture.svg",
+      "alt": "모델 ? 표본 / 표본 ? 집계 / 집계 ? 판단 / 적용 예시: 완료일들의 80백분위가 6월 20일이면 모델상 약 80%가 그날까지 완료된다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "모델",
+      "description": "일정·비용 변수와 관계"
+    },
+    {
+      "category": "02",
+      "element": "표본",
+      "description": "분포·상관 반영 반복"
+    },
+    {
+      "category": "03",
+      "element": "집계",
+      "description": "결과 누적분포 생성"
+    },
+    {
+      "category": "04",
+      "element": "판단",
+      "description": "P50·P80과 한도 비교"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "P50",
+        "P80"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "중앙값 기준",
+          "결과의 약 80%가 이하인 값"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "중앙값 기준"
+  ],
+  "limitations": [
+    "활동 간 상관과 공통 원인을 과소평가하면 꼬리 지연 위험을 놓칠 수 있다."
+  ],
+  "mnemonic": "모표집판",
+  "mnemonicDetail": [
+    "모델",
+    "표본",
+    "집계",
+    "판단"
+  ],
+  "drawingSteps": [
+    "모델 ? 표본",
+    "표본 ? 집계",
+    "집계 ? 판단",
+    "완료일들의 80백분위가 6월 20일이면 모델상 약 80%가 그날까지 완료된다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "몬테카를로 시뮬레이션",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 24
+}

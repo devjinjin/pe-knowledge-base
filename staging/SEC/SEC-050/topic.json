@@ -1,0 +1,96 @@
+{
+  "id": "SEC-050",
+  "sourceId": "SEC-050",
+  "domain": "SEC",
+  "title": "전자봉투",
+  "english": "Digital Envelope",
+  "definition": "데이터를 대칭 세션 키로 암호화하고 그 키를 수신자 공개키로 보호하는 혼합 암호 방식.",
+  "sourceDefinition": "데이터를 대칭 세션 키로 암호화하고 그 키를 수신자 공개키로 보호하는 혼합 암호 방식.",
+  "background": "임시 대칭키로 암호화",
+  "purpose": "개인키로 키 복원 후 복호",
+  "summary": "큰 파일은 대칭 암호로 보호하고 파일을 열 수 있는 세션 키만 수신자 공개키로 보호해 함께 보낸다.",
+  "keywords": [
+    "평문",
+    "세션 키",
+    "전자봉투",
+    "수신자"
+  ],
+  "diagrams": [
+    {
+      "title": "전자봉투 구성도",
+      "file": "architecture.svg",
+      "alt": "평문 ? 전자봉투 / 세션 키 ? 전자봉투 / 전자봉투 ? 수신자 / 적용 예시: 큰 파일은 대칭 암호로 보호하고 파일을 열 수 있는 세션 키만 수신자 공개키로 보호해 함께 보낸다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "평문",
+      "description": "임시 대칭키로 암호화"
+    },
+    {
+      "category": "02",
+      "element": "세션 키",
+      "description": "수신자 공개키로 보호"
+    },
+    {
+      "category": "03",
+      "element": "전자봉투",
+      "description": "두 암호화 산출물 전달"
+    },
+    {
+      "category": "04",
+      "element": "수신자",
+      "description": "개인키로 키 복원 후 복호"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "전자봉투",
+        "전자서명"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기밀성을 위한 혼합 암호",
+          "출처와 무결성 검증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기밀성을 위한 혼합 암호"
+  ],
+  "limitations": [
+    "발신자 인증과 파일 변조 방지는 인증암호 또는 별도 서명 등으로 설계한다."
+  ],
+  "mnemonic": "평세전수",
+  "mnemonicDetail": [
+    "평문",
+    "세션 키",
+    "전자봉투",
+    "수신자"
+  ],
+  "drawingSteps": [
+    "평문 ? 전자봉투",
+    "세션 키 ? 전자봉투",
+    "전자봉투 ? 수신자",
+    "큰 파일은 대칭 암호로 보호하고 파일을 열 수 있는 세션 키만 수신자 공개키로 보호해 함께 보낸다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "전자봉투",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

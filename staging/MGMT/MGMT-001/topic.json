@@ -1,0 +1,107 @@
+{
+  "id": "MGMT-001",
+  "sourceId": "MGMT-001",
+  "domain": "MGMT",
+  "title": "기술부채",
+  "english": "Technical Debt",
+  "definition": "현재의 설계·구현 선택이나 누적된 변경으로 미래 수정·운영 비용이 늘어나는 부담이다.",
+  "sourceDefinition": "현재의 설계·구현 선택이나 누적된 변경으로 미래 수정·운영 비용이 늘어나는 부담이다.",
+  "background": "수정 지연·장애 증거 수집",
+  "purpose": "영향과 개선 효과 재측정",
+  "summary": "매번 수동으로 수정하는 중복 인터페이스의 월 작업 시간을 재고 공통 모듈로 바꿀 비용과 비교한다.",
+  "keywords": [
+    "식별",
+    "비용",
+    "선택",
+    "추적"
+  ],
+  "diagrams": [
+    {
+      "title": "기술부채 구성도",
+      "file": "architecture.svg",
+      "alt": "좋은 의도와 위험을 구분하는 기술부채 사분면 / 의도성 (행) / 판단 태도 (열) / 신중·의도적 — 출시 우선, 상환 조건 명시 / 무모·의도적 — 예상 손실을 평가 없이 수용 / 신중·비의도적 — 운영하며 더 나은 구조를 발견 / 무모·비의도적 — 기본 설계 검토가 없어 비용 누적 / 선택의 배경을 기록하고 상환 비용과 반복 손실을 비교한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "식별",
+      "description": "수정 지연·장애 증거 수집"
+    },
+    {
+      "category": "02",
+      "element": "비용",
+      "description": "상환 작업과 반복 손실 추정"
+    },
+    {
+      "category": "03",
+      "element": "선택",
+      "description": "유지·완화·개선 우선화"
+    },
+    {
+      "category": "04",
+      "element": "추적",
+      "description": "영향과 개선 효과 재측정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "원금",
+        "이자"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "구조를 개선하는 데 드는 비용",
+          "부채를 유지할 때 반복되는 추가 비용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "구조를 개선하는 데 드는 비용"
+  ],
+  "limitations": [
+    "의도적 부채도 책임자와 상환 조건을 명시해야 누적 비용을 통제할 수 있다."
+  ],
+  "mnemonic": "식비선추",
+  "mnemonicDetail": [
+    "식별",
+    "비용",
+    "선택",
+    "추적"
+  ],
+  "drawingSteps": [
+    "좋은 의도와 위험을 구분하는 기술부채 사분면",
+    "의도성 (행) / 판단 태도 (열)",
+    "신중·의도적 — 출시 우선, 상환 조건 명시",
+    "무모·의도적 — 예상 손실을 평가 없이 수용",
+    "신중·비의도적 — 운영하며 더 나은 구조를 발견",
+    "무모·비의도적 — 기본 설계 검토가 없어 비용 누적",
+    "선택의 배경을 기록하고 상환 비용과 반복 손실을 비교한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "기술부채",
+      "type": "user-request"
+    },
+    {
+      "title": "Martin Fowler — Technical Debt Quadrant",
+      "url": "https://martinfowler.com/bliki/TechnicalDebtQuadrant.html",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: Martin Fowler — Technical Debt Quadrant. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 1
+}

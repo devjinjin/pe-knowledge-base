@@ -1,0 +1,105 @@
+{
+  "id": "NET-033",
+  "sourceId": "NET-033",
+  "domain": "NET",
+  "title": "5G 특화망",
+  "english": "Private 5G Network",
+  "definition": "특정 장소와 업무의 연결 요구에 맞게 구축하는 5G망으로 국내에서는 이음5G 제도와 연계된다.",
+  "sourceDefinition": "특정 장소와 업무의 연결 요구에 맞게 구축하는 5G망으로 국내에서는 이음5G 제도와 연계된다.",
+  "background": "구역과 업무 SLA 정의",
+  "purpose": "품질·간섭·권한 점검",
+  "summary": "공장 내 이동 로봇의 통신을 위해 작업 구간의 커버리지와 장애 전환을 시험한다.",
+  "keywords": [
+    "요구",
+    "무선",
+    "코어",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "5G 특화망 구성도",
+      "file": "architecture.svg",
+      "alt": "요구 ? 무선 / 무선 ? 코어 / 코어 ? 검증 / 적용 예시: 공장 내 이동 로봇의 통신을 위해 작업 구간의 커버리지와 장애 전환을 시험한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "요구",
+      "description": "구역과 업무 SLA 정의"
+    },
+    {
+      "category": "02",
+      "element": "무선",
+      "description": "주파수와 RU 배치 설계"
+    },
+    {
+      "category": "03",
+      "element": "코어",
+      "description": "가입·데이터 경로 구성"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "품질·간섭·권한 점검"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "전용 구축",
+        "공중망 연계"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "사업장 통제 범위를 확대",
+          "사업자 기능과 연동"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "사업장 통제 범위를 확대"
+  ],
+  "limitations": [
+    "주파수 이용 절차와 망 구성, 실내 간섭 및 운영 책임을 현장별로 확인한다."
+  ],
+  "mnemonic": "요무코검",
+  "mnemonicDetail": [
+    "요구",
+    "무선",
+    "코어",
+    "검증"
+  ],
+  "drawingSteps": [
+    "요구 ? 무선",
+    "무선 ? 코어",
+    "코어 ? 검증",
+    "공장 내 이동 로봇의 통신을 위해 작업 구간의 커버리지와 장애 전환을 시험한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "5G 특화망",
+      "type": "user-request"
+    },
+    {
+      "title": "NIA 이음5G 특화망 테스트베드",
+      "url": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=26231&cbIdx=90549",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 33
+}

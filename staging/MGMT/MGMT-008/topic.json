@@ -1,0 +1,123 @@
+{
+  "id": "MGMT-008",
+  "sourceId": "MGMT-008",
+  "domain": "MGMT",
+  "title": "DRS",
+  "english": "Disaster Recovery System",
+  "definition": "IT 서비스와 데이터를 재해 시 복구하도록 별도 위치의 인프라, 데이터 보호, 전환 및 복귀 절차를 갖춘 체계다.",
+  "sourceDefinition": "IT 서비스와 데이터를 재해 시 복구하도록 별도 위치의 인프라, 데이터 보호, 전환 및 복귀 절차를 갖춘 체계다.",
+  "background": "서비스와 변경 데이터",
+  "purpose": "역동기화 후 정상 복귀",
+  "summary": "주 센터 장애를 선언하면 복제본의 품질을 확인하고 복구 센터로 서비스를 전환한 뒤 복귀를 검증한다.",
+  "keywords": [
+    "운영계",
+    "보호",
+    "재해복구계",
+    "복귀"
+  ],
+  "diagrams": [
+    {
+      "title": "DRS 구성도",
+      "file": "architecture.svg",
+      "alt": "주 센터와 복구 센터의 전환·복귀 / 평상시·복귀 경로: 운영계 처리 — 업무 데이터 생성 → 복제·독립 백업 — 복제 지연·복구 지점 확인 → 원래 센터 복귀 — 역동기화와 업무 인수 / 재해시 전환 경로: 재해 선언 — RTO·RPO 충족 가능성 확인 → 복구 센터 활성화 — 서비스·인증·연계 검증 → 대체계 운영 — 모니터링과 복귀 준비 / 정상화와 역동기화 확인 후 복귀 / 복제 오류가 함께 전파될 경우 독립 백업에서 검증된 사본을 복원한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "운영계",
+      "description": "서비스와 변경 데이터"
+    },
+    {
+      "category": "02",
+      "element": "보호",
+      "description": "백업·복제와 검증"
+    },
+    {
+      "category": "03",
+      "element": "재해복구계",
+      "description": "재기동·검증·전환"
+    },
+    {
+      "category": "04",
+      "element": "복귀",
+      "description": "역동기화 후 정상 복귀"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "RTO",
+        "RPO"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "서비스 복구 목표 시간",
+          "허용 가능한 데이터 손실 시점"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "서비스 복구 목표 시간"
+  ],
+  "limitations": [
+    "동기 복제도 논리 손상을 전파할 수 있으므로 복원 가능한 백업이 필요하다."
+  ],
+  "mnemonic": "운보재복",
+  "mnemonicDetail": [
+    "운영계",
+    "보호",
+    "재해복구계",
+    "복귀"
+  ],
+  "drawingSteps": [
+    "주 센터와 복구 센터의 전환·복귀",
+    "평상시·복귀 경로: 운영계 처리 — 업무 데이터 생성 → 복제·독립 백업 — 복제 지연·복구 지점 확인 → 원래 센터 복귀 — 역동기화와 업무 인수",
+    "재해시 전환 경로: 재해 선언 — RTO·RPO 충족 가능성 확인 → 복구 센터 활성화 — 서비스·인증·연계 검증 → 대체계 운영 — 모니터링과 복귀 준비",
+    "정상화와 역동기화 확인 후 복귀",
+    "복제 오류가 함께 전파될 경우 독립 백업에서 검증된 사본을 복원한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "DRS",
+      "type": "user-request"
+    },
+    {
+      "title": "AWS Well-Architected — Disaster recovery strategies",
+      "url": "https://docs.aws.amazon.com/wellarchitected/2024-06-27/framework/rel_planning_for_recovery_disaster_recovery.html",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "NIST SP 800-34 Rev. 1",
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "BCP",
+    "BIA",
+    "MBCO, MTPD, MAO",
+    "DRaaS",
+    "ISO 22301"
+  ],
+  "relatedSourceIds": [
+    "MGMT-005",
+    "MGMT-006",
+    "MGMT-007",
+    "MGMT-009",
+    "MGMT-010"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: AWS Well-Architected — Disaster recovery strategies / NIST SP 800-34 Rev. 1. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 8
+}

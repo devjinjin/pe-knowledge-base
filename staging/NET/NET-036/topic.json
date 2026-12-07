@@ -1,0 +1,99 @@
+{
+  "id": "NET-036",
+  "sourceId": "NET-036",
+  "domain": "NET",
+  "title": "네트워크 지능",
+  "english": "Network Intelligence",
+  "definition": "관제 데이터와 운영 맥락을 분석해 장애·품질을 예측하고 망 운영을 보조하거나 자동화한다.",
+  "sourceDefinition": "관제 데이터와 운영 맥락을 분석해 장애·품질을 예측하고 망 운영을 보조하거나 자동화한다.",
+  "background": "KPI·이벤트·토폴로지",
+  "purpose": "성공 여부와 모델 감시",
+  "summary": "여러 링크의 지연 상승을 토폴로지와 연결해 공통 병목을 찾고, 승인된 경로 변경 후 효과를 관측한다.",
+  "keywords": [
+    "관측",
+    "분석",
+    "조치",
+    "확인"
+  ],
+  "diagrams": [
+    {
+      "title": "네트워크 지능 구성도",
+      "file": "architecture.svg",
+      "alt": "관측 ? 분석 / 분석 ? 조치 / 조치 ? 확인 / 조치 후 관측값으로 효과 재검증 / 여러 링크의 지연 상승을 토폴로지와 연결해 공통 병목을 찾고, 승인된 경로 변경 후 효과를 관측한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "관측",
+      "description": "KPI·이벤트·토폴로지"
+    },
+    {
+      "category": "02",
+      "element": "분석",
+      "description": "이상·원인·수요 예측"
+    },
+    {
+      "category": "03",
+      "element": "조치",
+      "description": "정책·승인에 따라 변경"
+    },
+    {
+      "category": "04",
+      "element": "확인",
+      "description": "성공 여부와 모델 감시"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "규칙 기반",
+        "학습 기반"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정의한 기준과 절차 적용",
+          "데이터로 패턴과 예측 생성"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정의한 기준과 절차 적용"
+  ],
+  "limitations": [
+    "분포 변화, 오탐, 자동화 영향에 대비해 승인·롤백·검증 절차를 둔다."
+  ],
+  "mnemonic": "관분조확",
+  "mnemonicDetail": [
+    "관측",
+    "분석",
+    "조치",
+    "확인"
+  ],
+  "drawingSteps": [
+    "관측 ? 분석",
+    "분석 ? 조치",
+    "조치 ? 확인",
+    "조치 후 관측값으로 효과 재검증",
+    "여러 링크의 지연 상승을 토폴로지와 연결해 공통 병목을 찾고, 승인된 경로 변경 후 효과를 관측한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "네트워크 지능",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 36
+}

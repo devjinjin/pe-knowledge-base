@@ -1,0 +1,96 @@
+{
+  "id": "SEC-032",
+  "sourceId": "SEC-032",
+  "domain": "SEC",
+  "title": "오픈소스 SW 보안위협",
+  "english": "Open Source Software Security Risks",
+  "definition": "직접·전이 의존성의 취약점, 출처 위조, 유지 중단 등이 제품에 전달되는 위험.",
+  "sourceDefinition": "직접·전이 의존성의 취약점, 출처 위조, 유지 중단 등이 제품에 전달되는 위험.",
+  "background": "직접·전이 구성",
+  "purpose": "갱신 또는 대체 검증",
+  "summary": "공개 CVE가 해당 버전에 있어도 실제 호출 경로와 설정이 달라 영향이 없을 수 있다. 버전·노출·완화 근거를 기록한다.",
+  "keywords": [
+    "자산 목록",
+    "출처 확인",
+    "영향 판단",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "오픈소스 SW 보안위협 구성도",
+      "file": "architecture.svg",
+      "alt": "자산 목록 ? 출처 확인 / 출처 확인 ? 영향 판단 / 영향 판단 ? 대응 / 적용 예시: 공개 CVE가 해당 버전에 있어도 실제 호출 경로와 설정이 달라 영향이 없을 수 있다. 버전·노출·완화 근거를 기록한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "자산 목록",
+      "description": "직접·전이 구성"
+    },
+    {
+      "category": "02",
+      "element": "출처 확인",
+      "description": "배포자·버전·무결성"
+    },
+    {
+      "category": "03",
+      "element": "영향 판단",
+      "description": "사용 경로·노출·패치"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "갱신 또는 대체 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SBOM",
+        "SCA"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "포함 자산을 식별",
+          "의존성의 위험 정보를 분석"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "포함 자산을 식별"
+  ],
+  "limitations": [
+    "스캔 결과의 오탐·미탐을 검토하고 패치에 따른 호환성도 시험한다."
+  ],
+  "mnemonic": "자출영대",
+  "mnemonicDetail": [
+    "자산 목록",
+    "출처 확인",
+    "영향 판단",
+    "대응"
+  ],
+  "drawingSteps": [
+    "자산 목록 ? 출처 확인",
+    "출처 확인 ? 영향 판단",
+    "영향 판단 ? 대응",
+    "공개 CVE가 해당 버전에 있어도 실제 호출 경로와 설정이 달라 영향이 없을 수 있다. 버전·노출·완화 근거를 기록한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "오픈소스 SW 보안위협",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

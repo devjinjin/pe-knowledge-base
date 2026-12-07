@@ -1,0 +1,96 @@
+{
+  "id": "SEC-084",
+  "sourceId": "SEC-084",
+  "domain": "SEC",
+  "title": "전자증거개시제도(e-Discovery)",
+  "english": "Electronic Discovery",
+  "definition": "법적 절차에 필요한 전자정보를 식별·보존·수집하고 검토와 제출 과정에 추적성을 확보한다.",
+  "sourceDefinition": "법적 절차에 필요한 전자정보를 식별·보존·수집하고 검토와 제출 과정에 추적성을 확보한다.",
+  "background": "관련 자료의 삭제 중단",
+  "purpose": "형식과 이력 관리",
+  "summary": "분쟁의 기간과 담당자를 정해 해당 이메일을 보존하고 제출 전 관련성과 비공개 대상 여부를 검토한다.",
+  "keywords": [
+    "보존",
+    "수집",
+    "검토",
+    "제출"
+  ],
+  "diagrams": [
+    {
+      "title": "전자증거개시제도(e-Discovery) 구성도",
+      "file": "architecture.svg",
+      "alt": "보존 ? 수집 / 수집 ? 검토 / 검토 ? 제출 / 적용 예시: 분쟁의 기간과 담당자를 정해 해당 이메일을 보존하고 제출 전 관련성과 비공개 대상 여부를 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "보존",
+      "description": "관련 자료의 삭제 중단"
+    },
+    {
+      "category": "02",
+      "element": "수집",
+      "description": "원본과 메타데이터 보존"
+    },
+    {
+      "category": "03",
+      "element": "검토",
+      "description": "관련성·특권·민감정보"
+    },
+    {
+      "category": "04",
+      "element": "제출",
+      "description": "형식과 이력 관리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "보존",
+        "제출"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "변경과 삭제 방지",
+          "요구 형식과 범위에 맞춰 제공"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "변경과 삭제 방지"
+  ],
+  "limitations": [
+    "관할과 절차에 따라 보존·제출 범위 및 개인정보 의무가 다르다."
+  ],
+  "mnemonic": "보수검제",
+  "mnemonicDetail": [
+    "보존",
+    "수집",
+    "검토",
+    "제출"
+  ],
+  "drawingSteps": [
+    "보존 ? 수집",
+    "수집 ? 검토",
+    "검토 ? 제출",
+    "분쟁의 기간과 담당자를 정해 해당 이메일을 보존하고 제출 전 관련성과 비공개 대상 여부를 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "전자증거개시제도(e-Discovery)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

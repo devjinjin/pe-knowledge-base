@@ -1,0 +1,96 @@
+{
+  "id": "SEC-017",
+  "sourceId": "SEC-017",
+  "domain": "SEC",
+  "title": "스니핑",
+  "english": "Network Sniffing",
+  "definition": "통신 경로에서 패킷을 관측하는 행위로, 평문 데이터가 노출될 수 있는 위험이다.",
+  "sourceDefinition": "통신 경로에서 패킷을 관측하는 행위로, 평문 데이터가 노출될 수 있는 위험이다.",
+  "background": "관측 가능 구간",
+  "purpose": "허용된 관측과 기록",
+  "summary": "운영 모니터링은 허가된 지점에서 트래픽을 분석할 수 있다. TLS를 사용하면 관측자가 애플리케이션 평문을 읽기 어렵다.",
+  "keywords": [
+    "통신 경로",
+    "평문 여부",
+    "보호",
+    "점검"
+  ],
+  "diagrams": [
+    {
+      "title": "스니핑 구성도",
+      "file": "architecture.svg",
+      "alt": "통신 경로 ? 평문 여부 / 평문 여부 ? 보호 / 보호 ? 점검 / 적용 예시: 운영 모니터링은 허가된 지점에서 트래픽을 분석할 수 있다. TLS를 사용하면 관측자가 애플리케이션 평문을 읽기 어렵다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "통신 경로",
+      "description": "관측 가능 구간"
+    },
+    {
+      "category": "02",
+      "element": "평문 여부",
+      "description": "내용 노출 판단"
+    },
+    {
+      "category": "03",
+      "element": "보호",
+      "description": "암호화·네트워크 분리"
+    },
+    {
+      "category": "04",
+      "element": "점검",
+      "description": "허용된 관측과 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "패킷 관측",
+        "애플리케이션 인증"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "전송 정보 확인",
+          "통신 상대 확인"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "전송 정보 확인"
+  ],
+  "limitations": [
+    "암호화 이후에도 주소·트래픽 양 같은 일부 메타데이터가 노출될 수 있다."
+  ],
+  "mnemonic": "통평보점",
+  "mnemonicDetail": [
+    "통신 경로",
+    "평문 여부",
+    "보호",
+    "점검"
+  ],
+  "drawingSteps": [
+    "통신 경로 ? 평문 여부",
+    "평문 여부 ? 보호",
+    "보호 ? 점검",
+    "운영 모니터링은 허가된 지점에서 트래픽을 분석할 수 있다. TLS를 사용하면 관측자가 애플리케이션 평문을 읽기 어렵다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "스니핑",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

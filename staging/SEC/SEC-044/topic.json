@@ -1,0 +1,96 @@
+{
+  "id": "SEC-044",
+  "sourceId": "SEC-044",
+  "domain": "SEC",
+  "title": "CSPM",
+  "english": "Cloud Security Posture Management",
+  "definition": "클라우드 자원 설정을 점검해 공개 노출, 권한 과다, 표준 위반 등을 탐지·개선하는 기능군.",
+  "sourceDefinition": "클라우드 자원 설정을 점검해 공개 노출, 권한 과다, 표준 위반 등을 탐지·개선하는 기능군.",
+  "background": "계정·리전·자산",
+  "purpose": "승인 후 수정·재검증",
+  "summary": "공개 객체 저장소 정책이 발견되면 공개 용도인지 확인하고, 예외가 없으면 수정한 뒤 정책 위반 상태를 다시 점검한다.",
+  "keywords": [
+    "자원 발견",
+    "기준 대조",
+    "위험 판정",
+    "개선"
+  ],
+  "diagrams": [
+    {
+      "title": "CSPM 구성도",
+      "file": "architecture.svg",
+      "alt": "자원 발견 ? 기준 대조 / 기준 대조 ? 위험 판정 / 위험 판정 ? 개선 / 적용 예시: 공개 객체 저장소 정책이 발견되면 공개 용도인지 확인하고, 예외가 없으면 수정한 뒤 정책 위반 상태를 다시 점검한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "자원 발견",
+      "description": "계정·리전·자산"
+    },
+    {
+      "category": "02",
+      "element": "기준 대조",
+      "description": "구성과 정책"
+    },
+    {
+      "category": "03",
+      "element": "위험 판정",
+      "description": "노출·업무 영향"
+    },
+    {
+      "category": "04",
+      "element": "개선",
+      "description": "승인 후 수정·재검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CSPM",
+        "CWPP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "클라우드 자원 설정",
+          "워크로드의 배포와 실행 보호"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "클라우드 자원 설정"
+  ],
+  "limitations": [
+    "잘못된 자동 조치는 업무 서비스에 영향을 줄 수 있어 예외와 승인 기준이 필요하다."
+  ],
+  "mnemonic": "자기위개",
+  "mnemonicDetail": [
+    "자원 발견",
+    "기준 대조",
+    "위험 판정",
+    "개선"
+  ],
+  "drawingSteps": [
+    "자원 발견 ? 기준 대조",
+    "기준 대조 ? 위험 판정",
+    "위험 판정 ? 개선",
+    "공개 객체 저장소 정책이 발견되면 공개 용도인지 확인하고, 예외가 없으면 수정한 뒤 정책 위반 상태를 다시 점검한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "CSPM",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

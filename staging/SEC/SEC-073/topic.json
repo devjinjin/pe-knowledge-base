@@ -1,0 +1,96 @@
+{
+  "id": "SEC-073",
+  "sourceId": "SEC-073",
+  "domain": "SEC",
+  "title": "기밀컴퓨팅",
+  "english": "Confidential Computing",
+  "definition": "신뢰 실행 환경에서 사용 중인 데이터를 보호하고 원격 증명으로 실행 환경의 속성을 확인한다.",
+  "sourceDefinition": "신뢰 실행 환경에서 사용 중인 데이터를 보호하고 원격 증명으로 실행 환경의 속성을 확인한다.",
+  "background": "실행 환경과 코드 측정",
+  "purpose": "격리된 환경에서 계산",
+  "summary": "키 관리 서비스가 실행 환경 증명을 검증한 후 해당 워크로드에만 암호 키를 제공한다.",
+  "keywords": [
+    "측정",
+    "증명",
+    "비밀 제공",
+    "처리"
+  ],
+  "diagrams": [
+    {
+      "title": "기밀컴퓨팅 구성도",
+      "file": "architecture.svg",
+      "alt": "측정 ? 증명 / 증명 ? 비밀 제공 / 비밀 제공 ? 처리 / 적용 예시: 키 관리 서비스가 실행 환경 증명을 검증한 후 해당 워크로드에만 암호 키를 제공한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "측정",
+      "description": "실행 환경과 코드 측정"
+    },
+    {
+      "category": "02",
+      "element": "증명",
+      "description": "신뢰 근거 검증"
+    },
+    {
+      "category": "03",
+      "element": "비밀 제공",
+      "description": "정책 통과 시 제공"
+    },
+    {
+      "category": "04",
+      "element": "처리",
+      "description": "격리된 환경에서 계산"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "저장 암호화",
+        "기밀컴퓨팅"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "보관 중 보호",
+          "처리 중 접근 제한"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "보관 중 보호"
+  ],
+  "limitations": [
+    "신뢰 하드웨어·펌웨어와 부채널 위험, 실행 결과의 노출을 별도로 관리한다."
+  ],
+  "mnemonic": "측증비처",
+  "mnemonicDetail": [
+    "측정",
+    "증명",
+    "비밀 제공",
+    "처리"
+  ],
+  "drawingSteps": [
+    "측정 ? 증명",
+    "증명 ? 비밀 제공",
+    "비밀 제공 ? 처리",
+    "키 관리 서비스가 실행 환경 증명을 검증한 후 해당 워크로드에만 암호 키를 제공한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "기밀컴퓨팅",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

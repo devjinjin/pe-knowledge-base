@@ -1,0 +1,130 @@
+{
+  "id": "MGMT-011",
+  "sourceId": "MGMT-011",
+  "domain": "MGMT",
+  "title": "디지털 안전 3법",
+  "english": "Korean Digital Safety Legislative Package",
+  "definition": "카카오 서비스 장애 이후 디지털서비스와 데이터센터의 재난관리 의무를 강화한 방송통신발전 기본법·정보통신망법·전기통신사업법 개정 묶음이다.",
+  "sourceDefinition": "카카오 서비스 장애 이후 디지털서비스와 데이터센터의 재난관리 의무를 강화한 방송통신발전 기본법·정보통신망법·전기통신사업법 개정 묶음이다.",
+  "background": "주요 사업자의 대응계획",
+  "purpose": "사업자별 적용·보고 확인",
+  "summary": "플랫폼 운영자는 본인이 각 법령의 대상인지 확인하고 데이터센터 운영사와 재난 대응 역할 및 통지 책임을 맞춘다.",
+  "keywords": [
+    "재난관리",
+    "시설보호",
+    "서비스 안정",
+    "대조"
+  ],
+  "diagrams": [
+    {
+      "title": "디지털 안전 3법 구성도",
+      "file": "architecture.svg",
+      "alt": "민간 디지털 재난 관리의 세 법률 / 디지털 서비스 연속성 — 사업자 유형과 적용 요건 확인 / 방송통신발전 기본법 — 재난관리 계획·대상 체계 / 정보통신망법 — 집적정보통신시설의 보호 / 전기통신사업법 — 부가통신서비스 안정성 조치 / 한 사업자에게 여러 법이 적용될 수 있으므로 현행 조문과 시행령의 적용 요건을 대조한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "재난관리",
+      "description": "주요 사업자의 대응계획"
+    },
+    {
+      "category": "02",
+      "element": "시설보호",
+      "description": "집적정보통신시설 보호"
+    },
+    {
+      "category": "03",
+      "element": "서비스 안정",
+      "description": "부가통신 안정조치"
+    },
+    {
+      "category": "04",
+      "element": "대조",
+      "description": "사업자별 적용·보고 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "디지털 안전 3법",
+        "전자정부법"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "민간 통신·플랫폼 관련 개정 묶음",
+          "공공 정보시스템 안정성 근거"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "민간 통신·플랫폼 관련 개정 묶음"
+  ],
+  "limitations": [
+    "개정 당시의 별칭과 현재 조항을 구별하고 적용대상과 시행령 요건을 확인한다."
+  ],
+  "mnemonic": "재시서대",
+  "mnemonicDetail": [
+    "재난관리",
+    "시설보호",
+    "서비스 안정",
+    "대조"
+  ],
+  "drawingSteps": [
+    "민간 디지털 재난 관리의 세 법률",
+    "디지털 서비스 연속성 — 사업자 유형과 적용 요건 확인",
+    "방송통신발전 기본법 — 재난관리 계획·대상 체계",
+    "정보통신망법 — 집적정보통신시설의 보호",
+    "전기통신사업법 — 부가통신서비스 안정성 조치",
+    "한 사업자에게 여러 법이 적용될 수 있으므로 현행 조문과 시행령의 적용 요건을 대조한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "디지털 안전 3법",
+      "type": "user-request"
+    },
+    {
+      "title": "정부 디지털 권리장전 정책자료",
+      "url": "https://oecd-opsi.org/wp-content/uploads/2024/02/%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%A9%E1%86%BC_0131_%E1%84%83%E1%85%B5%E1%84%8C%E1%85%B5%E1%84%90%E1%85%A5%E1%86%AF%E1%84%80%E1%85%AF%E1%86%AB%E1%84%85%E1%85%B5%E1%84%8C%E1%85%A1%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%AB_15%E1%84%8E%E1%85%A1-4.pdf#page=128",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "방송통신발전 기본법",
+      "url": "https://www.law.go.kr/법령/방송통신발전기본법",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    },
+    {
+      "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+      "url": "https://www.law.go.kr/법령/정보통신망이용촉진및정보보호등에관한법률",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    },
+    {
+      "title": "전기통신사업법",
+      "url": "https://www.law.go.kr/법령/전기통신사업법",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함"
+    }
+  ],
+  "relatedTopics": [
+    "정보시스템 등급제"
+  ],
+  "relatedSourceIds": [
+    "MGMT-012"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다.",
+    "구성도 참고 자료: 과기정통부 디지털안전 3법 정책 대응 자료. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 11
+}

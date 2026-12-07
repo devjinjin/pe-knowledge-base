@@ -1,0 +1,96 @@
+{
+  "id": "DB-028",
+  "sourceId": "DB-028",
+  "domain": "DB",
+  "title": "ANN 알고리즘",
+  "english": "Approximate Nearest Neighbor",
+  "definition": "정확한 최근접 결과의 일부 손실을 허용해 높은 차원의 벡터 탐색 비용을 줄이는 기법군.",
+  "sourceDefinition": "정확한 최근접 결과의 일부 손실을 허용해 높은 차원의 벡터 탐색 비용을 줄이는 기법군.",
+  "background": "거리 함수 선택",
+  "purpose": "Recall@k·지연 대조",
+  "summary": "IVF는 질의에 가까운 군집을 일부 탐색한다. HNSW는 계층 그래프에서 시작해 이웃을 따라 후보를 확장한다.",
+  "keywords": [
+    "쿼리 벡터",
+    "후보 검색",
+    "재점수",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "ANN 알고리즘 구성도",
+      "file": "architecture.svg",
+      "alt": "쿼리 벡터 ? 후보 검색 / 후보 검색 ? 재점수 / 재점수 ? 평가 / 따라 해 보는 예: IVF는 질의에 가까운 군집을 일부 탐색한다. HNSW는 계층 그래프에서 시작해 이웃을 따라 후보를 확장한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "쿼리 벡터",
+      "description": "거리 함수 선택"
+    },
+    {
+      "category": "02",
+      "element": "후보 검색",
+      "description": "HNSW·IVF 등"
+    },
+    {
+      "category": "03",
+      "element": "재점수",
+      "description": "후보의 정확 거리"
+    },
+    {
+      "category": "04",
+      "element": "평가",
+      "description": "Recall@k·지연 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "HNSW",
+        "IVF"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "그래프 경로 탐색",
+          "군집별 역색인 탐색"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "그래프 경로 탐색"
+  ],
+  "limitations": [
+    "군집 탐색 수나 그래프 탐색 폭을 줄이면 정답 이웃을 놓칠 수 있다."
+  ],
+  "mnemonic": "쿼후재평",
+  "mnemonicDetail": [
+    "쿼리 벡터",
+    "후보 검색",
+    "재점수",
+    "평가"
+  ],
+  "drawingSteps": [
+    "쿼리 벡터 ? 후보 검색",
+    "후보 검색 ? 재점수",
+    "재점수 ? 평가",
+    "IVF는 질의에 가까운 군집을 일부 탐색한다. HNSW는 계층 그래프에서 시작해 이웃을 따라 후보를 확장한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "ANN 알고리즘",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SEC-043",
+  "sourceId": "SEC-043",
+  "domain": "SEC",
+  "title": "CWPP",
+  "english": "Cloud Workload Protection Platform",
+  "definition": "서버·컨테이너·서버리스 등 클라우드 워크로드의 실행 환경과 보안 상태를 보호하는 기능군.",
+  "sourceDefinition": "서버·컨테이너·서버리스 등 클라우드 워크로드의 실행 환경과 보안 상태를 보호하는 기능군.",
+  "background": "VM·컨테이너",
+  "purpose": "차단·격리·복구",
+  "summary": "컨테이너 이미지의 취약한 패키지를 배포 전에 확인하고 운영 중 승인되지 않은 프로세스 실행을 감지한다.",
+  "keywords": [
+    "워크로드 파악",
+    "배포 전 점검",
+    "런타임 관측",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "CWPP 구성도",
+      "file": "architecture.svg",
+      "alt": "워크로드 파악 ? 배포 전 점검 / 배포 전 점검 ? 런타임 관측 / 런타임 관측 ? 대응 / 적용 예시: 컨테이너 이미지의 취약한 패키지를 배포 전에 확인하고 운영 중 승인되지 않은 프로세스 실행을 감지한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "워크로드 파악",
+      "description": "VM·컨테이너"
+    },
+    {
+      "category": "02",
+      "element": "배포 전 점검",
+      "description": "이미지·구성"
+    },
+    {
+      "category": "03",
+      "element": "런타임 관측",
+      "description": "프로세스·파일·행동"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "차단·격리·복구"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "CWPP",
+        "CSPM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "워크로드 내부·런타임",
+          "클라우드 설정과 자세"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "워크로드 내부·런타임"
+  ],
+  "limitations": [
+    "제품별로 보호 대상과 에이전트 방식, 감지 범위가 다르다."
+  ],
+  "mnemonic": "워배런대",
+  "mnemonicDetail": [
+    "워크로드 파악",
+    "배포 전 점검",
+    "런타임 관측",
+    "대응"
+  ],
+  "drawingSteps": [
+    "워크로드 파악 ? 배포 전 점검",
+    "배포 전 점검 ? 런타임 관측",
+    "런타임 관측 ? 대응",
+    "컨테이너 이미지의 취약한 패키지를 배포 전에 확인하고 운영 중 승인되지 않은 프로세스 실행을 감지한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "CWPP",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

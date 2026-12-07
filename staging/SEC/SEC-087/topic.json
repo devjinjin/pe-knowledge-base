@@ -1,0 +1,96 @@
+{
+  "id": "SEC-087",
+  "sourceId": "SEC-087",
+  "domain": "SEC",
+  "title": "접근 제어 / 접근 통제",
+  "english": "Access Control",
+  "definition": "주체가 객체에 특정 동작을 요청할 때 정책을 판단하고 집행해 자원의 이용 범위를 제한한다.",
+  "sourceDefinition": "주체가 객체에 특정 동작을 요청할 때 정책을 판단하고 집행해 자원의 이용 범위를 제한한다.",
+  "background": "신원과 요청 수집",
+  "purpose": "허용·거부와 감사",
+  "summary": "승인 담당자는 결재 문서를 조회할 수 있어도 작성자가 아닌 경우 내용 수정에는 별도 권한이 필요하다.",
+  "keywords": [
+    "주체",
+    "객체",
+    "정책",
+    "집행"
+  ],
+  "diagrams": [
+    {
+      "title": "접근 제어 / 접근 통제 구성도",
+      "file": "architecture.svg",
+      "alt": "접근 요청 → 정책 일치 (평가 통과) / 접근 요청 → 정책 불일치 (평가 미통과) / 정책 일치·정책 불일치 결과 → 집행과 감사 / 승인 담당자는 결재 문서를 조회할 수 있어도 작성자가 아닌 경우 내용 수정에는 별도 권한이 필요하다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "주체",
+      "description": "신원과 요청 수집"
+    },
+    {
+      "category": "02",
+      "element": "객체",
+      "description": "자원과 동작 확인"
+    },
+    {
+      "category": "03",
+      "element": "정책",
+      "description": "허용 조건·예외 평가"
+    },
+    {
+      "category": "04",
+      "element": "집행",
+      "description": "허용·거부와 감사"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "인증",
+        "인가"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "주체 신원 확인",
+          "확인된 주체의 행동 허용 여부"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "주체 신원 확인"
+  ],
+  "limitations": [
+    "기본 거부, 최소 권한과 정기 검토를 통해 불필요한 권한을 줄인다."
+  ],
+  "mnemonic": "주객정집",
+  "mnemonicDetail": [
+    "주체",
+    "객체",
+    "정책",
+    "집행"
+  ],
+  "drawingSteps": [
+    "접근 요청 → 정책 일치 (평가 통과)",
+    "접근 요청 → 정책 불일치 (평가 미통과)",
+    "정책 일치·정책 불일치 결과 → 집행과 감사",
+    "승인 담당자는 결재 문서를 조회할 수 있어도 작성자가 아닌 경우 내용 수정에는 별도 권한이 필요하다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "접근 제어 / 접근 통제",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

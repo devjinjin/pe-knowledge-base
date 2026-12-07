@@ -1,0 +1,108 @@
+{
+  "id": "DB-072",
+  "sourceId": "DB-072",
+  "domain": "DB",
+  "title": "Apriori 알고리즘",
+  "english": "Apriori Algorithm",
+  "definition": "빈발 항목집합의 모든 부분집합도 빈발한다는 성질로 후보를 줄이며 거래를 반복 스캔하는 알고리즘.",
+  "sourceDefinition": "빈발 항목집합의 모든 부분집합도 빈발한다는 성질로 후보를 줄이며 거래를 반복 스캔하는 알고리즘.",
+  "background": "빈발 단일 항목",
+  "purpose": "Lₖ가 비면 중단",
+  "summary": "AB와 AC가 빈발해도 BC가 비빈발이면 ABC의 지지도는 BC보다 클 수 없으므로 세 항목 후보에서 제외한다.",
+  "keywords": [
+    "L₁",
+    "후보 Cₖ",
+    "가지치기",
+    "계수·종료"
+  ],
+  "diagrams": [
+    {
+      "title": "Apriori 알고리즘 구성도",
+      "file": "architecture.svg",
+      "alt": "L₁ ? 후보 Cₖ / 후보 Cₖ ? 가지치기 / 가지치기 ? 계수·종료 (실제 계수) / 따라 해 보는 예: AB와 AC가 빈발해도 BC가 비빈발이면 ABC의 지지도는 BC보다 클 수 없으므로 세 항목 후보에서 제외한다. / 최소 출현 횟수 2에서 후보를 만드는 예 / 거래: T1={A,B}, T2={A,C}, T3={A,B,C} / A=3, B=2, C=2 → 빈발 단일 항목 / 2항목 계수: AB=2, AC=2, BC=1 / AB·AC를 남기고 BC를 제거 / 3항목 후보: ABC의 부분집합 중 BC가 탈락 / 실제 지지도를 세기 전에 ABC 제거 / 정지: 더 큰 빈발 집합 없음 / 결과: A·B·C·AB·AC"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "L₁",
+      "description": "빈발 단일 항목"
+    },
+    {
+      "category": "02",
+      "element": "후보 Cₖ",
+      "description": "Lₖ₋₁을 조인"
+    },
+    {
+      "category": "03",
+      "element": "가지치기",
+      "description": "비빈발 부분집합 제외"
+    },
+    {
+      "category": "04",
+      "element": "계수·종료",
+      "description": "Lₖ가 비면 중단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Apriori",
+        "FP-Growth"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "후보를 크기별로 생성",
+          "압축 트리로 패턴을 성장"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "후보를 크기별로 생성"
+  ],
+  "limitations": [
+    "낮은 최소 지지도나 긴 거래에서는 후보와 반복 스캔이 많아진다."
+  ],
+  "mnemonic": "L후가계",
+  "mnemonicDetail": [
+    "L₁",
+    "후보 Cₖ",
+    "가지치기",
+    "계수·종료"
+  ],
+  "drawingSteps": [
+    "L₁ ? 후보 Cₖ",
+    "후보 Cₖ ? 가지치기",
+    "가지치기 ? 계수·종료 (실제 계수)",
+    "AB와 AC가 빈발해도 BC가 비빈발이면 ABC의 지지도는 BC보다 클 수 없으므로 세 항목 후보에서 제외한다.",
+    "최소 출현 횟수 2에서 후보를 만드는 예",
+    "거래: T1={A,B}, T2={A,C}, T3={A,B,C} / A=3, B=2, C=2 → 빈발 단일 항목",
+    "2항목 계수: AB=2, AC=2, BC=1 / AB·AC를 남기고 BC를 제거",
+    "3항목 후보: ABC의 부분집합 중 BC가 탈락 / 실제 지지도를 세기 전에 ABC 제거",
+    "정지: 더 큰 빈발 집합 없음 / 결과: A·B·C·AB·AC"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "Apriori 알고리즘",
+      "type": "user-request"
+    },
+    {
+      "title": "ACM SIGMOD Explorations — Mining Frequent Patterns by Pattern-Growth",
+      "url": "https://www.kdd.org/exploration_files/han.pdf",
+      "type": "external-reference",
+      "scope": "논문의 Apriori 계열 탐색과 패턴 성장 방식을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다.",
+    "논문의 Apriori 계열 탐색과 패턴 성장 방식을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

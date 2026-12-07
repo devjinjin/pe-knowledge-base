@@ -1,0 +1,98 @@
+{
+  "id": "PM-014",
+  "sourceId": "PM-014",
+  "domain": "PM",
+  "title": "SW 품질비용",
+  "english": "Cost of Software Quality",
+  "definition": "품질을 확보하는 예방·평가 비용과 결함에서 발생하는 내부·외부 실패 비용을 분류한다.",
+  "sourceDefinition": "품질을 확보하는 예방·평가 비용과 결함에서 발생하는 내부·외부 실패 비용을 분류한다.",
+  "background": "적합과 부적합 비용",
+  "purpose": "비용 변화와 위험 해석",
+  "summary": "리뷰 교육은 예방, 인수시험은 평가, 출시 전 수정은 내부 실패, 보상·복구는 외부 실패 비용이다.",
+  "keywords": [
+    "총 품질비용",
+    "적합",
+    "부적합",
+    "판단"
+  ],
+  "diagrams": [
+    {
+      "title": "SW 품질비용 구성도",
+      "file": "architecture.svg",
+      "alt": "적합 비용을 예방과 평가로 구분 / 부적합 비용을 인도 전 내부 실패와 인도 후 외부 실패로 구분 / 공통 비용의 중복 집계를 점검 / 리뷰 교육은 예방, 인수시험은 평가, 출시 전 수정은 내부 실패, 보상·복구는 외부 실패 비용이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "총 품질비용",
+      "description": "적합과 부적합 비용"
+    },
+    {
+      "category": "02",
+      "element": "적합",
+      "description": "예방 비용과 평가 비용"
+    },
+    {
+      "category": "03",
+      "element": "부적합",
+      "description": "내부·외부 실패 비용"
+    },
+    {
+      "category": "04",
+      "element": "판단",
+      "description": "비용 변화와 위험 해석"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "내부 실패",
+        "외부 실패"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "인도 전 발견된 결함 비용",
+          "인도 후 발생한 결함 비용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "인도 전 발견된 결함 비용"
+  ],
+  "limitations": [
+    "평판 손실 등 간접비를 추정하고 동일 비용의 중복 집계를 피한다."
+  ],
+  "mnemonic": "총적부판",
+  "mnemonicDetail": [
+    "총 품질비용",
+    "적합",
+    "부적합",
+    "판단"
+  ],
+  "drawingSteps": [
+    "적합 비용을 예방과 평가로 구분",
+    "부적합 비용을 인도 전 내부 실패와 인도 후 외부 실패로 구분",
+    "공통 비용의 중복 집계를 점검",
+    "리뷰 교육은 예방, 인수시험은 평가, 출시 전 수정은 내부 실패, 보상·복구는 외부 실패 비용이다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "SW 품질비용",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 14
+}

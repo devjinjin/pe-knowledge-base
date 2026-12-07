@@ -1,0 +1,97 @@
+{
+  "id": "DB-004",
+  "sourceId": "DB-004",
+  "domain": "DB",
+  "title": "데이터 독립성",
+  "english": "Data Independence",
+  "definition": "하위 스키마가 바뀌어도 상위 스키마나 응용에 미치는 변경을 줄이는 성질.",
+  "sourceDefinition": "하위 스키마가 바뀌어도 상위 스키마나 응용에 미치는 변경을 줄이는 성질.",
+  "background": "변경 계층 확인",
+  "purpose": "매핑으로 유지",
+  "summary": "인덱스를 추가하면서 테이블과 SQL을 유지하면 물리적 독립성의 예다. 논리 테이블을 나누고 기존 사용자 뷰를 유지하면 논리적 독립성의 예다.",
+  "keywords": [
+    "변경 요청",
+    "물리 독립성",
+    "논리 독립성",
+    "상위 인터페이스"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 독립성 구성도",
+      "file": "architecture.svg",
+      "alt": "변경 요청 ? 물리 독립성 / 변경 요청 ? 논리 독립성 / 물리 독립성 ? 상위 인터페이스 / 논리 독립성 ? 상위 인터페이스 / 따라 해 보는 예: 인덱스를 추가하면서 테이블과 SQL을 유지하면 물리적 독립성의 예다. 논리 테이블을 나누고 기존 사용자 뷰를 유지하면 논리적 독립성의 예다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "변경 요청",
+      "description": "변경 계층 확인"
+    },
+    {
+      "category": "02",
+      "element": "물리 독립성",
+      "description": "내부 구조 변경"
+    },
+    {
+      "category": "03",
+      "element": "논리 독립성",
+      "description": "개념 구조 변경"
+    },
+    {
+      "category": "04",
+      "element": "상위 인터페이스",
+      "description": "매핑으로 유지"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "물리적 독립성",
+        "논리적 독립성"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "내부 변경으로부터 개념 스키마 보호",
+          "개념 변경으로부터 외부 뷰 보호"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "내부 변경으로부터 개념 스키마 보호"
+  ],
+  "limitations": [
+    "형식·의미·성능 요구를 매핑만으로 모두 보존할 수는 없다."
+  ],
+  "mnemonic": "변물논상",
+  "mnemonicDetail": [
+    "변경 요청",
+    "물리 독립성",
+    "논리 독립성",
+    "상위 인터페이스"
+  ],
+  "drawingSteps": [
+    "변경 요청 ? 물리 독립성",
+    "변경 요청 ? 논리 독립성",
+    "물리 독립성 ? 상위 인터페이스",
+    "논리 독립성 ? 상위 인터페이스",
+    "인덱스를 추가하면서 테이블과 SQL을 유지하면 물리적 독립성의 예다. 논리 테이블을 나누고 기존 사용자 뷰를 유지하면 논리적 독립성의 예다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터 독립성",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

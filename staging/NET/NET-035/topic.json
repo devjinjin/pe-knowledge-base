@@ -1,0 +1,105 @@
+{
+  "id": "NET-035",
+  "sourceId": "NET-035",
+  "domain": "NET",
+  "title": "NWDAF(Network Data Analytics Function)",
+  "english": "Network Data Analytics Function",
+  "definition": "5G 코어의 네트워크 기능으로부터 데이터를 모아 분석 결과를 생성하고 소비 기능에 응답하거나 통지한다.",
+  "sourceDefinition": "5G 코어의 네트워크 기능으로부터 데이터를 모아 분석 결과를 생성하고 소비 기능에 응답하거나 통지한다.",
+  "background": "NF·운영 데이터 수집",
+  "purpose": "소비 기능의 정책 결정",
+  "summary": "PCF가 네트워크 부하 분석을 구독하면 NWDAF의 분석 결과를 자체 정책 판단에 사용한다.",
+  "keywords": [
+    "자료원",
+    "분석",
+    "제공",
+    "활용"
+  ],
+  "diagrams": [
+    {
+      "title": "NWDAF(Network Data Analytics Function) 구성도",
+      "file": "architecture.svg",
+      "alt": "자료원 ? 분석 / 분석 ? 제공 / 제공 ? 활용 / 적용 예시: PCF가 네트워크 부하 분석을 구독하면 NWDAF의 분석 결과를 자체 정책 판단에 사용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "자료원",
+      "description": "NF·운영 데이터 수집"
+    },
+    {
+      "category": "02",
+      "element": "분석",
+      "description": "통계·예측과 시점 계산"
+    },
+    {
+      "category": "03",
+      "element": "제공",
+      "description": "요청·구독에 맞춰 통지"
+    },
+    {
+      "category": "04",
+      "element": "활용",
+      "description": "소비 기능의 정책 결정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "NWDAF",
+        "소비 NF"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "분석 생성·제공",
+          "결과를 기반으로 정책 집행"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분석 생성·제공"
+  ],
+  "limitations": [
+    "네트워크 상태 변화에 따른 데이터 품질, 예측 구간과 정보 접근 권한을 확인한다."
+  ],
+  "mnemonic": "자분제활",
+  "mnemonicDetail": [
+    "자료원",
+    "분석",
+    "제공",
+    "활용"
+  ],
+  "drawingSteps": [
+    "자료원 ? 분석",
+    "분석 ? 제공",
+    "제공 ? 활용",
+    "PCF가 네트워크 부하 분석을 구독하면 NWDAF의 분석 결과를 자체 정책 판단에 사용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "NWDAF(Network Data Analytics Function)",
+      "type": "user-request"
+    },
+    {
+      "title": "3GPP TS 23.288",
+      "url": "https://www.3gpp.org/dynareport/23288.htm",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 35
+}

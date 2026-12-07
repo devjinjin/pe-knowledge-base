@@ -1,0 +1,122 @@
+{
+  "id": "MGMT-027",
+  "sourceId": "MGMT-027",
+  "domain": "MGMT",
+  "title": "TRL",
+  "english": "Technology Readiness Level",
+  "definition": "기술의 구현 성숙도를 기본 원리 관찰에서 실제 운용 입증까지 보통 1~9단계로 평가한다.",
+  "sourceDefinition": "기술의 구현 성숙도를 기본 원리 관찰에서 실제 운용 입증까지 보통 1~9단계로 평가한다.",
+  "background": "원리·개념·개념증명",
+  "purpose": "실제 시스템 완료·검증",
+  "summary": "실험실 성능을 얻은 기술을 운용환경에서 다시 실증해야 더 높은 단계 판단의 증거가 된다.",
+  "keywords": [
+    "초기",
+    "개발",
+    "실증",
+    "운용"
+  ],
+  "diagrams": [
+    {
+      "title": "TRL 구성도",
+      "file": "architecture.svg",
+      "alt": "기술 검증의 증거가 성숙도 등급을 결정 / 1 원리 관찰 / 2 개념 정립 / 3 개념 증명 / 4 실험실 검증 / 5 관련 환경 검증 / 6 관련 환경 실증 / 7 운용환경 실증 / 8 시스템 완성·검증 / 9 실제 운용 입증 / 높은 등급은 문서뿐 아니라 그 단계의 환경과 검증 증거를 요구한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "초기",
+      "description": "원리·개념·개념증명"
+    },
+    {
+      "category": "02",
+      "element": "개발",
+      "description": "실험실·유사환경 검증"
+    },
+    {
+      "category": "03",
+      "element": "실증",
+      "description": "운용환경 시제품 입증"
+    },
+    {
+      "category": "04",
+      "element": "운용",
+      "description": "실제 시스템 완료·검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "TRL",
+        "시장성"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기술의 실증·운용 성숙도",
+          "수요와 상업화 가능성 평가"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기술의 실증·운용 성숙도"
+  ],
+  "limitations": [
+    "분야별 단계 기준이 다를 수 있고 구성품 단계가 전체 시스템 성숙도를 보장하지 않는다."
+  ],
+  "mnemonic": "초개실운",
+  "mnemonicDetail": [
+    "초기",
+    "개발",
+    "실증",
+    "운용"
+  ],
+  "drawingSteps": [
+    "기술 검증의 증거가 성숙도 등급을 결정",
+    "1 원리 관찰",
+    "2 개념 정립",
+    "3 개념 증명",
+    "4 실험실 검증",
+    "5 관련 환경 검증",
+    "6 관련 환경 실증",
+    "7 운용환경 실증",
+    "8 시스템 완성·검증",
+    "9 실제 운용 입증",
+    "높은 등급은 문서뿐 아니라 그 단계의 환경과 검증 증거를 요구한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "TRL",
+      "type": "user-request"
+    },
+    {
+      "title": "NASA Technology Readiness Levels",
+      "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "NASA — Technology Readiness Levels Demystified",
+      "url": "https://www.nasa.gov/aeronautics/technology-readiness-levels-demystified/",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "기술수용 주기"
+  ],
+  "relatedSourceIds": [
+    "MGMT-028"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: NASA — Technology Readiness Levels Demystified. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 27
+}

@@ -1,0 +1,105 @@
+{
+  "id": "NET-027",
+  "sourceId": "NET-027",
+  "domain": "NET",
+  "title": "QoS(Quality of Service)",
+  "english": "Quality of Service",
+  "definition": "네트워크가 지연·지터·손실·처리량 목표에 맞춰 트래픽을 분류하고 전송 자원을 차등 적용한다.",
+  "sourceDefinition": "네트워크가 지연·지터·손실·처리량 목표에 맞춰 트래픽을 분류하고 전송 자원을 차등 적용한다.",
+  "background": "흐름·서비스 유형 판단",
+  "purpose": "지연·손실 목표 측정",
+  "summary": "음성 패킷을 지연 민감 클래스로 처리하고 대용량 전송에는 별도 큐와 속도 정책을 적용한다.",
+  "keywords": [
+    "분류",
+    "표시",
+    "제어",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "QoS(Quality of Service) 구성도",
+      "file": "architecture.svg",
+      "alt": "분류 ? 표시 / 표시 ? 제어 / 제어 ? 검증 / 적용 예시: 음성 패킷을 지연 민감 클래스로 처리하고 대용량 전송에는 별도 큐와 속도 정책을 적용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분류",
+      "description": "흐름·서비스 유형 판단"
+    },
+    {
+      "category": "02",
+      "element": "표시",
+      "description": "DSCP 등 클래스 부여"
+    },
+    {
+      "category": "03",
+      "element": "제어",
+      "description": "큐잉·셰이핑·폴리싱"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "지연·손실 목표 측정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "IntServ",
+        "DiffServ"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "흐름별 자원 예약",
+          "클래스별 전달 동작"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "흐름별 자원 예약"
+  ],
+  "limitations": [
+    "도메인을 넘으면 표시와 자원 정책이 바뀔 수 있으므로 종단에서 측정한다."
+  ],
+  "mnemonic": "분표제검",
+  "mnemonicDetail": [
+    "분류",
+    "표시",
+    "제어",
+    "검증"
+  ],
+  "drawingSteps": [
+    "분류 ? 표시",
+    "표시 ? 제어",
+    "제어 ? 검증",
+    "음성 패킷을 지연 민감 클래스로 처리하고 대용량 전송에는 별도 큐와 속도 정책을 적용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "QoS(Quality of Service)",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 2475",
+      "url": "https://www.rfc-editor.org/rfc/rfc2475.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 27
+}

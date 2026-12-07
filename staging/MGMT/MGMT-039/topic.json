@@ -1,0 +1,125 @@
+{
+  "id": "MGMT-039",
+  "sourceId": "MGMT-039",
+  "domain": "MGMT",
+  "title": "프로토콜 결제",
+  "english": "Protocol-Based and Agentic Payments",
+  "definition": "AI 에이전트나 소프트웨어가 정해진 메시지 규약에 따라 결제 요구를 확인하고 승인 범위에서 거래를 실행한다.",
+  "sourceDefinition": "AI 에이전트나 소프트웨어가 정해진 메시지 규약에 따라 결제 요구를 확인하고 승인 범위에서 거래를 실행한다.",
+  "background": "사용자 조건·한도 확인",
+  "purpose": "실행 결과와 영수증 기록",
+  "summary": "AP2의 위임 증거를 확인한 뒤 승인 조건에 맞는 결제만 수행하고 요청 식별자로 이중 결제를 방지한다.",
+  "keywords": [
+    "위임",
+    "거래",
+    "검증",
+    "정산"
+  ],
+  "diagrams": [
+    {
+      "title": "프로토콜 결제 구성도",
+      "file": "architecture.svg",
+      "alt": "위임된 권한 확인과 실제 결제 절차의 연결 / 위임·권한 검증: 사용자 승인 — 대상·금액·만료 조건 정의 → 에이전트 요청 — 위임 증거와 거래 조건 전달 → 권한 확인 — 범위 이탈 시 추가 동의·거절 / 거래·처리 규약: 상점·API 결제 요구 — 금액·결제 수단 조건 반환 → 결제 처리 — 검증과 중복 방지 후 실행 → 결과·분쟁 — 영수증·예외 기록과 대사 / 권한 검증·결제 조건이 맞아야 실제 처리를 허용 / AP2 참고: 위임 증거의 확인. x402 참고: HTTP 요청과 결제 요구의 연계."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "위임",
+      "description": "사용자 조건·한도 확인"
+    },
+    {
+      "category": "02",
+      "element": "거래",
+      "description": "상품·금액·요구 확인"
+    },
+    {
+      "category": "03",
+      "element": "검증",
+      "description": "권한·중복·승인 여부"
+    },
+    {
+      "category": "04",
+      "element": "정산",
+      "description": "실행 결과와 영수증 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "AP2",
+        "x402"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "에이전트 결제의 위임·승인 증거 지원",
+          "HTTP 기반 결제 요구와 결제 결과 교환"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "에이전트 결제의 위임·승인 증거 지원"
+  ],
+  "limitations": [
+    "프로토콜 지원이 정산 완결성, 환불, 소비자 보호나 법적 준수를 보장하지 않는다."
+  ],
+  "mnemonic": "위거검정",
+  "mnemonicDetail": [
+    "위임",
+    "거래",
+    "검증",
+    "정산"
+  ],
+  "drawingSteps": [
+    "위임된 권한 확인과 실제 결제 절차의 연결",
+    "위임·권한 검증: 사용자 승인 — 대상·금액·만료 조건 정의 → 에이전트 요청 — 위임 증거와 거래 조건 전달 → 권한 확인 — 범위 이탈 시 추가 동의·거절",
+    "거래·처리 규약: 상점·API 결제 요구 — 금액·결제 수단 조건 반환 → 결제 처리 — 검증과 중복 방지 후 실행 → 결과·분쟁 — 영수증·예외 기록과 대사",
+    "권한 검증·결제 조건이 맞아야 실제 처리를 허용",
+    "AP2 참고: 위임 증거의 확인. x402 참고: HTTP 요청과 결제 요구의 연계."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "프로토콜 결제",
+      "type": "user-request"
+    },
+    {
+      "title": "Google Cloud Agent Payments Protocol",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "x402 Foundation",
+      "url": "https://x402.org/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "Google — Agent Payments Protocol 명세",
+      "url": "https://github.com/google-agentic-commerce/AP2/blob/main/docs/overview.md",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "서비타이제이션",
+    "의도 경제"
+  ],
+  "relatedSourceIds": [
+    "MGMT-038",
+    "MGMT-040"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: Google — Agent Payments Protocol 명세 / x402 Foundation. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 39
+}

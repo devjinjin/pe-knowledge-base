@@ -1,0 +1,116 @@
+{
+  "id": "MGMT-015",
+  "sourceId": "MGMT-015",
+  "domain": "MGMT",
+  "title": "IT-Compliance",
+  "english": "IT Compliance",
+  "definition": "IT 운영과 변경이 적용되는 법령·계약·내부 정책에 부합하도록 요구사항, 통제와 증빙을 관리한다.",
+  "sourceDefinition": "IT 운영과 변경이 적용되는 법령·계약·내부 정책에 부합하도록 요구사항, 통제와 증빙을 관리한다.",
+  "background": "적용 범위와 근거",
+  "purpose": "미비 해소와 재검증",
+  "summary": "개인정보 보존 의무를 데이터 목록과 파기 작업에 연결하고 계정 권한과 처리 이력을 감사한다.",
+  "keywords": [
+    "의무 파악",
+    "매핑",
+    "점검",
+    "시정"
+  ],
+  "diagrams": [
+    {
+      "title": "IT-Compliance 구성도",
+      "file": "architecture.svg",
+      "alt": "의무와 운영 증거의 추적 고리 / 적용 의무 — 법령·계약·정책과 범위 → 통제 매핑 — 의무마다 담당·검증법 지정 → 이행 증거 — 로그·설정·승인 이력 대조 → 예외·시정 — 영향 평가 후 조치·재확인 / 의무 또는 업무가 바뀌면 적용성 및 통제를 갱신 / 점검 결과가 실패하면 조치 담당과 기한을 지정하고 통제 효과를 재시험한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "의무 파악",
+      "description": "적용 범위와 근거"
+    },
+    {
+      "category": "02",
+      "element": "매핑",
+      "description": "통제·책임·증거 연결"
+    },
+    {
+      "category": "03",
+      "element": "점검",
+      "description": "수행과 예외를 확인"
+    },
+    {
+      "category": "04",
+      "element": "시정",
+      "description": "미비 해소와 재검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "준수",
+        "위험관리"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "적용 요구사항 충족 여부",
+          "불확실성이 목표에 주는 영향 관리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "적용 요구사항 충족 여부"
+  ],
+  "limitations": [
+    "조문과 계약이 바뀌면 영향 범위 및 담당자와 통제를 갱신한다."
+  ],
+  "mnemonic": "의매점시",
+  "mnemonicDetail": [
+    "의무 파악",
+    "매핑",
+    "점검",
+    "시정"
+  ],
+  "drawingSteps": [
+    "의무와 운영 증거의 추적 고리",
+    "적용 의무 — 법령·계약·정책과 범위 → 통제 매핑 — 의무마다 담당·검증법 지정 → 이행 증거 — 로그·설정·승인 이력 대조 → 예외·시정 — 영향 평가 후 조치·재확인",
+    "의무 또는 업무가 바뀌면 적용성 및 통제를 갱신",
+    "점검 결과가 실패하면 조치 담당과 기한을 지정하고 통제 효과를 재시험한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "IT-Compliance",
+      "type": "user-request"
+    },
+    {
+      "title": "NIST RMF — Assessment Cases",
+      "url": "https://csrc.nist.gov/Projects/risk-management/about-rmf/assess-step/assessment-cases-overview",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "ISO/IEC JTC 1/SC 40 — 38500 개정 비교",
+      "url": "https://committee.iso.org/sites/jtc1sc40/home/projects/wg-1/published-wg1/content-left-area/isoiec-sc-40-wg-1-develops-the-s/white-paper-on-the-differences-b.html",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "IT 거버넌스",
+    "ISO/IEC 38500:2024"
+  ],
+  "relatedSourceIds": [
+    "MGMT-013",
+    "MGMT-014"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: NIST RMF — Assessment Cases / ISO/IEC JTC 1/SC 40 — 38500 개정 비교. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 15
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SEC-065",
+  "sourceId": "SEC-065",
+  "domain": "SEC",
+  "title": "XDR",
+  "english": "Extended Detection and Response",
+  "definition": "단말·계정·메일·네트워크·클라우드의 보안 신호를 연결해 사건을 탐지하고 대응한다.",
+  "sourceDefinition": "단말·계정·메일·네트워크·클라우드의 보안 신호를 연결해 사건을 탐지하고 대응한다.",
+  "background": "탐지와 실행 계보",
+  "purpose": "승인된 통제 실행",
+  "summary": "메일 위협, 단말 실행, 새 세션을 한 사건으로 결합해 단말 격리와 세션 취소를 검토한다.",
+  "keywords": [
+    "단말 증거",
+    "계정 증거",
+    "사건 결합",
+    "교차 대응"
+  ],
+  "diagrams": [
+    {
+      "title": "XDR 구성도",
+      "file": "architecture.svg",
+      "alt": "단말 증거 ? 사건 결합 / 계정 증거 ? 사건 결합 / 사건 결합 ? 교차 대응 / 적용 예시: 메일 위협, 단말 실행, 새 세션을 한 사건으로 결합해 단말 격리와 세션 취소를 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "단말 증거",
+      "description": "탐지와 실행 계보"
+    },
+    {
+      "category": "02",
+      "element": "계정 증거",
+      "description": "인증·권한 변경"
+    },
+    {
+      "category": "03",
+      "element": "사건 결합",
+      "description": "사용자·자산·시간 연계"
+    },
+    {
+      "category": "04",
+      "element": "교차 대응",
+      "description": "승인된 통제 실행"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "EDR",
+        "XDR"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "단말 중심",
+          "여러 보안 영역을 연결"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "단말 중심"
+  ],
+  "limitations": [
+    "제품별 연동 범위와 대응 권한, 개인정보 보존 기준이 다르다."
+  ],
+  "mnemonic": "단계사교",
+  "mnemonicDetail": [
+    "단말 증거",
+    "계정 증거",
+    "사건 결합",
+    "교차 대응"
+  ],
+  "drawingSteps": [
+    "단말 증거 ? 사건 결합",
+    "계정 증거 ? 사건 결합",
+    "사건 결합 ? 교차 대응",
+    "메일 위협, 단말 실행, 새 세션을 한 사건으로 결합해 단말 격리와 세션 취소를 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "XDR",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

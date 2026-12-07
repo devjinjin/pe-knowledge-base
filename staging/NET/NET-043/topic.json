@@ -1,0 +1,105 @@
+{
+  "id": "NET-043",
+  "sourceId": "NET-043",
+  "domain": "NET",
+  "title": "Wi-Fi 8 (IEEE 802.11bn)",
+  "english": "Wi-Fi 8 / IEEE P802.11bn UHR",
+  "definition": "IEEE P802.11bn은 혼잡과 이동 상황에서 무선 LAN 신뢰성을 높이려는 Ultra High Reliability 개정 프로젝트다.",
+  "sourceDefinition": "IEEE P802.11bn은 혼잡과 이동 상황에서 무선 LAN 신뢰성을 높이려는 Ultra High Reliability 개정 프로젝트다.",
+  "background": "혼잡·셀 경계·이동성",
+  "purpose": "IEEE 초안과 투표 확인",
+  "summary": "밀집 사무실에서 AP 사이를 이동할 때 평균 속도뿐 아니라 지연 상위 백분위와 패킷 손실을 평가한다.",
+  "keywords": [
+    "문제",
+    "후보",
+    "평가",
+    "상태"
+  ],
+  "diagrams": [
+    {
+      "title": "Wi-Fi 8 (IEEE 802.11bn) 구성도",
+      "file": "architecture.svg",
+      "alt": "문제 ? 후보 / 후보 ? 평가 / 평가 ? 상태 / 적용 예시: 밀집 사무실에서 AP 사이를 이동할 때 평균 속도뿐 아니라 지연 상위 백분위와 패킷 손실을 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "문제",
+      "description": "혼잡·셀 경계·이동성"
+    },
+    {
+      "category": "02",
+      "element": "후보",
+      "description": "다중 AP 협력 등 검토"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "꼬리 지연과 전달 신뢰성"
+    },
+    {
+      "category": "04",
+      "element": "상태",
+      "description": "IEEE 초안과 투표 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "11be",
+        "P802.11bn"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "발행된 EHT 개정",
+          "표준화가 진행 중인 UHR 프로젝트"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "발행된 EHT 개정"
+  ],
+  "limitations": [
+    "공식 초안과 제품 시연의 기능은 최종 표준과 달라질 수 있다."
+  ],
+  "mnemonic": "문후평상",
+  "mnemonicDetail": [
+    "문제",
+    "후보",
+    "평가",
+    "상태"
+  ],
+  "drawingSteps": [
+    "문제 ? 후보",
+    "후보 ? 평가",
+    "평가 ? 상태",
+    "밀집 사무실에서 AP 사이를 이동할 때 평균 속도뿐 아니라 지연 상위 백분위와 패킷 손실을 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "Wi-Fi 8 (IEEE 802.11bn)",
+      "type": "user-request"
+    },
+    {
+      "title": "IEEE P802.11bn Task Group",
+      "url": "https://www.ieee802.org/11/Reports/tgbn_update.htm",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 43
+}

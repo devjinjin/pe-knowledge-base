@@ -1,0 +1,96 @@
+{
+  "id": "SEC-090",
+  "sourceId": "SEC-090",
+  "domain": "SEC",
+  "title": "개인정보 영향평가",
+  "english": "Privacy Impact Assessment",
+  "definition": "개인정보 처리 시스템의 구축·변경 과정에서 침해 위험을 찾아 설계와 운영의 개선책에 반영한다.",
+  "sourceDefinition": "개인정보 처리 시스템의 구축·변경 과정에서 침해 위험을 찾아 설계와 운영의 개선책에 반영한다.",
+  "background": "시행령 기준과 변경 확인",
+  "purpose": "요구사항 반영과 이행 점검",
+  "summary": "공공기관은 신규 시스템의 평가 대상 여부를 확인하고 처리 흐름에서 과도한 열람권한을 찾아 조정한다.",
+  "keywords": [
+    "대상",
+    "흐름",
+    "평가",
+    "개선"
+  ],
+  "diagrams": [
+    {
+      "title": "개인정보 영향평가 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 ? 흐름 / 흐름 ? 평가 / 평가 ? 개선 / 적용 예시: 공공기관은 신규 시스템의 평가 대상 여부를 확인하고 처리 흐름에서 과도한 열람권한을 찾아 조정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "시행령 기준과 변경 확인"
+    },
+    {
+      "category": "02",
+      "element": "흐름",
+      "description": "수집·이용·보관·파기"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "정보주체 영향과 통제"
+    },
+    {
+      "category": "04",
+      "element": "개선",
+      "description": "요구사항 반영과 이행 점검"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "PIA",
+        "ISMS-P"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "특정 사업의 침해 위험 평가",
+          "범위 내 조직 관리체계 심사"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "특정 사업의 침해 위험 평가"
+  ],
+  "limitations": [
+    "법정 대상과 제출·개선 절차는 현행 법령과 개인정보보호위원회 지침을 확인한다."
+  ],
+  "mnemonic": "대흐평개",
+  "mnemonicDetail": [
+    "대상",
+    "흐름",
+    "평가",
+    "개선"
+  ],
+  "drawingSteps": [
+    "대상 ? 흐름",
+    "흐름 ? 평가",
+    "평가 ? 개선",
+    "공공기관은 신규 시스템의 평가 대상 여부를 확인하고 처리 흐름에서 과도한 열람권한을 찾아 조정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "개인정보 영향평가",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

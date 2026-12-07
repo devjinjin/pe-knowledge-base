@@ -1,0 +1,96 @@
+{
+  "id": "DB-019",
+  "sourceId": "DB-019",
+  "domain": "DB",
+  "title": "Wound-Wait",
+  "english": "Wound-Wait",
+  "definition": "타임스탬프 기반 선점 교착상태 예방 방식으로, 오래된 요청자가 새로운 보유자를 중단하고 새로운 요청자는 기다린다.",
+  "sourceDefinition": "타임스탬프 기반 선점 교착상태 예방 방식으로, 오래된 요청자가 새로운 보유자를 중단하고 새로운 요청자는 기다린다.",
+  "background": "나이 비교",
+  "purpose": "중단한 보유자 재시도",
+  "summary": "오래된 T1이 새로운 T2의 잠금을 요청하면 T2가 롤백해 잠금을 놓는다. 반대 상황에서는 새 T2가 기다린다.",
+  "keywords": [
+    "잠금 충돌",
+    "오래된 요청자",
+    "새 요청자",
+    "재시작"
+  ],
+  "diagrams": [
+    {
+      "title": "Wound-Wait 구성도",
+      "file": "architecture.svg",
+      "alt": "잠금 충돌 ? 오래된 요청자 (요청자가 오래됨) / 잠금 충돌 ? 새 요청자 (요청자가 새로움) / 오래된 요청자 ? 재시작 / 따라 해 보는 예: 오래된 T1이 새로운 T2의 잠금을 요청하면 T2가 롤백해 잠금을 놓는다. 반대 상황에서는 새 T2가 기다린다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "잠금 충돌",
+      "description": "나이 비교"
+    },
+    {
+      "category": "02",
+      "element": "오래된 요청자",
+      "description": "새 보유자 중단"
+    },
+    {
+      "category": "03",
+      "element": "새 요청자",
+      "description": "오래된 보유자 대기"
+    },
+    {
+      "category": "04",
+      "element": "재시작",
+      "description": "중단한 보유자 재시도"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Wound-Wait",
+        "Wait-Die"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "보유자 선점 가능",
+          "새 요청자 자신이 중단"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "보유자 선점 가능"
+  ],
+  "limitations": [
+    "이미 진행한 보유자의 작업을 되돌리는 비용이 발생할 수 있다."
+  ],
+  "mnemonic": "잠오새재",
+  "mnemonicDetail": [
+    "잠금 충돌",
+    "오래된 요청자",
+    "새 요청자",
+    "재시작"
+  ],
+  "drawingSteps": [
+    "잠금 충돌 ? 오래된 요청자 (요청자가 오래됨)",
+    "잠금 충돌 ? 새 요청자 (요청자가 새로움)",
+    "오래된 요청자 ? 재시작",
+    "오래된 T1이 새로운 T2의 잠금을 요청하면 T2가 롤백해 잠금을 놓는다. 반대 상황에서는 새 T2가 기다린다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "Wound-Wait",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

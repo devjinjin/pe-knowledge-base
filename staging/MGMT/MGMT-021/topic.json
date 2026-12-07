@@ -1,0 +1,110 @@
+{
+  "id": "MGMT-021",
+  "sourceId": "MGMT-021",
+  "domain": "MGMT",
+  "title": "MECE",
+  "english": "Mutually Exclusive, Collectively Exhaustive",
+  "definition": "정의된 모집단을 중복 없이 나누고 모든 항목이 포함되도록 논점을 구조화하는 원칙이다.",
+  "sourceDefinition": "정의된 모집단을 중복 없이 나누고 모든 항목이 포함되도록 논점을 구조화하는 원칙이다.",
+  "background": "모집단과 분류 기준 정의",
+  "purpose": "경계·기타 범주 검증",
+  "summary": "장애를 심각도별로 나눌 때 한 사건이 한 등급만 갖도록 경계와 우선 규칙을 정한다.",
+  "keywords": [
+    "범위",
+    "독립",
+    "완전",
+    "정비"
+  ],
+  "diagrams": [
+    {
+      "title": "MECE 구성도",
+      "file": "architecture.svg",
+      "alt": "전체 집합을 겹침 없이 포괄하도록 분류 / 전체 고객 문의 — 분류 기준: 최초 접수 채널 / 전화 — 전화 상담에서 최초 접수 / 온라인 — 웹·앱에서 최초 접수 / 방문 — 창구에서 최초 접수 / 합집합은 전체 대상과 같고 범주 사이 교집합은 없어야 한다. 새 채널이 추가되면 누락을 다시 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "모집단과 분류 기준 정의"
+    },
+    {
+      "category": "02",
+      "element": "독립",
+      "description": "항목의 중복 점검"
+    },
+    {
+      "category": "03",
+      "element": "완전",
+      "description": "빠진 항목 검색"
+    },
+    {
+      "category": "04",
+      "element": "정비",
+      "description": "경계·기타 범주 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "상호배타",
+        "전체포괄"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "항목 간 교집합 없음",
+          "합집합이 대상 범위와 일치"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "항목 간 교집합 없음"
+  ],
+  "limitations": [
+    "시간과 기준이 달라지면 분류가 달라지므로 같은 계층에서는 동일 기준을 쓴다."
+  ],
+  "mnemonic": "범독완정",
+  "mnemonicDetail": [
+    "범위",
+    "독립",
+    "완전",
+    "정비"
+  ],
+  "drawingSteps": [
+    "전체 집합을 겹침 없이 포괄하도록 분류",
+    "전체 고객 문의 — 분류 기준: 최초 접수 채널",
+    "전화 — 전화 상담에서 최초 접수",
+    "온라인 — 웹·앱에서 최초 접수",
+    "방문 — 창구에서 최초 접수",
+    "합집합은 전체 대상과 같고 범주 사이 교집합은 없어야 한다. 새 채널이 추가되면 누락을 다시 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "MECE",
+      "type": "user-request"
+    },
+    {
+      "title": "KPC 기술사회 — MECE와 LISS",
+      "url": "https://www.youtube.com/watch?v=UzoxJVkorNY",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "LISS"
+  ],
+  "relatedSourceIds": [
+    "MGMT-022"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: KPC 기술사회 — MECE와 LISS. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 21
+}

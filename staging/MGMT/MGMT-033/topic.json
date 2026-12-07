@@ -1,0 +1,112 @@
+{
+  "id": "MGMT-033",
+  "sourceId": "MGMT-033",
+  "domain": "MGMT",
+  "title": "OKR",
+  "english": "Objectives and Key Results",
+  "definition": "달성하려는 정성 목표를 측정 가능한 핵심 결과와 연결하고 주기적으로 진척과 학습을 검토한다.",
+  "sourceDefinition": "달성하려는 정성 목표를 측정 가능한 핵심 결과와 연결하고 주기적으로 진척과 학습을 검토한다.",
+  "background": "기대 변화 설명",
+  "purpose": "결과를 점검하고 조정",
+  "summary": "신규 사용자 온보딩 개선을 목표로 두고 완료율 55%에서 70%, 중간 이탈률 30%에서 20%를 핵심 결과로 정한다.",
+  "keywords": [
+    "Objective",
+    "Key Results",
+    "실행",
+    "검토"
+  ],
+  "diagrams": [
+    {
+      "title": "OKR 구성도",
+      "file": "architecture.svg",
+      "alt": "정성 목표를 실측 가능한 핵심 결과로 연결 / 목표: 초기 사용 경험 개선 — 달성하려는 변화 한 문장 / 핵심 결과 1 — 초기 완료율 55% → 70% / 핵심 결과 2 — 중간 이탈률 30% → 20% / 실행 예시 — 안내 단계 축소와 사용자 시험 / 실행 횟수와 결과 지표를 구분하고 향상이 고객 경험과 일치하는지 주기적으로 본다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "Objective",
+      "description": "기대 변화 설명"
+    },
+    {
+      "category": "02",
+      "element": "Key Results",
+      "description": "기준값·목표값 설정"
+    },
+    {
+      "category": "03",
+      "element": "실행",
+      "description": "결과에 기여할 활동 선택"
+    },
+    {
+      "category": "04",
+      "element": "검토",
+      "description": "결과를 점검하고 조정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "핵심 결과",
+        "과제"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "측정 가능한 변화",
+          "변화를 만들기 위한 실행 활동"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "측정 가능한 변화"
+  ],
+  "limitations": [
+    "측정값만 좋아지고 고객 결과가 악화되지 않도록 보완 지표를 둔다."
+  ],
+  "mnemonic": "OK실검",
+  "mnemonicDetail": [
+    "Objective",
+    "Key Results",
+    "실행",
+    "검토"
+  ],
+  "drawingSteps": [
+    "정성 목표를 실측 가능한 핵심 결과로 연결",
+    "목표: 초기 사용 경험 개선 — 달성하려는 변화 한 문장",
+    "핵심 결과 1 — 초기 완료율 55% → 70%",
+    "핵심 결과 2 — 중간 이탈률 30% → 20%",
+    "실행 예시 — 안내 단계 축소와 사용자 시험",
+    "실행 횟수와 결과 지표를 구분하고 향상이 고객 경험과 일치하는지 주기적으로 본다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "OKR",
+      "type": "user-request"
+    },
+    {
+      "title": "Balanced Scorecard Institute — OKR Basics",
+      "url": "https://balancedscorecard.org/okr-basics/",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "BSC",
+    "IT-BSC"
+  ],
+  "relatedSourceIds": [
+    "MGMT-034",
+    "MGMT-035"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: Balanced Scorecard Institute — OKR Basics. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 33
+}

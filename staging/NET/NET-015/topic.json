@@ -1,0 +1,105 @@
+{
+  "id": "NET-015",
+  "sourceId": "NET-015",
+  "domain": "NET",
+  "title": "BGP(Border Gateway Protocol)",
+  "english": "Border Gateway Protocol",
+  "definition": "자율시스템 사이의 접두어 도달성을 교환하고 경로 속성과 사업자 정책으로 경로를 선택하는 경로 벡터 프로토콜이다.",
+  "sourceDefinition": "자율시스템 사이의 접두어 도달성을 교환하고 경로 속성과 사업자 정책으로 경로를 선택하는 경로 벡터 프로토콜이다.",
+  "background": "세션과 정책 적용",
+  "purpose": "수출 정책을 적용해 전파",
+  "summary": "사업자는 고객·피어·상위 사업자 경로의 정책을 구분하고 AS_PATH를 경로 판단에 활용한다.",
+  "keywords": [
+    "피어",
+    "수신",
+    "선택",
+    "광고"
+  ],
+  "diagrams": [
+    {
+      "title": "BGP(Border Gateway Protocol) 구성도",
+      "file": "architecture.svg",
+      "alt": "피어 ? 수신 / 수신 ? 선택 / 선택 ? 광고 / 적용 예시: 사업자는 고객·피어·상위 사업자 경로의 정책을 구분하고 AS_PATH를 경로 판단에 활용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "피어",
+      "description": "세션과 정책 적용"
+    },
+    {
+      "category": "02",
+      "element": "수신",
+      "description": "프리픽스·AS 경로 확인"
+    },
+    {
+      "category": "03",
+      "element": "선택",
+      "description": "속성과 로컬 정책 평가"
+    },
+    {
+      "category": "04",
+      "element": "광고",
+      "description": "수출 정책을 적용해 전파"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "IGP",
+        "BGP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "AS 내부 도달성 관리",
+          "AS 간 도달성과 정책 관리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "AS 내부 도달성 관리"
+  ],
+  "limitations": [
+    "경로 유출·오광고에 대비해 필터, RPKI 기반 원점 검증과 감시를 적용한다."
+  ],
+  "mnemonic": "피수선광",
+  "mnemonicDetail": [
+    "피어",
+    "수신",
+    "선택",
+    "광고"
+  ],
+  "drawingSteps": [
+    "피어 ? 수신",
+    "수신 ? 선택",
+    "선택 ? 광고",
+    "사업자는 고객·피어·상위 사업자 경로의 정책을 구분하고 AS_PATH를 경로 판단에 활용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "BGP(Border Gateway Protocol)",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 4271",
+      "url": "https://www.rfc-editor.org/rfc/rfc4271.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 1,
+  "requestOrder": 15
+}

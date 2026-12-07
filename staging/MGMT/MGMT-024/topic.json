@@ -1,0 +1,116 @@
+{
+  "id": "MGMT-024",
+  "sourceId": "MGMT-024",
+  "domain": "MGMT",
+  "title": "ISP",
+  "english": "Information Strategy Planning",
+  "definition": "조직 전략과 정보화 환경을 분석해 목표 모델과 사업 포트폴리오·단계별 이행계획을 수립한다.",
+  "sourceDefinition": "조직 전략과 정보화 환경을 분석해 목표 모델과 사업 포트폴리오·단계별 이행계획을 수립한다.",
+  "background": "정책·업무·기술 동향 분석",
+  "purpose": "우선순위·일정·예산 산정",
+  "summary": "분산 운영 시스템을 조사하고 공통 데이터 기반과 단계별 서비스 통합 과제를 선정한다.",
+  "keywords": [
+    "환경",
+    "현황",
+    "목표",
+    "이행"
+  ],
+  "diagrams": [
+    {
+      "title": "ISP 구성도",
+      "file": "architecture.svg",
+      "alt": "조직 정보화 전략을 실행 가능한 로드맵으로 변환 / 환경·현황 — 정책·업무·시스템 기준선 → 격차와 과제 — 목표 대비 문제·선행 의존성 → 목표 모델 — 데이터·서비스 구조와 투자 방향 → 이행 로드맵 — 일정·비용·순서·성과 지표 / 환경이나 사업 전제가 바뀌면 계획의 범위·우선순위를 다시 검토 / 목표 모델과 단계별 사업비·성과 지표가 서로 추적돼야 한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "환경",
+      "description": "정책·업무·기술 동향 분석"
+    },
+    {
+      "category": "02",
+      "element": "현황",
+      "description": "시스템·데이터와 격차 파악"
+    },
+    {
+      "category": "03",
+      "element": "목표",
+      "description": "정보화 비전과 목표 모델"
+    },
+    {
+      "category": "04",
+      "element": "이행",
+      "description": "우선순위·일정·예산 산정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ISP",
+        "ISMP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "정보화 방향과 과제 로드맵",
+          "특정 구축사업의 상세 요구와 범위"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "정보화 방향과 과제 로드맵"
+  ],
+  "limitations": [
+    "목표 모델을 사업비와 연결하고 선행 의존관계 및 성과 측정 기준을 제시한다."
+  ],
+  "mnemonic": "환현목이",
+  "mnemonicDetail": [
+    "환경",
+    "현황",
+    "목표",
+    "이행"
+  ],
+  "drawingSteps": [
+    "조직 정보화 전략을 실행 가능한 로드맵으로 변환",
+    "환경·현황 — 정책·업무·시스템 기준선 → 격차와 과제 — 목표 대비 문제·선행 의존성 → 목표 모델 — 데이터·서비스 구조와 투자 방향 → 이행 로드맵 — 일정·비용·순서·성과 지표",
+    "환경이나 사업 전제가 바뀌면 계획의 범위·우선순위를 다시 검토",
+    "목표 모델과 단계별 사업비·성과 지표가 서로 추적돼야 한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "ISP",
+      "type": "user-request"
+    },
+    {
+      "title": "NIA ISP·ISMP 수립 공통가이드",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=28088&cbIdx=99835&parentSeq=28088",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "ISP 및 ISMP 수립 공통가이드",
+    "ISMP",
+    "정보시스템 하드웨어 규모산정 지침",
+    "정보화 투자관리 가이드"
+  ],
+  "relatedSourceIds": [
+    "MGMT-023",
+    "MGMT-025",
+    "MGMT-026",
+    "MGMT-031"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: NIA ISP·ISMP 제9판 일부개정. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 24
+}

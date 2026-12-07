@@ -1,0 +1,96 @@
+{
+  "id": "SEC-016",
+  "sourceId": "SEC-016",
+  "domain": "SEC",
+  "title": "APT 공격",
+  "english": "Advanced Persistent Threat",
+  "definition": "특정 조직이나 정보를 목표로 장기간 접근과 관측을 이어가는 위협 활동.",
+  "sourceDefinition": "특정 조직이나 정보를 목표로 장기간 접근과 관측을 이어가는 위협 활동.",
+  "background": "중요 자산과 계정",
+  "purpose": "격리·권한 재검토·복구",
+  "summary": "장기간의 비정상 접근을 조사할 때 로그인 이력, 승인된 배포 이력, 엔드포인트 이벤트를 시간축에서 맞춘다.",
+  "keywords": [
+    "위험 식별",
+    "증거 수집",
+    "상관 분석",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "APT 공격 구성도",
+      "file": "architecture.svg",
+      "alt": "위험 식별 ? 증거 수집 / 증거 수집 ? 상관 분석 / 상관 분석 ? 대응 / 적용 예시: 장기간의 비정상 접근을 조사할 때 로그인 이력, 승인된 배포 이력, 엔드포인트 이벤트를 시간축에서 맞춘다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "위험 식별",
+      "description": "중요 자산과 계정"
+    },
+    {
+      "category": "02",
+      "element": "증거 수집",
+      "description": "엔드포인트·인증·네트워크"
+    },
+    {
+      "category": "03",
+      "element": "상관 분석",
+      "description": "지속 징후와 범위"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "격리·권한 재검토·복구"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "APT",
+        "대량 자동 공격"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "목표와 지속성이 특징",
+          "폭넓은 대상에 반복 시도"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "목표와 지속성이 특징"
+  ],
+  "limitations": [
+    "하나의 지표에 의존하지 않고 정상 관리 작업과 실제 침해를 구분한다."
+  ],
+  "mnemonic": "위증상대",
+  "mnemonicDetail": [
+    "위험 식별",
+    "증거 수집",
+    "상관 분석",
+    "대응"
+  ],
+  "drawingSteps": [
+    "위험 식별 ? 증거 수집",
+    "증거 수집 ? 상관 분석",
+    "상관 분석 ? 대응",
+    "장기간의 비정상 접근을 조사할 때 로그인 이력, 승인된 배포 이력, 엔드포인트 이벤트를 시간축에서 맞춘다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "APT 공격",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

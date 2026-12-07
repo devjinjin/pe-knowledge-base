@@ -1,0 +1,104 @@
+{
+  "id": "SEC-081",
+  "sourceId": "SEC-081",
+  "domain": "SEC",
+  "title": "ISO/IEC 27701:2025",
+  "english": "Privacy Information Management Systems",
+  "definition": "PII 관리 조직이 개인정보 관리체계를 수립·운영·유지하고 지속 개선하기 위한 요구사항과 지침을 제공한다.",
+  "sourceDefinition": "PII 관리 조직이 개인정보 관리체계를 수립·운영·유지하고 지속 개선하기 위한 요구사항과 지침을 제공한다.",
+  "background": "목적·권한·PII 역할 정의",
+  "purpose": "감사·시정과 재검토",
+  "summary": "동일 조직이 직원 정보에는 컨트롤러, 고객 위탁 데이터에는 처리자 역할을 별도로 정의한다.",
+  "keywords": [
+    "범위",
+    "계획",
+    "운영",
+    "개선"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC 27701:2025 구성도",
+      "file": "architecture.svg",
+      "alt": "범위 ? 계획 / 계획 ? 운영 / 운영 ? 개선 / 감사·시정 결과로 관리체계 범위 재검토 / 동일 조직이 직원 정보에는 컨트롤러, 고객 위탁 데이터에는 처리자 역할을 별도로 정의한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "목적·권한·PII 역할 정의"
+    },
+    {
+      "category": "02",
+      "element": "계획",
+      "description": "위험과 목표 설정"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "처리 통제와 증거 관리"
+    },
+    {
+      "category": "04",
+      "element": "개선",
+      "description": "감사·시정과 재검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "컨트롤러",
+        "처리자"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "처리 목적과 수단 결정",
+          "위탁 범위에서 처리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "처리 목적과 수단 결정"
+  ],
+  "limitations": [
+    "인증 범위와 실제 처리 활동을 대조하고 관련 법적 책임도 확인한다."
+  ],
+  "mnemonic": "범계운개",
+  "mnemonicDetail": [
+    "범위",
+    "계획",
+    "운영",
+    "개선"
+  ],
+  "drawingSteps": [
+    "범위 ? 계획",
+    "계획 ? 운영",
+    "운영 ? 개선",
+    "감사·시정 결과로 관리체계 범위 재검토",
+    "동일 조직이 직원 정보에는 컨트롤러, 고객 위탁 데이터에는 처리자 역할을 별도로 정의한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "ISO/IEC 27701:2025",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO/IEC 27701",
+      "url": "https://www.iso.org/standard/27701",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

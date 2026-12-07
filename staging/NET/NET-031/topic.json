@@ -1,0 +1,99 @@
+{
+  "id": "NET-031",
+  "sourceId": "NET-031",
+  "domain": "NET",
+  "title": "SD-WAN(Software Defined-Wide Area Network)",
+  "english": "Software-Defined Wide Area Network",
+  "definition": "여러 WAN 회선 위에 정책 기반 오버레이를 구축하고 애플리케이션과 링크 상태에 따라 경로를 선택한다.",
+  "sourceDefinition": "여러 WAN 회선 위에 정책 기반 오버레이를 구축하고 애플리케이션과 링크 상태에 따라 경로를 선택한다.",
+  "background": "앱·보안·SLA 정의",
+  "purpose": "기준 위반 시 경로 변경",
+  "summary": "지점의 음성 통화가 목표 지연을 넘으면 정책이 적합한 보조 회선으로 통화를 보내도록 적용된다.",
+  "keywords": [
+    "정책",
+    "측정",
+    "선택",
+    "전환"
+  ],
+  "diagrams": [
+    {
+      "title": "SD-WAN(Software Defined-Wide Area Network) 구성도",
+      "file": "architecture.svg",
+      "alt": "정책 ? 측정 / 측정 ? 선택 / 선택 ? 전환 / 경로 전환 뒤 SLA를 다시 측정 / 지점의 음성 통화가 목표 지연을 넘으면 정책이 적합한 보조 회선으로 통화를 보내도록 적용된다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정책",
+      "description": "앱·보안·SLA 정의"
+    },
+    {
+      "category": "02",
+      "element": "측정",
+      "description": "지연·손실·지터 관측"
+    },
+    {
+      "category": "03",
+      "element": "선택",
+      "description": "사용 가능한 전송망 결정"
+    },
+    {
+      "category": "04",
+      "element": "전환",
+      "description": "기준 위반 시 경로 변경"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "언더레이",
+        "오버레이"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "인터넷·MPLS 등 실제 연결",
+          "터널과 중앙 관리 정책"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "인터넷·MPLS 등 실제 연결"
+  ],
+  "limitations": [
+    "다른 전송망이 상위 회선을 공유하면 장애가 함께 발생할 수 있다."
+  ],
+  "mnemonic": "정측선전",
+  "mnemonicDetail": [
+    "정책",
+    "측정",
+    "선택",
+    "전환"
+  ],
+  "drawingSteps": [
+    "정책 ? 측정",
+    "측정 ? 선택",
+    "선택 ? 전환",
+    "경로 전환 뒤 SLA를 다시 측정",
+    "지점의 음성 통화가 목표 지연을 넘으면 정책이 적합한 보조 회선으로 통화를 보내도록 적용된다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "SD-WAN(Software Defined-Wide Area Network)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 31
+}

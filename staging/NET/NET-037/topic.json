@@ -1,0 +1,106 @@
+{
+  "id": "NET-037",
+  "sourceId": "NET-037",
+  "domain": "NET",
+  "title": "인텐트 기반 네트워킹(Intent-Based Networking)",
+  "english": "Intent-Based Networking",
+  "definition": "운영자가 원하는 결과와 제약을 선언하면 시스템이 정책 설정으로 변환하고 실제 상태가 의도를 만족하는지 보증한다.",
+  "sourceDefinition": "운영자가 원하는 결과와 제약을 선언하면 시스템이 정책 설정으로 변환하고 실제 상태가 의도를 만족하는지 보증한다.",
+  "background": "원하는 결과·제약 표현",
+  "purpose": "상태 비교와 시정·보고",
+  "summary": "서비스 구간 분리 의도를 ACL 등으로 변환하고 관측된 연결 상태를 대조해 불일치를 탐지한다.",
+  "keywords": [
+    "인텐트",
+    "변환",
+    "적용",
+    "보증"
+  ],
+  "diagrams": [
+    {
+      "title": "인텐트 기반 네트워킹(Intent-Based Networking) 구성도",
+      "file": "architecture.svg",
+      "alt": "인텐트 ? 변환 / 변환 ? 적용 / 적용 ? 보증 / 불일치 시 인텐트·정책을 다시 검증 / 서비스 구간 분리 의도를 ACL 등으로 변환하고 관측된 연결 상태를 대조해 불일치를 탐지한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "인텐트",
+      "description": "원하는 결과·제약 표현"
+    },
+    {
+      "category": "02",
+      "element": "변환",
+      "description": "정책·설정과 충돌 검증"
+    },
+    {
+      "category": "03",
+      "element": "적용",
+      "description": "장비에 단계적 배포"
+    },
+    {
+      "category": "04",
+      "element": "보증",
+      "description": "상태 비교와 시정·보고"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "구성 기반",
+        "인텐트 기반"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "장비별 설정을 직접 지정",
+          "결과와 제약을 선언"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "장비별 설정을 직접 지정"
+  ],
+  "limitations": [
+    "모호한 요구나 충돌하는 의도에는 우선순위와 승인 규칙이 필요하다."
+  ],
+  "mnemonic": "인변적보",
+  "mnemonicDetail": [
+    "인텐트",
+    "변환",
+    "적용",
+    "보증"
+  ],
+  "drawingSteps": [
+    "인텐트 ? 변환",
+    "변환 ? 적용",
+    "적용 ? 보증",
+    "불일치 시 인텐트·정책을 다시 검증",
+    "서비스 구간 분리 의도를 ACL 등으로 변환하고 관측된 연결 상태를 대조해 불일치를 탐지한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "인텐트 기반 네트워킹(Intent-Based Networking)",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 9315",
+      "url": "https://www.rfc-editor.org/rfc/rfc9315.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 37
+}

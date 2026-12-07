@@ -1,0 +1,99 @@
+{
+  "id": "PM-011",
+  "sourceId": "PM-011",
+  "domain": "PM",
+  "title": "일정단축 기법",
+  "english": "Schedule Compression",
+  "definition": "범위를 유지하며 임계 일정의 작업 순서나 투입 자원을 조정해 완료 시점을 앞당긴다.",
+  "sourceDefinition": "범위를 유지하며 임계 일정의 작업 순서나 투입 자원을 조정해 완료 시점을 앞당긴다.",
+  "background": "임계경로와 목표 확인",
+  "purpose": "재작업과 새 경로 검토",
+  "summary": "임계 테스트 인력을 보강하거나 일부 개발 완료분부터 테스트하되 비용과 재시험 위험을 비교한다.",
+  "keywords": [
+    "분석",
+    "크래싱",
+    "패스트트래킹",
+    "선택"
+  ],
+  "diagrams": [
+    {
+      "title": "일정단축 기법 구성도",
+      "file": "architecture.svg",
+      "alt": "분석 ? 크래싱 / 분석 ? 패스트트래킹 / 크래싱 ? 선택 / 패스트트래킹 ? 선택 / 적용 예시: 임계 테스트 인력을 보강하거나 일부 개발 완료분부터 테스트하되 비용과 재시험 위험을 비교한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분석",
+      "description": "임계경로와 목표 확인"
+    },
+    {
+      "category": "02",
+      "element": "크래싱",
+      "description": "추가 투입과 비용 계산"
+    },
+    {
+      "category": "03",
+      "element": "패스트트래킹",
+      "description": "중첩 가능성과 위험"
+    },
+    {
+      "category": "04",
+      "element": "선택",
+      "description": "재작업과 새 경로 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "크래싱",
+        "패스트트래킹"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "추가 비용으로 기간 단축",
+          "순차 작업 일부 병행"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "추가 비용으로 기간 단축"
+  ],
+  "limitations": [
+    "비임계 활동을 단축해도 완료 시점이 유지될 수 있으므로 경로를 재계산한다."
+  ],
+  "mnemonic": "분크패선",
+  "mnemonicDetail": [
+    "분석",
+    "크래싱",
+    "패스트트래킹",
+    "선택"
+  ],
+  "drawingSteps": [
+    "분석 ? 크래싱",
+    "분석 ? 패스트트래킹",
+    "크래싱 ? 선택",
+    "패스트트래킹 ? 선택",
+    "임계 테스트 인력을 보강하거나 일부 개발 완료분부터 테스트하되 비용과 재시험 위험을 비교한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "일정단축 기법",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 11
+}

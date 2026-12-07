@@ -1,0 +1,106 @@
+{
+  "id": "NET-009",
+  "sourceId": "NET-009",
+  "domain": "NET",
+  "title": "SCTP(Stream Control Transmission Protocol)",
+  "english": "Stream Control Transmission Protocol",
+  "definition": "SCTP는 연관에서 신뢰적 메시지 전달, 여러 스트림과 여러 주소 경로를 지원하는 전송 프로토콜이다.",
+  "sourceDefinition": "SCTP는 연관에서 신뢰적 메시지 전달, 여러 스트림과 여러 주소 경로를 지원하는 전송 프로토콜이다.",
+  "background": "쿠키 교환으로 설정",
+  "purpose": "재전송과 대체 경로 사용",
+  "summary": "여러 제어 메시지 스트림을 분리하고 기본 경로에 장애가 발생하면 대체 경로를 활용할 수 있다.",
+  "keywords": [
+    "연관",
+    "스트림",
+    "경로",
+    "전달"
+  ],
+  "diagrams": [
+    {
+      "title": "SCTP(Stream Control Transmission Protocol) 구성도",
+      "file": "architecture.svg",
+      "alt": "연관 ? 스트림 / 연관 ? 경로 / 스트림 ? 전달 / 경로 ? 전달 / 적용 예시: 여러 제어 메시지 스트림을 분리하고 기본 경로에 장애가 발생하면 대체 경로를 활용할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "연관",
+      "description": "쿠키 교환으로 설정"
+    },
+    {
+      "category": "02",
+      "element": "스트림",
+      "description": "메시지와 순서 영역 관리"
+    },
+    {
+      "category": "03",
+      "element": "경로",
+      "description": "주소와 상태 감시"
+    },
+    {
+      "category": "04",
+      "element": "전달",
+      "description": "재전송과 대체 경로 사용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "다중 스트림",
+        "멀티호밍"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "순서 대기의 영향 범위 축소",
+          "여러 주소로 경로 장애 대응"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "순서 대기의 영향 범위 축소"
+  ],
+  "limitations": [
+    "멀티호밍이 기본적으로 여러 경로의 대역폭을 합산한다는 의미는 아니다."
+  ],
+  "mnemonic": "연스경전",
+  "mnemonicDetail": [
+    "연관",
+    "스트림",
+    "경로",
+    "전달"
+  ],
+  "drawingSteps": [
+    "연관 ? 스트림",
+    "연관 ? 경로",
+    "스트림 ? 전달",
+    "경로 ? 전달",
+    "여러 제어 메시지 스트림을 분리하고 기본 경로에 장애가 발생하면 대체 경로를 활용할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "SCTP(Stream Control Transmission Protocol)",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 9260",
+      "url": "https://www.rfc-editor.org/rfc/rfc9260.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 9
+}

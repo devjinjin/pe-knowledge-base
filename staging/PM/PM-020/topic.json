@@ -1,0 +1,99 @@
+{
+  "id": "PM-020",
+  "sourceId": "PM-020",
+  "domain": "PM",
+  "title": "프로젝트 위험관리",
+  "english": "Project Risk Management",
+  "definition": "프로젝트 목표에 영향을 줄 수 있는 불확실한 위협과 기회를 식별·분석·대응하고 지속 감시한다.",
+  "sourceDefinition": "프로젝트 목표에 영향을 줄 수 있는 불확실한 위협과 기회를 식별·분석·대응하고 지속 감시한다.",
+  "background": "원인·사건·영향 기록",
+  "purpose": "잔여·신규 위험 갱신",
+  "summary": "외부 API 지연 위험에 대체 공급자 검토와 지연 경보 조건을 정해 위험 등록부에 기록한다.",
+  "keywords": [
+    "식별",
+    "분석",
+    "대응",
+    "감시"
+  ],
+  "diagrams": [
+    {
+      "title": "프로젝트 위험관리 구성도",
+      "file": "architecture.svg",
+      "alt": "식별 ? 분석 / 분석 ? 대응 / 대응 ? 감시 / 신규·잔여·2차 위험을 등록부에 반영 / 외부 API 지연 위험에 대체 공급자 검토와 지연 경보 조건을 정해 위험 등록부에 기록한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "식별",
+      "description": "원인·사건·영향 기록"
+    },
+    {
+      "category": "02",
+      "element": "분석",
+      "description": "가능성·영향 우선 평가"
+    },
+    {
+      "category": "03",
+      "element": "대응",
+      "description": "담당자·조치·신호 결정"
+    },
+    {
+      "category": "04",
+      "element": "감시",
+      "description": "잔여·신규 위험 갱신"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "위험",
+        "이슈"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "발생 여부가 불확실한 사건",
+          "이미 발생해 해결해야 할 상황"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "발생 여부가 불확실한 사건"
+  ],
+  "limitations": [
+    "대응에 따라 등장하는 2차 위험과 조치 후 잔여 위험을 기록한다."
+  ],
+  "mnemonic": "식분대감",
+  "mnemonicDetail": [
+    "식별",
+    "분석",
+    "대응",
+    "감시"
+  ],
+  "drawingSteps": [
+    "식별 ? 분석",
+    "분석 ? 대응",
+    "대응 ? 감시",
+    "신규·잔여·2차 위험을 등록부에 반영",
+    "외부 API 지연 위험에 대체 공급자 검토와 지연 경보 조건을 정해 위험 등록부에 기록한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "프로젝트 위험관리",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 20
+}

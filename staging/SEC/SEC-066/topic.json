@@ -1,0 +1,97 @@
+{
+  "id": "SEC-066",
+  "sourceId": "SEC-066",
+  "domain": "SEC",
+  "title": "DMARC",
+  "english": "Domain-based Message Authentication, Reporting and Conformance",
+  "definition": "발신 메일의 표시 도메인과 SPF 또는 DKIM 인증 도메인이 정렬되는지 평가하며 정책과 보고를 제공한다.",
+  "sourceDefinition": "발신 메일의 표시 도메인과 SPF 또는 DKIM 인증 도메인이 정렬되는지 평가하며 정책과 보고를 제공한다.",
+  "background": "From 기준 추출",
+  "purpose": "통과 또는 정책·보고",
+  "summary": "SPF 정렬에 실패해도 DKIM 검증과 정렬을 충족하면 DMARC를 통과할 수 있다.",
+  "keywords": [
+    "발신 도메인",
+    "SPF",
+    "DKIM",
+    "결정"
+  ],
+  "diagrams": [
+    {
+      "title": "DMARC 구성도",
+      "file": "architecture.svg",
+      "alt": "발신 도메인 ? SPF / 발신 도메인 ? DKIM / SPF ? 결정 (SPF 통과·정렬) / DKIM ? 결정 (DKIM 통과·정렬) / SPF 정렬에 실패해도 DKIM 검증과 정렬을 충족하면 DMARC를 통과할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "발신 도메인",
+      "description": "From 기준 추출"
+    },
+    {
+      "category": "02",
+      "element": "SPF",
+      "description": "발송 출처와 정렬 확인"
+    },
+    {
+      "category": "03",
+      "element": "DKIM",
+      "description": "서명과 정렬 확인"
+    },
+    {
+      "category": "04",
+      "element": "결정",
+      "description": "통과 또는 정책·보고"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SPF",
+        "DKIM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "송신 서버 허용 검증",
+          "서명으로 메시지 무결성 검증"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "송신 서버 허용 검증"
+  ],
+  "limitations": [
+    "구현 전 보고를 관찰하고 전달·메일링 리스트가 인증에 주는 영향을 검토한다."
+  ],
+  "mnemonic": "발SD결",
+  "mnemonicDetail": [
+    "발신 도메인",
+    "SPF",
+    "DKIM",
+    "결정"
+  ],
+  "drawingSteps": [
+    "발신 도메인 ? SPF",
+    "발신 도메인 ? DKIM",
+    "SPF ? 결정 (SPF 통과·정렬)",
+    "DKIM ? 결정 (DKIM 통과·정렬)",
+    "SPF 정렬에 실패해도 DKIM 검증과 정렬을 충족하면 DMARC를 통과할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "DMARC",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

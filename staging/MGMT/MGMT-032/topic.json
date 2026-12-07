@@ -1,0 +1,108 @@
+{
+  "id": "MGMT-032",
+  "sourceId": "MGMT-032",
+  "domain": "MGMT",
+  "title": "지식재산권",
+  "english": "Intellectual Property Rights",
+  "definition": "발명·표지·창작물 등에서 발생하는 권리를 보호하고 권리 범위와 이용 조건을 관리한다.",
+  "sourceDefinition": "발명·표지·창작물 등에서 발생하는 권리를 보호하고 권리 범위와 이용 조건을 관리한다.",
+  "background": "기술·표지·창작물 구분",
+  "purpose": "라이선스·권리 귀속 확인",
+  "summary": "소프트웨어 배포 전에 외부 라이브러리 라이선스와 직무발명·저작물의 권리 귀속을 검토한다.",
+  "keywords": [
+    "식별",
+    "등록형",
+    "창작·비밀",
+    "이용"
+  ],
+  "diagrams": [
+    {
+      "title": "지식재산권 구성도",
+      "file": "architecture.svg",
+      "alt": "보호 대상에 맞는 지식재산권 식별 / 사업 자산 식별 — 기술·표지·콘텐츠·기밀 / 기술과 표지 — 발명·디자인·상표의 권리화 검토 / 창작 표현 — 저작권과 라이선스 검토 / 비공개 기술정보 — 비밀 관리와 영업비밀 보호 / 한 제품에 권리가 겹칠 수 있으므로 보호 대상과 계약상 이용 범위를 따로 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "식별",
+      "description": "기술·표지·창작물 구분"
+    },
+    {
+      "category": "02",
+      "element": "등록형",
+      "description": "특허·상표 등 검토"
+    },
+    {
+      "category": "03",
+      "element": "창작·비밀",
+      "description": "저작권·영업비밀 관리"
+    },
+    {
+      "category": "04",
+      "element": "이용",
+      "description": "라이선스·권리 귀속 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "특허",
+        "저작권"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "등록된 기술 발명의 권리",
+          "창작 표현에 대한 권리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "등록된 기술 발명의 권리"
+  ],
+  "limitations": [
+    "권리마다 발생 요건·존속기간·지역과 라이선스 조건이 다르다."
+  ],
+  "mnemonic": "식등창이",
+  "mnemonicDetail": [
+    "식별",
+    "등록형",
+    "창작·비밀",
+    "이용"
+  ],
+  "drawingSteps": [
+    "보호 대상에 맞는 지식재산권 식별",
+    "사업 자산 식별 — 기술·표지·콘텐츠·기밀",
+    "기술과 표지 — 발명·디자인·상표의 권리화 검토",
+    "창작 표현 — 저작권과 라이선스 검토",
+    "비공개 기술정보 — 비밀 관리와 영업비밀 보호",
+    "한 제품에 권리가 겹칠 수 있으므로 보호 대상과 계약상 이용 범위를 따로 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "지식재산권",
+      "type": "user-request"
+    },
+    {
+      "title": "WIPO What is Intellectual Property?",
+      "url": "https://www.wipo.int/about-ip/en/",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다.",
+    "구성도 참고 자료: WIPO — What is Intellectual Property?. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 32
+}

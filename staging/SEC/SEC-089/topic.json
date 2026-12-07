@@ -1,0 +1,96 @@
+{
+  "id": "SEC-089",
+  "sourceId": "SEC-089",
+  "domain": "SEC",
+  "title": "정보보호제품 평가·인증(CC 평가·인증)제도",
+  "english": "Common Criteria Evaluation and Certification",
+  "definition": "평가 대상 제품의 보안 목표와 보안 기능·보증 요구사항에 대해 증거와 시험 결과를 평가하고 인증한다.",
+  "sourceDefinition": "평가 대상 제품의 보안 목표와 보안 기능·보증 요구사항에 대해 증거와 시험 결과를 평가하고 인증한다.",
+  "background": "제품과 평가 구성 명시",
+  "purpose": "범위와 결과 공개",
+  "summary": "구매 기관은 해당 제품의 인증서에서 버전과 평가 구성, 보안 기능의 적용 범위를 확인한다.",
+  "keywords": [
+    "범위",
+    "목표",
+    "평가",
+    "인증"
+  ],
+  "diagrams": [
+    {
+      "title": "정보보호제품 평가·인증(CC 평가·인증)제도 구성도",
+      "file": "architecture.svg",
+      "alt": "범위 ? 목표 / 목표 ? 평가 / 평가 ? 인증 / 적용 예시: 구매 기관은 해당 제품의 인증서에서 버전과 평가 구성, 보안 기능의 적용 범위를 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "제품과 평가 구성 명시"
+    },
+    {
+      "category": "02",
+      "element": "목표",
+      "description": "ST·PP 요구사항 확인"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "문서·시험·취약성 검토"
+    },
+    {
+      "category": "04",
+      "element": "인증",
+      "description": "범위와 결과 공개"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ST",
+        "PP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "해당 평가 대상 보안 목표",
+          "제품 유형의 공통 보안 요구"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "해당 평가 대상 보안 목표"
+  ],
+  "limitations": [
+    "운영 구성이 인증 범위와 다르거나 제품 버전이 바뀌면 적용성을 재검토한다."
+  ],
+  "mnemonic": "범목평인",
+  "mnemonicDetail": [
+    "범위",
+    "목표",
+    "평가",
+    "인증"
+  ],
+  "drawingSteps": [
+    "범위 ? 목표",
+    "목표 ? 평가",
+    "평가 ? 인증",
+    "구매 기관은 해당 제품의 인증서에서 버전과 평가 구성, 보안 기능의 적용 범위를 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "정보보호제품 평가·인증(CC 평가·인증)제도",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

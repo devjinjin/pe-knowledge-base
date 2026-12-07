@@ -1,0 +1,97 @@
+{
+  "id": "SEC-061",
+  "sourceId": "SEC-061",
+  "domain": "SEC",
+  "title": "위협 모델링",
+  "english": "Threat Modeling",
+  "definition": "자산·데이터 흐름·신뢰 경계에서 위협을 식별하고 설계 단계의 완화책과 검증 방법을 정한다.",
+  "sourceDefinition": "자산·데이터 흐름·신뢰 경계에서 위협을 식별하고 설계 단계의 완화책과 검증 방법을 정한다.",
+  "background": "자산과 신뢰경계 표시",
+  "purpose": "완화책을 요구사항화",
+  "summary": "파일 업로드의 외부 입력 경계에 형식 검사와 접근 통제를 정하고 배포 전 검증한다.",
+  "keywords": [
+    "모델",
+    "위협",
+    "평가",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "위협 모델링 구성도",
+      "file": "architecture.svg",
+      "alt": "모델 ? 위협 / 위협 ? 평가 / 평가 ? 검증 / 적용 예시: 파일 업로드의 외부 입력 경계에 형식 검사와 접근 통제를 정하고 배포 전 검증한다. / 설계 변경 시 위협 재분석"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "모델",
+      "description": "자산과 신뢰경계 표시"
+    },
+    {
+      "category": "02",
+      "element": "위협",
+      "description": "STRIDE 등으로 시나리오화"
+    },
+    {
+      "category": "03",
+      "element": "평가",
+      "description": "영향·가능성과 통제 검토"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "완화책을 요구사항화"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "STRIDE",
+        "위험평가"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "위협 유형 도출",
+          "우선순위와 수용 여부 결정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "위협 유형 도출"
+  ],
+  "limitations": [
+    "아키텍처나 외부 의존성이 바뀌면 모델과 확인 근거를 갱신한다."
+  ],
+  "mnemonic": "모위평검",
+  "mnemonicDetail": [
+    "모델",
+    "위협",
+    "평가",
+    "검증"
+  ],
+  "drawingSteps": [
+    "모델 ? 위협",
+    "위협 ? 평가",
+    "평가 ? 검증",
+    "설계 변경 시 위협 재분석",
+    "파일 업로드의 외부 입력 경계에 형식 검사와 접근 통제를 정하고 배포 전 검증한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "위협 모델링",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

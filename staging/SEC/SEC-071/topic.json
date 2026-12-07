@@ -1,0 +1,97 @@
+{
+  "id": "SEC-071",
+  "sourceId": "SEC-071",
+  "domain": "SEC",
+  "title": "PEC(Privacy-Enhancing Computation)",
+  "english": "Privacy-Enhancing Computation",
+  "definition": "민감정보가 분석과 교환에 쓰이는 동안 목적에 맞게 공개 정보와 신뢰 범위를 줄이는 기술군이다.",
+  "sourceDefinition": "민감정보가 분석과 교환에 쓰이는 동안 목적에 맞게 공개 정보와 신뢰 범위를 줄이는 기술군이다.",
+  "background": "공개 가능 범위 정의",
+  "purpose": "정확도·비용·신뢰 평가",
+  "summary": "여러 기관이 원본 고객 명단을 공유하지 않고 허용된 집계 수치를 계산한다.",
+  "keywords": [
+    "목적",
+    "기술",
+    "출력 보호",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "PEC(Privacy-Enhancing Computation) 구성도",
+      "file": "architecture.svg",
+      "alt": "목적 ? 기술 / 목적 ? 출력 보호 / 기술 ? 검증 / 출력 보호 ? 검증 / 적용 예시: 여러 기관이 원본 고객 명단을 공유하지 않고 허용된 집계 수치를 계산한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "목적",
+      "description": "공개 가능 범위 정의"
+    },
+    {
+      "category": "02",
+      "element": "기술",
+      "description": "MPC·동형암호·TEE 평가"
+    },
+    {
+      "category": "03",
+      "element": "출력 보호",
+      "description": "집계 공개와 유출 통제"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "정확도·비용·신뢰 평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "MPC",
+        "TEE"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "참여자 간 비밀 분산 계산",
+          "격리된 환경에서 계산"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "참여자 간 비밀 분산 계산"
+  ],
+  "limitations": [
+    "입력 보호를 적용해도 작은 집단의 결과값을 통해 개인이 추론될 수 있다."
+  ],
+  "mnemonic": "목기출검",
+  "mnemonicDetail": [
+    "목적",
+    "기술",
+    "출력 보호",
+    "검증"
+  ],
+  "drawingSteps": [
+    "목적 ? 기술",
+    "목적 ? 출력 보호",
+    "기술 ? 검증",
+    "출력 보호 ? 검증",
+    "여러 기관이 원본 고객 명단을 공유하지 않고 허용된 집계 수치를 계산한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "PEC(Privacy-Enhancing Computation)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

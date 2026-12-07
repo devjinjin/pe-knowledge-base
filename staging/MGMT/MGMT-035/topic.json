@@ -1,0 +1,111 @@
+{
+  "id": "MGMT-035",
+  "sourceId": "MGMT-035",
+  "domain": "MGMT",
+  "title": "IT-BSC",
+  "english": "IT Balanced Scorecard",
+  "definition": "IT 조직의 사업 기여, 사용자 지향, 운영 우수성, 미래 지향 지표를 통해 IT 성과를 전략과 연결한다.",
+  "sourceDefinition": "IT 조직의 사업 기여, 사용자 지향, 운영 우수성, 미래 지향 지표를 통해 IT 성과를 전략과 연결한다.",
+  "background": "인력·기술 역량",
+  "purpose": "비용·매출·위험 영향",
+  "summary": "장애 복구 훈련과 배포 개선이 가용성, 사용자 경험, 중단 손실에 미친 영향을 연결해 평가한다.",
+  "keywords": [
+    "미래 지향",
+    "운영 우수",
+    "사용자 지향",
+    "사업 기여"
+  ],
+  "diagrams": [
+    {
+      "title": "IT-BSC 구성도",
+      "file": "architecture.svg",
+      "alt": "IT 역량과 현장 성과를 조직 기여에 연결 / IT 운영 관점: 미래 지향 — 기술 역량·운영 준비 → 운영 우수성 — 가용성·배포·복구 성과 → 사용자 지향 — IT서비스 만족과 이용 경험 / 사업 정렬 관점: IT 투자 — 역량과 서비스 개선 과제 → 성과 검토 — IT 지표와 업무 결과 비교 → 사업 기여 — 비용·매출·위험의 개선 추적 / 운영 성과와 사업 혜택의 연결을 증거로 검토 / 가용성 상승과 업무 비용 절감의 관계를 전망과 실제 성과로 구분해 보고한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "미래 지향",
+      "description": "인력·기술 역량"
+    },
+    {
+      "category": "02",
+      "element": "운영 우수",
+      "description": "품질·가용성·효율"
+    },
+    {
+      "category": "03",
+      "element": "사용자 지향",
+      "description": "만족도·서비스 경험"
+    },
+    {
+      "category": "04",
+      "element": "사업 기여",
+      "description": "비용·매출·위험 영향"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "BSC",
+        "IT-BSC"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "조직 전체 전략의 다관점 성과관리",
+          "IT의 사용자·운영·사업 기여 중심"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "조직 전체 전략의 다관점 성과관리"
+  ],
+  "limitations": [
+    "가용성처럼 높은 운영 수치가 직접적인 사업 성과와 같은 의미로 해석되지 않도록 한다."
+  ],
+  "mnemonic": "미운사사",
+  "mnemonicDetail": [
+    "미래 지향",
+    "운영 우수",
+    "사용자 지향",
+    "사업 기여"
+  ],
+  "drawingSteps": [
+    "IT 역량과 현장 성과를 조직 기여에 연결",
+    "IT 운영 관점: 미래 지향 — 기술 역량·운영 준비 → 운영 우수성 — 가용성·배포·복구 성과 → 사용자 지향 — IT서비스 만족과 이용 경험",
+    "사업 정렬 관점: IT 투자 — 역량과 서비스 개선 과제 → 성과 검토 — IT 지표와 업무 결과 비교 → 사업 기여 — 비용·매출·위험의 개선 추적",
+    "운영 성과와 사업 혜택의 연결을 증거로 검토",
+    "가용성 상승과 업무 비용 절감의 관계를 전망과 실제 성과로 구분해 보고한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "IT-BSC",
+      "type": "user-request"
+    },
+    {
+      "title": "Van Grembergen 등 — The IT Balanced Scorecard",
+      "url": "https://www.hse.ru/data/2011/01/22/1208905824/IT%20Balanced%20Scorecard.pdf",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "OKR",
+    "BSC"
+  ],
+  "relatedSourceIds": [
+    "MGMT-033",
+    "MGMT-034"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: Van Grembergen 등 — The IT Balanced Scorecard. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 35
+}

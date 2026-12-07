@@ -1,0 +1,96 @@
+{
+  "id": "SEC-042",
+  "sourceId": "SEC-042",
+  "domain": "SEC",
+  "title": "VPN",
+  "english": "Virtual Private Network",
+  "definition": "공유망 위에 암호화·인증된 통신 경로를 구성해 원격 또는 네트워크 간 연결을 보호하는 기술.",
+  "sourceDefinition": "공유망 위에 암호화·인증된 통신 경로를 구성해 원격 또는 네트워크 간 연결을 보호하는 기술.",
+  "background": "계정·단말 확인",
+  "purpose": "연결·권한 로그",
+  "summary": "원격 근무자는 터널을 열어 업무망에 접속하되 직무별로 허용된 서비스만 사용한다.",
+  "keywords": [
+    "접속자",
+    "터널",
+    "정책",
+    "관측"
+  ],
+  "diagrams": [
+    {
+      "title": "VPN 구성도",
+      "file": "architecture.svg",
+      "alt": "접속자 ? 터널 / 터널 ? 정책 / 정책 ? 관측 / 적용 예시: 원격 근무자는 터널을 열어 업무망에 접속하되 직무별로 허용된 서비스만 사용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "접속자",
+      "description": "계정·단말 확인"
+    },
+    {
+      "category": "02",
+      "element": "터널",
+      "description": "보호 범위와 키 설정"
+    },
+    {
+      "category": "03",
+      "element": "정책",
+      "description": "접근 가능한 자원 제한"
+    },
+    {
+      "category": "04",
+      "element": "관측",
+      "description": "연결·권한 로그"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "원격 접속 VPN",
+        "사이트 간 VPN"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "단말에서 기관 네트워크로",
+          "네트워크 게이트웨이 간 연결"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "단말에서 기관 네트워크로"
+  ],
+  "limitations": [
+    "VPN 접속 성공은 내부 전 자원에 접근할 권한을 뜻하지 않는다."
+  ],
+  "mnemonic": "접터정관",
+  "mnemonicDetail": [
+    "접속자",
+    "터널",
+    "정책",
+    "관측"
+  ],
+  "drawingSteps": [
+    "접속자 ? 터널",
+    "터널 ? 정책",
+    "정책 ? 관측",
+    "원격 근무자는 터널을 열어 업무망에 접속하되 직무별로 허용된 서비스만 사용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "VPN",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

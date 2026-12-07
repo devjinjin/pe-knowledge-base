@@ -1,0 +1,103 @@
+{
+  "id": "SEC-056",
+  "sourceId": "SEC-056",
+  "domain": "SEC",
+  "title": "OAuth 2.0",
+  "english": "OAuth 2.0 Authorization Framework",
+  "definition": "리소스 소유자의 권한 위임을 받은 클라이언트가 접근 토큰으로 보호 API를 호출하는 인가 프레임워크다.",
+  "sourceDefinition": "리소스 소유자의 권한 위임을 받은 클라이언트가 접근 토큰으로 보호 API를 호출하는 인가 프레임워크다.",
+  "background": "범위와 PKCE 값 제출",
+  "purpose": "토큰·범위·대상 검증",
+  "summary": "일정 앱이 읽기 범위만 승인받아 일정 API를 호출하고 쓰기 요청은 거부된다.",
+  "keywords": [
+    "인가 요청",
+    "인가 서버",
+    "토큰 교환",
+    "자원 서버"
+  ],
+  "diagrams": [
+    {
+      "title": "OAuth 2.0 구성도",
+      "file": "architecture.svg",
+      "alt": "인가 서버에서 사용자 승인과 코드 발급 / 코드 및 PKCE 검증값으로 토큰을 발급 / 리소스 서버가 토큰의 대상·범위와 유효성 확인 / 일정 앱이 읽기 범위만 승인받아 일정 API를 호출하고 쓰기 요청은 거부된다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "인가 요청",
+      "description": "범위와 PKCE 값 제출"
+    },
+    {
+      "category": "02",
+      "element": "인가 서버",
+      "description": "사용자 승인과 코드 발급"
+    },
+    {
+      "category": "03",
+      "element": "토큰 교환",
+      "description": "코드와 검증값 확인"
+    },
+    {
+      "category": "04",
+      "element": "자원 서버",
+      "description": "토큰·범위·대상 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "OAuth",
+        "OIDC"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "API 접근 권한 위임",
+          "ID 토큰으로 사용자 인증 정보 제공"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "API 접근 권한 위임"
+  ],
+  "limitations": [
+    "토큰 저장과 리디렉션 URI 검증이 필요하며 최신 보안 관행은 RFC 9700을 적용한다."
+  ],
+  "mnemonic": "인인토자",
+  "mnemonicDetail": [
+    "인가 요청",
+    "인가 서버",
+    "토큰 교환",
+    "자원 서버"
+  ],
+  "drawingSteps": [
+    "인가 서버에서 사용자 승인과 코드 발급",
+    "코드 및 PKCE 검증값으로 토큰을 발급",
+    "리소스 서버가 토큰의 대상·범위와 유효성 확인",
+    "일정 앱이 읽기 범위만 승인받아 일정 API를 호출하고 쓰기 요청은 거부된다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "OAuth 2.0",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 9700",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

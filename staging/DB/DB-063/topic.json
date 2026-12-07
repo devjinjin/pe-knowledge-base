@@ -1,0 +1,96 @@
+{
+  "id": "DB-063",
+  "sourceId": "DB-063",
+  "domain": "DB",
+  "title": "데이터 가치 평가",
+  "english": "Data Valuation",
+  "definition": "데이터 활용에서 기대되는 경제적·업무적 가치를 목적과 조건에 맞춰 산정하는 활동.",
+  "sourceDefinition": "데이터 활용에서 기대되는 경제적·업무적 가치를 목적과 조건에 맞춰 산정하는 활동.",
+  "background": "활용 범위 확인",
+  "purpose": "가정과 민감도 기록",
+  "summary": "수익 접근에서는 데이터 활용으로 증가할 매출 또는 절감할 비용의 기여분과 위험을 추정해 현재가치로 비교할 수 있다.",
+  "keywords": [
+    "대상과 권리",
+    "가치 요인",
+    "평가 방법",
+    "결과"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터 가치 평가 구성도",
+      "file": "architecture.svg",
+      "alt": "대상과 권리 ? 가치 요인 / 가치 요인 ? 평가 방법 / 평가 방법 ? 결과 / 따라 해 보는 예: 수익 접근에서는 데이터 활용으로 증가할 매출 또는 절감할 비용의 기여분과 위험을 추정해 현재가치로 비교할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상과 권리",
+      "description": "활용 범위 확인"
+    },
+    {
+      "category": "02",
+      "element": "가치 요인",
+      "description": "품질·대체 가능성·수요"
+    },
+    {
+      "category": "03",
+      "element": "평가 방법",
+      "description": "비용·시장·수익 접근"
+    },
+    {
+      "category": "04",
+      "element": "결과",
+      "description": "가정과 민감도 기록"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "비용 접근",
+        "수익 접근"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "재생산·대체 비용 중심",
+          "데이터가 기여할 미래 편익 중심"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "재생산·대체 비용 중심"
+  ],
+  "limitations": [
+    "사용권과 대체 가능성에 따라 같은 데이터의 평가액도 달라진다."
+  ],
+  "mnemonic": "대가평결",
+  "mnemonicDetail": [
+    "대상과 권리",
+    "가치 요인",
+    "평가 방법",
+    "결과"
+  ],
+  "drawingSteps": [
+    "대상과 권리 ? 가치 요인",
+    "가치 요인 ? 평가 방법",
+    "평가 방법 ? 결과",
+    "수익 접근에서는 데이터 활용으로 증가할 매출 또는 절감할 비용의 기여분과 위험을 추정해 현재가치로 비교할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터 가치 평가",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

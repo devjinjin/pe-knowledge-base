@@ -1,0 +1,97 @@
+{
+  "id": "SEC-026",
+  "sourceId": "SEC-026",
+  "domain": "SEC",
+  "title": "루트킷",
+  "english": "Rootkit",
+  "definition": "시스템의 높은 권한이나 실행 경로를 악용해 악성 활동을 숨기거나 유지하는 도구 유형.",
+  "sourceDefinition": "시스템의 높은 권한이나 실행 경로를 악용해 악성 활동을 숨기거나 유지하는 도구 유형.",
+  "background": "관측 결과 불일치",
+  "purpose": "신뢰 이미지 재구성",
+  "summary": "실행 중인 OS의 결과가 의심스러우면 별도 신뢰 경로에서 로그와 디스크·메모리 증거를 보존해 비교한다.",
+  "keywords": [
+    "의심 징후",
+    "조사",
+    "대응",
+    "복구"
+  ],
+  "diagrams": [
+    {
+      "title": "루트킷 구성도",
+      "file": "architecture.svg",
+      "alt": "의심 징후 ? 조사 / 조사 ? 대응 / 대응 ? 복구 / 복구 후 새 기준선으로 재감시 / 실행 중인 OS의 결과가 의심스러우면 별도 신뢰 경로에서 로그와 디스크·메모리 증거를 보존해 비교한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "의심 징후",
+      "description": "관측 결과 불일치"
+    },
+    {
+      "category": "02",
+      "element": "조사",
+      "description": "신뢰 가능한 외부 증거"
+    },
+    {
+      "category": "03",
+      "element": "대응",
+      "description": "격리·증거 보존"
+    },
+    {
+      "category": "04",
+      "element": "복구",
+      "description": "신뢰 이미지 재구성"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "사용자 영역",
+        "커널·부트 영역"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "응용 수준의 은닉",
+          "더 낮은 계층의 신뢰 훼손 위험"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "응용 수준의 은닉"
+  ],
+  "limitations": [
+    "실행 중 도구의 ‘탐지 없음’은 무결성 보장의 근거가 되지 않는다."
+  ],
+  "mnemonic": "의조대복",
+  "mnemonicDetail": [
+    "의심 징후",
+    "조사",
+    "대응",
+    "복구"
+  ],
+  "drawingSteps": [
+    "의심 징후 ? 조사",
+    "조사 ? 대응",
+    "대응 ? 복구",
+    "복구 후 새 기준선으로 재감시",
+    "실행 중인 OS의 결과가 의심스러우면 별도 신뢰 경로에서 로그와 디스크·메모리 증거를 보존해 비교한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "루트킷",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

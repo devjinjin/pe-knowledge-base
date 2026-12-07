@@ -1,0 +1,97 @@
+{
+  "id": "DB-006",
+  "sourceId": "DB-006",
+  "domain": "DB",
+  "title": "데이터베이스 무결성",
+  "english": "Database Integrity",
+  "definition": "저장 데이터가 정의된 구조·참조·업무 규칙을 일관되게 만족하는 성질.",
+  "sourceDefinition": "저장 데이터가 정의된 구조·참조·업무 규칙을 일관되게 만족하는 성질.",
+  "background": "삽입·수정·삭제",
+  "purpose": "반영 또는 거절",
+  "summary": "고객 번호가 없는 주문은 외래키 제약으로 막고, 수량이 음수인 주문행은 CHECK로 막을 수 있다.",
+  "keywords": [
+    "변경 입력",
+    "개체·도메인",
+    "참조",
+    "판정"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터베이스 무결성 구성도",
+      "file": "architecture.svg",
+      "alt": "변경 입력 ? 개체·도메인 / 변경 입력 ? 참조 / 개체·도메인 ? 판정 / 참조 ? 판정 / 따라 해 보는 예: 고객 번호가 없는 주문은 외래키 제약으로 막고, 수량이 음수인 주문행은 CHECK로 막을 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "변경 입력",
+      "description": "삽입·수정·삭제"
+    },
+    {
+      "category": "02",
+      "element": "개체·도메인",
+      "description": "PK·자료형·CHECK"
+    },
+    {
+      "category": "03",
+      "element": "참조",
+      "description": "FK와 참조 대상 확인"
+    },
+    {
+      "category": "04",
+      "element": "판정",
+      "description": "반영 또는 거절"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "개체 무결성",
+        "참조 무결성"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기본키의 유일성·비NULL",
+          "값이 있는 외래키는 유효한 참조 대상을 가리킴"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기본키의 유일성·비NULL"
+  ],
+  "limitations": [
+    "제약의 NULL·검사 시점과 삭제 정책은 스키마에 명시한다."
+  ],
+  "mnemonic": "변개참판",
+  "mnemonicDetail": [
+    "변경 입력",
+    "개체·도메인",
+    "참조",
+    "판정"
+  ],
+  "drawingSteps": [
+    "변경 입력 ? 개체·도메인",
+    "변경 입력 ? 참조",
+    "개체·도메인 ? 판정",
+    "참조 ? 판정",
+    "고객 번호가 없는 주문은 외래키 제약으로 막고, 수량이 음수인 주문행은 CHECK로 막을 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터베이스 무결성",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

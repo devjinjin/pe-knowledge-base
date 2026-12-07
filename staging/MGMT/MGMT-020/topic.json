@@ -1,0 +1,106 @@
+{
+  "id": "MGMT-020",
+  "sourceId": "MGMT-020",
+  "domain": "MGMT",
+  "title": "PDCA",
+  "english": "Plan–Do–Check–Act",
+  "definition": "목표와 방법을 계획하고 수행한 결과를 검증해 표준화 또는 시정·재실험하는 반복 개선 방식이다.",
+  "sourceDefinition": "목표와 방법을 계획하고 수행한 결과를 검증해 표준화 또는 시정·재실험하는 반복 개선 방식이다.",
+  "background": "목표·기준·검증 방법",
+  "purpose": "표준화 또는 시정",
+  "summary": "처리 지연을 줄이기 위해 파일럿을 시행하고 중앙값과 상위 지연을 비교해 확대 또는 재실험한다.",
+  "keywords": [
+    "Plan",
+    "Do",
+    "Check",
+    "Act"
+  ],
+  "diagrams": [
+    {
+      "title": "PDCA 구성도",
+      "file": "architecture.svg",
+      "alt": "목표 달성과 미달에 따른 개선 분기 / Plan — 목표·판정 기준 정의 → Do — 작은 범위에서 변화 적용 → Check — 실적과 목표를 대조 / 목표 달성: Act: 표준화 — 효과 있는 변경을 확대 / 목표 미달: Act: 시정 — 원인과 실험 조건 수정 / 변경 효과와 남은 문제를 다음 계획에서 재검토 / 계획 수립 때 성공 기준을 정하고 평가 결과는 확대 또는 시정의 근거로 남긴다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "Plan",
+      "description": "목표·기준·검증 방법"
+    },
+    {
+      "category": "02",
+      "element": "Do",
+      "description": "범위를 정해 실행"
+    },
+    {
+      "category": "03",
+      "element": "Check",
+      "description": "기준 대비 효과 확인"
+    },
+    {
+      "category": "04",
+      "element": "Act",
+      "description": "표준화 또는 시정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Check",
+        "Act"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "실적과 기준의 차이 판단",
+          "판단에 따라 변경·표준화"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "실적과 기준의 차이 판단"
+  ],
+  "limitations": [
+    "측정 방법과 성공 기준을 계획 단계에 정하고 외생 변수를 함께 검토한다."
+  ],
+  "mnemonic": "PDCA",
+  "mnemonicDetail": [
+    "Plan",
+    "Do",
+    "Check",
+    "Act"
+  ],
+  "drawingSteps": [
+    "목표 달성과 미달에 따른 개선 분기",
+    "Plan — 목표·판정 기준 정의 → Do — 작은 범위에서 변화 적용 → Check — 실적과 목표를 대조",
+    "목표 달성: Act: 표준화 — 효과 있는 변경을 확대",
+    "목표 미달: Act: 시정 — 원인과 실험 조건 수정",
+    "변경 효과와 남은 문제를 다음 계획에서 재검토",
+    "계획 수립 때 성공 기준을 정하고 평가 결과는 확대 또는 시정의 근거로 남긴다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "PDCA",
+      "type": "user-request"
+    },
+    {
+      "title": "ASQ — PDCA Cycle",
+      "url": "https://asq.org/quality-resources/pdca-cycle",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: ASQ — PDCA Cycle. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 20
+}

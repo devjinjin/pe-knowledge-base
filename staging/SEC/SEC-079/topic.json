@@ -1,0 +1,103 @@
+{
+  "id": "SEC-079",
+  "sourceId": "SEC-079",
+  "domain": "SEC",
+  "title": "ISO/IEC 27018:2025",
+  "english": "Protection of PII in Public Clouds",
+  "definition": "공용 클라우드에서 PII 처리자 역할을 맡는 제공자의 개인정보 보호 통제 적용을 안내한다.",
+  "sourceDefinition": "공용 클라우드에서 PII 처리자 역할을 맡는 제공자의 개인정보 보호 통제 적용을 안내한다.",
+  "background": "처리 목적과 역할 명시",
+  "purpose": "반환·삭제 증거 확인",
+  "summary": "SaaS 공급사는 고객 지시에 따라 계약이 종료된 개인정보의 반환과 삭제 절차를 운영한다.",
+  "keywords": [
+    "계약",
+    "운영",
+    "지원",
+    "종료"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC 27018:2025 구성도",
+      "file": "architecture.svg",
+      "alt": "계약 ? 운영 / 운영 ? 지원 / 지원 ? 종료 / 적용 예시: SaaS 공급사는 고객 지시에 따라 계약이 종료된 개인정보의 반환과 삭제 절차를 운영한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "계약",
+      "description": "처리 목적과 역할 명시"
+    },
+    {
+      "category": "02",
+      "element": "운영",
+      "description": "목적·접근·온전성 통제"
+    },
+    {
+      "category": "03",
+      "element": "지원",
+      "description": "고객의 권리·사고 대응 지원"
+    },
+    {
+      "category": "04",
+      "element": "종료",
+      "description": "반환·삭제 증거 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "27018",
+        "27701"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "공용 클라우드 PII 처리 통제",
+          "조직 개인정보 관리체계 요구사항"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "공용 클라우드 PII 처리 통제"
+  ],
+  "limitations": [
+    "국외 이전과 하위 처리자 의무는 계약, 처리 위치와 적용 법을 검토한다."
+  ],
+  "mnemonic": "계운지종",
+  "mnemonicDetail": [
+    "계약",
+    "운영",
+    "지원",
+    "종료"
+  ],
+  "drawingSteps": [
+    "계약 ? 운영",
+    "운영 ? 지원",
+    "지원 ? 종료",
+    "SaaS 공급사는 고객 지시에 따라 계약이 종료된 개인정보의 반환과 삭제 절차를 운영한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "ISO/IEC 27018:2025",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO/IEC 27018",
+      "url": "https://www.iso.org/standard/27018",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

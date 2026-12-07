@@ -1,0 +1,125 @@
+{
+  "id": "MGMT-014",
+  "sourceId": "MGMT-014",
+  "domain": "MGMT",
+  "title": "ISO/IEC 38500:2024",
+  "english": "Governance of IT for the Organization",
+  "definition": "ISO/IEC 38500:2024 제3판은 조직 통치기구와 지원자가 현재와 미래의 IT 이용을 효과적이고 책임 있게 통치하도록 원칙과 모델을 제시한다.",
+  "sourceDefinition": "ISO/IEC 38500:2024 제3판은 조직 통치기구와 지원자가 현재와 미래의 IT 이용을 효과적이고 책임 있게 통치하도록 원칙과 모델을 제시한다.",
+  "background": "조직 목적과 이해관계자 요구",
+  "purpose": "IT 이용 결과와 책임 확인",
+  "summary": "통치기구는 AI 도입 제안을 검토해 허용 범위와 위험 허용도를 정하고 실제 효과와 영향이 기준에 맞는지 감독한다.",
+  "keywords": [
+    "입력",
+    "평가·지시",
+    "관리",
+    "감독"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO/IEC 38500:2024 구성도",
+      "file": "architecture.svg",
+      "alt": "ISO 38500:2024 통치와 관리 간 방향 및 증거 / 통치기구: 이해관계자 참여 — 기대와 영향 청취 → 평가·지시 — 목적·가치·위험에 맞춰 판단 → 감독 — 성과·책무 확인, 필요시 조정 / 관리 조직: 관리 계획 — 정책과 자원·성과지표 연결 → 실행 — IT의 구축·운영·개선 → 보고 — 기회·위험과 성과 증거 / 방향은 아래로, 성과 증거는 위로 / ISO 37000의 11개 원칙 채택과 이해관계자 참여 추가를 개정 해설에서 확인했다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "조직 목적과 이해관계자 요구"
+    },
+    {
+      "category": "02",
+      "element": "평가·지시",
+      "description": "기회·위험과 방향 설정"
+    },
+    {
+      "category": "03",
+      "element": "관리",
+      "description": "지시에 맞춘 실행과 보고"
+    },
+    {
+      "category": "04",
+      "element": "감독",
+      "description": "IT 이용 결과와 책임 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "2024판",
+        "2015판"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "조직 거버넌스와 IT 관리 관계를 갱신",
+          "이전 모델과 원칙을 제시"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "조직 거버넌스와 IT 관리 관계를 갱신"
+  ],
+  "limitations": [
+    "학습 자료의 개정 이전 용어를 최신판의 원칙과 일대일 대응시켜 인용하지 않는다."
+  ],
+  "mnemonic": "입평관감",
+  "mnemonicDetail": [
+    "입력",
+    "평가·지시",
+    "관리",
+    "감독"
+  ],
+  "drawingSteps": [
+    "ISO 38500:2024 통치와 관리 간 방향 및 증거",
+    "통치기구: 이해관계자 참여 — 기대와 영향 청취 → 평가·지시 — 목적·가치·위험에 맞춰 판단 → 감독 — 성과·책무 확인, 필요시 조정",
+    "관리 조직: 관리 계획 — 정책과 자원·성과지표 연결 → 실행 — IT의 구축·운영·개선 → 보고 — 기회·위험과 성과 증거",
+    "방향은 아래로, 성과 증거는 위로",
+    "ISO 37000의 11개 원칙 채택과 이해관계자 참여 추가를 개정 해설에서 확인했다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "ISO/IEC 38500:2024",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO/IEC 38500:2024",
+      "url": "https://www.iso.org/standard/81684.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "ISO/IEC JTC 1/SC 40 개정 비교",
+      "url": "https://committee.iso.org/sites/jtc1sc40/home/projects/wg-1/published-wg1/content-left-area/isoiec-sc-40-wg-1-develops-the-s/white-paper-on-the-differences-b.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "ISO 37000 — 11개 거버넌스 원칙",
+      "url": "https://committee.iso.org/ISO_37000_Governance",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "IT 거버넌스",
+    "IT-Compliance"
+  ],
+  "relatedSourceIds": [
+    "MGMT-013",
+    "MGMT-015"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "ISO 공식 카탈로그에서 제3판과 적용 범위를, JTC 1/SC 40 해설에서 원칙 6개에서 11개로의 확대 및 이해관계자 참여 추가를 확인했다.",
+    "구성도 참고 자료: ISO/IEC JTC 1/SC 40 — 38500 개정 비교 / ISO 37000 — 11개 거버넌스 원칙. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 14
+}

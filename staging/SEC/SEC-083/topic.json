@@ -1,0 +1,97 @@
+{
+  "id": "SEC-083",
+  "sourceId": "SEC-083",
+  "domain": "SEC",
+  "title": "지속적인 위협 노출 관리(CTEM)",
+  "english": "Continuous Threat Exposure Management",
+  "definition": "업무 위험 관점에서 노출을 반복적으로 식별·우선순위화·검증하고 개선을 실행하는 운영 프로그램이다.",
+  "sourceDefinition": "업무 위험 관점에서 노출을 반복적으로 식별·우선순위화·검증하고 개선을 실행하는 운영 프로그램이다.",
+  "background": "핵심 업무와 자산 설정",
+  "purpose": "책임자 조치와 재평가",
+  "summary": "핵심 고객 서비스의 노출을 발견하고 방어 통제 증거를 대조한 뒤 조치 담당자와 기한을 정한다.",
+  "keywords": [
+    "범위",
+    "발견",
+    "우선·검증",
+    "실행"
+  ],
+  "diagrams": [
+    {
+      "title": "지속적인 위협 노출 관리(CTEM) 구성도",
+      "file": "architecture.svg",
+      "alt": "범위 ? 발견 / 발견 ? 우선·검증 / 우선·검증 ? 실행 / 적용 예시: 핵심 고객 서비스의 노출을 발견하고 방어 통제 증거를 대조한 뒤 조치 담당자와 기한을 정한다. / 개선 검증 후 다음 범위 재설정"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "범위",
+      "description": "핵심 업무와 자산 설정"
+    },
+    {
+      "category": "02",
+      "element": "발견",
+      "description": "자산·노출 관계 파악"
+    },
+    {
+      "category": "03",
+      "element": "우선·검증",
+      "description": "위험순위와 통제 확인"
+    },
+    {
+      "category": "04",
+      "element": "실행",
+      "description": "책임자 조치와 재평가"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "ASM",
+        "CTEM"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "표면과 노출 파악",
+          "범위부터 조치 실행까지 관리"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "표면과 노출 파악"
+  ],
+  "limitations": [
+    "기한과 책임자가 연결되지 않으면 노출 목록이 쌓여도 위험이 줄지 않는다."
+  ],
+  "mnemonic": "범발우실",
+  "mnemonicDetail": [
+    "범위",
+    "발견",
+    "우선·검증",
+    "실행"
+  ],
+  "drawingSteps": [
+    "범위 ? 발견",
+    "발견 ? 우선·검증",
+    "우선·검증 ? 실행",
+    "개선 검증 후 다음 범위 재설정",
+    "핵심 고객 서비스의 노출을 발견하고 방어 통제 증거를 대조한 뒤 조치 담당자와 기한을 정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "지속적인 위협 노출 관리(CTEM)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

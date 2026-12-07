@@ -1,0 +1,96 @@
+{
+  "id": "SEC-025",
+  "sourceId": "SEC-025",
+  "domain": "SEC",
+  "title": "RaaS",
+  "english": "Ransomware as a Service",
+  "definition": "랜섬웨어 제작·관리와 실제 침해 활동의 역할을 나눠 운영되는 범죄 생태계.",
+  "sourceDefinition": "랜섬웨어 제작·관리와 실제 침해 활동의 역할을 나눠 운영되는 범죄 생태계.",
+  "background": "운영자와 제휴 공격자",
+  "purpose": "검증된 백업·보고",
+  "summary": "계정 악용과 대량 파일 변경을 함께 조사한 뒤 감염 단말을 격리하고 불변 백업으로 복원 가능성을 시험한다.",
+  "keywords": [
+    "위협 모델",
+    "검증",
+    "격리",
+    "복구"
+  ],
+  "diagrams": [
+    {
+      "title": "RaaS 구성도",
+      "file": "architecture.svg",
+      "alt": "위협 모델 ? 검증 / 검증 ? 격리 / 격리 ? 복구 / 적용 예시: 계정 악용과 대량 파일 변경을 함께 조사한 뒤 감염 단말을 격리하고 불변 백업으로 복원 가능성을 시험한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "위협 모델",
+      "description": "운영자와 제휴 공격자"
+    },
+    {
+      "category": "02",
+      "element": "검증",
+      "description": "침해·암호화·유출 증거"
+    },
+    {
+      "category": "03",
+      "element": "격리",
+      "description": "확산 차단·권한 회수"
+    },
+    {
+      "category": "04",
+      "element": "복구",
+      "description": "검증된 백업·보고"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "일반 랜섬웨어",
+        "RaaS"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "파일 암호화 등 피해 유형",
+          "여러 행위자가 역할을 나누는 공급 모델"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "파일 암호화 등 피해 유형"
+  ],
+  "limitations": [
+    "복구뿐 아니라 유출 여부와 관련 신고 의무도 별도로 판단한다."
+  ],
+  "mnemonic": "위검격복",
+  "mnemonicDetail": [
+    "위협 모델",
+    "검증",
+    "격리",
+    "복구"
+  ],
+  "drawingSteps": [
+    "위협 모델 ? 검증",
+    "검증 ? 격리",
+    "격리 ? 복구",
+    "계정 악용과 대량 파일 변경을 함께 조사한 뒤 감염 단말을 격리하고 불변 백업으로 복원 가능성을 시험한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "RaaS",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

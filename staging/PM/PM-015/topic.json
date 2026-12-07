@@ -1,0 +1,98 @@
+{
+  "id": "PM-015",
+  "sourceId": "PM-015",
+  "domain": "PM",
+  "title": "RACI 매트릭스",
+  "english": "Responsible Accountable Consulted Informed Matrix",
+  "definition": "작업별 실행 책임, 최종 책임, 협의 및 통보 대상을 연결하는 책임배정표다.",
+  "sourceDefinition": "작업별 실행 책임, 최종 책임, 협의 및 통보 대상을 연결하는 책임배정표다.",
+  "background": "의사결정·산출물 나열",
+  "purpose": "공백과 책임 충돌 점검",
+  "summary": "릴리스 작업에 개발팀 R, 출시 승인자 A, 보안 담당 C, 운영지원 I를 지정한다.",
+  "keywords": [
+    "작업",
+    "책임",
+    "소통",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "RACI 매트릭스 구성도",
+      "file": "architecture.svg",
+      "alt": "산출물과 의사결정을 행으로, 조직·역할을 열로 배치한다. / 실행 담당 R과 최종 책임 A를 먼저 정한다. / C와 I를 구분하고 책임 공백을 확인한다. / 릴리스 작업에 개발팀 R, 출시 승인자 A, 보안 담당 C, 운영지원 I를 지정한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "작업",
+      "description": "의사결정·산출물 나열"
+    },
+    {
+      "category": "02",
+      "element": "책임",
+      "description": "실행 R과 최종 A 배정"
+    },
+    {
+      "category": "03",
+      "element": "소통",
+      "description": "협의 C와 통보 I 배정"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "공백과 책임 충돌 점검"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "R",
+        "A"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "작업 수행 담당",
+          "결과에 대한 최종 책임"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "작업 수행 담당"
+  ],
+  "limitations": [
+    "매트릭스의 일반적 작성 관행은 작업 하나에 최종 책임자 하나를 두는 것이다."
+  ],
+  "mnemonic": "작책소검",
+  "mnemonicDetail": [
+    "작업",
+    "책임",
+    "소통",
+    "검증"
+  ],
+  "drawingSteps": [
+    "산출물과 의사결정을 행으로, 조직·역할을 열로 배치한다.",
+    "실행 담당 R과 최종 책임 A를 먼저 정한다.",
+    "C와 I를 구분하고 책임 공백을 확인한다.",
+    "릴리스 작업에 개발팀 R, 출시 승인자 A, 보안 담당 C, 운영지원 I를 지정한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "RACI 매트릭스",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 15
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SEC-021",
+  "sourceId": "SEC-021",
+  "domain": "SEC",
+  "title": "드라이브 바이 다운로드",
+  "english": "Drive-by Download",
+  "definition": "웹 콘텐츠를 열람하는 과정에서 의도하지 않은 파일 다운로드나 악성 코드 감염으로 이어지는 위협.",
+  "sourceDefinition": "웹 콘텐츠를 열람하는 과정에서 의도하지 않은 파일 다운로드나 악성 코드 감염으로 이어지는 위협.",
+  "background": "콘텐츠 로딩",
+  "purpose": "실행 이력과 범위 확인",
+  "summary": "사용자가 평소와 같은 사이트를 방문했더라도 삽입된 외부 콘텐츠에 의해 위험이 생길 수 있다. 브라우저·확장 업데이트와 다운로드 통제를 적용한다.",
+  "keywords": [
+    "웹 접근",
+    "노출 지점",
+    "차단",
+    "대응"
+  ],
+  "diagrams": [
+    {
+      "title": "드라이브 바이 다운로드 구성도",
+      "file": "architecture.svg",
+      "alt": "웹 접근 ? 노출 지점 / 노출 지점 ? 차단 / 차단 ? 대응 / 적용 예시: 사용자가 평소와 같은 사이트를 방문했더라도 삽입된 외부 콘텐츠에 의해 위험이 생길 수 있다. 브라우저·확장 업데이트와 다운로드 통제를 적용한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "웹 접근",
+      "description": "콘텐츠 로딩"
+    },
+    {
+      "category": "02",
+      "element": "노출 지점",
+      "description": "브라우저·확장·문서"
+    },
+    {
+      "category": "03",
+      "element": "차단",
+      "description": "패치·격리·다운로드 정책"
+    },
+    {
+      "category": "04",
+      "element": "대응",
+      "description": "실행 이력과 범위 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "드라이브 바이",
+        "첨부물 피싱"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "일반 열람 과정에서 노출",
+          "받은 파일 열기 등 업무 동작을 노림"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "일반 열람 과정에서 노출"
+  ],
+  "limitations": [
+    "다운로드 차단 기록과 실제 실행 증거는 따로 확인한다."
+  ],
+  "mnemonic": "웹노차대",
+  "mnemonicDetail": [
+    "웹 접근",
+    "노출 지점",
+    "차단",
+    "대응"
+  ],
+  "drawingSteps": [
+    "웹 접근 ? 노출 지점",
+    "노출 지점 ? 차단",
+    "차단 ? 대응",
+    "사용자가 평소와 같은 사이트를 방문했더라도 삽입된 외부 콘텐츠에 의해 위험이 생길 수 있다. 브라우저·확장 업데이트와 다운로드 통제를 적용한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "드라이브 바이 다운로드",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

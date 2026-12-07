@@ -1,0 +1,104 @@
+{
+  "id": "MGMT-037",
+  "sourceId": "MGMT-037",
+  "domain": "MGMT",
+  "title": "디자인 씽킹",
+  "english": "Design Thinking",
+  "definition": "사용자의 맥락을 조사하고 문제를 정의한 뒤 아이디어·시제품·시험을 반복해 가치 있는 해결책을 탐색한다.",
+  "sourceDefinition": "사용자의 맥락을 조사하고 문제를 정의한 뒤 아이디어·시제품·시험을 반복해 가치 있는 해결책을 탐색한다.",
+  "background": "사용자 관찰과 문제화",
+  "purpose": "사용자 반응과 가정 검증",
+  "summary": "민원 이용자의 중단 지점을 관찰해 문제를 재정의하고 서류 제출 시제품을 시험한다.",
+  "keywords": [
+    "공감·정의",
+    "발상",
+    "시제품",
+    "시험"
+  ],
+  "diagrams": [
+    {
+      "title": "디자인 씽킹 구성도",
+      "file": "architecture.svg",
+      "alt": "사용자 관찰에서 시험까지 반복하는 설계 / 공감 — 사용자 행동과 맥락 관찰 → 정의 — 검증할 문제와 요구 도출 → 발상 — 해법을 발산하고 선택 → 시제품 — 시험 가능한 형태로 구현 → 시험 — 사용자 결과를 관찰 / 시험 결과에 따라 문제 정의·발상·시제품 단계로 돌아갈 수 있음 / 모드는 반복하거나 겹칠 수 있으며, 실제 제약과 제외된 사용자 집단도 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "공감·정의",
+      "description": "사용자 관찰과 문제화"
+    },
+    {
+      "category": "02",
+      "element": "발상",
+      "description": "해결 대안을 폭넓게 제시"
+    },
+    {
+      "category": "03",
+      "element": "시제품",
+      "description": "저비용으로 가설 표현"
+    },
+    {
+      "category": "04",
+      "element": "시험",
+      "description": "사용자 반응과 가정 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "발산",
+        "수렴"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "가능한 해석과 대안 확대",
+          "근거에 따라 문제와 해법 선택"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "가능한 해석과 대안 확대"
+  ],
+  "limitations": [
+    "대상 집단 대표성과 접근성을 확인하고 필요하면 문제 정의 단계로 되돌린다."
+  ],
+  "mnemonic": "공발시시",
+  "mnemonicDetail": [
+    "공감·정의",
+    "발상",
+    "시제품",
+    "시험"
+  ],
+  "drawingSteps": [
+    "사용자 관찰에서 시험까지 반복하는 설계",
+    "공감 — 사용자 행동과 맥락 관찰 → 정의 — 검증할 문제와 요구 도출 → 발상 — 해법을 발산하고 선택 → 시제품 — 시험 가능한 형태로 구현 → 시험 — 사용자 결과를 관찰",
+    "시험 결과에 따라 문제 정의·발상·시제품 단계로 돌아갈 수 있음",
+    "모드는 반복하거나 겹칠 수 있으며, 실제 제약과 제외된 사용자 집단도 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "디자인 씽킹",
+      "type": "user-request"
+    },
+    {
+      "title": "Stanford d.school — Design Thinking Bootleg",
+      "url": "https://dschool.stanford.edu/tools/design-thinking-bootleg",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: Stanford d.school — Design Thinking Bootleg. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 37
+}

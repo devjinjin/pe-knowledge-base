@@ -1,0 +1,96 @@
+{
+  "id": "SEC-018",
+  "sourceId": "SEC-018",
+  "domain": "SEC",
+  "title": "스푸핑",
+  "english": "Spoofing",
+  "definition": "출발지 주소나 도메인, 사용자 등의 신원을 실제와 다르게 표시해 신뢰를 오용하는 위협.",
+  "sourceDefinition": "출발지 주소나 도메인, 사용자 등의 신원을 실제와 다르게 표시해 신뢰를 오용하는 위협.",
+  "background": "주소·도메인·계정",
+  "purpose": "정책에 따라 통과",
+  "summary": "메일의 표시 이름이 익숙해도 발신 도메인 정렬과 인증 결과, 업무 요청 채널을 별도로 확인한다.",
+  "keywords": [
+    "신원 주장",
+    "검증",
+    "불일치",
+    "허용"
+  ],
+  "diagrams": [
+    {
+      "title": "스푸핑 구성도",
+      "file": "architecture.svg",
+      "alt": "신원 주장 ? 검증 / 검증 ? 불일치 (증거 불일치) / 검증 ? 허용 (검증 통과) / 메일의 표시 이름이 익숙해도 발신 도메인 정렬과 인증 결과, 업무 요청 채널을 별도로 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "신원 주장",
+      "description": "주소·도메인·계정"
+    },
+    {
+      "category": "02",
+      "element": "검증",
+      "description": "인증 증거와 경로 확인"
+    },
+    {
+      "category": "03",
+      "element": "불일치",
+      "description": "격리·추가 확인"
+    },
+    {
+      "category": "04",
+      "element": "허용",
+      "description": "정책에 따라 통과"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "스푸핑",
+        "스니핑"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "식별 정보를 위장",
+          "통신을 관측"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "식별 정보를 위장"
+  ],
+  "limitations": [
+    "표시 정보는 인증 근거가 아니다. 여러 계층의 검증이 필요하다."
+  ],
+  "mnemonic": "신검불허",
+  "mnemonicDetail": [
+    "신원 주장",
+    "검증",
+    "불일치",
+    "허용"
+  ],
+  "drawingSteps": [
+    "신원 주장 ? 검증",
+    "검증 ? 불일치 (증거 불일치)",
+    "검증 ? 허용 (검증 통과)",
+    "메일의 표시 이름이 익숙해도 발신 도메인 정렬과 인증 결과, 업무 요청 채널을 별도로 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "스푸핑",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

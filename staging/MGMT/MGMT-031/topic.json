@@ -1,0 +1,131 @@
+{
+  "id": "MGMT-031",
+  "sourceId": "MGMT-031",
+  "domain": "MGMT",
+  "title": "정보화 투자관리 가이드",
+  "english": "Korean Public IT Investment Management Guide",
+  "definition": "기획예산처와 NIA의 정보화 투자관리 가이드는 공공 정보화 투자 유형·규모에 따른 계획, 산출물 검토 및 예산 산정 절차를 안내한다.",
+  "sourceDefinition": "기획예산처와 NIA의 정보화 투자관리 가이드는 공공 정보화 투자 유형·규모에 따른 계획, 산출물 검토 및 예산 산정 절차를 안내한다.",
+  "background": "구축·운영·이용 유형 확인",
+  "purpose": "예산·집행 과정과 연계",
+  "summary": "사업 담당자는 구축과 클라우드 이용을 구분해 필요한 계획 경로와 비용 산정 근거를 확인한다.",
+  "keywords": [
+    "분류",
+    "계획",
+    "검토",
+    "반영"
+  ],
+  "diagrams": [
+    {
+      "title": "정보화 투자관리 가이드 구성도",
+      "file": "architecture.svg",
+      "alt": "투자 유형을 구별해 계획과 예산 검토에 연결 / 공공 투자 분류 → 구축 투자 / 운영·이용 투자 / 구축 투자와 운영·이용 투자 → 자료 검토 → 예산 반영 / 공공 투자 분류 — 구축·운영·이용 여부 확인 / 구축 투자 — 규모별 계획·수립 경로 / 운영·이용 투자 — 유지관리·디지털서비스 등 산정 / 자료 검토 — 사업 유형별 산출물·근거 / 예산 반영 — 편성·집행 지침과 대조 / NIA 제1판 및 2026.11 개정판 배포 기록을 참고하고 적용 시점의 지침을 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "분류",
+      "description": "구축·운영·이용 유형 확인"
+    },
+    {
+      "category": "02",
+      "element": "계획",
+      "description": "규모별 계획서 준비"
+    },
+    {
+      "category": "03",
+      "element": "검토",
+      "description": "산출물·예산 근거 대조"
+    },
+    {
+      "category": "04",
+      "element": "반영",
+      "description": "예산·집행 과정과 연계"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "제1판 배포",
+        "제1판 개정판"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "2026년 5월 공지",
+          "2026년 11월 2일 공지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "2026년 5월 공지"
+  ],
+  "limitations": [
+    "NIA가 공개한 본판과 개정판 공지를 구분하고, 사업 적용 기준은 해당 시점 예산 편성·집행 지침과 대조한다."
+  ],
+  "mnemonic": "분계검반",
+  "mnemonicDetail": [
+    "분류",
+    "계획",
+    "검토",
+    "반영"
+  ],
+  "drawingSteps": [
+    "투자 유형을 구별해 계획과 예산 검토에 연결",
+    "공공 투자 분류 → 구축 투자 / 운영·이용 투자",
+    "구축 투자와 운영·이용 투자 → 자료 검토 → 예산 반영",
+    "공공 투자 분류 — 구축·운영·이용 여부 확인",
+    "구축 투자 — 규모별 계획·수립 경로",
+    "운영·이용 투자 — 유지관리·디지털서비스 등 산정",
+    "자료 검토 — 사업 유형별 산출물·근거",
+    "예산 반영 — 편성·집행 지침과 대조",
+    "NIA 제1판 및 2026.11 개정판 배포 기록을 참고하고 적용 시점의 지침을 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "정보화 투자관리 가이드",
+      "type": "user-request"
+    },
+    {
+      "title": "NIA 정보화 투자관리 자료",
+      "url": "https://nia.or.kr/site/nia_kor/ex/bbs/ListBusiness.do?businessMnCd=23000200",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "NIA 정보화 투자관리 가이드 제1판",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=29431&cbIdx=99835",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "ISP 및 ISMP 수립 공통가이드",
+    "ISP",
+    "ISMP",
+    "정보시스템 하드웨어 규모산정 지침",
+    "IT 투자성과 평가",
+    "기술 가치 평가"
+  ],
+  "relatedSourceIds": [
+    "MGMT-023",
+    "MGMT-024",
+    "MGMT-025",
+    "MGMT-026",
+    "MGMT-029",
+    "MGMT-030"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "NIA 공식 목록에서 2026년 5월 제1판과 11월 2일 개정판 배포 일자를 확인했다. 개정판의 세부 변경표 대조는 후속 과제다.",
+    "구성도 참고 자료: NIA 정보화 투자관리 가이드 공지 / NIA 정보화 투자관리 가이드 제1판. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 31
+}

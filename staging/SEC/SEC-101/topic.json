@@ -1,0 +1,110 @@
+{
+  "id": "SEC-101",
+  "sourceId": "SEC-101",
+  "domain": "SEC",
+  "title": "국가망 보안체계(N2SF)",
+  "english": "National Network Security Framework",
+  "definition": "공공 업무정보를 기밀·민감·공개로 분류하고 업무 도메인과 정보서비스에 등급별 통제를 적용하는 국내 체계다.",
+  "sourceDefinition": "공공 업무정보를 기밀·민감·공개로 분류하고 업무 도메인과 정보서비스에 등급별 통제를 적용하는 국내 체계다.",
+  "background": "기능과 정보 흐름 파악",
+  "purpose": "등급 간 교환 조건 확인",
+  "summary": "공개 정보와 민감 자료를 연결할 경우 결합 결과의 영향도를 평가하고 도메인 간 연결 조건을 검토한다.",
+  "keywords": [
+    "업무 식별",
+    "등급",
+    "도메인",
+    "연계 검증"
+  ],
+  "diagrams": [
+    {
+      "title": "국가망 보안체계(N2SF) 구성도",
+      "file": "architecture.svg",
+      "alt": "업무 식별 ? 등급 / 등급 ? 도메인 / 도메인 ? 연계 검증 / 적용 예시: 공개 정보와 민감 자료를 연결할 경우 결합 결과의 영향도를 평가하고 도메인 간 연결 조건을 검토한다. / 연계 위험 시 등급과 통제 재검토"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "업무 식별",
+      "description": "기능과 정보 흐름 파악"
+    },
+    {
+      "category": "02",
+      "element": "등급",
+      "description": "기밀·민감·공개 분류"
+    },
+    {
+      "category": "03",
+      "element": "도메인",
+      "description": "등급별 배치·통제 설계"
+    },
+    {
+      "category": "04",
+      "element": "연계 검증",
+      "description": "등급 간 교환 조건 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "정보 등급",
+        "도메인 등급"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "처리 대상 보호 요구",
+          "배치와 통신 통제 기준"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "처리 대상 보호 요구"
+  ],
+  "limitations": [
+    "기관 업무 특성과 현행 국가 정보보안 지침 및 보안성 검토 요건을 함께 확인한다."
+  ],
+  "mnemonic": "업등도연",
+  "mnemonicDetail": [
+    "업무 식별",
+    "등급",
+    "도메인",
+    "연계 검증"
+  ],
+  "drawingSteps": [
+    "업무 식별 ? 등급",
+    "등급 ? 도메인",
+    "도메인 ? 연계 검증",
+    "연계 위험 시 등급과 통제 재검토",
+    "공개 정보와 민감 자료를 연결할 경우 결합 결과의 영향도를 평가하고 도메인 간 연결 조건을 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "국가망 보안체계(N2SF)",
+      "type": "user-request"
+    },
+    {
+      "title": "국가정보원 국가 정보보안 기본지침",
+      "url": "https://www.ncsc.go.kr/template/resources/file/nis_guide_lines_2023_1_31.pdf#page=58",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "국가망 보안체계 가이드라인 v1.0",
+      "url": "https://mnuk2.mokpo.ac.kr/bbs/mnusecu/1544/250575/download.do",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

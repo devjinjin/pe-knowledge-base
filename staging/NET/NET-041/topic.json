@@ -1,0 +1,112 @@
+{
+  "id": "NET-041",
+  "sourceId": "NET-041",
+  "domain": "NET",
+  "title": "Hyper-AI 네트워크",
+  "english": "Korean Hyper AI Network Strategy",
+  "definition": "국내 Hyper AI네트워크 전략은 AI 시대의 초지능·초성능 네트워크 구축과 6G·AI 네트워크 산업 경쟁력 강화를 추진한다.",
+  "sourceDefinition": "국내 Hyper AI네트워크 전략은 AI 시대의 초지능·초성능 네트워크 구축과 6G·AI 네트워크 산업 경쟁력 강화를 추진한다.",
+  "background": "AI·피지컬 AI 서비스 요구",
+  "purpose": "실증·표준·생태계 연계",
+  "summary": "실시간 로봇 서비스를 지원하는 기지국 연산과 연결 인프라를 실증하고 지연과 운영비를 함께 평가한다.",
+  "keywords": [
+    "수요",
+    "인프라",
+    "지능화",
+    "산업화"
+  ],
+  "diagrams": [
+    {
+      "title": "Hyper-AI 네트워크 구성도",
+      "file": "architecture.svg",
+      "alt": "수요 ? 인프라 / 수요 ? 지능화 / 인프라 ? 산업화 / 지능화 ? 산업화 / 적용 예시: 실시간 로봇 서비스를 지원하는 기지국 연산과 연결 인프라를 실증하고 지연과 운영비를 함께 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "수요",
+      "description": "AI·피지컬 AI 서비스 요구"
+    },
+    {
+      "category": "02",
+      "element": "인프라",
+      "description": "초성능 연결과 연산 기반"
+    },
+    {
+      "category": "03",
+      "element": "지능화",
+      "description": "AI-RAN·운영 자동화"
+    },
+    {
+      "category": "04",
+      "element": "산업화",
+      "description": "실증·표준·생태계 연계"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "AI for Network",
+        "Network for AI"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "AI로 망 운영 최적화",
+          "망과 연산으로 AI 지원"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "AI로 망 운영 최적화"
+  ],
+  "limitations": [
+    "정책의 추진 목표와 실증 결과, 기술 규격을 구분하고 사업별 추진 일정을 확인한다."
+  ],
+  "mnemonic": "수인지산",
+  "mnemonicDetail": [
+    "수요",
+    "인프라",
+    "지능화",
+    "산업화"
+  ],
+  "drawingSteps": [
+    "수요 ? 인프라",
+    "수요 ? 지능화",
+    "인프라 ? 산업화",
+    "지능화 ? 산업화",
+    "실시간 로봇 서비스를 지원하는 기지국 연산과 연결 인프라를 실증하고 지연과 운영비를 함께 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "Hyper-AI 네트워크",
+      "type": "user-request"
+    },
+    {
+      "title": "NIA Hyper AI 네트워크 추진사업",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=29651&cbIdx=90549",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "Hyper AI네트워크 전략 발표 요약",
+      "url": "https://itskorea.kr/boardDetail.do?idx=20207&searchText=&searchType=&type=8",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 41
+}

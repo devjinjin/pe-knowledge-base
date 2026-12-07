@@ -1,0 +1,96 @@
+{
+  "id": "SEC-048",
+  "sourceId": "SEC-048",
+  "domain": "SEC",
+  "title": "이중 서명",
+  "english": "Dual Signature in SET",
+  "definition": "SET에서 주문 정보와 결제 정보의 연결을 서명으로 입증하면서 각각의 수신자에게 필요한 부분만 공개하는 방식.",
+  "sourceDefinition": "SET에서 주문 정보와 결제 정보의 연결을 서명으로 입증하면서 각각의 수신자에게 필요한 부분만 공개하는 방식.",
+  "background": "별도 해시 계산",
+  "purpose": "결제 본문을 확인",
+  "summary": "판매자에게는 주문 정보와 결제 정보의 해시를 제공하고, 결제기관에는 결제 정보와 주문 정보의 해시를 제공해 동일 거래를 확인한다.",
+  "keywords": [
+    "주문·결제",
+    "연결 서명",
+    "판매자",
+    "결제기관"
+  ],
+  "diagrams": [
+    {
+      "title": "이중 서명 구성도",
+      "file": "architecture.svg",
+      "alt": "주문·결제 ? 연결 서명 / 연결 서명 ? 판매자 / 연결 서명 ? 결제기관 / 적용 예시: 판매자에게는 주문 정보와 결제 정보의 해시를 제공하고, 결제기관에는 결제 정보와 주문 정보의 해시를 제공해 동일 거래를 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "주문·결제",
+      "description": "별도 해시 계산"
+    },
+    {
+      "category": "02",
+      "element": "연결 서명",
+      "description": "두 해시를 묶어 서명"
+    },
+    {
+      "category": "03",
+      "element": "판매자",
+      "description": "주문 본문을 확인"
+    },
+    {
+      "category": "04",
+      "element": "결제기관",
+      "description": "결제 본문을 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "이중 서명",
+        "다중서명"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "서로 다른 정보에 대한 하나의 연결 서명",
+          "여러 서명자의 승인 결합"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "서로 다른 정보에 대한 하나의 연결 서명"
+  ],
+  "limitations": [
+    "SET의 역사적 설계를 설명하는 개념이며 현대 결제의 필수 절차라는 뜻은 아니다."
+  ],
+  "mnemonic": "주연판결",
+  "mnemonicDetail": [
+    "주문·결제",
+    "연결 서명",
+    "판매자",
+    "결제기관"
+  ],
+  "drawingSteps": [
+    "주문·결제 ? 연결 서명",
+    "연결 서명 ? 판매자",
+    "연결 서명 ? 결제기관",
+    "판매자에게는 주문 정보와 결제 정보의 해시를 제공하고, 결제기관에는 결제 정보와 주문 정보의 해시를 제공해 동일 거래를 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "이중 서명",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

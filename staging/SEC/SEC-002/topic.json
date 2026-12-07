@@ -1,0 +1,97 @@
+{
+  "id": "SEC-002",
+  "sourceId": "SEC-002",
+  "domain": "SEC",
+  "title": "샤논의 암호 설계 원칙",
+  "english": "Confusion and Diffusion",
+  "definition": "혼돈과 확산으로 키·평문과 암호문 사이의 규칙을 드러내기 어렵게 만드는 설계 원칙.",
+  "sourceDefinition": "혼돈과 확산으로 키·평문과 암호문 사이의 규칙을 드러내기 어렵게 만드는 설계 원칙.",
+  "background": "평문과 라운드 키",
+  "purpose": "통계 패턴 약화",
+  "summary": "대치 계층의 비선형성과 위치를 섞는 선형 계층을 여러 번 결합해 작은 입력 변화가 널리 퍼지도록 한다.",
+  "keywords": [
+    "입력",
+    "혼돈",
+    "확산",
+    "반복 결합"
+  ],
+  "diagrams": [
+    {
+      "title": "샤논의 암호 설계 원칙 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 혼돈 / 입력 ? 확산 / 혼돈 ? 반복 결합 / 확산 ? 반복 결합 / 적용 예시: 대치 계층의 비선형성과 위치를 섞는 선형 계층을 여러 번 결합해 작은 입력 변화가 널리 퍼지도록 한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "평문과 라운드 키"
+    },
+    {
+      "category": "02",
+      "element": "혼돈",
+      "description": "키와 출력 관계 복잡화"
+    },
+    {
+      "category": "03",
+      "element": "확산",
+      "description": "입력 영향 분산"
+    },
+    {
+      "category": "04",
+      "element": "반복 결합",
+      "description": "통계 패턴 약화"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "혼돈",
+        "확산"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "키와 암호문의 단순 관계를 숨김",
+          "평문의 통계적 특징을 여러 출력 성분에 분산"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "키와 암호문의 단순 관계를 숨김"
+  ],
+  "limitations": [
+    "눈사태 효과만으로 암호의 안전성이 증명되지는 않는다."
+  ],
+  "mnemonic": "입혼확반",
+  "mnemonicDetail": [
+    "입력",
+    "혼돈",
+    "확산",
+    "반복 결합"
+  ],
+  "drawingSteps": [
+    "입력 ? 혼돈",
+    "입력 ? 확산",
+    "혼돈 ? 반복 결합",
+    "확산 ? 반복 결합",
+    "대치 계층의 비선형성과 위치를 섞는 선형 계층을 여러 번 결합해 작은 입력 변화가 널리 퍼지도록 한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "샤논의 암호 설계 원칙",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

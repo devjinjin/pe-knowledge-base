@@ -1,0 +1,99 @@
+{
+  "id": "PM-013",
+  "sourceId": "PM-013",
+  "domain": "PM",
+  "title": "형상 관리",
+  "english": "Configuration Management",
+  "definition": "형상항목과 기준선을 식별하고 변경 요청·승인·상태 기록·감사로 제품의 일관성을 유지한다.",
+  "sourceDefinition": "형상항목과 기준선을 식별하고 변경 요청·승인·상태 기록·감사로 제품의 일관성을 유지한다.",
+  "background": "형상항목·버전·기준선",
+  "purpose": "산출물과 기준선 대조",
+  "summary": "릴리스의 소스 태그, 의존 버전, 설정과 빌드 산출물을 묶어 배포 구성의 추적성을 확보한다.",
+  "keywords": [
+    "식별",
+    "통제",
+    "기록",
+    "감사"
+  ],
+  "diagrams": [
+    {
+      "title": "형상 관리 구성도",
+      "file": "architecture.svg",
+      "alt": "식별 ? 통제 / 통제 ? 기록 / 기록 ? 감사 / 감사 불일치를 변경 통제로 회송 / 릴리스의 소스 태그, 의존 버전, 설정과 빌드 산출물을 묶어 배포 구성의 추적성을 확보한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "식별",
+      "description": "형상항목·버전·기준선"
+    },
+    {
+      "category": "02",
+      "element": "통제",
+      "description": "변경 요청과 영향 승인"
+    },
+    {
+      "category": "03",
+      "element": "기록",
+      "description": "반영 상태와 버전 추적"
+    },
+    {
+      "category": "04",
+      "element": "감사",
+      "description": "산출물과 기준선 대조"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "버전 관리",
+        "형상 관리"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "개정과 이력 추적",
+          "기준선·승인·감사 포함"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "개정과 이력 추적"
+  ],
+  "limitations": [
+    "문서·정책·환경 구성도 형상항목으로 관리할지 범위를 정한다."
+  ],
+  "mnemonic": "식통기감",
+  "mnemonicDetail": [
+    "식별",
+    "통제",
+    "기록",
+    "감사"
+  ],
+  "drawingSteps": [
+    "식별 ? 통제",
+    "통제 ? 기록",
+    "기록 ? 감사",
+    "감사 불일치를 변경 통제로 회송",
+    "릴리스의 소스 태그, 의존 버전, 설정과 빌드 산출물을 묶어 배포 구성의 추적성을 확보한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "형상 관리",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 13
+}

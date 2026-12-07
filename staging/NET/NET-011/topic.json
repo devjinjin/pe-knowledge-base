@@ -1,0 +1,98 @@
+{
+  "id": "NET-011",
+  "sourceId": "NET-011",
+  "domain": "NET",
+  "title": "IPv4와 IPv6 터널링",
+  "english": "IPv4 and IPv6 Tunneling",
+  "definition": "한 주소 체계의 패킷을 다른 주소 체계의 외부 헤더로 감싸 이기종 구간을 전달한 뒤 반대편에서 복원한다.",
+  "sourceDefinition": "한 주소 체계의 패킷을 다른 주소 체계의 외부 헤더로 감싸 이기종 구간을 전달한 뒤 반대편에서 복원한다.",
+  "background": "원래 주소와 경로",
+  "purpose": "외부 헤더 제거 후 전달",
+  "summary": "IPv6 섬 두 곳을 IPv4 전송망으로 연결할 때 터널 입구에서 IPv6 패킷을 IPv4로 감싼다.",
+  "keywords": [
+    "내부 패킷",
+    "입구",
+    "전송망",
+    "출구"
+  ],
+  "diagrams": [
+    {
+      "title": "IPv4와 IPv6 터널링 구성도",
+      "file": "architecture.svg",
+      "alt": "내부 패킷 ? 입구 / 입구 ? 전송망 / 전송망 ? 출구 / 적용 예시: IPv6 섬 두 곳을 IPv4 전송망으로 연결할 때 터널 입구에서 IPv6 패킷을 IPv4로 감싼다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "내부 패킷",
+      "description": "원래 주소와 경로"
+    },
+    {
+      "category": "02",
+      "element": "입구",
+      "description": "다른 IP 헤더로 캡슐화"
+    },
+    {
+      "category": "03",
+      "element": "전송망",
+      "description": "외부 헤더만 보고 라우팅"
+    },
+    {
+      "category": "04",
+      "element": "출구",
+      "description": "외부 헤더 제거 후 전달"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "터널링",
+        "변환"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "내부 패킷 형태 유지",
+          "주소·헤더 체계를 변환"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "내부 패킷 형태 유지"
+  ],
+  "limitations": [
+    "캡슐화 오버헤드에 따른 MTU 감소, 정책 적용 위치와 관측 기준을 관리한다."
+  ],
+  "mnemonic": "내입전출",
+  "mnemonicDetail": [
+    "내부 패킷",
+    "입구",
+    "전송망",
+    "출구"
+  ],
+  "drawingSteps": [
+    "내부 패킷 ? 입구",
+    "입구 ? 전송망",
+    "전송망 ? 출구",
+    "IPv6 섬 두 곳을 IPv4 전송망으로 연결할 때 터널 입구에서 IPv6 패킷을 IPv4로 감싼다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "IPv4와 IPv6 터널링",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 11
+}

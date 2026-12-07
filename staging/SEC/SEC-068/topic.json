@@ -1,0 +1,96 @@
+{
+  "id": "SEC-068",
+  "sourceId": "SEC-068",
+  "domain": "SEC",
+  "title": "사이버 디셉션",
+  "english": "Cyber Deception",
+  "definition": "미끼 시스템이나 토큰을 배치해 정상 사용에서 드문 상호작용을 경보로 수집하고 분석한다.",
+  "sourceDefinition": "미끼 시스템이나 토큰을 배치해 정상 사용에서 드문 상호작용을 경보로 수집하고 분석한다.",
+  "background": "정상 경로와 미끼 분리",
+  "purpose": "맥락 분석과 격리 판단",
+  "summary": "실제 비밀이 없는 미끼 파일에 대한 접근 이벤트를 계정 활동과 함께 분석한다.",
+  "keywords": [
+    "설계",
+    "배치",
+    "탐지",
+    "조사"
+  ],
+  "diagrams": [
+    {
+      "title": "사이버 디셉션 구성도",
+      "file": "architecture.svg",
+      "alt": "설계 ? 배치 / 배치 ? 탐지 / 탐지 ? 조사 / 적용 예시: 실제 비밀이 없는 미끼 파일에 대한 접근 이벤트를 계정 활동과 함께 분석한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "설계",
+      "description": "정상 경로와 미끼 분리"
+    },
+    {
+      "category": "02",
+      "element": "배치",
+      "description": "별도 권한과 기록 적용"
+    },
+    {
+      "category": "03",
+      "element": "탐지",
+      "description": "미끼 접근을 사건화"
+    },
+    {
+      "category": "04",
+      "element": "조사",
+      "description": "맥락 분석과 격리 판단"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "허니팟",
+        "허니토큰"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "위장 서비스나 시스템",
+          "인증정보처럼 보이는 식별 가능한 미끼"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "위장 서비스나 시스템"
+  ],
+  "limitations": [
+    "미끼가 운영 시스템에 영향을 주지 않도록 격리와 담당자 경로가 필요하다."
+  ],
+  "mnemonic": "설배탐조",
+  "mnemonicDetail": [
+    "설계",
+    "배치",
+    "탐지",
+    "조사"
+  ],
+  "drawingSteps": [
+    "설계 ? 배치",
+    "배치 ? 탐지",
+    "탐지 ? 조사",
+    "실제 비밀이 없는 미끼 파일에 대한 접근 이벤트를 계정 활동과 함께 분석한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "사이버 디셉션",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

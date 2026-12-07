@@ -1,0 +1,99 @@
+{
+  "id": "NET-026",
+  "sourceId": "NET-026",
+  "domain": "NET",
+  "title": "RAN(Radio Access Network) Sharing",
+  "english": "Radio Access Network Sharing",
+  "definition": "복수 사업자가 사이트 또는 무선 장비와 주파수 자원을 계약·기술 방식에 맞춰 공유한다.",
+  "sourceDefinition": "복수 사업자가 사이트 또는 무선 장비와 주파수 자원을 계약·기술 방식에 맞춰 공유한다.",
+  "background": "공유 범위와 SLA 정의",
+  "purpose": "코어 분리와 품질 검증",
+  "summary": "농어촌에서는 사이트와 무선망을 공유하고 가입자는 각 사업자의 코어망에서 인증할 수 있다.",
+  "keywords": [
+    "사업자",
+    "MORAN",
+    "MOCN",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "RAN(Radio Access Network) Sharing 구성도",
+      "file": "architecture.svg",
+      "alt": "사업자 ? MORAN / 사업자 ? MOCN / MORAN ? 운영 / MOCN ? 운영 / 적용 예시: 농어촌에서는 사이트와 무선망을 공유하고 가입자는 각 사업자의 코어망에서 인증할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "사업자",
+      "description": "공유 범위와 SLA 정의"
+    },
+    {
+      "category": "02",
+      "element": "MORAN",
+      "description": "RAN 공유·주파수 분리"
+    },
+    {
+      "category": "03",
+      "element": "MOCN",
+      "description": "RAN과 주파수 공유"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "코어 분리와 품질 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "MORAN",
+        "MOCN"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "분리된 사업자 주파수",
+          "공유 주파수와 개별 코어"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "분리된 사업자 주파수"
+  ],
+  "limitations": [
+    "주파수 이용 조건, 장애 책임과 사업자별 성능·과금의 분리를 검토한다."
+  ],
+  "mnemonic": "사MM운",
+  "mnemonicDetail": [
+    "사업자",
+    "MORAN",
+    "MOCN",
+    "운영"
+  ],
+  "drawingSteps": [
+    "사업자 ? MORAN",
+    "사업자 ? MOCN",
+    "MORAN ? 운영",
+    "MOCN ? 운영",
+    "농어촌에서는 사이트와 무선망을 공유하고 가입자는 각 사업자의 코어망에서 인증할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "RAN(Radio Access Network) Sharing",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 1,
+  "requestOrder": 26
+}

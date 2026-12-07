@@ -1,0 +1,97 @@
+{
+  "id": "SEC-031",
+  "sourceId": "SEC-031",
+  "domain": "SEC",
+  "title": "DevSecOps",
+  "english": "Development, Security and Operations",
+  "definition": "개발·배포·운영 전 과정에 보안 검증과 개선을 통합하는 운영 방식.",
+  "sourceDefinition": "개발·배포·운영 전 과정에 보안 검증과 개선을 통합하는 운영 방식.",
+  "background": "위협·보안 요구",
+  "purpose": "보안 신호와 피드백",
+  "summary": "배포 전에 의존성 검사와 서명을 검증하고, 운영 중 발견한 결함을 개발 백로그와 회귀 시험으로 연결한다.",
+  "keywords": [
+    "계획",
+    "빌드·시험",
+    "배포",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "DevSecOps 구성도",
+      "file": "architecture.svg",
+      "alt": "계획 ? 빌드·시험 / 빌드·시험 ? 배포 / 배포 ? 운영 / 운영 탐지·결함을 백로그에 반영 / 배포 전에 의존성 검사와 서명을 검증하고, 운영 중 발견한 결함을 개발 백로그와 회귀 시험으로 연결한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "계획",
+      "description": "위협·보안 요구"
+    },
+    {
+      "category": "02",
+      "element": "빌드·시험",
+      "description": "코드·의존성 검사"
+    },
+    {
+      "category": "03",
+      "element": "배포",
+      "description": "기준·증거·승인"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "보안 신호와 피드백"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "보안 게이트",
+        "운영 관측"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "배포 여부 판단",
+          "배포 후 위험과 실패 감지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "배포 여부 판단"
+  ],
+  "limitations": [
+    "자동 검사는 업무 맥락과 예외 승인, 수정 책임을 함께 운영해야 효과가 있다."
+  ],
+  "mnemonic": "계빌배운",
+  "mnemonicDetail": [
+    "계획",
+    "빌드·시험",
+    "배포",
+    "운영"
+  ],
+  "drawingSteps": [
+    "계획 ? 빌드·시험",
+    "빌드·시험 ? 배포",
+    "배포 ? 운영",
+    "운영 탐지·결함을 백로그에 반영",
+    "배포 전에 의존성 검사와 서명을 검증하고, 운영 중 발견한 결함을 개발 백로그와 회귀 시험으로 연결한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "DevSecOps",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

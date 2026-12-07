@@ -1,0 +1,99 @@
+{
+  "id": "NET-020",
+  "sourceId": "NET-020",
+  "domain": "NET",
+  "title": "FEC / BEC (Forward / Backward Error Correction)",
+  "english": "Forward Error Correction and ARQ",
+  "definition": "FEC는 추가한 중복으로 수신 측에서 오류를 정정하고 BEC는 오류 검출과 피드백을 통해 재전송을 요구한다.",
+  "sourceDefinition": "FEC는 추가한 중복으로 수신 측에서 오류를 정정하고 BEC는 오류 검출과 피드백을 통해 재전송을 요구한다.",
+  "background": "데이터와 보호정보 전송",
+  "purpose": "복구·재전송 결과 확인",
+  "summary": "왕복 지연이 긴 링크는 FEC를 쓰고 복구에 실패한 블록에 재전송을 결합할 수 있다.",
+  "keywords": [
+    "송신",
+    "FEC",
+    "BEC",
+    "전달"
+  ],
+  "diagrams": [
+    {
+      "title": "FEC / BEC (Forward / Backward Error Correction) 구성도",
+      "file": "architecture.svg",
+      "alt": "송신 ? FEC / 송신 ? BEC / FEC ? 전달 / BEC ? 전달 / 적용 예시: 왕복 지연이 긴 링크는 FEC를 쓰고 복구에 실패한 블록에 재전송을 결합할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "송신",
+      "description": "데이터와 보호정보 전송"
+    },
+    {
+      "category": "02",
+      "element": "FEC",
+      "description": "수신기에서 복구 가능 판단"
+    },
+    {
+      "category": "03",
+      "element": "BEC",
+      "description": "검출 실패 시 재전송 요청"
+    },
+    {
+      "category": "04",
+      "element": "전달",
+      "description": "복구·재전송 결과 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "FEC",
+        "BEC/ARQ"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "중복 비용으로 재전송 감소",
+          "피드백과 재전송 사용"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "중복 비용으로 재전송 감소"
+  ],
+  "limitations": [
+    "FEC의 정정 능력과 ARQ의 왕복 지연을 기준으로 혼합 오류 제어를 설계한다."
+  ],
+  "mnemonic": "송FB전",
+  "mnemonicDetail": [
+    "송신",
+    "FEC",
+    "BEC",
+    "전달"
+  ],
+  "drawingSteps": [
+    "송신 ? FEC",
+    "송신 ? BEC",
+    "FEC ? 전달",
+    "BEC ? 전달",
+    "왕복 지연이 긴 링크는 FEC를 쓰고 복구에 실패한 블록에 재전송을 결합할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "FEC / BEC (Forward / Backward Error Correction)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 20
+}

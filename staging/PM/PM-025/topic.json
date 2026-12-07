@@ -1,0 +1,99 @@
+{
+  "id": "PM-025",
+  "sourceId": "PM-025",
+  "domain": "PM",
+  "title": "위험 대응",
+  "english": "Risk Response Planning",
+  "definition": "위협은 회피·완화·이전·수용, 기회는 활용·증대·공유·수용 등을 적용하고 실행 조건을 관리한다.",
+  "sourceDefinition": "위협은 회피·완화·이전·수용, 기회는 활용·증대·공유·수용 등을 적용하고 실행 조건을 관리한다.",
+  "background": "위협·기회 구분",
+  "purpose": "담당·촉발 조건·잔여 검토",
+  "summary": "연동 실패를 줄이려면 조기 검증으로 완화하고, 반복 재사용 기회는 표준화를 통해 확대한다.",
+  "keywords": [
+    "대상",
+    "위협 전략",
+    "기회 전략",
+    "실행"
+  ],
+  "diagrams": [
+    {
+      "title": "위험 대응 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 ? 위협 전략 / 대상 ? 기회 전략 / 위협 전략 ? 실행 / 기회 전략 ? 실행 / 적용 예시: 연동 실패를 줄이려면 조기 검증으로 완화하고, 반복 재사용 기회는 표준화를 통해 확대한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상",
+      "description": "위협·기회 구분"
+    },
+    {
+      "category": "02",
+      "element": "위협 전략",
+      "description": "회피·완화·이전·수용"
+    },
+    {
+      "category": "03",
+      "element": "기회 전략",
+      "description": "활용·증대·공유·수용"
+    },
+    {
+      "category": "04",
+      "element": "실행",
+      "description": "담당·촉발 조건·잔여 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "완화",
+        "이전"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "위협의 가능성·영향 감소",
+          "책임이나 재무 영향의 일부 이전"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "위협의 가능성·영향 감소"
+  ],
+  "limitations": [
+    "프로젝트 권한 밖의 위험은 상향 전달하고, 조치 후에도 남는 위험의 책임을 기록한다."
+  ],
+  "mnemonic": "대위기실",
+  "mnemonicDetail": [
+    "대상",
+    "위협 전략",
+    "기회 전략",
+    "실행"
+  ],
+  "drawingSteps": [
+    "대상 ? 위협 전략",
+    "대상 ? 기회 전략",
+    "위협 전략 ? 실행",
+    "기회 전략 ? 실행",
+    "연동 실패를 줄이려면 조기 검증으로 완화하고, 반복 재사용 기회는 표준화를 통해 확대한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "위험 대응",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 25
+}

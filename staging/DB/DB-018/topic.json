@@ -1,0 +1,96 @@
+{
+  "id": "DB-018",
+  "sourceId": "DB-018",
+  "domain": "DB",
+  "title": "Wait-Die",
+  "english": "Wait-Die",
+  "definition": "타임스탬프 기반 비선점 교착상태 예방 방식으로, 오래된 요청자는 기다리고 새로운 요청자는 중단한다.",
+  "sourceDefinition": "타임스탬프 기반 비선점 교착상태 예방 방식으로, 오래된 요청자는 기다리고 새로운 요청자는 중단한다.",
+  "background": "요청자와 보유자 비교",
+  "purpose": "기존 타임스탬프 유지",
+  "summary": "T1이 오래됐고 T2가 잠금을 보유하면 T1은 기다린다. T2가 오래된 T1 보유 잠금을 요청하면 T2가 중단된다.",
+  "keywords": [
+    "잠금 충돌",
+    "요청자 오래됨",
+    "요청자 새로움",
+    "재시작"
+  ],
+  "diagrams": [
+    {
+      "title": "Wait-Die 구성도",
+      "file": "architecture.svg",
+      "alt": "잠금 충돌 ? 요청자 오래됨 (요청자가 오래됨) / 잠금 충돌 ? 요청자 새로움 (요청자가 새로움) / 요청자 새로움 ? 재시작 / 따라 해 보는 예: T1이 오래됐고 T2가 잠금을 보유하면 T1은 기다린다. T2가 오래된 T1 보유 잠금을 요청하면 T2가 중단된다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "잠금 충돌",
+      "description": "요청자와 보유자 비교"
+    },
+    {
+      "category": "02",
+      "element": "요청자 오래됨",
+      "description": "기다림"
+    },
+    {
+      "category": "03",
+      "element": "요청자 새로움",
+      "description": "요청자가 중단"
+    },
+    {
+      "category": "04",
+      "element": "재시작",
+      "description": "기존 타임스탬프 유지"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Wait-Die",
+        "Wound-Wait"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "더 오래된 요청자가 대기, 보유자 선점 없음",
+          "오래된 요청자가 새로운 보유자를 중단"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "더 오래된 요청자가 대기, 보유자 선점 없음"
+  ],
+  "limitations": [
+    "재시작 타임스탬프 정책과 긴 트랜잭션의 대기 시간이 성능에 영향을 준다."
+  ],
+  "mnemonic": "잠요요재",
+  "mnemonicDetail": [
+    "잠금 충돌",
+    "요청자 오래됨",
+    "요청자 새로움",
+    "재시작"
+  ],
+  "drawingSteps": [
+    "잠금 충돌 ? 요청자 오래됨 (요청자가 오래됨)",
+    "잠금 충돌 ? 요청자 새로움 (요청자가 새로움)",
+    "요청자 새로움 ? 재시작",
+    "T1이 오래됐고 T2가 잠금을 보유하면 T1은 기다린다. T2가 오래된 T1 보유 잠금을 요청하면 T2가 중단된다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "Wait-Die",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

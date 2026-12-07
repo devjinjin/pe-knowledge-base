@@ -1,0 +1,97 @@
+{
+  "id": "SEC-088",
+  "sourceId": "SEC-088",
+  "domain": "SEC",
+  "title": "접근통제 모델",
+  "english": "Access Control Models",
+  "definition": "DAC는 소유자 재량, MAC은 강제 등급, RBAC는 역할, ABAC는 속성 정책으로 접근 결정을 모델링한다.",
+  "sourceDefinition": "DAC는 소유자 재량, MAC은 강제 등급, RBAC는 역할, ABAC는 속성 정책으로 접근 결정을 모델링한다.",
+  "background": "조직 요건 확인",
+  "purpose": "대상 자원·행위 규칙 적용",
+  "summary": "일반 업무는 직무 역할로 허용하고 민감 문서는 역할 외에 접속 환경 조건을 추가한다.",
+  "keywords": [
+    "정책 모델",
+    "DAC·MAC",
+    "RBAC·ABAC",
+    "판정"
+  ],
+  "diagrams": [
+    {
+      "title": "접근통제 모델 구성도",
+      "file": "architecture.svg",
+      "alt": "정책 모델 ? DAC·MAC / 정책 모델 ? RBAC·ABAC / DAC·MAC ? 판정 / RBAC·ABAC ? 판정 / 적용 예시: 일반 업무는 직무 역할로 허용하고 민감 문서는 역할 외에 접속 환경 조건을 추가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "정책 모델",
+      "description": "조직 요건 확인"
+    },
+    {
+      "category": "02",
+      "element": "DAC·MAC",
+      "description": "소유자 또는 등급 기반"
+    },
+    {
+      "category": "03",
+      "element": "RBAC·ABAC",
+      "description": "역할 또는 여러 속성"
+    },
+    {
+      "category": "04",
+      "element": "판정",
+      "description": "대상 자원·행위 규칙 적용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "RBAC",
+        "ABAC"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "직무 역할과 권한 연결",
+          "주체·객체·환경 속성 평가"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "직무 역할과 권한 연결"
+  ],
+  "limitations": [
+    "복합 조직에서 역할 폭증이나 속성 품질 저하가 일어나지 않도록 관리한다."
+  ],
+  "mnemonic": "정DR판",
+  "mnemonicDetail": [
+    "정책 모델",
+    "DAC·MAC",
+    "RBAC·ABAC",
+    "판정"
+  ],
+  "drawingSteps": [
+    "정책 모델 ? DAC·MAC",
+    "정책 모델 ? RBAC·ABAC",
+    "DAC·MAC ? 판정",
+    "RBAC·ABAC ? 판정",
+    "일반 업무는 직무 역할로 허용하고 민감 문서는 역할 외에 접속 환경 조건을 추가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "접근통제 모델",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

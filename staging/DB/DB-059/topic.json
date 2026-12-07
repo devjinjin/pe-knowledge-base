@@ -1,0 +1,103 @@
+{
+  "id": "DB-059",
+  "sourceId": "DB-059",
+  "domain": "DB",
+  "title": "공공데이터 예방적 품질관리 진단 가이드",
+  "english": "Preventive Public Data Quality Guide",
+  "definition": "정보화사업 초기부터 데이터 표준·구조·값 검증을 계획해 오류를 예방하기 위한 실무 안내.",
+  "sourceDefinition": "정보화사업 초기부터 데이터 표준·구조·값 검증을 계획해 오류를 예방하기 위한 실무 안내.",
+  "background": "대상과 기준 정의",
+  "purpose": "개선과 운영 인계",
+  "summary": "입력 코드가 유효 값 목록에 속해야 한다는 규칙을 설계에 반영하고 구축 시험에서 검증하면 사후 오류 정정 부담을 줄인다.",
+  "keywords": [
+    "계획",
+    "설계·구축",
+    "진단",
+    "이행 확인"
+  ],
+  "diagrams": [
+    {
+      "title": "공공데이터 예방적 품질관리 진단 가이드 구성도",
+      "file": "architecture.svg",
+      "alt": "계획 ? 설계·구축 / 설계·구축 ? 진단 / 진단 ? 이행 확인 / 따라 해 보는 예: 입력 코드가 유효 값 목록에 속해야 한다는 규칙을 설계에 반영하고 구축 시험에서 검증하면 사후 오류 정정 부담을 줄인다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "계획",
+      "description": "대상과 기준 정의"
+    },
+    {
+      "category": "02",
+      "element": "설계·구축",
+      "description": "표준과 규칙 점검"
+    },
+    {
+      "category": "03",
+      "element": "진단",
+      "description": "단계별 오류 확인"
+    },
+    {
+      "category": "04",
+      "element": "이행 확인",
+      "description": "개선과 운영 인계"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "예방적 점검",
+        "사후 진단"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "오류가 생기기 전 통제",
+          "운영 데이터의 오류 발견·개선"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "오류가 생기기 전 통제"
+  ],
+  "limitations": [
+    "확인한 2021년판은 학습 참고 자료다. 실제 적용은 사업에 지정된 지침과 판본을 확인한다."
+  ],
+  "mnemonic": "계설진이",
+  "mnemonicDetail": [
+    "계획",
+    "설계·구축",
+    "진단",
+    "이행 확인"
+  ],
+  "drawingSteps": [
+    "계획 ? 설계·구축",
+    "설계·구축 ? 진단",
+    "진단 ? 이행 확인",
+    "입력 코드가 유효 값 목록에 속해야 한다는 규칙을 설계에 반영하고 구축 시험에서 검증하면 사후 오류 정정 부담을 줄인다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "공공데이터 예방적 품질관리 진단 가이드",
+      "type": "user-request"
+    },
+    {
+      "title": "공공데이터 예방적 품질관리 진단 가이드(2021.3), 공개 사본",
+      "url": "https://www.cisp.or.kr/wp-content/uploads/2023/04/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%98%88%EB%B0%A9%EC%A0%81-%ED%92%88%EC%A7%88%EA%B4%80%EB%A6%AC-%EC%A7%84%EB%8B%A8%EA%B0%80%EC%9D%B4%EB%93%9C.pdf",
+      "type": "external-reference",
+      "scope": "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다.",
+    "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review"
+}

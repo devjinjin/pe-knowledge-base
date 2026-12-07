@@ -1,0 +1,96 @@
+{
+  "id": "SEC-051",
+  "sourceId": "SEC-051",
+  "domain": "SEC",
+  "title": "DRM",
+  "english": "Digital Rights Management",
+  "definition": "디지털 콘텐츠의 접근·열람·복사 등 이용 조건을 기술적으로 관리하는 체계.",
+  "sourceDefinition": "디지털 콘텐츠의 접근·열람·복사 등 이용 조건을 기술적으로 관리하는 체계.",
+  "background": "암호화와 라이선스 정보",
+  "purpose": "만료·회수·감사",
+  "summary": "문서의 열람 권한에 만료 시간을 두고, 승인 사용자의 프로그램에서만 정책에 따라 복호할 수 있게 구성한다.",
+  "keywords": [
+    "콘텐츠",
+    "라이선스",
+    "이용 환경",
+    "운영"
+  ],
+  "diagrams": [
+    {
+      "title": "DRM 구성도",
+      "file": "architecture.svg",
+      "alt": "콘텐츠 ? 라이선스 / 라이선스 ? 이용 환경 / 이용 환경 ? 운영 / 적용 예시: 문서의 열람 권한에 만료 시간을 두고, 승인 사용자의 프로그램에서만 정책에 따라 복호할 수 있게 구성한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "콘텐츠",
+      "description": "암호화와 라이선스 정보"
+    },
+    {
+      "category": "02",
+      "element": "라이선스",
+      "description": "권한·기간 확인"
+    },
+    {
+      "category": "03",
+      "element": "이용 환경",
+      "description": "정책에 따라 복호·표시"
+    },
+    {
+      "category": "04",
+      "element": "운영",
+      "description": "만료·회수·감사"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "DRM",
+        "워터마킹"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "사용 범위를 제어",
+          "표시·출처 추적을 돕는 신호"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "사용 범위를 제어"
+  ],
+  "limitations": [
+    "출력된 정보의 모든 재촬영과 복제를 완전히 방지할 수는 없다."
+  ],
+  "mnemonic": "콘라이운",
+  "mnemonicDetail": [
+    "콘텐츠",
+    "라이선스",
+    "이용 환경",
+    "운영"
+  ],
+  "drawingSteps": [
+    "콘텐츠 ? 라이선스",
+    "라이선스 ? 이용 환경",
+    "이용 환경 ? 운영",
+    "문서의 열람 권한에 만료 시간을 두고, 승인 사용자의 프로그램에서만 정책에 따라 복호할 수 있게 구성한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "DRM",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

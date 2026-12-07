@@ -1,0 +1,105 @@
+{
+  "id": "NET-034",
+  "sourceId": "NET-034",
+  "domain": "NET",
+  "title": "비지상네트워크(NTN)",
+  "english": "Non-Terrestrial Networks",
+  "definition": "위성이나 고고도 플랫폼을 통해 지상망의 도달 범위를 넓히며 3GPP NR-NTN 등은 관련 무선 접속을 규정한다.",
+  "sourceDefinition": "위성이나 고고도 플랫폼을 통해 지상망의 도달 범위를 넓히며 3GPP NR-NTN 등은 관련 무선 접속을 규정한다.",
+  "background": "지연·도플러 조건 처리",
+  "purpose": "인증·세션과 서비스 제공",
+  "summary": "외딴 지역 단말의 신호가 위성과 게이트웨이를 거쳐 지상 코어망에 전달된다.",
+  "keywords": [
+    "단말",
+    "플랫폼",
+    "게이트웨이",
+    "코어"
+  ],
+  "diagrams": [
+    {
+      "title": "비지상네트워크(NTN) 구성도",
+      "file": "architecture.svg",
+      "alt": "단말 ? 플랫폼 / 플랫폼 ? 게이트웨이 / 게이트웨이 ? 코어 / 적용 예시: 외딴 지역 단말의 신호가 위성과 게이트웨이를 거쳐 지상 코어망에 전달된다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "단말",
+      "description": "지연·도플러 조건 처리"
+    },
+    {
+      "category": "02",
+      "element": "플랫폼",
+      "description": "서비스 링크 제공"
+    },
+    {
+      "category": "03",
+      "element": "게이트웨이",
+      "description": "피더 링크와 지상 연동"
+    },
+    {
+      "category": "04",
+      "element": "코어",
+      "description": "인증·세션과 서비스 제공"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "투명형 탑재체",
+        "재생형 탑재체"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "신호 중계 중심",
+          "일부 통신 기능을 탑재"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "신호 중계 중심"
+  ],
+  "limitations": [
+    "궤도·주파수에 따라 지연과 링크 가용성이 다르며 핸드오버·빔 관리가 필요하다."
+  ],
+  "mnemonic": "단플게코",
+  "mnemonicDetail": [
+    "단말",
+    "플랫폼",
+    "게이트웨이",
+    "코어"
+  ],
+  "drawingSteps": [
+    "단말 ? 플랫폼",
+    "플랫폼 ? 게이트웨이",
+    "게이트웨이 ? 코어",
+    "외딴 지역 단말의 신호가 위성과 게이트웨이를 거쳐 지상 코어망에 전달된다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "비지상네트워크(NTN)",
+      "type": "user-request"
+    },
+    {
+      "title": "3GPP NTN",
+      "url": "https://www.3gpp.org/technologies/ntn-overview",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 3,
+  "requestOrder": 34
+}

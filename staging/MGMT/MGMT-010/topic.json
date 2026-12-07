@@ -1,0 +1,125 @@
+{
+  "id": "MGMT-010",
+  "sourceId": "MGMT-010",
+  "domain": "MGMT",
+  "title": "ISO 22301",
+  "english": "Business Continuity Management Systems",
+  "definition": "ISO 22301:2019는 중단을 대비하고 대응·복구하는 업무연속성 관리체계 BCMS의 요구사항을 규정한다.",
+  "sourceDefinition": "ISO 22301:2019는 중단을 대비하고 대응·복구하는 업무연속성 관리체계 BCMS의 요구사항을 규정한다.",
+  "background": "맥락·범위·정책 설정",
+  "purpose": "감사·경영검토·개선",
+  "summary": "조직이 핵심 업무별 복구 요구를 정하고 연속성 계획을 훈련한 뒤 부적합을 시정한다.",
+  "keywords": [
+    "설계",
+    "분석",
+    "실행",
+    "평가"
+  ],
+  "diagrams": [
+    {
+      "title": "ISO 22301 구성도",
+      "file": "architecture.svg",
+      "alt": "BCMS 요구사항과 훈련 결과의 환류 / 맥락·리더십·계획 — 범위·정책·리스크 정의 → 지원·업무 운영 — BIA·전략·계획·훈련 → 성과평가 — 측정·내부심사·경영검토 → 개선 — 시정조치와 효과 확인 / 성과와 사건이 바뀌면 BCMS 범위·위험을 재평가 / ISO 22301:2019 요구사항의 운영과 평가를 연결하며 2024 추가 개정은 출처로 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "설계",
+      "description": "맥락·범위·정책 설정"
+    },
+    {
+      "category": "02",
+      "element": "분석",
+      "description": "BIA와 위험 평가"
+    },
+    {
+      "category": "03",
+      "element": "실행",
+      "description": "전략·계획·훈련 운영"
+    },
+    {
+      "category": "04",
+      "element": "평가",
+      "description": "감사·경영검토·개선"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "BCMS",
+        "BCP"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "조직 차원의 관리체계",
+          "중단 시 활용하는 절차와 계획"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "조직 차원의 관리체계"
+  ],
+  "limitations": [
+    "2019 본판과 2024년 기후변화 관련 개정 추가분을 구분하며 인증 범위를 확인한다."
+  ],
+  "mnemonic": "설분실평",
+  "mnemonicDetail": [
+    "설계",
+    "분석",
+    "실행",
+    "평가"
+  ],
+  "drawingSteps": [
+    "BCMS 요구사항과 훈련 결과의 환류",
+    "맥락·리더십·계획 — 범위·정책·리스크 정의 → 지원·업무 운영 — BIA·전략·계획·훈련 → 성과평가 — 측정·내부심사·경영검토 → 개선 — 시정조치와 효과 확인",
+    "성과와 사건이 바뀌면 BCMS 범위·위험을 재평가",
+    "ISO 22301:2019 요구사항의 운영과 평가를 연결하며 2024 추가 개정은 출처로 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "ISO 22301",
+      "type": "user-request"
+    },
+    {
+      "title": "ISO 22301:2019",
+      "url": "https://www.iso.org/standard/75106.html",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "ISO 22301:2019/Amd 1:2024",
+      "url": "https://www.iso.org/standard/88412.html",
+      "type": "external-reference",
+      "scope": "공식 자료를 대조한 범위에 한함",
+      "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "BCP",
+    "BIA",
+    "MBCO, MTPD, MAO",
+    "DRS",
+    "DRaaS"
+  ],
+  "relatedSourceIds": [
+    "MGMT-005",
+    "MGMT-006",
+    "MGMT-007",
+    "MGMT-008",
+    "MGMT-009"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "관련 공식 자료를 대조했다.",
+    "구성도 참고 자료: ISO 22301:2019 / ISO 22301:2019/Amd 1:2024. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "requestOrder": 10
+}

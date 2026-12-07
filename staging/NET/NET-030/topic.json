@@ -1,0 +1,98 @@
+{
+  "id": "NET-030",
+  "sourceId": "NET-030",
+  "domain": "NET",
+  "title": "오픈플로우(OpenFlow)",
+  "english": "OpenFlow",
+  "definition": "SDN 제어기와 스위치가 흐름 테이블의 매치·처리 규칙과 상태를 교환하는 제어 프로토콜이다.",
+  "sourceDefinition": "SDN 제어기와 스위치가 흐름 테이블의 매치·처리 규칙과 상태를 교환하는 제어 프로토콜이다.",
+  "background": "헤더와 메타데이터 확인",
+  "purpose": "테이블 미스 정책 적용",
+  "summary": "규칙에 일치하면 지정 포트로 전달하고, 미스에서는 구성에 따라 드롭하거나 제어기로 알린다.",
+  "keywords": [
+    "입력",
+    "매치",
+    "동작",
+    "미스"
+  ],
+  "diagrams": [
+    {
+      "title": "오픈플로우(OpenFlow) 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 매치 / 매치 ? 동작 (규칙 일치) / 매치 ? 미스 (테이블 미스) / 규칙에 일치하면 지정 포트로 전달하고, 미스에서는 구성에 따라 드롭하거나 제어기로 알린다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "헤더와 메타데이터 확인"
+    },
+    {
+      "category": "02",
+      "element": "매치",
+      "description": "우선순위에 따른 규칙 선택"
+    },
+    {
+      "category": "03",
+      "element": "동작",
+      "description": "전달·차단·다음 테이블"
+    },
+    {
+      "category": "04",
+      "element": "미스",
+      "description": "테이블 미스 정책 적용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Flow-Mod",
+        "Packet-In"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "제어기가 흐름 규칙을 설정",
+          "스위치의 패킷 정보 통지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "제어기가 흐름 규칙을 설정"
+  ],
+  "limitations": [
+    "지원 버전, 테이블 수, 장비별 기능과 미스 정책을 확인한다."
+  ],
+  "mnemonic": "입매동미",
+  "mnemonicDetail": [
+    "입력",
+    "매치",
+    "동작",
+    "미스"
+  ],
+  "drawingSteps": [
+    "입력 ? 매치",
+    "매치 ? 동작 (규칙 일치)",
+    "매치 ? 미스 (테이블 미스)",
+    "규칙에 일치하면 지정 포트로 전달하고, 미스에서는 구성에 따라 드롭하거나 제어기로 알린다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "오픈플로우(OpenFlow)",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 3,
+  "requestOrder": 30
+}

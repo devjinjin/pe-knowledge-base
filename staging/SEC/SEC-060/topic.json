@@ -1,0 +1,97 @@
+{
+  "id": "SEC-060",
+  "sourceId": "SEC-060",
+  "domain": "SEC",
+  "title": "위협 헌팅",
+  "english": "Threat Hunting",
+  "definition": "가설을 세우고 관련 관측 자료를 탐색해 기존 경보를 피해 활동하는 위협의 징후를 찾는다.",
+  "sourceDefinition": "가설을 세우고 관련 관측 자료를 탐색해 기존 경보를 피해 활동하는 위협의 징후를 찾는다.",
+  "background": "자산과 예상 징후 정의",
+  "purpose": "조사 결과를 탐지에 반영",
+  "summary": "업무시간 외 관리자 세션 가설을 확인하고 승인 기록과 비교해 반복 탐지에 반영한다.",
+  "keywords": [
+    "가설",
+    "수집",
+    "분석",
+    "환류"
+  ],
+  "diagrams": [
+    {
+      "title": "위협 헌팅 구성도",
+      "file": "architecture.svg",
+      "alt": "가설 ? 수집 / 수집 ? 분석 / 분석 ? 환류 / 새 탐지 단서로 가설 재수립 / 업무시간 외 관리자 세션 가설을 확인하고 승인 기록과 비교해 반복 탐지에 반영한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "가설",
+      "description": "자산과 예상 징후 정의"
+    },
+    {
+      "category": "02",
+      "element": "수집",
+      "description": "필요한 로그 범위 확인"
+    },
+    {
+      "category": "03",
+      "element": "분석",
+      "description": "정상 기준과 상관 대조"
+    },
+    {
+      "category": "04",
+      "element": "환류",
+      "description": "조사 결과를 탐지에 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "헌팅",
+        "경보 조사"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "가설로 선제 탐색",
+          "발생한 경보에서 시작"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "가설로 선제 탐색"
+  ],
+  "limitations": [
+    "로그 사각지대가 있으면 미발견 결과의 신뢰도가 낮아진다."
+  ],
+  "mnemonic": "가수분환",
+  "mnemonicDetail": [
+    "가설",
+    "수집",
+    "분석",
+    "환류"
+  ],
+  "drawingSteps": [
+    "가설 ? 수집",
+    "수집 ? 분석",
+    "분석 ? 환류",
+    "새 탐지 단서로 가설 재수립",
+    "업무시간 외 관리자 세션 가설을 확인하고 승인 기록과 비교해 반복 탐지에 반영한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "위협 헌팅",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

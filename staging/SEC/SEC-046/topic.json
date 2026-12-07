@@ -1,0 +1,96 @@
+{
+  "id": "SEC-046",
+  "sourceId": "SEC-046",
+  "domain": "SEC",
+  "title": "SECaaS",
+  "english": "Security as a Service",
+  "definition": "보안 기능을 서비스 형태로 제공받아 운영하는 모델.",
+  "sourceDefinition": "보안 기능을 서비스 형태로 제공받아 운영하는 모델.",
+  "background": "대상과 보안 목표",
+  "purpose": "책임과 결과 검증",
+  "summary": "클라우드 웹 필터링 서비스를 이용하더라도 예외 승인과 사고 대응 책임을 계약에 명시해야 한다.",
+  "keywords": [
+    "서비스 선택",
+    "연동",
+    "공급자 실행",
+    "고객 운영"
+  ],
+  "diagrams": [
+    {
+      "title": "SECaaS 구성도",
+      "file": "architecture.svg",
+      "alt": "서비스 선택 ? 연동 / 연동 ? 공급자 실행 / 공급자 실행 ? 고객 운영 / 적용 예시: 클라우드 웹 필터링 서비스를 이용하더라도 예외 승인과 사고 대응 책임을 계약에 명시해야 한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "서비스 선택",
+      "description": "대상과 보안 목표"
+    },
+    {
+      "category": "02",
+      "element": "연동",
+      "description": "로그·정책·계정"
+    },
+    {
+      "category": "03",
+      "element": "공급자 실행",
+      "description": "보안 분석·처리"
+    },
+    {
+      "category": "04",
+      "element": "고객 운영",
+      "description": "책임과 결과 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "SECaaS",
+        "보안 제품 설치"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "제공 방식과 책임 분담",
+          "고객 환경에서 직접 운영"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "제공 방식과 책임 분담"
+  ],
+  "limitations": [
+    "계약 종료 시 로그 반출과 데이터 보존·삭제 방식도 확인한다."
+  ],
+  "mnemonic": "서연공고",
+  "mnemonicDetail": [
+    "서비스 선택",
+    "연동",
+    "공급자 실행",
+    "고객 운영"
+  ],
+  "drawingSteps": [
+    "서비스 선택 ? 연동",
+    "연동 ? 공급자 실행",
+    "공급자 실행 ? 고객 운영",
+    "클라우드 웹 필터링 서비스를 이용하더라도 예외 승인과 사고 대응 책임을 계약에 명시해야 한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "SECaaS",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

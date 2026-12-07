@@ -1,0 +1,96 @@
+{
+  "id": "DB-012",
+  "sourceId": "DB-012",
+  "domain": "DB",
+  "title": "데이터베이스 반정규화",
+  "english": "Database Denormalization",
+  "definition": "측정한 조회 병목을 줄이기 위해 중복 열·요약·결합 구조를 의도적으로 도입하는 설계.",
+  "sourceDefinition": "측정한 조회 병목을 줄이기 위해 중복 열·요약·결합 구조를 의도적으로 도입하는 설계.",
+  "background": "조인·집계 비용",
+  "purpose": "정합성·지연 확인",
+  "summary": "주문 합계를 반복 집계하는 비용이 크다면 주문 헤더에 합계를 저장할 수 있다. 주문행 변경 시 합계를 다시 맞추는 동기화 절차가 필요하다.",
+  "keywords": [
+    "병목 측정",
+    "대안 비교",
+    "중복 반영",
+    "운영 검증"
+  ],
+  "diagrams": [
+    {
+      "title": "데이터베이스 반정규화 구성도",
+      "file": "architecture.svg",
+      "alt": "병목 측정 ? 대안 비교 / 대안 비교 ? 중복 반영 / 중복 반영 ? 운영 검증 / 따라 해 보는 예: 주문 합계를 반복 집계하는 비용이 크다면 주문 헤더에 합계를 저장할 수 있다. 주문행 변경 시 합계를 다시 맞추는 동기화 절차가 필요하다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "병목 측정",
+      "description": "조인·집계 비용"
+    },
+    {
+      "category": "02",
+      "element": "대안 비교",
+      "description": "인덱스·캐시·요약"
+    },
+    {
+      "category": "03",
+      "element": "중복 반영",
+      "description": "갱신 책임 지정"
+    },
+    {
+      "category": "04",
+      "element": "운영 검증",
+      "description": "정합성·지연 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "정규화",
+        "반정규화"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "중복과 갱신 이상을 줄임",
+          "읽기 비용과 쓰기 일관성을 절충"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "중복과 갱신 이상을 줄임"
+  ],
+  "limitations": [
+    "실측 근거 없이 적용하면 저장 비용과 동기화 부담만 커질 수 있다."
+  ],
+  "mnemonic": "병대중운",
+  "mnemonicDetail": [
+    "병목 측정",
+    "대안 비교",
+    "중복 반영",
+    "운영 검증"
+  ],
+  "drawingSteps": [
+    "병목 측정 ? 대안 비교",
+    "대안 비교 ? 중복 반영",
+    "중복 반영 ? 운영 검증",
+    "주문 합계를 반복 집계하는 비용이 크다면 주문 헤더에 합계를 저장할 수 있다. 주문행 변경 시 합계를 다시 맞추는 동기화 절차가 필요하다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "데이터베이스 반정규화",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "SEC-057",
+  "sourceId": "SEC-057",
+  "domain": "SEC",
+  "title": "패스키",
+  "english": "Passkey",
+  "definition": "WebAuthn 기반 공개키 자격 증명에서 개인키가 챌린지에 서명해 웹 서비스에 사용자를 인증한다.",
+  "sourceDefinition": "WebAuthn 기반 공개키 자격 증명에서 개인키가 챌린지에 서명해 웹 서비스에 사용자를 인증한다.",
+  "background": "서비스별 공개키 저장",
+  "purpose": "공개키·서명·챌린지 확인",
+  "summary": "사용자가 지문으로 기기 사용을 승인하면 기기가 서명하고 서버가 등록 공개키로 확인한다.",
+  "keywords": [
+    "등록",
+    "요청",
+    "서명",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "패스키 구성도",
+      "file": "architecture.svg",
+      "alt": "등록 ? 검증 / 요청 ? 서명 / 서명 ? 검증 / 적용 예시: 사용자가 지문으로 기기 사용을 승인하면 기기가 서명하고 서버가 등록 공개키로 확인한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "등록",
+      "description": "서비스별 공개키 저장"
+    },
+    {
+      "category": "02",
+      "element": "요청",
+      "description": "서버가 챌린지 전송"
+    },
+    {
+      "category": "03",
+      "element": "서명",
+      "description": "사용자 확인과 출처 결합"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "공개키·서명·챌린지 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "동기화형",
+        "기기 귀속형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "여러 기기에서 복구·사용",
+          "지정 인증기에 키 유지"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "여러 기기에서 복구·사용"
+  ],
+  "limitations": [
+    "계정 복구와 신규 기기 등록 과정도 피싱 및 탈취 위험을 관리해야 한다."
+  ],
+  "mnemonic": "등요서검",
+  "mnemonicDetail": [
+    "등록",
+    "요청",
+    "서명",
+    "검증"
+  ],
+  "drawingSteps": [
+    "등록 ? 검증",
+    "요청 ? 서명",
+    "서명 ? 검증",
+    "사용자가 지문으로 기기 사용을 승인하면 기기가 서명하고 서버가 등록 공개키로 확인한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "패스키",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

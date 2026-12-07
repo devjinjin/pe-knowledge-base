@@ -1,0 +1,99 @@
+{
+  "id": "PM-016",
+  "sourceId": "PM-016",
+  "domain": "PM",
+  "title": "자원 최적화",
+  "english": "Resource Optimization",
+  "definition": "한정된 자원에 맞춰 활동 시작 시점을 조정하거나 여유시간을 활용해 자원 사용의 변동을 줄인다.",
+  "sourceDefinition": "한정된 자원에 맞춰 활동 시작 시점을 조정하거나 여유시간을 활용해 자원 사용의 변동을 줄인다.",
+  "background": "활동별 필요량과 한도",
+  "purpose": "가용량과 종료일 확인",
+  "summary": "공유 개발자 초과 배정은 평준화로 해소하고, 종료일 유지가 필요하면 여유 내 이동을 먼저 검토한다.",
+  "keywords": [
+    "입력",
+    "평준화",
+    "평활화",
+    "결과"
+  ],
+  "diagrams": [
+    {
+      "title": "자원 최적화 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 ? 평준화 / 입력 ? 평활화 / 평준화 ? 결과 / 평활화 ? 결과 / 적용 예시: 공유 개발자 초과 배정은 평준화로 해소하고, 종료일 유지가 필요하면 여유 내 이동을 먼저 검토한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력",
+      "description": "활동별 필요량과 한도"
+    },
+    {
+      "category": "02",
+      "element": "평준화",
+      "description": "자원 제약에 따라 이동"
+    },
+    {
+      "category": "03",
+      "element": "평활화",
+      "description": "여유 내 활동 시점 조정"
+    },
+    {
+      "category": "04",
+      "element": "결과",
+      "description": "가용량과 종료일 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "평준화",
+        "평활화"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "종료일·임계경로 변경 가능",
+          "여유 내에서 사용량 조정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "종료일·임계경로 변경 가능"
+  ],
+  "limitations": [
+    "자원 투입의 조정 후 활동 의존관계와 완료 계획을 다시 검증한다."
+  ],
+  "mnemonic": "입평평결",
+  "mnemonicDetail": [
+    "입력",
+    "평준화",
+    "평활화",
+    "결과"
+  ],
+  "drawingSteps": [
+    "입력 ? 평준화",
+    "입력 ? 평활화",
+    "평준화 ? 결과",
+    "평활화 ? 결과",
+    "공유 개발자 초과 배정은 평준화로 해소하고, 종료일 유지가 필요하면 여유 내 이동을 먼저 검토한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "자원 최적화",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "studyPriority": 2,
+  "requestOrder": 16
+}

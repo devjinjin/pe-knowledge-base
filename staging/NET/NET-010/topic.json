@@ -1,0 +1,106 @@
+{
+  "id": "NET-010",
+  "sourceId": "NET-010",
+  "domain": "NET",
+  "title": "IPv6",
+  "english": "Internet Protocol Version 6",
+  "definition": "IPv6는 128비트 주소와 고정 기본 헤더, 확장 헤더를 사용하고 링크에서 이웃 탐색을 지원한다.",
+  "sourceDefinition": "IPv6는 128비트 주소와 고정 기본 헤더, 확장 헤더를 사용하고 링크에서 이웃 탐색을 지원한다.",
+  "background": "128비트와 프리픽스",
+  "purpose": "경로 MTU와 전달 처리",
+  "summary": "노드는 링크 로컬 주소로 라우터 광고를 받아 프리픽스를 확인하고 주소와 기본 경로를 설정할 수 있다.",
+  "keywords": [
+    "주소",
+    "헤더",
+    "이웃 탐색",
+    "전송"
+  ],
+  "diagrams": [
+    {
+      "title": "IPv6 구성도",
+      "file": "architecture.svg",
+      "alt": "주소 ? 헤더 / 주소 ? 이웃 탐색 / 헤더 ? 전송 / 이웃 탐색 ? 전송 / 적용 예시: 노드는 링크 로컬 주소로 라우터 광고를 받아 프리픽스를 확인하고 주소와 기본 경로를 설정할 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "주소",
+      "description": "128비트와 프리픽스"
+    },
+    {
+      "category": "02",
+      "element": "헤더",
+      "description": "기본·확장 헤더 구성"
+    },
+    {
+      "category": "03",
+      "element": "이웃 탐색",
+      "description": "ICMPv6로 노드 확인"
+    },
+    {
+      "category": "04",
+      "element": "전송",
+      "description": "경로 MTU와 전달 처리"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "IPv4",
+        "IPv6"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "32비트 주소와 ARP 사용",
+          "128비트 주소와 Neighbor Discovery"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "32비트 주소와 ARP 사용"
+  ],
+  "limitations": [
+    "IPv6 경로의 라우터는 패킷을 단편화하지 않으므로 ICMPv6와 MTU 처리가 중요하다."
+  ],
+  "mnemonic": "주헤이전",
+  "mnemonicDetail": [
+    "주소",
+    "헤더",
+    "이웃 탐색",
+    "전송"
+  ],
+  "drawingSteps": [
+    "주소 ? 헤더",
+    "주소 ? 이웃 탐색",
+    "헤더 ? 전송",
+    "이웃 탐색 ? 전송",
+    "노드는 링크 로컬 주소로 라우터 광고를 받아 프리픽스를 확인하고 주소와 기본 경로를 설정할 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 네트워크 토픽 목록",
+      "locator": "IPv6",
+      "type": "user-request"
+    },
+    {
+      "title": "IETF RFC 8200",
+      "url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 10
+}

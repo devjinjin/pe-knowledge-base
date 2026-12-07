@@ -1,0 +1,115 @@
+{
+  "id": "MGMT-019",
+  "sourceId": "MGMT-019",
+  "domain": "MGMT",
+  "title": "Ansoff Matrix",
+  "english": "Ansoff Product-Market Growth Matrix",
+  "definition": "기존·신규 제품과 기존·신규 시장의 조합으로 시장침투, 시장개발, 제품개발, 다각화 성장 전략을 분류한다.",
+  "sourceDefinition": "기존·신규 제품과 기존·신규 시장의 조합으로 시장침투, 시장개발, 제품개발, 다각화 성장 전략을 분류한다.",
+  "background": "제품·시장 신규성",
+  "purpose": "역량·비용·불확실성 검토",
+  "summary": "기존 고객용 새 분석 기능은 제품개발이고, 같은 서비스를 해외 고객에 제공하면 시장개발이다.",
+  "keywords": [
+    "축 설정",
+    "기존 제품",
+    "신규 제품",
+    "선택"
+  ],
+  "diagrams": [
+    {
+      "title": "Ansoff Matrix 구성도",
+      "file": "architecture.svg",
+      "alt": "제품과 시장 신규성의 두 축으로 성장 경로 선택 / 시장 / 제품 / 시장침투 — 기존 시장에서 기존 제품 확대 / 제품개발 — 기존 고객에게 신제품 제공 / 시장개발 — 기존 제품을 신규 시장으로 / 다각화 — 신규 시장과 신규 제품 결합 / 신규성은 해당 조직을 기준으로 판단하고 진입 역량·투자 규모를 추가 평가한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "축 설정",
+      "description": "제품·시장 신규성"
+    },
+    {
+      "category": "02",
+      "element": "기존 제품",
+      "description": "시장침투·시장개발"
+    },
+    {
+      "category": "03",
+      "element": "신규 제품",
+      "description": "제품개발·다각화"
+    },
+    {
+      "category": "04",
+      "element": "선택",
+      "description": "역량·비용·불확실성 검토"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "시장개발",
+        "제품개발"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "기존 제품을 신규 시장에",
+          "신규 제품을 기존 시장에"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "기존 제품을 신규 시장에"
+  ],
+  "limitations": [
+    "제품과 시장의 신규성을 조직 관점에서 정의하고 실제 진행 위험은 별도로 평가한다."
+  ],
+  "mnemonic": "축기신선",
+  "mnemonicDetail": [
+    "축 설정",
+    "기존 제품",
+    "신규 제품",
+    "선택"
+  ],
+  "drawingSteps": [
+    "제품과 시장 신규성의 두 축으로 성장 경로 선택",
+    "시장 / 제품",
+    "시장침투 — 기존 시장에서 기존 제품 확대",
+    "제품개발 — 기존 고객에게 신제품 제공",
+    "시장개발 — 기존 제품을 신규 시장으로",
+    "다각화 — 신규 시장과 신규 제품 결합",
+    "신규성은 해당 조직을 기준으로 판단하고 진입 역량·투자 규모를 추가 평가한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "Ansoff Matrix",
+      "type": "user-request"
+    },
+    {
+      "title": "H. Igor Ansoff — A Model for Diversification",
+      "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.4.4.392",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [
+    "환경분석",
+    "가치사슬",
+    "BCG Matrix"
+  ],
+  "relatedSourceIds": [
+    "MGMT-016",
+    "MGMT-017",
+    "MGMT-018"
+  ],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: H. Igor Ansoff — A Model for Diversification. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 19
+}

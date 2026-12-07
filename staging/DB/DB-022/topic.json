@@ -1,0 +1,97 @@
+{
+  "id": "DB-022",
+  "sourceId": "DB-022",
+  "domain": "DB",
+  "title": "NoSQL",
+  "english": "NoSQL Database",
+  "definition": "키-값·문서·와이드 컬럼·그래프 등 관계형 테이블 외 저장 모델을 제공하는 데이터베이스의 통칭.",
+  "sourceDefinition": "키-값·문서·와이드 컬럼·그래프 등 관계형 테이블 외 저장 모델을 제공하는 데이터베이스의 통칭.",
+  "background": "데이터 형태·조회 기준",
+  "purpose": "일관성·확장·질의 검증",
+  "summary": "세션은 키-값, 상품 속성이 다른 카탈로그는 문서, 친구 관계의 다단계 탐색은 그래프 모델을 후보로 볼 수 있다.",
+  "keywords": [
+    "접근 패턴",
+    "키-값·문서",
+    "컬럼·그래프",
+    "선택"
+  ],
+  "diagrams": [
+    {
+      "title": "NoSQL 구성도",
+      "file": "architecture.svg",
+      "alt": "접근 패턴 ? 키-값·문서 / 접근 패턴 ? 컬럼·그래프 / 키-값·문서 ? 선택 / 컬럼·그래프 ? 선택 / 따라 해 보는 예: 세션은 키-값, 상품 속성이 다른 카탈로그는 문서, 친구 관계의 다단계 탐색은 그래프 모델을 후보로 볼 수 있다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "접근 패턴",
+      "description": "데이터 형태·조회 기준"
+    },
+    {
+      "category": "02",
+      "element": "키-값·문서",
+      "description": "키 조회와 문서 구조"
+    },
+    {
+      "category": "03",
+      "element": "컬럼·그래프",
+      "description": "대규모 행·관계 탐색"
+    },
+    {
+      "category": "04",
+      "element": "선택",
+      "description": "일관성·확장·질의 검증"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "문서형",
+        "그래프형"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "문서 단위 접근",
+          "정점과 간선의 관계 중심 접근"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "문서 단위 접근"
+  ],
+  "limitations": [
+    "NoSQL이 스키마나 트랜잭션을 전혀 제공하지 않는다는 뜻은 아니다."
+  ],
+  "mnemonic": "접키컬선",
+  "mnemonicDetail": [
+    "접근 패턴",
+    "키-값·문서",
+    "컬럼·그래프",
+    "선택"
+  ],
+  "drawingSteps": [
+    "접근 패턴 ? 키-값·문서",
+    "접근 패턴 ? 컬럼·그래프",
+    "키-값·문서 ? 선택",
+    "컬럼·그래프 ? 선택",
+    "세션은 키-값, 상품 속성이 다른 카탈로그는 문서, 친구 관계의 다단계 탐색은 그래프 모델을 후보로 볼 수 있다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "NoSQL",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

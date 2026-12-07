@@ -1,0 +1,101 @@
+{
+  "id": "DB-021",
+  "sourceId": "DB-021",
+  "domain": "DB",
+  "title": "2PC",
+  "english": "Two-Phase Commit",
+  "definition": "코디네이터의 준비 요청과 최종 결정으로 여러 참여자가 거래의 커밋 또는 중단을 합의하도록 하는 원자적 커밋 프로토콜.",
+  "sourceDefinition": "코디네이터의 준비 요청과 최종 결정으로 여러 참여자가 거래의 커밋 또는 중단을 합의하도록 하는 원자적 커밋 프로토콜.",
+  "background": "참여자가 로그·투표",
+  "purpose": "실패·NO 시 롤백",
+  "summary": "두 샤드가 모두 준비 완료를 응답하면 코디네이터가 커밋을 기록하고 전달한다. 준비 완료한 참여자가 결정 통지를 받지 못하면 기다릴 수 있다.",
+  "keywords": [
+    "준비 요청",
+    "판정",
+    "커밋",
+    "중단"
+  ],
+  "diagrams": [
+    {
+      "title": "2PC 구성도",
+      "file": "architecture.svg",
+      "alt": "준비 요청 ? 판정 / 판정 ? 커밋 (전원 YES) / 판정 ? 중단 (NO·시간 초과) / 따라 해 보는 예: 두 샤드가 모두 준비 완료를 응답하면 코디네이터가 커밋을 기록하고 전달한다. 준비 완료한 참여자가 결정 통지를 받지 못하면 기다릴 수 있다. / 코디네이터와 두 참여자의 준비·결정 단계 / 1. 준비 요청: 코디네이터 → A·B / 각 참여자가 준비 상태를 로그에 기록 / 2. 투표: A·B → 코디네이터 / YES는 커밋할 준비가 됐다는 뜻 / 3. 원자적 결정: 전원 YES → COMMIT / NO 또는 준비 시한 초과 → ABORT / 4. 결과 전파: 코디네이터 → A·B / 준비 완료 후 결정 유실 시 확인·대기"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "준비 요청",
+      "description": "참여자가 로그·투표"
+    },
+    {
+      "category": "02",
+      "element": "판정",
+      "description": "전원 YES인지 확인"
+    },
+    {
+      "category": "03",
+      "element": "커밋",
+      "description": "결정 기록 및 통지"
+    },
+    {
+      "category": "04",
+      "element": "중단",
+      "description": "실패·NO 시 롤백"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "Prepare",
+        "Commit/Abort"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "각 참여자의 커밋 가능 여부 고정",
+          "공통 결정 전파"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "각 참여자의 커밋 가능 여부 고정"
+  ],
+  "limitations": [
+    "고전적 2PC는 코디네이터 장애에서 차단될 수 있다. 2단계 잠금과 목적이 다르다."
+  ],
+  "mnemonic": "준판커중",
+  "mnemonicDetail": [
+    "준비 요청",
+    "판정",
+    "커밋",
+    "중단"
+  ],
+  "drawingSteps": [
+    "준비 요청 ? 판정",
+    "판정 ? 커밋 (전원 YES)",
+    "판정 ? 중단 (NO·시간 초과)",
+    "두 샤드가 모두 준비 완료를 응답하면 코디네이터가 커밋을 기록하고 전달한다. 준비 완료한 참여자가 결정 통지를 받지 못하면 기다릴 수 있다.",
+    "코디네이터와 두 참여자의 준비·결정 단계",
+    "1. 준비 요청: 코디네이터 → A·B / 각 참여자가 준비 상태를 로그에 기록",
+    "2. 투표: A·B → 코디네이터 / YES는 커밋할 준비가 됐다는 뜻",
+    "3. 원자적 결정: 전원 YES → COMMIT / NO 또는 준비 시한 초과 → ABORT",
+    "4. 결과 전파: 코디네이터 → A·B / 준비 완료 후 결정 유실 시 확인·대기"
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 데이터베이스 토픽 목록",
+      "locator": "2PC",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

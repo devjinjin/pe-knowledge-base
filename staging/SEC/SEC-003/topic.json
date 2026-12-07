@@ -1,0 +1,96 @@
+{
+  "id": "SEC-003",
+  "sourceId": "SEC-003",
+  "domain": "SEC",
+  "title": "해시 함수의 안전성",
+  "english": "Cryptographic Hash Security",
+  "definition": "역상·제2역상·충돌을 찾기 어렵도록 설계한 암호학적 해시의 성질.",
+  "sourceDefinition": "역상·제2역상·충돌을 찾기 어렵도록 설계한 암호학적 해시의 성질.",
+  "background": "메시지",
+  "purpose": "무결성·서명 등",
+  "summary": "이상적인 n비트 해시는 일반 모델에서 역상 탐색 규모가 2ⁿ, 충돌 탐색 규모가 약 2ⁿ⁄²다. SHA-256 다이제스트가 256비트여도 일반 충돌 강도는 약 128비트다.",
+  "keywords": [
+    "임의 길이 입력",
+    "해시 계산",
+    "안전성 검토",
+    "적용"
+  ],
+  "diagrams": [
+    {
+      "title": "해시 함수의 안전성 구성도",
+      "file": "architecture.svg",
+      "alt": "임의 길이 입력 ? 해시 계산 / 해시 계산 ? 안전성 검토 / 안전성 검토 ? 적용 / 적용 예시: 이상적인 n비트 해시는 일반 모델에서 역상 탐색 규모가 2ⁿ, 충돌 탐색 규모가 약 2ⁿ⁄²다. SHA-256 다이제스트가 256비트여도 일반 충돌 강도는 약 128비트다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "임의 길이 입력",
+      "description": "메시지"
+    },
+    {
+      "category": "02",
+      "element": "해시 계산",
+      "description": "고정 길이 요약"
+    },
+    {
+      "category": "03",
+      "element": "안전성 검토",
+      "description": "역상·제2역상·충돌"
+    },
+    {
+      "category": "04",
+      "element": "적용",
+      "description": "무결성·서명 등"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "제2역상",
+        "충돌"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "주어진 입력의 동일 해시 상대 찾기",
+          "아무 다른 두 입력의 동일 해시 찾기"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "주어진 입력의 동일 해시 상대 찾기"
+  ],
+  "limitations": [
+    "일반 해시는 비밀번호 저장이나 발신자 인증을 단독으로 해결하지 않는다."
+  ],
+  "mnemonic": "임해안적",
+  "mnemonicDetail": [
+    "임의 길이 입력",
+    "해시 계산",
+    "안전성 검토",
+    "적용"
+  ],
+  "drawingSteps": [
+    "임의 길이 입력 ? 해시 계산",
+    "해시 계산 ? 안전성 검토",
+    "안전성 검토 ? 적용",
+    "이상적인 n비트 해시는 일반 모델에서 역상 탐색 규모가 2ⁿ, 충돌 탐색 규모가 약 2ⁿ⁄²다. SHA-256 다이제스트가 256비트여도 일반 충돌 강도는 약 128비트다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 보안 토픽 목록",
+      "locator": "해시 함수의 안전성",
+      "type": "user-request"
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review"
+}

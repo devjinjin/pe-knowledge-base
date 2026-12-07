@@ -1,0 +1,106 @@
+{
+  "id": "MGMT-036",
+  "sourceId": "MGMT-036",
+  "domain": "MGMT",
+  "title": "ESG 경영",
+  "english": "Environmental, Social and Governance Management",
+  "definition": "환경·사회·지배구조 영향을 전략·위험관리·업무 실행·공시에서 관리하며 이해관계자와 결과를 공유한다.",
+  "sourceDefinition": "환경·사회·지배구조 영향을 전략·위험관리·업무 실행·공시에서 관리하며 이해관계자와 결과를 공유한다.",
+  "background": "업종과 중요 이슈 판단",
+  "purpose": "공시와 개선 반영",
+  "summary": "데이터센터 전력, 협력사 노동 환경, 이사회 감독을 각각 담당자·측정 근거와 연결한다.",
+  "keywords": [
+    "이슈",
+    "목표",
+    "운영",
+    "검증"
+  ],
+  "diagrams": [
+    {
+      "title": "ESG 경영 구성도",
+      "file": "architecture.svg",
+      "alt": "환경·사회·지배구조 이슈와 측정 근거 / 중요 이슈 판단 — 업종·영향·요구의 범위 / 환경 E — 에너지·온실가스와 경계 / 사회 S — 인권·안전·공급망 영향 / 지배구조 G — 이사회 감독·윤리·통제 / 중요 이슈별 책임과 증거를 정하고 적용 공시 기준과 자발적 목표를 구분한다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "이슈",
+      "description": "업종과 중요 이슈 판단"
+    },
+    {
+      "category": "02",
+      "element": "목표",
+      "description": "E·S·G 책임과 지표"
+    },
+    {
+      "category": "03",
+      "element": "운영",
+      "description": "실행 및 데이터 관리"
+    },
+    {
+      "category": "04",
+      "element": "검증",
+      "description": "공시와 개선 반영"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "성과관리",
+        "공시"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "위험과 운영 목표를 실제로 관리",
+          "적용 기준에 따라 정보를 보고"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "위험과 운영 목표를 실제로 관리"
+  ],
+  "limitations": [
+    "온실가스 경계와 협력사 자료의 품질을 검토하고 적용 공시 제도와 자발적 목표를 구분한다."
+  ],
+  "mnemonic": "이목운검",
+  "mnemonicDetail": [
+    "이슈",
+    "목표",
+    "운영",
+    "검증"
+  ],
+  "drawingSteps": [
+    "환경·사회·지배구조 이슈와 측정 근거",
+    "중요 이슈 판단 — 업종·영향·요구의 범위",
+    "환경 E — 에너지·온실가스와 경계",
+    "사회 S — 인권·안전·공급망 영향",
+    "지배구조 G — 이사회 감독·윤리·통제",
+    "중요 이슈별 책임과 증거를 정하고 적용 공시 기준과 자발적 목표를 구분한다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 경영전략 토픽 목록",
+      "locator": "ESG 경영",
+      "type": "user-request"
+    },
+    {
+      "title": "IFRS Foundation — IFRS S1",
+      "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s1-general-requirements/",
+      "type": "external-reference",
+      "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "구성도 참고 자료: IFRS Foundation — IFRS S1. 도표의 관계·분류 기준에 적용했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "requestOrder": 36
+}

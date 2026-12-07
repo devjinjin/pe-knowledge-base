@@ -1,0 +1,106 @@
+{
+  "id": "PM-009",
+  "sourceId": "PM-009",
+  "domain": "PM",
+  "title": "CPM (Critical Path Method)",
+  "english": "Critical Path Method",
+  "definition": "활동 네트워크의 최장 소요 경로와 여유시간을 계산해 완료일에 직접 영향을 주는 작업을 식별한다.",
+  "sourceDefinition": "활동 네트워크의 최장 소요 경로와 여유시간을 계산해 완료일에 직접 영향을 주는 작업을 식별한다.",
+  "background": "기간과 선후 관계 구성",
+  "purpose": "임계경로 재확인",
+  "summary": "A 3일 뒤 B 4일과 C 2일이 병렬로 진행되고 D 2일이 양쪽에 의존하면 A–B–D가 9일로 임계경로다.",
+  "keywords": [
+    "활동",
+    "전진",
+    "후진",
+    "판정"
+  ],
+  "diagrams": [
+    {
+      "title": "CPM (Critical Path Method) 구성도",
+      "file": "architecture.svg",
+      "alt": "A 3일 완료 후 B 4일과 C 2일이 병행한다. B와 C 모두 완료되면 D 2일을 수행한다. A → B → D가 9일 임계경로이고 C의 총여유는 2일이다."
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "활동",
+      "description": "기간과 선후 관계 구성"
+    },
+    {
+      "category": "02",
+      "element": "전진",
+      "description": "ES·EF 계산"
+    },
+    {
+      "category": "03",
+      "element": "후진",
+      "description": "LS·LF와 여유 산정"
+    },
+    {
+      "category": "04",
+      "element": "판정",
+      "description": "임계경로 재확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "비교 기준",
+        "전진 계산",
+        "후진 계산"
+      ],
+      "rows": [
+        [
+          "핵심 차이",
+          "가장 빠른 일정",
+          "목표 종료를 지키는 최신 일정"
+        ]
+      ]
+    }
+  ],
+  "advantages": [
+    "가장 빠른 일정"
+  ],
+  "limitations": [
+    "동일한 임계경로가 여러 개 있을 수 있고 자원 제약과 변경은 별도로 반영한다."
+  ],
+  "mnemonic": "활전후판",
+  "mnemonicDetail": [
+    "활동",
+    "전진",
+    "후진",
+    "판정"
+  ],
+  "drawingSteps": [
+    "활동 ? 전진",
+    "전진 ? 후진",
+    "후진 ? 판정",
+    "A 3일 뒤 B 4일과 C 2일이 병렬로 진행되고 D 2일이 양쪽에 의존하면 A–B–D가 9일로 임계경로다.",
+    "A 3일 완료 후 B 4일과 C 2일이 병행한다. B와 C 모두 완료되면 D 2일을 수행한다. A → B → D가 9일 임계경로이고 C의 총여유는 2일이다."
+  ],
+  "references": [
+    {
+      "title": "사용자 요청 프로젝트관리 토픽 목록",
+      "locator": "CPM (Critical Path Method)",
+      "type": "user-request"
+    },
+    {
+      "title": "GAO Schedule Assessment Guide",
+      "url": "https://www.gao.gov/products/gao-16-89g",
+      "type": "external-reference",
+      "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    }
+  ],
+  "relatedTopics": [],
+  "relatedSourceIds": [],
+  "verificationNotes": [
+    "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다.",
+    "링크한 공식 자료와 문서 판본을 대조했다."
+  ],
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "studyPriority": 2,
+  "requestOrder": 9
+}
