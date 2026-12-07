@@ -4,30 +4,30 @@
   "title": "VLA(Vision-Language-Action) 모델",
   "english": "Vision-Language-Action Model",
   "definition": "시각 관측과 언어 지시를 결합해 행동 출력을 생성하는 모델",
-  "background": "보완 학습: 행동 표현과 제어 방식은 모델별 상이",
+  "background": "같은 언어 목표라도 현재 관측이 달라지면 다른 행동을 출력한다. 실제 적용에서는 제어기와 안전 조건을 별도로 둔다.",
   "purpose": "언어 지시 기반 로봇 행동",
   "diagrams": [
     {
-      "title": "VLA(Vision-Language-Action) 모델 개념도",
+      "title": "시각·언어 입력에서 행동 출력까지",
       "file": "architecture.svg",
-      "alt": "VLA(Vision-Language-Action) 모델 핵심 구성과 관계"
+      "alt": "시각 관측 -> 공동 표현; 언어 지시 -> 공동 표현; 공동 표현 -> 행동 정책; 행동 정책 -> 제어 명령; 제어 명령 -> 시각 관측 (실행 후 새 시각 관측)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "영상",
-      "description": "시각 관측"
+      "element": "시각 관측",
+      "description": "카메라 영상의 현재 상태 표현"
     },
     {
       "category": "02",
-      "element": "언어",
-      "description": "목표 지시"
+      "element": "언어 지시",
+      "description": "행동의 목표와 수행 제약"
     },
     {
       "category": "03",
-      "element": "VLA",
-      "description": "시각·언어 융합 및 행동 생성"
+      "element": "공동 표현",
+      "description": "시각과 언어의 관계를 행동 정책에 제공"
     },
     {
       "category": "04",
@@ -36,8 +36,8 @@
     },
     {
       "category": "05",
-      "element": "로봇 제어",
-      "description": "실행과 안전 확인"
+      "element": "적용 검증",
+      "description": "실행 결과를 다시 관측하고 안전 조건을 별도로 확인"
     }
   ],
   "comparisons": [
@@ -105,10 +105,10 @@
     "AI-016",
     "AI-070"
   ],
-  "diagramType": "branching",
+  "diagramType": "cycle",
   "drawingSteps": [
-    "영상→VLA",
-    "언어→VLA→행동 출력→로봇 제어"
+    "시각 관측 -> 공동 표현; 언어 지시 -> 공동 표현; 공동 표현 -> 행동 정책; 행동 정책 -> 제어 명령; 제어 명령 -> 시각 관측 (실행 후 새 시각 관측)",
+    "같은 언어 목표라도 현재 관측이 달라지면 다른 행동을 출력한다. 실제 적용에서는 제어기와 안전 조건을 별도로 둔다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "영언행제",

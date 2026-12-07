@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "화이트박스 테스트(White-box Testing) 구성도",
+      "title": "화이트박스 분기 경로",
       "file": "architecture.svg",
-      "alt": "화이트박스 테스트(White-box Testing) 구성도"
+      "alt": "함수 진입 -> 조건; 조건 -> 참 경로 (참); 조건 -> 거짓 경로 (거짓); 참 경로 -> 결과 확인; 거짓 경로 -> 결과 확인"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "구조 커버리지와 요구사항 검증을 별도로 관리한다.",
+  "background": "구현의 조건을 읽고 참·거짓 경로를 모두 실행하는 입력을 만든다. 결과 검증과 경로 실행 증거를 함께 확인한다.",
   "purpose": "누락 경로 확인",
   "summary": "구조: 문장과 분기 식별 / 기준: 목표 커버리지 결정 / 계측: 누락 경로 확인",
   "advantages": [
@@ -85,8 +85,8 @@
     "구조 커버리지와 요구사항 검증을 별도로 관리한다."
   ],
   "drawingSteps": [
-    "구조 → 기준 → 계측",
-    "구조 커버리지와 요구사항 검증을 별도로 관리한다."
+    "함수 진입 -> 조건; 조건 -> 참 경로 (참); 조건 -> 거짓 경로 (거짓); 참 경로 -> 결과 확인; 거짓 경로 -> 결과 확인",
+    "구현의 조건을 읽고 참·거짓 경로를 모두 실행하는 입력을 만든다. 결과 검증과 경로 실행 증거를 함께 확인한다."
   ],
   "mnemonic": "구기계",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "기준",
     "계측"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

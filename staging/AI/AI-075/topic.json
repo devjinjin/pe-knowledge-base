@@ -22,17 +22,17 @@
     {
       "category": "01",
       "element": "분자",
-      "description": "정분류 TP와 TN의 합"
+      "description": "올바르게 분류한 TP와 TN의 합"
     },
     {
       "category": "02",
       "element": "분모",
-      "description": "평가한 전체 표본 수"
+      "description": "평가한 모든 표본의 수"
     },
     {
       "category": "03",
       "element": "해석",
-      "description": "클래스 분포를 확인하고 클래스별 지표를 함께 확인"
+      "description": "클래스가 편중되면 정확도가 높아도 소수 클래스 탐지력이 낮을 수 있음"
     }
   ],
   "comparisons": [
@@ -83,9 +83,9 @@
   ],
   "mnemonic": "정전분",
   "mnemonicDetail": [
-    "분자",
-    "분모",
-    "해석"
+    "정분류: TP와 TN",
+    "전체: TP·TN·FP·FN의 합",
+    "분율: 정분류를 전체로 나눔"
   ],
   "drawingSteps": [
     "분모는 평가 표본 100건, 분자는 대각선 TP + TN이다."

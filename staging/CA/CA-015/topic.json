@@ -4,12 +4,65 @@
   "domain": "CA",
   "title": "HA (High Availability, 고가용성)",
   "english": "",
-  "definition": "두 대 이상의 시스템을 하나의 클러스터로 묶어 시스템 장애 발생 시 클러스터 내 다른 시스템으로 서비스를 Failover하여 연속성을 유지하는 메커니즘.",
+  "definition": "고가용성은 장애를 탐지하고 서비스를 정상 자원으로 전환해 사용자의 서비스 중단을 줄이는 운영 설계다.",
   "sourceDefinition": "두 대 이상의 시스템을 하나의 클러스터로 묶어 시스템 장애 발생 시 클러스터 내 다른 시스템으로 서비스를 Failover하여 연속성을 유지하는 메커니즘.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "서비스 요청",
+    "운영 노드",
+    "상태 감시",
+    "대기 노드",
+    "서비스 복구"
+  ],
+  "diagrams": [
+    {
+      "title": "HA (High Availability, 고가용성) 구성도",
+      "file": "architecture.svg",
+      "alt": "요청 → 운영 노드 → 장애 확인 → 대기 노드 승격 → 서비스 복구"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "서비스 진입",
+      "description": "가상 주소나 라우터가 운영 노드로 요청 전달"
+    },
+    {
+      "category": "02",
+      "element": "상태 확인",
+      "description": "헬스 체크와 합의 기준으로 장애 판단"
+    },
+    {
+      "category": "03",
+      "element": "격리와 승격",
+      "description": "위험한 이전 노드를 차단하고 동기화한 정상 노드를 승격"
+    },
+    {
+      "category": "04",
+      "element": "복구 확인",
+      "description": "요청 재연결과 데이터 정합성, 실제 중단 시간 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "정상 운영",
+        "장애 전환"
+      ],
+      "rows": [
+        [
+          "서비스 담당",
+          "활성 노드",
+          "승격한 대기 노드"
+        ],
+        [
+          "전환 판단",
+          "헬스 체크 유지",
+          "장애 판단 및 기존 노드 격리"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +72,27 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "헬스 체크와 쿼럼 결과를 종합해 장애 판단과 대기 노드 승격을 제어한다.",
+  "purpose": "노드 장애 시 서비스 중단 시간을 줄인다.",
+  "summary": "노드 장애 시 서비스 중단 시간을 줄인다. 헬스 체크와 쿼럼 결과를 종합해 장애 판단과 대기 노드 승격을 제어한다.",
+  "advantages": [
+    "정상 노드로 전환해 서비스 연속성을 높일 수 있다."
+  ],
+  "limitations": [
+    "전환 전에 장애 노드를 격리해야 이중 활성화와 데이터 충돌을 방지할 수 있다."
+  ],
+  "mnemonic": "감격승",
+  "mnemonicDetail": [
+    "감시: 헬스 체크와 쿼럼",
+    "격리: 장애 노드의 중복 서비스 방지",
+    "승격: 대기 노드로 요청 재연결"
+  ],
+  "drawingSteps": [
+    "요청 → 운영 노드 → 장애 확인 → 대기 노드 승격 → 서비스 복구"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

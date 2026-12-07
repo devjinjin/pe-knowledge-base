@@ -4,12 +4,65 @@
   "domain": "CA",
   "title": "Pipeline Hazard (파이프라인 해저드)",
   "english": "",
-  "definition": "구조적 충돌, 데이터 의존성, 분기 불확실성으로 인해 파이프라인 실행이 지연되는 현상.",
+  "definition": "파이프라인 해저드는 자원 경합, 데이터 의존성 또는 다음 PC의 불확실성 때문에 예정한 사이클에 명령을 진행할 수 없는 상황이다.",
   "sourceDefinition": "구조적 충돌, 데이터 의존성, 분기 불확실성으로 인해 파이프라인 실행이 지연되는 현상.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "명령 중첩",
+    "구조적",
+    "데이터",
+    "제어",
+    "진행 복구"
+  ],
+  "diagrams": [
+    {
+      "title": "Pipeline Hazard (파이프라인 해저드) 구성도",
+      "file": "architecture.svg",
+      "alt": "자원·선행 결과·다음 PC 검사 → 해저드 종류별 대응 → 다음 명령 진행"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "구조적 해저드",
+      "description": "두 단계가 동일 자원을 동시에 요구하면 분리하거나 대기"
+    },
+    {
+      "category": "02",
+      "element": "데이터 해저드",
+      "description": "후행 명령의 필요 시점에 선행 결과가 없으면 전달 또는 스톨"
+    },
+    {
+      "category": "03",
+      "element": "제어 해저드",
+      "description": "다음 PC가 불확실하면 예측하거나 기다리고 오예측 시 재인출"
+    },
+    {
+      "category": "04",
+      "element": "재개 조건",
+      "description": "자원·피연산자·경로를 확보한 뒤 보존된 명령을 계속 실행"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "데이터 해저드",
+        "제어 해저드"
+      ],
+      "rows": [
+        [
+          "원인",
+          "선행 결과가 아직 준비되지 않음",
+          "다음 PC가 확정되지 않음"
+        ],
+        [
+          "대응",
+          "포워딩 또는 스톨",
+          "분기 예측과 오예측 복구"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +72,27 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "RAW 의존성에서는 후행 명령의 읽기가 선행 명령의 결과를 기다린다.",
+  "purpose": "명령 간 겹침으로 인한 지연 원인을 식별하고 올바른 실행을 보장한다.",
+  "summary": "명령 간 겹침으로 인한 지연 원인을 식별하고 올바른 실행을 보장한다. RAW 의존성에서는 후행 명령의 읽기가 선행 명령의 결과를 기다린다.",
+  "advantages": [
+    "원인별로 대기, 전달, 재인출을 선택할 수 있다."
+  ],
+  "limitations": [
+    "전달만으로 해결 가능한지는 결과가 준비되는 시점에 달려 있다."
+  ],
+  "mnemonic": "구데제",
+  "mnemonicDetail": [
+    "구조적: 자원 경합",
+    "데이터: 선행 결과 대기",
+    "제어: 다음 PC 미확정"
+  ],
+  "drawingSteps": [
+    "자원·선행 결과·다음 PC 검사 → 해저드 종류별 대응 → 다음 명령 진행"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

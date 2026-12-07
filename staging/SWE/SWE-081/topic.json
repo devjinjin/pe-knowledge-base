@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "상용 소프트웨어 직접구매 제도 구성도",
+      "title": "직접구매 계약과 구축 계약의 책임",
       "file": "architecture.svg",
-      "alt": "상용 소프트웨어 직접구매 제도 구성도"
+      "alt": "발주기관 -> 제품 계약; 발주기관 -> 구축 계약; 제품 계약 -> 통합 검증; 구축 계약 -> 통합 검증"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "대상",
-      "description": "상용 제품과 구축 과업 분리"
+      "element": "대상 검토",
+      "description": "사업 범위와 직접구매 대상·예외 판단 근거 확인"
     },
     {
       "category": "02",
-      "element": "적용 검토",
-      "description": "대상 요건과 예외 근거 확인"
+      "element": "제품 구매 계약",
+      "description": "제품 공급·납품·제품 검수 책임 지정"
     },
     {
       "category": "03",
-      "element": "발주",
-      "description": "납품·연계 책임을 계약에 명시"
+      "element": "구축 계약",
+      "description": "설치·연계·통합 검증 범위를 명시"
+    },
+    {
+      "category": "04",
+      "element": "통합 검증",
+      "description": "양 계약 간 인수 조건, 증거, 문제 발생 시 책임 확인"
     }
   ],
   "comparisons": [
@@ -68,16 +73,23 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-081 / Scan_20261121_225734.pdf 16페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "조달청 — 상용소프트웨어 제3자단가계약 업무처리기준",
+      "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000270214",
+      "type": "external-reference",
+      "scope": "조달청 기준의 직접구매 용어를 확인했다. 사업별 대상·제외 요건은 발주 시점의 법과 계약관리 지침에서 확인한다."
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "조달청 기준의 직접구매 용어를 확인했다. 사업별 대상·제외 요건은 발주 시점의 법과 계약관리 지침에서 확인한다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "적용 요건과 예외는 발주 시점의 공식 자료에서 확인한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "제품 공급 계약과 구축 과업을 구분하고 연계 문제가 발생할 때 책임과 인수 증거를 어느 계약에서 확인할지 명시한다.",
   "purpose": "납품·연계 책임을 계약에 명시",
-  "summary": "대상: 상용 제품과 구축 과업 분리 / 적용 검토: 대상 요건과 예외 근거 확인 / 발주: 납품·연계 책임을 계약에 명시",
+  "summary": "직접구매는 해당 소프트웨어를 구축 용역과 분리해 수요기관에서 발주·구매하는 방식이다. 대상 여부와 제외 근거를 검토하고 제품 공급 계약과 구축 계약의 연계·검수 책임을 각각 명시한다.",
   "advantages": [
     "검토 초점: 직접구매 - 제품 별도 조달"
   ],
@@ -85,8 +97,8 @@
     "적용 요건과 예외는 발주 시점의 공식 자료에서 확인한다."
   ],
   "drawingSteps": [
-    "대상 → 적용 검토 → 발주",
-    "적용 요건과 예외는 발주 시점의 공식 자료에서 확인한다."
+    "발주기관 -> 제품 계약; 발주기관 -> 구축 계약; 제품 계약 -> 통합 검증; 구축 계약 -> 통합 검증",
+    "제품 공급 계약과 구축 과업을 구분하고 연계 문제가 발생할 때 책임과 인수 증거를 어느 계약에서 확인할지 명시한다."
   ],
   "mnemonic": "대적발",
   "mnemonicDetail": [
@@ -94,5 +106,5 @@
     "적용 검토",
     "발주"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

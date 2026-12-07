@@ -49,14 +49,14 @@
       ],
       "rows": [
         [
-          "핵심 차이",
-          "응답까지 대기",
-          "전송 후 계속"
+          "호출자 제어 흐름",
+          "동기 호출이 완료될 때까지 대기",
+          "전송 후 호출자의 다음 동작 진행 가능"
         ],
         [
-          "활용·사례",
-          "대기 상한",
-          "중복과 실패 대응"
+          "대표 표기",
+          "선 끝이 채워진 화살표",
+          "선 끝이 열린 화살표"
         ]
       ]
     }
@@ -73,13 +73,19 @@
       "title": "OMG UML 2.5.1",
       "url": "https://www.omg.org/spec/UML/",
       "type": "external-reference"
+    },
+    {
+      "title": "OMG UML 2.5.1",
+      "url": "https://www.omg.org/spec/UML/2.5.1",
+      "type": "external-reference"
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "생명선과 시간축 및 호출·응답 예시를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "background": "정상·예외 흐름은 가드가 붙은 대안 조각으로 구분한다.",
   "purpose": "대안과 반복 표시",
   "summary": "생명선: 참여자와 시간축 배치 / 메시지: 호출과 응답 순서 표시 / 조각: 대안과 반복 표시",

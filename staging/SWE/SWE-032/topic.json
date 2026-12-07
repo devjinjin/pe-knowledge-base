@@ -25,17 +25,22 @@
     {
       "category": "01",
       "element": "상태",
-      "description": "객체가 머무는 조건 정의"
+      "description": "객체가 머무는 안정 조건"
     },
     {
       "category": "02",
-      "element": "전이",
-      "description": "이벤트와 가드 및 효과 표시"
+      "element": "이벤트·가드",
+      "description": "전이를 촉발하는 사건과 실행 조건"
     },
     {
       "category": "03",
+      "element": "효과",
+      "description": "전이가 일어날 때 수행하는 처리"
+    },
+    {
+      "category": "04",
       "element": "종료",
-      "description": "더 진행되지 않는 상태 구분"
+      "description": "최종 상태에 진입하면 해당 상태 기계가 완료"
     }
   ],
   "comparisons": [
@@ -71,13 +76,19 @@
       "title": "OMG UML 2.5.1",
       "url": "https://www.omg.org/spec/UML/",
       "type": "external-reference"
+    },
+    {
+      "title": "OMG UML 2.5.1",
+      "url": "https://www.omg.org/spec/UML/2.5.1",
+      "type": "external-reference"
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "상태 전이의 이벤트·가드·효과 표기를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "background": "같은 이벤트의 가드가 겹치지 않는지 검토한다.",
   "purpose": "더 진행되지 않는 상태 구분",
   "summary": "상태: 객체가 머무는 조건 정의 / 전이: 이벤트와 가드 및 효과 표시 / 종료: 더 진행되지 않는 상태 구분",

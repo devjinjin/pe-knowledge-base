@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "무중단 배포(Zero-Downtime Deployment) 구성도",
+      "title": "블루·그린과 카나리 전환",
       "file": "architecture.svg",
-      "alt": "무중단 배포(Zero-Downtime Deployment) 구성도"
+      "alt": "블루·그린 -> 검증 후 전환; 검증 후 전환 -> 이상 시 복귀; 카나리 -> 지표 관찰; 지표 관찰 -> 단계 결정"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "데이터 변경의 역호환성을 전환 전에 시험한다.",
+  "background": "블루·그린은 대상 환경 전환으로, 카나리는 트래픽 비율 조절로 신규 버전의 위험을 관리한다.",
   "purpose": "지표에 따라 중단·롤백",
   "summary": "호환성: 구·신 버전 공존 검토 / 전환: 새 버전으로 트래픽 이동 / 복구: 지표에 따라 중단·롤백",
   "advantages": [
@@ -85,8 +85,8 @@
     "데이터 변경의 역호환성을 전환 전에 시험한다."
   ],
   "drawingSteps": [
-    "호환성 → 전환 → 복구",
-    "데이터 변경의 역호환성을 전환 전에 시험한다."
+    "블루·그린 -> 검증 후 전환; 검증 후 전환 -> 이상 시 복귀; 카나리 -> 지표 관찰; 지표 관찰 -> 단계 결정",
+    "블루·그린은 대상 환경 전환으로, 카나리는 트래픽 비율 조절로 신규 버전의 위험을 관리한다."
   ],
   "mnemonic": "호전복",
   "mnemonicDetail": [

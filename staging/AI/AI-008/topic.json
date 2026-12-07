@@ -4,40 +4,40 @@
   "title": "연합학습",
   "english": "Federated Learning",
   "definition": "원본 데이터를 중앙에 모으지 않고 로컬 학습 결과를 집계해 공동 모델을 학습하는 방법",
-  "background": "보완 학습: FedAvg는 대표 중앙집계 방식이며 개인정보 보호를 자동 보장하지 않음",
+  "background": "원시 데이터를 중앙 서버에 모으지 않아도 모델 갱신에 정보가 포함될 수 있다. 보호 요구에 따라 별도의 집계·개인정보 보호를 적용한다.",
   "purpose": "분산 데이터 활용",
   "diagrams": [
     {
-      "title": "연합학습 개념도",
+      "title": "기관별 학습과 서버 집계",
       "file": "architecture.svg",
-      "alt": "연합학습 핵심 구성과 관계"
+      "alt": "기관 A -> 집계 서버 (갱신); 기관 B -> 집계 서버 (갱신); 집계 서버 -> 전역 모델; 전역 모델 -> 기관 A (전역 모델을 참여 기관에 재배포)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "중앙 모델",
-      "description": "공통 모델 배포"
+      "element": "전역 모델",
+      "description": "참여 기관에 같은 라운드 시작 모델 배포"
     },
     {
       "category": "02",
-      "element": "참여자 A",
-      "description": "로컬 데이터 학습"
+      "element": "로컬 학습",
+      "description": "원본 데이터는 각 참여 기관에 유지"
     },
     {
       "category": "03",
-      "element": "참여자 B",
-      "description": "로컬 데이터 학습"
+      "element": "모델 갱신",
+      "description": "참여자가 계산한 파라미터 또는 갱신값 전달"
     },
     {
       "category": "04",
-      "element": "참여자 C",
-      "description": "로컬 데이터 학습"
+      "element": "집계",
+      "description": "참여 기관의 갱신을 합쳐 다음 전역 모델 구성"
     },
     {
       "category": "05",
-      "element": "집계",
-      "description": "갱신값 통합"
+      "element": "보호·운영",
+      "description": "통신·참여 실패와 갱신값에서의 정보 유출 위험 평가"
     }
   ],
   "comparisons": [
@@ -111,10 +111,8 @@
   ],
   "diagramType": "cycle",
   "drawingSteps": [
-    "중앙 모델→참여자 A→집계",
-    "중앙 모델→참여자 B→집계",
-    "중앙 모델→참여자 C→집계",
-    "집계→중앙 모델"
+    "기관 A -> 집계 서버 (갱신); 기관 B -> 집계 서버 (갱신); 집계 서버 -> 전역 모델; 전역 모델 -> 기관 A (전역 모델을 참여 기관에 재배포)",
+    "원시 데이터를 중앙 서버에 모으지 않아도 모델 갱신에 정보가 포함될 수 있다. 보호 요구에 따라 별도의 집계·개인정보 보호를 적용한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "배학집",

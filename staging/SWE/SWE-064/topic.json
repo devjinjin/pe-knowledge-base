@@ -5,7 +5,7 @@
   "category": "SW 인증·평가",
   "title": "GS 인증(Good Software)",
   "english": "Good Software",
-  "definition": "국산 소프트웨어 제품의 품질 향상을 통한 국내 소프트웨어 산업 활성화 정책으로, 소프트웨어 시험 인증센터가 국제표준 기반으로 개발한 한국형 소프트웨어 품질 인증제도.",
+  "definition": "소프트웨어 제품의 기능과 품질 특성을 적용 기준에 따라 시험·평가하는 국내 품질인증 제도.",
   "sourceDefinition": "국산 소프트웨어 제품의 품질 향상을 통한 국내 소프트웨어 산업 활성화 정책으로, 소프트웨어 시험 인증센터가 국제표준 기반으로 개발한 한국형 소프트웨어 품질 인증제도.",
   "importance": "상",
   "keywords": [
@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "GS 인증(Good Software) 구성도",
+      "title": "GS 인증의 평가 범위",
       "file": "architecture.svg",
-      "alt": "GS 인증(Good Software) 구성도"
+      "alt": "신청 제품 -> 시험 평가; 시험 평가 -> 결과 판정; 결과 판정 -> 인증 결과"
     }
   ],
   "components": [
@@ -68,16 +68,23 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-064 / Scan_20261121_225734.pdf 13페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "TTA — GS시험인증 안내",
+      "url": "https://cs.tta.or.kr/tta/introduce/introCont.do?tabMode=cont&tnc_cls_no=T000127&tnc_lab=T000003&up_tnc_cls_no=T000020",
+      "type": "external-reference",
+      "scope": "TTA 공개 안내의 대상 제품과 상담·시험 절차를 확인했다."
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "TTA 공개 안내의 대상 제품과 상담·시험 절차를 확인했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "등급과 제출 자료는 신청 시점의 인증기관 기준을 확인한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "인증 결과의 적용 범위는 시험에 제출한 제품·버전과 평가 조건을 기준으로 확인한다.",
   "purpose": "시험 근거와 버전 관리",
-  "summary": "신청 범위: 대상 제품과 버전 지정 / 품질 시험: 적용 특성과 평가 기준 확인 / 결과 관리: 시험 근거와 버전 관리",
+  "summary": "GS는 제출된 소프트웨어 제품의 품질을 시험·평가하는 국내 인증제도다. 상담 시 제품 설명 자료로 시험 대상과 제품 범위를 확인하고, 결과는 해당 제품과 버전에 연결한다.",
   "advantages": [
     "검토 초점: GS 인증 - 제품 품질"
   ],
@@ -85,8 +92,8 @@
     "등급과 제출 자료는 신청 시점의 인증기관 기준을 확인한다."
   ],
   "drawingSteps": [
-    "신청 범위 → 품질 시험 → 결과 관리",
-    "등급과 제출 자료는 신청 시점의 인증기관 기준을 확인한다."
+    "신청 제품 -> 시험 평가; 시험 평가 -> 결과 판정; 결과 판정 -> 인증 결과",
+    "인증 결과의 적용 범위는 시험에 제출한 제품·버전과 평가 조건을 기준으로 확인한다."
   ],
   "mnemonic": "신품결",
   "mnemonicDetail": [

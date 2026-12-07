@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "SP 인증(SW 프로세스 역량인증) 구성도",
+      "title": "SP 인증의 조직 프로세스 평가",
       "file": "architecture.svg",
-      "alt": "SP 인증(SW 프로세스 역량인증) 구성도"
+      "alt": "평가 범위 -> 증거 수집; 증거 수집 -> 역량 평가; 역량 평가 -> 결과·조치"
     }
   ],
   "components": [
@@ -68,16 +68,23 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-065 / Scan_20261121_225734.pdf 13페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "SP인증포털 — SW프로세스 품질인증 제도 소개",
+      "url": "https://www.sp-info.or.kr/portal/singl/intro/summary.do?menuNo=200036",
+      "type": "external-reference",
+      "scope": "SP인증포털에서 5개 영역과 프로젝트·조직 차원의 인증 등급 구분을 확인했다."
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "SP인증포털에서 5개 영역과 프로젝트·조직 차원의 인증 등급 구분을 확인했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "문서의 존재 여부와 실제 적용 여부를 구분한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "문서 양식과 실제 활동 증거를 함께 확인해 프로젝트가 정의한 프로세스를 따르는지 평가한다.",
   "purpose": "개선 계획과 후속 증거 관리",
-  "summary": "범위: 평가 조직과 프로젝트 식별 / 실행 증거: 프로세스와 실제 기록 비교 / 조치: 개선 계획과 후속 증거 관리",
+  "summary": "SP인증은 개발 제품 자체의 시험과 달리 조직의 소프트웨어 개발·관리 과정의 수행 증거를 본다. 공개 안내는 2등급을 프로젝트 차원, 3등급을 조직 차원의 역량 인정으로 구분한다.",
   "advantages": [
     "검토 초점: SP 인증 - 프로세스 역량"
   ],
@@ -85,8 +92,8 @@
     "문서의 존재 여부와 실제 적용 여부를 구분한다."
   ],
   "drawingSteps": [
-    "범위 → 실행 증거 → 조치",
-    "문서의 존재 여부와 실제 적용 여부를 구분한다."
+    "평가 범위 -> 증거 수집; 증거 수집 -> 역량 평가; 역량 평가 -> 결과·조치",
+    "문서 양식과 실제 활동 증거를 함께 확인해 프로젝트가 정의한 프로세스를 따르는지 평가한다."
   ],
   "mnemonic": "범실조",
   "mnemonicDetail": [

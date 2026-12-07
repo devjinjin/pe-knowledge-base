@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "지능정보기술 감리 실무가이드 - 빅데이터 감리 구성도",
+      "title": "빅데이터 단계별 계보와 품질 점검",
       "file": "architecture.svg",
-      "alt": "지능정보기술 감리 실무가이드 - 빅데이터 감리 구성도"
+      "alt": "원천 데이터 -> 수집·가공 (수집 기록); 수집·가공 -> 분석 데이터 (변환 기록); 분석 데이터 -> 활용 결과 (실행 기록)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "수집",
-      "description": "원천·스키마·품질 규칙 확인"
+      "element": "원천 데이터",
+      "description": "출처·버전·사용권·스키마 식별"
     },
     {
       "category": "02",
-      "element": "처리",
-      "description": "변환 결과와 데이터 계보 검토"
+      "element": "수집·가공",
+      "description": "변환 규칙과 품질 점검 결과를 기록"
     },
     {
       "category": "03",
-      "element": "활용",
-      "description": "분석 재현성과 접근 통제 검증"
+      "element": "계보 추적",
+      "description": "원천과 가공·분석 데이터의 버전 관계를 연결"
+    },
+    {
+      "category": "04",
+      "element": "활용 검증",
+      "description": "분석 결과의 재현성·목적 적합성과 접근 통제를 확인"
     }
   ],
   "comparisons": [
@@ -68,14 +73,21 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-080 / Scan_20261121_225734.pdf 16페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "NIA — 지능정보기술 감리 실무 가이드(2023.2)",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=25211&cbIdx=99860&parentSeq=25211",
+      "type": "external-reference",
+      "scope": "공개 안내의 빅데이터 감리 범위를 확인했다. 구성도의 계보·재현성은 학습용 점검 사례다."
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "공개 안내의 빅데이터 감리 범위를 확인했다. 구성도의 계보·재현성은 학습용 점검 사례다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "원천 버전과 처리 규칙이 재현에 충분한지 확인한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "결과에서 원천과 변환 이력까지 추적할 수 있어야 오류가 생긴 단계와 영향을 확인할 수 있다.",
   "purpose": "분석 재현성과 접근 통제 검증",
   "summary": "수집: 원천·스키마·품질 규칙 확인 / 처리: 변환 결과와 데이터 계보 검토 / 활용: 분석 재현성과 접근 통제 검증",
   "advantages": [
@@ -85,8 +97,8 @@
     "원천 버전과 처리 규칙이 재현에 충분한지 확인한다."
   ],
   "drawingSteps": [
-    "수집 → 처리 → 활용",
-    "원천 버전과 처리 규칙이 재현에 충분한지 확인한다."
+    "원천 데이터 -> 수집·가공 (수집 기록); 수집·가공 -> 분석 데이터 (변환 기록); 분석 데이터 -> 활용 결과 (실행 기록)",
+    "결과에서 원천과 변환 이력까지 추적할 수 있어야 오류가 생긴 단계와 영향을 확인할 수 있다."
   ],
   "mnemonic": "수처활",
   "mnemonicDetail": [

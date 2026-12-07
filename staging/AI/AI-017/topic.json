@@ -4,40 +4,35 @@
   "title": "옴니모달",
   "english": "Omnimodal AI",
   "definition": "다양한 모달리티의 이해와 생성을 통합적으로 지원하는 AI 접근",
-  "background": "보완 학습: 옴니모달은 엄밀히 통일된 기술 분류가 아니며 제품별 의미 차이",
+  "background": "옴니모달이라는 이름만으로 모든 형식이 지원되는 것은 아니므로 실제 입력·출력 가능 조합과 처리 조건을 확인한다.",
   "purpose": "통합 모달 상호작용",
   "diagrams": [
     {
-      "title": "옴니모달 개념도",
+      "title": "옴니모달 입력과 출력의 조합",
       "file": "architecture.svg",
-      "alt": "옴니모달 핵심 구성과 관계"
+      "alt": "음성 입력 -> 공동 모델; 시각 입력 -> 공동 모델; 텍스트 입력 -> 공동 모델; 공동 모델 -> 음성 출력; 공동 모델 -> 텍스트 출력"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "텍스트·영상",
-      "description": "입력 양식"
+      "element": "입력 모달",
+      "description": "모델이 지원하는 음성·텍스트·시각 형식 확인"
     },
     {
       "category": "02",
-      "element": "음성·행동",
-      "description": "입력 양식 예시"
+      "element": "공동 모델",
+      "description": "양식 간 관계와 문맥을 처리"
     },
     {
       "category": "03",
-      "element": "통합 모델",
-      "description": "공통 표현 및 처리"
+      "element": "출력 모달",
+      "description": "과업에서 지원하는 형식으로 결과 구성"
     },
     {
       "category": "04",
-      "element": "텍스트·영상 출력",
-      "description": "생성 양식"
-    },
-    {
-      "category": "05",
-      "element": "음성·행동 출력",
-      "description": "생성 양식 예시"
+      "element": "지원 조합",
+      "description": "입력과 출력 가능 조합 및 지연 한계를 제품별로 확인"
     }
   ],
   "comparisons": [
@@ -106,10 +101,8 @@
   ],
   "diagramType": "branching",
   "drawingSteps": [
-    "텍스트·영상→통합 모델",
-    "음성·행동→통합 모델",
-    "통합 모델→텍스트·영상 출력",
-    "통합 모델→음성·행동 출력"
+    "음성 입력 -> 공동 모델; 시각 입력 -> 공동 모델; 텍스트 입력 -> 공동 모델; 공동 모델 -> 음성 출력; 공동 모델 -> 텍스트 출력",
+    "옴니모달이라는 이름만으로 모든 형식이 지원되는 것은 아니므로 실제 입력·출력 가능 조합과 처리 조건을 확인한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "입통출",

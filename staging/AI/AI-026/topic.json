@@ -4,40 +4,35 @@
   "title": "배치 정규화(Batch Normalization)",
   "english": "Batch Normalization",
   "definition": "학습 중 미니배치 통계로 활성값을 정규화하고 학습 가능한 스케일·이동을 적용하는 기법",
-  "background": "보완 학습: 추론에서는 일반적으로 누적 통계 사용",
+  "background": "학습에서는 미니배치 통계를 사용하고 일반 추론에서는 학습 중 저장한 이동 통계를 활용한다.",
   "purpose": "학습 안정성 개선",
   "diagrams": [
     {
-      "title": "배치 정규화(Batch Normalization) 개념도",
+      "title": "배치 정규화의 학습·추론 통계",
       "file": "architecture.svg",
-      "alt": "배치 정규화(Batch Normalization) 핵심 구성과 관계"
+      "alt": "학습 입력 -> 배치 통계 산출; 배치 통계 산출 -> 학습 정규화; 추론 입력 -> 저장 통계; 저장 통계 -> 추론 정규화; 배치 통계 산출 -> 저장 통계 (통계 저장)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "미니배치",
-      "description": "활성값 묶음"
+      "element": "학습 통계",
+      "description": "미니배치 평균과 분산으로 활성값 정규화"
     },
     {
       "category": "02",
-      "element": "평균·분산",
-      "description": "배치 통계 계산"
+      "element": "수치 안정성",
+      "description": "분산에 작은 ε값을 더해 나눗셈 안정화"
     },
     {
       "category": "03",
-      "element": "정규화",
-      "description": "평균 제거 및 분산 보정"
+      "element": "스케일·이동",
+      "description": "학습 가능한 γ와 β 적용"
     },
     {
       "category": "04",
-      "element": "γ·β",
-      "description": "스케일과 이동"
-    },
-    {
-      "category": "05",
-      "element": "출력",
-      "description": "후속 계층 입력"
+      "element": "추론 통계",
+      "description": "저장한 이동 평균·분산으로 새 입력 처리"
     }
   ],
   "comparisons": [
@@ -107,8 +102,8 @@
   ],
   "diagramType": "branching",
   "drawingSteps": [
-    "미니배치→평균·분산→정규화→γ·β→출력",
-    "미니배치→정규화"
+    "학습 입력 -> 배치 통계 산출; 배치 통계 산출 -> 학습 정규화; 추론 입력 -> 저장 통계; 저장 통계 -> 추론 정규화; 배치 통계 산출 -> 저장 통계 (통계 저장)",
+    "학습에서는 미니배치 통계를 사용하고 일반 추론에서는 학습 중 저장한 이동 통계를 활용한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "배통정스출",

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" role="img" aria-labelledby="title">
+<title id="title">DMA (Direct Memory Access) 구성도</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1040" height="360" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="520" y="36" text-anchor="middle" font-size="23">DMA (Direct Memory Access) 구성도</text>
+<path d="M195 109L417 109" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="305" y="129" text-anchor="middle" font-size="14">설정</text>
+<path d="M195 243H335V148H505V129" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="267" y="233" text-anchor="middle" font-size="14">장치 → 메모리 예</text>
+<path d="M590 98L802 178" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="697.5" y="127.0" text-anchor="middle" font-size="14">데이터 쓰기</text>
+<path d="M420 88H198" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="305" y="81" text-anchor="middle" font-size="14">완료·오류 통지</text>
+<rect x="25" y="70" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="110.0" y="93" text-anchor="middle" font-size="17">CPU</text>
+<text x="110.0" y="114" text-anchor="middle" font-size="13">주소·길이·방향 설정</text>
+<rect x="420" y="70" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="505.0" y="93" text-anchor="middle" font-size="17">DMA 엔진</text>
+<text x="505.0" y="114" text-anchor="middle" font-size="13">디스크립터 실행</text>
+<rect x="25" y="215" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="110.0" y="238" text-anchor="middle" font-size="17">주변장치</text>
+<text x="110.0" y="259" text-anchor="middle" font-size="13">입출력 버퍼</text>
+<rect x="805" y="150" width="170" height="56" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="890.0" y="173" text-anchor="middle" font-size="17">주기억장치</text>
+<text x="890.0" y="194" text-anchor="middle" font-size="13">전송 버퍼</text>
+</g>
+</svg>

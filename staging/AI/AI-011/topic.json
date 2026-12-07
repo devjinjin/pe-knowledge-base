@@ -4,13 +4,13 @@
   "title": "도메인 특화 언어 모델(DSLM)",
   "english": "Domain-Specific Language Model",
   "definition": "특정 분야의 언어와 전문 지식에 적응한 언어 모델",
-  "background": "보완 학습: DSLM과 RAG는 구분되며 병행 가능",
+  "background": "도메인 평가의 향상과 일반 능력의 변화는 각각 측정한다. 검색으로 전문 자료를 넣는 방식과 모델을 학습해 바꾸는 방식도 구분한다.",
   "purpose": "전문 용어·업무 문맥 처리",
   "diagrams": [
     {
-      "title": "도메인 특화 언어 모델(DSLM) 개념도",
+      "title": "도메인 언어 모델의 추가 적응",
       "file": "architecture.svg",
-      "alt": "도메인 특화 언어 모델(DSLM) 핵심 구성과 관계"
+      "alt": "기반 언어 모델 -> 모델 적응; 도메인 학습 자료 -> 모델 적응; 모델 적응 -> 특화 모델; 특화 모델 -> 검증"
     }
   ],
   "components": [
@@ -104,10 +104,10 @@
     "AI-010",
     "AI-053"
   ],
-  "diagramType": "branching",
+  "diagramType": "process",
   "drawingSteps": [
-    "범용 LM→추가 학습",
-    "도메인 코퍼스→추가 학습→DSLM→전문 평가"
+    "기반 언어 모델 -> 모델 적응; 도메인 학습 자료 -> 모델 적응; 모델 적응 -> 특화 모델; 특화 모델 -> 검증",
+    "도메인 평가의 향상과 일반 능력의 변화는 각각 측정한다. 검색으로 전문 자료를 넣는 방식과 모델을 학습해 바꾸는 방식도 구분한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "범도학평",

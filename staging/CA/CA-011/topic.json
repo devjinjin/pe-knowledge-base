@@ -4,12 +4,69 @@
   "domain": "CA",
   "title": "MESI 프로토콜",
   "english": "",
-  "definition": "캐시 일관성을 유지하기 위해 별도의 상태 플래그를 할당한 뒤, 플래그 상태를 확인하여 데이터의 유효성을 판단하는 프로토콜.",
+  "definition": "MESI는 각 캐시 라인을 Modified, Exclusive, Shared, Invalid 상태로 추적하고 로컬 접근과 다른 코어의 요청에 따라 전이시킨다.",
   "sourceDefinition": "캐시 일관성을 유지하기 위해 별도의 상태 플래그를 할당한 뒤, 플래그 상태를 확인하여 데이터의 유효성을 판단하는 프로토콜.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "I · Invalid",
+    "S · Shared",
+    "E · Exclusive",
+    "M · Modified"
+  ],
+  "diagrams": [
+    {
+      "title": "MESI 프로토콜 구성도",
+      "file": "architecture.svg",
+      "alt": "I에서 읽기 시 공유자 유무로 S/E 분기 → 쓰기 시 M → 원격 쓰기 요청 시 I"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "I",
+      "description": "유효 라인이 없어 읽기 요청이 필요"
+    },
+    {
+      "category": "02",
+      "element": "S",
+      "description": "다른 캐시와 클린 복제본을 공유할 수 있음"
+    },
+    {
+      "category": "03",
+      "element": "E",
+      "description": "이 캐시만 클린 복제본을 보유"
+    },
+    {
+      "category": "04",
+      "element": "M",
+      "description": "이 캐시만 수정본을 보유하며 최신 데이터 반영 책임을 짐"
+    },
+    {
+      "category": "05",
+      "element": "전이",
+      "description": "로컬 쓰기는 소유권을 얻어 M으로 가고 다른 코어의 읽기·쓰기에 따라 공유 또는 무효화"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "Exclusive",
+        "Shared"
+      ],
+      "rows": [
+        [
+          "클린 복제본",
+          "이 캐시만 보유",
+          "다른 캐시도 보유할 수 있음"
+        ],
+        [
+          "로컬 쓰기",
+          "곧바로 Modified로 전이 가능",
+          "쓰기 권한을 획득하고 다른 복제본 무효화"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +76,28 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "로컬 쓰기는 E 또는 S에서 서로 다른 소유권 절차를 거쳐 M으로 이동한다.",
+  "purpose": "수정 책임과 복제본의 공유 여부를 라인마다 추적한다.",
+  "summary": "수정 책임과 복제본의 공유 여부를 라인마다 추적한다. 로컬 쓰기는 E 또는 S에서 서로 다른 소유권 절차를 거쳐 M으로 이동한다.",
+  "advantages": [
+    "E 상태에서 로컬 쓰기 시 불필요한 무효화 트래픽을 피할 수 있다."
+  ],
+  "limitations": [
+    "원격 읽기 시 M에서 S로 바뀌는 과정의 데이터 전달 경로는 구현에 따라 다르다."
+  ],
+  "mnemonic": "무공독수",
+  "mnemonicDetail": [
+    "무효 I: 유효 복제본 없음",
+    "공유 S: 클린 복제본 공유",
+    "독점 E: 유일한 클린 복제본",
+    "수정 M: 유일한 더티 복제본"
+  ],
+  "drawingSteps": [
+    "I에서 읽기 시 공유자 유무로 S/E 분기 → 쓰기 시 M → 원격 쓰기 요청 시 I"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

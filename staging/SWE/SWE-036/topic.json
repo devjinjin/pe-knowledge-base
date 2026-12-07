@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "SDD(Spec Driven Development) 구성도",
+      "title": "명세 변경과 구현 검증",
       "file": "architecture.svg",
-      "alt": "SDD(Spec Driven Development) 구성도"
+      "alt": "명세 -> 구현; 구현 -> 검증; 검증 -> 결과 승인 (충족); 검증 -> 명세 (불일치 시 요구·설계 검토)"
     }
   ],
   "components": [
@@ -76,7 +76,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "모호한 명세는 구현 전에 수용 예제로 구체화한다.",
+  "background": "명세와 테스트의 추적을 유지하면 구현 결함과 명세 자체의 모호함을 구별할 수 있다.",
   "purpose": "테스트로 계약을 확인",
   "summary": "명세: 행위와 수용 기준 기록 / 구현: 명세에 코드 작업 연결 / 검증: 테스트로 계약을 확인",
   "advantages": [
@@ -86,8 +86,8 @@
     "모호한 명세는 구현 전에 수용 예제로 구체화한다."
   ],
   "drawingSteps": [
-    "명세 → 구현 → 검증",
-    "모호한 명세는 구현 전에 수용 예제로 구체화한다."
+    "명세 -> 구현; 구현 -> 검증; 검증 -> 결과 승인 (충족); 검증 -> 명세 (불일치 시 요구·설계 검토)",
+    "명세와 테스트의 추적을 유지하면 구현 결함과 명세 자체의 모호함을 구별할 수 있다."
   ],
   "mnemonic": "명구검",
   "mnemonicDetail": [
@@ -95,5 +95,5 @@
     "구현",
     "검증"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

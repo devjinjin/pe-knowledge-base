@@ -8,9 +8,9 @@
   "purpose": "클래스를 구분하는 저차원 표현 생성",
   "diagrams": [
     {
-      "title": "LDA(선형 판별 분석) 구성도",
+      "title": "LDA의 클래스 분리를 위한 투영",
       "file": "architecture.svg",
-      "alt": "LDA(선형 판별 분석) 구성도"
+      "alt": "클래스 내부의 세로 방향 변동은 크지만 클래스 중심은 가로로 떨어져 있다. 판별축 예시는 가로 방향이다."
     }
   ],
   "components": [
@@ -67,7 +67,7 @@
   "limitations": [
     "차원이 높고 표본이 적으면 클래스 내 산포 행렬이 특이할 수 있음"
   ],
-  "summary": "클래스 간 산포를 크게 하고 클래스 내 산포를 작게 하는 선형 판별 방향을 찾는 지도학습 기법.",
+  "summary": "클래스 평균이 멀고 각 클래스 내부의 점들은 가까운 방향을 고른다. 두 클래스의 경우 한 판별축으로 투영해 경계를 정할 수 있고, 축은 레이블에 의존한다.",
   "keywords": [
     "클래스 요약",
     "산포 계산",
@@ -80,27 +80,33 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-039",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "scikit-learn — Linear and Quadratic Discriminant Analysis",
+      "url": "https://scikit-learn.org/stable/modules/lda_qda.html",
+      "type": "external-reference",
+      "scope": "클래스 내부의 세로 방향 변동은 크지만 클래스 중심은 가로로 떨어져 있다. 판별축 예시는 가로 방향이다."
     }
   ],
   "sourceId": "AI-039",
   "category": "AI",
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
   ],
   "sourceDefinition": "클래스 간 분산과 클래스 내 분산의 비율을 최대화하여 데이터를 판별하는 차원 축소 알고리즘.",
   "relatedSourceIds": [],
-  "diagramType": "process",
+  "diagramType": "chart",
   "drawingSteps": [
-    "클래스 요약 ? 산포 계산 ? 판별축 탐색 ? 저차원 투영",
-    "클래스 내 산포가 특이면 정규화 또는 사전 차원 축소를 검토"
+    "레이블이 다른 두 집단을 점으로 표시한다.",
+    "클래스 평균 차이를 드러내는 축에 투영한 점을 비교한다."
   ],
   "mnemonic": "요산축투",
   "mnemonicDetail": [
-    "클래스 요약",
-    "산포 계산",
-    "판별축 탐색",
-    "저차원 투영"
+    "요약: 클래스별 평균과 표본 수",
+    "산포: 클래스 내부와 클래스 사이 비교",
+    "축: 평균 차이가 드러나는 판별 방향",
+    "투영: 레이블별 분리 수준 확인"
   ]
 }

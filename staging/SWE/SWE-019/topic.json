@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "API 게이트웨이(API Gateway) 구성도",
+      "title": "API 게이트웨이의 요청 분기",
       "file": "architecture.svg",
-      "alt": "API 게이트웨이(API Gateway) 구성도"
+      "alt": "외부 요청 -> API 게이트웨이; API 게이트웨이 -> 주문 API (주문); API 게이트웨이 -> 상품 API (상품); API 게이트웨이 -> 거절 응답 (정책 위반)"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "게이트웨이에 서비스별 업무 로직이 쌓이지 않도록 한다.",
+  "background": "게이트웨이는 외부 요청을 받아 공통 정책을 적용한 후 경로나 버전에 맞는 서비스로 전달한다.",
   "purpose": "필요 시 집계하고 오류 반환",
   "summary": "입구: 인증과 요청 제한 적용 / 라우팅: 대상 서비스로 전달 / 응답: 필요 시 집계하고 오류 반환",
   "advantages": [
@@ -85,8 +85,8 @@
     "게이트웨이에 서비스별 업무 로직이 쌓이지 않도록 한다."
   ],
   "drawingSteps": [
-    "입구 → 라우팅 → 응답",
-    "게이트웨이에 서비스별 업무 로직이 쌓이지 않도록 한다."
+    "외부 요청 -> API 게이트웨이; API 게이트웨이 -> 주문 API (주문); API 게이트웨이 -> 상품 API (상품); API 게이트웨이 -> 거절 응답 (정책 위반)",
+    "게이트웨이는 외부 요청을 받아 공통 정책을 적용한 후 경로나 버전에 맞는 서비스로 전달한다."
   ],
   "mnemonic": "입라응",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "라우팅",
     "응답"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

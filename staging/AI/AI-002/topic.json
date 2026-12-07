@@ -4,40 +4,40 @@
   "title": "감독학습(지도학습)",
   "english": "Supervised Learning",
   "definition": "입력과 정답 쌍으로 예측 함수를 학습하는 방법",
-  "background": "보완 학습: 분류는 범주, 회귀는 연속값 예측",
+  "background": "훈련에서는 입력과 정답을 사용해 손실을 계산하고, 추론에서는 정답 없이 입력으로 예측을 낸다.",
   "purpose": "분류·회귀 예측",
   "diagrams": [
     {
-      "title": "감독학습(지도학습) 개념도",
+      "title": "지도학습에서 정답이 들어가는 위치",
       "file": "architecture.svg",
-      "alt": "감독학습(지도학습) 핵심 구성과 관계"
+      "alt": "입력 X -> 예측 모델; 예측 모델 -> 손실 함수 (예측값); 정답 y -> 손실 함수 (정답); 손실 함수 -> 갱신 규칙; 갱신 규칙 -> 예측 모델 (모델 파라미터 갱신)"
     }
   ],
   "components": [
     {
       "category": "01",
       "element": "입력 X",
-      "description": "특징 벡터"
+      "description": "모델에 전달할 관측값이나 특징"
     },
     {
       "category": "02",
       "element": "정답 y",
-      "description": "학습 목표"
+      "description": "같은 입력에 대응하는 학습 목표"
     },
     {
       "category": "03",
       "element": "모델",
-      "description": "예측값 산출"
+      "description": "입력에서 추정값 ŷ 생성"
     },
     {
       "category": "04",
       "element": "손실",
-      "description": "예측과 정답 차이"
+      "description": "ŷ와 y를 함께 입력으로 받는 목적함수"
     },
     {
       "category": "05",
       "element": "최적화",
-      "description": "손실 기준 파라미터 갱신"
+      "description": "학습 파라미터를 갱신하고 검증 데이터로 평가"
     }
   ],
   "comparisons": [
@@ -112,8 +112,8 @@
   ],
   "diagramType": "cycle",
   "drawingSteps": [
-    "입력 X→모델→손실→최적화→모델",
-    "정답 y→손실"
+    "입력 X -> 예측 모델; 예측 모델 -> 손실 함수 (예측값); 정답 y -> 손실 함수 (정답); 손실 함수 -> 갱신 규칙; 갱신 규칙 -> 예측 모델 (모델 파라미터 갱신)",
+    "훈련에서는 입력과 정답을 사용해 손실을 계산하고, 추론에서는 정답 없이 입력으로 예측을 낸다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "입정모손최",

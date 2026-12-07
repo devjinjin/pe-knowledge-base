@@ -1,25 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 239" role="img" aria-labelledby="title">
-<title id="title">다형성(Polymorphism) 구성도</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="100%" height="100%" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 362" role="img" aria-labelledby="title">
+<title id="title">동일 호출의 동적 디스패치</title>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1000" height="362" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="620" y="37" font-size="24" text-anchor="middle">다형성(Polymorphism)</text>
-<rect x="20" y="55" width="285" height="96" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="162" y="92" font-size="21" text-anchor="middle">공통 계약</text>
-<text x="162" y="122" font-size="16" text-anchor="middle">인터페이스에 호출 규약 명시</text>
-<path d="M306 102h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="325" y="55" width="285" height="96" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="467" y="92" font-size="21" text-anchor="middle">구체 구현</text>
-<text x="467" y="122" font-size="16" text-anchor="middle">타입별 동작을 구현</text>
-<path d="M611 102h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="630" y="55" width="285" height="96" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="772" y="92" font-size="21" text-anchor="middle">객체 제공</text>
-<text x="772" y="122" font-size="16" text-anchor="middle">호출자가 공통 타입으로 참조</text>
-<path d="M916 102h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="935" y="55" width="285" height="96" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="1077" y="92" font-size="21" text-anchor="middle">동적 호출</text>
-<text x="1077" y="122" font-size="16" text-anchor="middle">수신 객체에 맞는 메서드 실행</text>
-<rect x="20" y="174" width="1200" height="45" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="620" y="202" font-size="18" text-anchor="middle">구현이 달라도 공통 계약의 사전·사후 조건을 지킨다</text>
+<text x="500" y="32" text-anchor="middle" font-size="23">동일 호출의 동적 디스패치</text>
+<path d="M205 175L318 175" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="262.5" y="166.0" text-anchor="middle" font-size="13">공통 계약</text>
+<path d="M520 175L698 95" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="610.0" y="126.0" text-anchor="middle" font-size="13">카드 객체</text>
+<path d="M520 175L698 250" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#a)"/>
+<text x="610.0" y="203.5" text-anchor="middle" font-size="13">계좌 객체</text>
+<rect x="25" y="150" width="180" height="50" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="115.0" y="171" text-anchor="middle" font-size="17">호출자</text>
+<text x="115.0" y="189" text-anchor="middle" font-size="13">Payment.pay() 호출</text>
+<rect x="320" y="150" width="200" height="50" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="420.0" y="171" text-anchor="middle" font-size="17">공통 타입</text>
+<text x="420.0" y="189" text-anchor="middle" font-size="13">수신 객체의 타입 확인</text>
+<rect x="700" y="70" width="260" height="50" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="830.0" y="91" text-anchor="middle" font-size="17">카드 결제 객체</text>
+<text x="830.0" y="109" text-anchor="middle" font-size="13">카드 승인 호출</text>
+<rect x="700" y="225" width="260" height="50" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="830.0" y="246" text-anchor="middle" font-size="17">계좌 결제 객체</text>
+<text x="830.0" y="264" text-anchor="middle" font-size="13">계좌 이체 호출</text>
 </g>
 </svg>

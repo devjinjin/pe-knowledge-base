@@ -5,7 +5,7 @@
   "category": "SW 테스트",
   "title": "테스트의 원리",
   "english": "",
-  "definition": "원문에는 테스트 원리의 예로 살충제 패러독스와 오류 부재의 궤변이 제시되어 있다.",
+  "definition": "시험을 설계·수행·평가할 때 결함 탐지의 한계와 위험 집중, 조기 검증, 맥락을 고려하는 실무 원칙.",
   "sourceDefinition": "원문에는 테스트 원리의 예로 살충제 패러독스와 오류 부재의 궤변이 제시되어 있다.",
   "importance": "상",
   "keywords": [
@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "테스트의 원리 구성도",
+      "title": "테스트 원리의 적용 예시",
       "file": "architecture.svg",
-      "alt": "테스트의 원리 구성도"
+      "alt": "테스트 원리 -> 한계 인식; 테스트 원리 -> 선택과 집중; 테스트 원리 -> 테스트 갱신"
     }
   ],
   "components": [
@@ -49,14 +49,14 @@
       ],
       "rows": [
         [
-          "핵심 차이",
-          "문제 관측",
-          "증거 종합"
+          "판정의 대상",
+          "검증한 조건에서 관찰한 불일치",
+          "사용자 목적과 수용 조건 충족 여부"
         ],
         [
-          "활용·사례",
-          "확인된 실패",
-          "잔여 위험"
+          "시험 사례",
+          "같은 시험을 반복하고 새 조건으로 보완",
+          "명세 확인과 실제 사용 시나리오를 함께 검증"
         ]
       ]
     }
@@ -68,6 +68,11 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-042 / Scan_20261121_225734.pdf 8페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "ISTQB CTFL Syllabus v4.0.1 — Testing Principles",
+      "url": "https://www.istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf#page=18",
+      "type": "external-reference"
     }
   ],
   "verificationNotes": [
@@ -75,10 +80,10 @@
     "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "같은 테스트의 반복에 더해 새로운 결함 가설을 검토한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "결함이 적다고 사용자 요구가 자동 충족되는 것은 아니다. 바뀐 환경과 결함 집중 구역을 반영해 시험을 갱신한다.",
   "purpose": "통과와 잔여 위험을 함께 기록",
-  "summary": "위험: 결함 집중 가능 영역 선정 / 설계: 업무 맥락별 시험 조합 / 해석: 통과와 잔여 위험을 함께 기록",
+  "summary": "반복 시험만으로 새로운 결함을 찾기 어려울 때 시험 사례를 갱신한다. 명세에서 결함이 적다고 실제 사용자 요구까지 충족된 것으로 판단할 수는 없다.",
   "advantages": [
     "검토 초점: 결함 발견 - 문제 관측"
   ],
@@ -86,8 +91,8 @@
     "같은 테스트의 반복에 더해 새로운 결함 가설을 검토한다."
   ],
   "drawingSteps": [
-    "위험 → 설계 → 해석",
-    "같은 테스트의 반복에 더해 새로운 결함 가설을 검토한다."
+    "테스트 원리 -> 한계 인식; 테스트 원리 -> 선택과 집중; 테스트 원리 -> 테스트 갱신",
+    "결함이 적다고 사용자 요구가 자동 충족되는 것은 아니다. 바뀐 환경과 결함 집중 구역을 반영해 시험을 갱신한다."
   ],
   "mnemonic": "위설해",
   "mnemonicDetail": [
@@ -95,5 +100,5 @@
     "설계",
     "해석"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

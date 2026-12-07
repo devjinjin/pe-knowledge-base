@@ -1,22 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 270" role="img" aria-labelledby="title">
-<title id="title">API 게이트웨이(API Gateway) 구성도</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="100%" height="100%" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">API 게이트웨이의 요청 분기</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="570" y="38" font-size="23" text-anchor="middle">API 게이트웨이(API Gateway)</text>
-<rect x="20" y="62" width="350" height="92" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="195" y="98" font-size="22" text-anchor="middle">입구</text>
-<text x="195" y="129" font-size="17" text-anchor="middle">인증과 요청 제한 적용</text>
-<path d="M371 107h21" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="395" y="62" width="350" height="92" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="570" y="98" font-size="22" text-anchor="middle">라우팅</text>
-<text x="570" y="129" font-size="17" text-anchor="middle">대상 서비스로 전달</text>
-<path d="M746 107h21" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="770" y="62" width="350" height="92" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="945" y="98" font-size="22" text-anchor="middle">응답</text>
-<text x="945" y="129" font-size="17" text-anchor="middle">필요 시 집계하고 오류 반환</text>
-<rect x="20" y="177" width="1100" height="73" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="570" y="205" font-size="18" text-anchor="middle">적용 시 확인</text>
-<text x="570" y="232" font-size="17" text-anchor="middle">게이트웨이에 서비스별 업무 로직이 쌓이지 않도록 한다.</text>
+<text x="525" y="35" text-anchor="middle" font-size="23">API 게이트웨이의 요청 분기</text>
+<path d="M235 168L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L816 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="658.5" y="120.5" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">주문</text>
+<path d="M498 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="658.5" y="158.0" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">상품</text>
+<path d="M498 168L816 243" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="658.5" y="195.5" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">정책 위반</text>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">외부 요청</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">웹·앱 클라이언트</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">API 게이트웨이</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">경로·정책 확인</text>
+<rect x="819" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="921.5" y="89" text-anchor="middle" font-size="17">주문 API</text>
+<text x="921.5" y="109" text-anchor="middle" font-size="13">주문 경로</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">상품 API</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">상품 경로</text>
+<rect x="819" y="217" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="239" text-anchor="middle" font-size="17">거절 응답</text>
+<text x="921.5" y="259" text-anchor="middle" font-size="13">정책 위반</text>
 </g>
 </svg>

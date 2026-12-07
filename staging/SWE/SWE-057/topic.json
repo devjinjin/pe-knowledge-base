@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "백투백 테스트(Back-to-Back Testing) 구성도",
+      "title": "동일 입력에 대한 결과 비교",
       "file": "architecture.svg",
-      "alt": "백투백 테스트(Back-to-Back Testing) 구성도"
+      "alt": "동일 입력 -> 구현 A; 동일 입력 -> 구현 B; 구현 A -> 결과 비교; 구현 B -> 결과 비교; 결과 비교 -> 불일치 분석"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "대상",
-      "description": "시험 구현과 참조 구현 준비"
+      "element": "공통 입력",
+      "description": "실행 환경과 입력을 같게 설정"
     },
     {
       "category": "02",
-      "element": "조건",
-      "description": "양쪽에 같은 입력 적용"
+      "element": "독립 실행",
+      "description": "두 구현에 같은 자료 전달"
     },
     {
       "category": "03",
-      "element": "비교",
-      "description": "출력 차이와 허용 오차 판단"
+      "element": "결과 비교",
+      "description": "형식 차이와 타당한 수치 오차를 반영"
+    },
+    {
+      "category": "04",
+      "element": "불일치 검토",
+      "description": "구현 결함, 의도된 변경, 참조 구현의 오류를 구분"
     }
   ],
   "comparisons": [
@@ -75,7 +80,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "숫자 오차와 비결정적 출력의 비교 조건을 먼저 합의한다.",
+  "background": "두 구현의 결과가 다르면 변경 의도, 시간·형식 차이와 실제 결함을 구분한다. 결과 일치가 공통 오류까지 배제하지는 않는다.",
   "purpose": "출력 차이와 허용 오차 판단",
   "summary": "대상: 시험 구현과 참조 구현 준비 / 조건: 양쪽에 같은 입력 적용 / 비교: 출력 차이와 허용 오차 판단",
   "advantages": [
@@ -85,8 +90,8 @@
     "숫자 오차와 비결정적 출력의 비교 조건을 먼저 합의한다."
   ],
   "drawingSteps": [
-    "대상 → 조건 → 비교",
-    "숫자 오차와 비결정적 출력의 비교 조건을 먼저 합의한다."
+    "동일 입력 -> 구현 A; 동일 입력 -> 구현 B; 구현 A -> 결과 비교; 구현 B -> 결과 비교; 결과 비교 -> 불일치 분석",
+    "두 구현의 결과가 다르면 변경 의도, 시간·형식 차이와 실제 결함을 구분한다. 결과 일치가 공통 오류까지 배제하지는 않는다."
   ],
   "mnemonic": "대조비",
   "mnemonicDetail": [
@@ -94,5 +99,5 @@
     "조건",
     "비교"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

@@ -1,68 +1,26 @@
-<svg role="img" width="588pt" height="127pt"
- viewBox="0.00 0.00 587.68 126.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 110.84)">
-<title>G</title>
-<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-110.84 571.84,-110.84 571.84,15.84 -15.84,15.84"/>
-
-<g id="node1" class="node">
-<title>n0</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M93,-95C93,-95 12,-95 12,-95 6,-95 0,-89 0,-83 0,-83 0,-71 0,-71 0,-65 6,-59 12,-59 12,-59 93,-59 93,-59 99,-59 105,-65 105,-71 105,-71 105,-83 105,-83 105,-89 99,-95 93,-95"/>
-<text text-anchor="middle" x="52.5" y="-73.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">원천 데이터</text>
-</g>
-
-<g id="node3" class="node">
-<title>n2</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M286,-65C286,-65 154,-65 154,-65 148,-65 142,-59 142,-53 142,-53 142,-41 142,-41 142,-35 148,-29 154,-29 154,-29 286,-29 286,-29 292,-29 298,-35 298,-41 298,-41 298,-53 298,-53 298,-59 292,-65 286,-65"/>
-<text text-anchor="middle" x="220" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">라벨링·어노테이션</text>
-</g>
-
-<g id="edge1" class="edge">
-<title>n0&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M105.41,-67.59C114.63,-65.92 124.44,-64.14 134.29,-62.36"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="134.9,-64.91 141.82,-60.99 133.97,-59.75 134.9,-64.91"/>
-</g>
-
-<g id="node2" class="node">
-<title>n1</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M85.5,-36C85.5,-36 19.5,-36 19.5,-36 13.5,-36 7.5,-30 7.5,-24 7.5,-24 7.5,-12 7.5,-12 7.5,-6 13.5,0 19.5,0 19.5,0 85.5,0 85.5,0 91.5,0 97.5,-6 97.5,-12 97.5,-12 97.5,-24 97.5,-24 97.5,-30 91.5,-36 85.5,-36"/>
-<text text-anchor="middle" x="52.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">작업 지침</text>
-</g>
-
-<g id="edge2" class="edge">
-<title>n1&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M97.85,-25.77C109.22,-27.76 121.82,-29.97 134.49,-32.19"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="134.1,-34.79 141.94,-33.5 135.01,-29.62 134.1,-34.79"/>
-</g>
-
-<g id="node4" class="node">
-<title>n3</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M402,-65C402,-65 369,-65 369,-65 363,-65 357,-59 357,-53 357,-53 357,-41 357,-41 357,-35 363,-29 369,-29 369,-29 402,-29 402,-29 408,-29 414,-35 414,-41 414,-41 414,-53 414,-53 414,-59 408,-65 402,-65"/>
-<text text-anchor="middle" x="385.5" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">검수</text>
-</g>
-
-<g id="edge3" class="edge">
-<title>n2&#45;&gt;n3</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M298.44,-47C316.29,-47 334.42,-47 349.41,-47"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="349.44,-49.63 356.94,-47 349.44,-44.38 349.44,-49.63"/>
-</g>
-
-<g id="edge5" class="edge">
-<title>n3&#45;&gt;n2</title>
-<path fill="none" stroke="#008f86" stroke-width="1.4" stroke-dasharray="5,2" d="M356.98,-36.11C347.4,-32.32 339,-29 339,-29 339,-29 316,-29 316,-29 316,-29 312.06,-29.75 305.78,-30.94"/>
-<polygon fill="#008f86" stroke="#008f86" stroke-width="1.4" points="305.01,-28.41 298.13,-32.39 305.99,-33.57 305.01,-28.41"/>
-<text text-anchor="middle" x="327.5" y="-32.4" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="12.00" fill="#475569">수정</text>
-</g>
-
-<g id="node5" class="node">
-<title>n4</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M544,-65C544,-65 463,-65 463,-65 457,-65 451,-59 451,-53 451,-53 451,-41 451,-41 451,-35 457,-29 463,-29 463,-29 544,-29 544,-29 550,-29 556,-35 556,-41 556,-41 556,-53 556,-53 556,-59 550,-65 544,-65"/>
-<text text-anchor="middle" x="503.5" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">학습 데이터</text>
-</g>
-
-<g id="edge4" class="edge">
-<title>n3&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M414.28,-47C423.04,-47 433.08,-47 443.17,-47"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="443.37,-49.63 450.87,-47 443.37,-44.38 443.37,-49.63"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">라벨 작업과 검수·반려</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="525" y="35" text-anchor="middle" font-size="23">라벨 작업과 검수·반려</text>
+<path d="M235 168L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="790.0" y="158.0" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">통과</text>
+<path d="M658.5 194V386H395.5V197" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="527.0" y="407" text-anchor="middle" font-size="14">오류·불일치 수정 후 재검수</text>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">라벨 기준</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">예시·경계 사례 합의</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">라벨 작성</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">작업자 주석 부착</text>
+<rect x="556" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="164" text-anchor="middle" font-size="17">검수</text>
+<text x="658.5" y="184" text-anchor="middle" font-size="13">기준·작업자 일치 확인</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">채택</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">이력·버전과 함께 등록</text>
 </g>
 </svg>

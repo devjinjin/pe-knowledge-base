@@ -1,22 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 270" role="img" aria-labelledby="title">
-<title id="title">SW 아키텍처 구축 절차 구성도</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="100%" height="100%" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">아키텍처 설계와 평가 개선</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="570" y="38" font-size="23" text-anchor="middle">SW 아키텍처 구축 절차</text>
-<rect x="20" y="62" width="350" height="92" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="195" y="98" font-size="22" text-anchor="middle">드라이버</text>
-<text x="195" y="129" font-size="17" text-anchor="middle">핵심 기능·품질·제약 선정</text>
-<path d="M371 107h21" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="395" y="62" width="350" height="92" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="570" y="98" font-size="22" text-anchor="middle">설계</text>
-<text x="570" y="129" font-size="17" text-anchor="middle">책임과 연결 구조 배치</text>
-<path d="M746 107h21" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="770" y="62" width="350" height="92" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="945" y="98" font-size="22" text-anchor="middle">평가</text>
-<text x="945" y="129" font-size="17" text-anchor="middle">품질 시나리오로 위험 판단</text>
-<rect x="20" y="177" width="1100" height="73" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="570" y="205" font-size="18" text-anchor="middle">적용 시 확인</text>
-<text x="570" y="232" font-size="17" text-anchor="middle">위험이 큰 가정은 시제품으로 확인한다.</text>
+<text x="525" y="35" text-anchor="middle" font-size="23">아키텍처 설계와 평가 개선</text>
+<path d="M235 168L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="790.0" y="158.0" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">충족</text>
+<path d="M658.5 194V386H395.5V197" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="527.0" y="407" text-anchor="middle" font-size="14">위험·미충족 시 설계 재검토</text>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">요구·제약</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">주요 품질 목표 수집</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">아키텍처 설계</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">대안 선택·뷰 작성</text>
+<rect x="556" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="164" text-anchor="middle" font-size="17">평가</text>
+<text x="658.5" y="184" text-anchor="middle" font-size="13">시나리오 기준 확인</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">기준 충족</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">설계 결정 확정</text>
 </g>
 </svg>

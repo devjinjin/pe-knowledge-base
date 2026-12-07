@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "키워드 드리븐 테스팅(Keyword Driven Testing) 구성도",
+      "title": "테스트 키워드와 실행 함수 매핑",
       "file": "architecture.svg",
-      "alt": "키워드 드리븐 테스팅(Keyword Driven Testing) 구성도"
+      "alt": "테스트 표 -> 키워드 해석; 키워드 해석 -> 함수 실행 (등록); 키워드 해석 -> 미등록 오류 (미등록)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "키워드",
-      "description": "재사용 가능한 동작 정의"
+      "element": "사례 행",
+      "description": "키워드·인자·기대값을 적음"
     },
     {
       "category": "02",
-      "element": "데이터",
-      "description": "순서와 인자 분리"
+      "element": "함수 매핑",
+      "description": "키워드를 실행 함수와 연결하고 인자 검증"
     },
     {
       "category": "03",
-      "element": "매핑",
-      "description": "키워드를 실행 함수로 연결"
+      "element": "결과 확인",
+      "description": "실행 결과를 기대값과 비교하고 실행 증거 기록"
+    },
+    {
+      "category": "04",
+      "element": "예외",
+      "description": "미등록 키워드나 잘못된 인자에는 원인을 남김"
     }
   ],
   "comparisons": [
@@ -76,7 +81,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "실패 시 키워드 이름과 입력값을 기록한다.",
+  "background": "예를 들어 로그인 키워드를 입력·클릭·결과 검사 함수로 매핑한다. 테스트 사례는 키워드와 인수에 집중한다.",
   "purpose": "키워드를 실행 함수로 연결",
   "summary": "키워드: 재사용 가능한 동작 정의 / 데이터: 순서와 인자 분리 / 매핑: 키워드를 실행 함수로 연결",
   "advantages": [
@@ -86,8 +91,8 @@
     "실패 시 키워드 이름과 입력값을 기록한다."
   ],
   "drawingSteps": [
-    "키워드 → 데이터 → 매핑",
-    "실패 시 키워드 이름과 입력값을 기록한다."
+    "테스트 표 -> 키워드 해석; 키워드 해석 -> 함수 실행 (등록); 키워드 해석 -> 미등록 오류 (미등록)",
+    "예를 들어 로그인 키워드를 입력·클릭·결과 검사 함수로 매핑한다. 테스트 사례는 키워드와 인수에 집중한다."
   ],
   "mnemonic": "키데매",
   "mnemonicDetail": [
@@ -95,5 +100,5 @@
     "데이터",
     "매핑"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

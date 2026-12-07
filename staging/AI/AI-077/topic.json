@@ -22,17 +22,22 @@
     {
       "category": "01",
       "element": "분자",
-      "description": "실제로 찾아낸 양성 TP"
+      "description": "실제 양성 가운데 찾아낸 TP"
     },
     {
       "category": "02",
       "element": "분모",
-      "description": "실제 양성 TP + FN"
+      "description": "실제 양성 TP+FN"
     },
     {
       "category": "03",
-      "element": "활용",
-      "description": "미탐 비용이 높은 과업에서 FN과 함께 확인"
+      "element": "미정의 조건",
+      "description": "평가에 실제 양성이 없을 때의 처리 정책을 기록"
+    },
+    {
+      "category": "04",
+      "element": "오류 관점",
+      "description": "거짓 음성이 늘면 다른 조건이 같을 때 재현율이 낮아짐"
     }
   ],
   "comparisons": [
@@ -83,9 +88,9 @@
   ],
   "mnemonic": "적실미",
   "mnemonicDetail": [
-    "분자",
-    "분모",
-    "활용"
+    "적중: 찾아낸 실제 양성 TP",
+    "실제 양성: TP+FN",
+    "미탐: FN이 분모에 포함"
   ],
   "drawingSteps": [
     "분모는 실제 양성 행의 TP + FN이다. FN이 늘면 다른 조건이 같을 때 재현율이 낮아진다."

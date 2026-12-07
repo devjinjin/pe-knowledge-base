@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" role="img" aria-labelledby="title">
+<title id="title">캐시 일관성 (Cache Coherence) 구성도</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1040" height="360" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="520" y="36" text-anchor="middle" font-size="23">캐시 일관성 (Cache Coherence) 구성도</text>
+<path d="M195 173L282 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M455 173L542 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M715 173L802 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="25" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="110.0" y="168" text-anchor="middle" font-size="17">코어 A</text>
+<text x="110.0" y="189" text-anchor="middle" font-size="13">공유 라인에 쓰기 요청</text>
+<rect x="285" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="370.0" y="168" text-anchor="middle" font-size="17">소유권 획득</text>
+<text x="370.0" y="189" text-anchor="middle" font-size="13">복제본 무효화 후 쓰기</text>
+<rect x="545" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="630.0" y="168" text-anchor="middle" font-size="17">코어 B</text>
+<text x="630.0" y="189" text-anchor="middle" font-size="13">무효 라인 읽기 요청</text>
+<rect x="805" y="145" width="170" height="56" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="890.0" y="168" text-anchor="middle" font-size="17">최신 데이터</text>
+<text x="890.0" y="189" text-anchor="middle" font-size="13">소유자 또는 계층에서 공급</text>
+</g>
+</svg>

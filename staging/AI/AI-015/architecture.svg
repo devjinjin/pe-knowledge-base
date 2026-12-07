@@ -1,49 +1,30 @@
-<svg role="img" width="523pt" height="68pt"
- viewBox="0.00 0.00 522.68 67.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 51.84)">
-<title>G</title>
-<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-51.84 506.84,-51.84 506.84,15.84 -15.84,15.84"/>
-
-<g id="node1" class="node">
-<title>n0</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M84,-36C84,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 84,0 84,0 90,0 96,-6 96,-12 96,-12 96,-24 96,-24 96,-30 90,-36 84,-36"/>
-<text text-anchor="middle" x="48" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">센서·입력</text>
-</g>
-
-<g id="node2" class="node">
-<title>n1</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M209,-36C209,-36 143,-36 143,-36 137,-36 131,-30 131,-24 131,-24 131,-12 131,-12 131,-6 137,0 143,0 143,0 209,0 209,0 215,0 221,-6 221,-12 221,-12 221,-24 221,-24 221,-30 215,-36 209,-36"/>
-<text text-anchor="middle" x="176" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">경량 모델</text>
-</g>
-
-<g id="edge1" class="edge">
-<title>n0&#45;&gt;n1</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M96.28,-18C105.03,-18 114.21,-18 123.09,-18"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="123.29,-20.63 130.79,-18 123.29,-15.38 123.29,-20.63"/>
-</g>
-
-<g id="node3" class="node">
-<title>n2</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M387,-36C387,-36 268,-36 268,-36 262,-36 256,-30 256,-24 256,-24 256,-12 256,-12 256,-6 262,0 268,0 268,0 387,0 387,0 393,0 399,-6 399,-12 399,-12 399,-24 399,-24 399,-30 393,-36 387,-36"/>
-<text text-anchor="middle" x="327.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">CPU·GPU·NPU</text>
-</g>
-
-<g id="edge2" class="edge">
-<title>n1&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M221.05,-18C229.68,-18 238.97,-18 248.33,-18"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="248.35,-20.63 255.85,-18 248.35,-15.38 248.35,-20.63"/>
-</g>
-
-<g id="node4" class="node">
-<title>n3</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M479,-36C479,-36 446,-36 446,-36 440,-36 434,-30 434,-24 434,-24 434,-12 434,-12 434,-6 440,0 446,0 446,0 479,0 479,0 485,0 491,-6 491,-12 491,-12 491,-24 491,-24 491,-30 485,-36 479,-36"/>
-<text text-anchor="middle" x="462.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">출력</text>
-</g>
-
-<g id="edge3" class="edge">
-<title>n2&#45;&gt;n3</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M399.28,-18C408.59,-18 417.79,-18 426.14,-18"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="426.36,-20.63 433.86,-18 426.36,-15.38 426.36,-20.63"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">단말에서 수행하는 로컬 추론</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<rect x="12" y="65" width="1025" height="157" rx="8" fill="none" stroke="#008f86" stroke-dasharray="7 5"/>
+<text x="525" y="93" text-anchor="middle" font-size="15">단말 내부 · 입력과 추론 결과를 로컬에서 처리</text>
+<text x="525" y="35" text-anchor="middle" font-size="23">단말에서 수행하는 로컬 추론</text>
+<path d="M235 168L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M658.5 292V197" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="716" y="247.0" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">업데이트</text>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">단말 입력</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">센서·카메라 등</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">로컬 전처리</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">단말 메모리에서 변환</text>
+<rect x="556" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="164" text-anchor="middle" font-size="17">단말 모델</text>
+<text x="658.5" y="184" text-anchor="middle" font-size="13">CPU·GPU·NPU에서 추론</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">단말 출력</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">화면·음성 등</text>
+<rect x="556" y="292" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="658.5" y="314" text-anchor="middle" font-size="17">모델 배포</text>
+<text x="658.5" y="334" text-anchor="middle" font-size="13">옵션: 검증된 모델 업데이트</text>
 </g>
 </svg>

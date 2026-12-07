@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" role="img" aria-labelledby="title">
+<title id="title">TPU (Tensor Processing Unit) 구성도</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1040" height="360" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="520" y="36" text-anchor="middle" font-size="23">TPU (Tensor Processing Unit) 구성도</text>
+<path d="M190 173L213 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M386 173L409 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M582 173L605 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M778 173L801 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="105.0" y="168" text-anchor="middle" font-size="17">입력 텐서</text>
+<text x="105.0" y="189" text-anchor="middle" font-size="13">활성값·가중치</text>
+<rect x="216" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="301.0" y="168" text-anchor="middle" font-size="17">온칩 버퍼</text>
+<text x="301.0" y="189" text-anchor="middle" font-size="13">타일 적재·재사용</text>
+<rect x="412" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="497.0" y="168" text-anchor="middle" font-size="17">행렬 연산 배열</text>
+<text x="497.0" y="189" text-anchor="middle" font-size="13">곱셈·누산 병렬 처리</text>
+<rect x="608" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="693.0" y="168" text-anchor="middle" font-size="17">후속 연산</text>
+<text x="693.0" y="189" text-anchor="middle" font-size="13">활성화·형 변환</text>
+<rect x="804" y="145" width="170" height="56" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="889.0" y="168" text-anchor="middle" font-size="17">출력</text>
+<text x="889.0" y="189" text-anchor="middle" font-size="13">다음 층 또는 메모리</text>
+</g>
+</svg>

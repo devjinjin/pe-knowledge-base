@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "디자인 패턴(Design Pattern) 구성도",
+      "title": "디자인 패턴의 목적별 분류",
       "file": "architecture.svg",
-      "alt": "디자인 패턴(Design Pattern) 구성도"
+      "alt": "디자인 패턴 -> 생성 패턴; 디자인 패턴 -> 구조 패턴; 디자인 패턴 -> 행위 패턴"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "이름보다 해결할 문제와 적용 조건을 기준으로 선정한다.",
+  "background": "같은 요구라도 객체 생성, 구조 조합, 행동 위임 중 무엇을 바꾸는지에 따라 적합한 패턴이 달라진다.",
   "purpose": "유연성과 복잡도 평가",
   "summary": "문제: 반복되는 맥락과 조건 식별 / 구조: 역할과 협력 방식 설계 / 결과: 유연성과 복잡도 평가",
   "advantages": [
@@ -85,8 +85,8 @@
     "이름보다 해결할 문제와 적용 조건을 기준으로 선정한다."
   ],
   "drawingSteps": [
-    "문제 → 구조 → 결과",
-    "이름보다 해결할 문제와 적용 조건을 기준으로 선정한다."
+    "디자인 패턴 -> 생성 패턴; 디자인 패턴 -> 구조 패턴; 디자인 패턴 -> 행위 패턴",
+    "같은 요구라도 객체 생성, 구조 조합, 행동 위임 중 무엇을 바꾸는지에 따라 적합한 패턴이 달라진다."
   ],
   "mnemonic": "문구결",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "구조",
     "결과"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

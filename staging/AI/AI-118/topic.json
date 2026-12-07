@@ -4,9 +4,13 @@
   "domain": "AI",
   "title": "공공부문 초거대 AI 도입·활용 가이드라인 2.0",
   "english": "",
-  "definition": "공공기관이 초거대 AI를 도입하는 과정에서 필요한 기획·도입·활용 방법을 제시하는 지침.",
+  "definition": "공공업무에 초거대 AI를 도입할 때 업무 목표를 정의하고 데이터·서비스 방식과 위험을 검토한 뒤 운영 성과로 개선할 수 있게 돕는다.",
   "sourceDefinition": "공공기관이 초거대 AI를 도입하는 과정에서 필요한 기획·도입·활용 방법을 제시하는 지침.",
-  "keywords": [],
+  "keywords": [
+    "기획",
+    "도입",
+    "활용"
+  ],
   "diagrams": [
     {
       "title": "공공부문 초거대 AI 도입·활용 가이드라인 2.0 구성도",
@@ -14,8 +18,44 @@
       "alt": "기획/공공업무·목표 설정 | 도입/데이터·서비스 선정 | 활용/업무 적용·운영 | 운영 점검/성과·위험 확인"
     }
   ],
-  "components": [],
-  "comparisons": [],
+  "components": [
+    {
+      "category": "1",
+      "element": "기획",
+      "description": "공공업무 목표·대상·성과 지표 정의"
+    },
+    {
+      "category": "2",
+      "element": "도입",
+      "description": "데이터 권한과 도입 방식 검토"
+    },
+    {
+      "category": "3",
+      "element": "활용",
+      "description": "시범 적용·운영 점검"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "시범 적용",
+        "본 운영"
+      ],
+      "rows": [
+        [
+          "목표",
+          "제한된 범위에서 효과와 위험 확인",
+          "일상 업무에 안정적으로 제공"
+        ],
+        [
+          "중점 기록",
+          "가설·평가 지표·시험 결과",
+          "운영 책임·품질 지표·대응 기록"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -30,9 +70,28 @@
       "type": "external-reference"
     }
   ],
-  "contentStatus": "definition-only",
+  "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "NIA 공개본의 문서명과 버전을 확인했다. 구성도는 도입·활용의 학습용 요약이다."
+  ],
+  "background": "업무와 이용자 범위를 먼저 정하고 데이터와 운영 제약을 도입 검토에 반영한다.",
+  "purpose": "공공업무 목표에 맞는 AI 도입과 운영 의사결정을 지원한다.",
+  "summary": "예를 들어 민원 요약에 AI를 도입할 때는 요약 정확도·처리 시간과 민감정보 처리 기준을 정한다. 시범 운영에서 오류 사례와 담당자 검토 시간을 함께 측정해 확대 여부를 판단한다.",
+  "advantages": [
+    "시범 적용과 운영 점검으로 실패 비용을 줄일 수 있다."
+  ],
+  "limitations": [
+    "다른 기관의 사례는 업무·데이터·보안 조건에 맞게 조정한다."
+  ],
+  "mnemonic": "기도활점",
+  "mnemonicDetail": [
+    "기획: 공공업무 목표·범위",
+    "도입: 자료·서비스와 운영 제약 확인",
+    "활용: 시범 적용 및 업무 배치",
+    "점검: 성과와 위험을 다음 기획에 반영"
+  ],
+  "drawingSteps": [
+    "기획 → 도입 → 활용 → 운영 점검 → 다음 기획 반영"
   ]
 }

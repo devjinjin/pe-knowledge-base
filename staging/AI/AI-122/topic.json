@@ -4,9 +4,13 @@
   "domain": "AI",
   "title": "AI 기본법",
   "english": "",
-  "definition": "인공지능의 건전한 발전과 신뢰 기반 조성에 필요한 기본 사항을 규정하기 위한 법률.",
+  "definition": "인공지능의 건전한 발전과 신뢰 기반 조성을 위한 기본 사항을 정하고, 국민 권익 보호와 삶의 질 향상 및 국가경쟁력 강화에 이바지하는 법률이다.",
   "sourceDefinition": "인공지능의 건전한 발전과 신뢰 기반 조성에 필요한 기본 사항을 규정하기 위한 법률.",
-  "keywords": [],
+  "keywords": [
+    "발전 기반",
+    "신뢰 기반",
+    "권익 보호"
+  ],
   "diagrams": [
     {
       "title": "AI 기본법 구성도",
@@ -14,8 +18,44 @@
       "alt": "AI 기본법/발전과 신뢰 기반 | 건전한 발전/기술·산업 발전 기반 | 신뢰 기반 조성/안전·투명성 확보"
     }
   ],
-  "components": [],
-  "comparisons": [],
+  "components": [
+    {
+      "category": "1",
+      "element": "발전 기반",
+      "description": "인공지능 기술·산업 진흥의 제도적 근거"
+    },
+    {
+      "category": "2",
+      "element": "신뢰 기반",
+      "description": "안전한 이용 환경과 신뢰성 확보"
+    },
+    {
+      "category": "3",
+      "element": "권익 보호",
+      "description": "시스템에 영향을 받는 사람의 관점 고려"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "산업 진흥",
+        "신뢰 기반 조성"
+      ],
+      "rows": [
+        [
+          "목표",
+          "기술 개발과 도입·활용 촉진",
+          "안전하고 신뢰할 수 있는 이용 환경"
+        ],
+        [
+          "검토 관점",
+          "연구·인프라 등 발전 기반",
+          "안전·투명성·권익 보호"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -30,9 +70,27 @@
       "type": "external-reference"
     }
   ],
-  "contentStatus": "definition-only",
+  "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "제3조는 안전성과 신뢰성을 높이는 방향으로 기술과 산업이 발전해야 한다는 기본원칙을 규정한다."
+  ],
+  "background": "법률의 기본원칙은 인공지능 산업 발전 방향에 안전성과 신뢰성을 연결한다.",
+  "purpose": "인공지능 발전과 신뢰 기반을 함께 조성한다.",
+  "summary": "발전 기반은 연구·산업·활용 지원으로, 신뢰 기반은 안전한 이용 환경과 이용자 권익 보호에 관한 시책과 조치로 구체화된다. 적용 대상과 이행 시점은 조문과 시행 규정에서 확인한다.",
+  "advantages": [
+    "산업 지원과 이용자 신뢰 확보를 함께 검토하는 근거가 된다."
+  ],
+  "limitations": [
+    "구체 의무는 적용 대상과 시행일을 해당 조문·하위 규정에서 확인한다."
+  ],
+  "mnemonic": "발신권",
+  "mnemonicDetail": [
+    "발전: 기술·산업 기반 조성",
+    "신뢰: 안전한 이용과 신뢰 확보",
+    "권익: 국민 권리·존엄성 보호"
+  ],
+  "drawingSteps": [
+    "법률 목적 → 건전한 발전과 신뢰 기반으로 분기 → 국민 권익과 삶의 질을 연결"
   ]
 }

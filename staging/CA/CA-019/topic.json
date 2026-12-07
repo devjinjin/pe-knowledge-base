@@ -4,12 +4,65 @@
   "domain": "CA",
   "title": "TPU (Tensor Processing Unit)",
   "english": "",
-  "definition": "신경망의 대규모 행렬곱과 텐서 연산을 고속으로 수행하도록 구글이 설계한 머신러닝 특화 ASIC 프로세서.",
+  "definition": "TPU는 신경망에서 큰 비중을 차지하는 행렬·텐서 연산을 높은 처리량으로 수행하도록 설계된 머신러닝 가속기다.",
   "sourceDefinition": "신경망의 대규모 행렬곱과 텐서 연산을 고속으로 수행하도록 구글이 설계한 머신러닝 특화 ASIC 프로세서.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "입력 텐서",
+    "온칩 버퍼",
+    "행렬 연산 배열",
+    "후속 연산",
+    "출력"
+  ],
+  "diagrams": [
+    {
+      "title": "TPU (Tensor Processing Unit) 구성도",
+      "file": "architecture.svg",
+      "alt": "입력 타일 적재 → 배열에서 곱셈·누산 → 후속 연산 → 텐서 출력"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "입력 타일",
+      "description": "활성값과 가중치를 버퍼에 준비해 재사용"
+    },
+    {
+      "category": "02",
+      "element": "MXU",
+      "description": "시스톨릭 배열로 행렬 곱셈·누산 수행"
+    },
+    {
+      "category": "03",
+      "element": "벡터·스칼라 처리",
+      "description": "요소별 연산과 형 변환 등 후속 처리"
+    },
+    {
+      "category": "04",
+      "element": "출력",
+      "description": "결과 텐서를 다음 층이나 메모리에 전달"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "MXU",
+        "벡터·스칼라 유닛"
+      ],
+      "rows": [
+        [
+          "주 연산",
+          "행렬 곱셈·누산",
+          "요소별 연산·제어 등 보조 처리"
+        ],
+        [
+          "대표 역할",
+          "신경망의 큰 행렬 연산",
+          "행렬 연산 전후 처리"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -17,8 +70,35 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "CA-019",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google Cloud — TPU system architecture",
+      "url": "https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm",
+      "type": "external-reference"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "곱셈·누산 배열은 타일을 받아 여러 연산 유닛에서 데이터를 재사용한다.",
+  "purpose": "행렬과 텐서 연산을 가속해 신경망 처리량을 높인다.",
+  "summary": "행렬과 텐서 연산을 가속해 신경망 처리량을 높인다. 곱셈·누산 배열은 타일을 받아 여러 연산 유닛에서 데이터를 재사용한다.",
+  "advantages": [
+    "반복 구간의 연산 병렬성과 데이터 재사용을 함께 활용할 수 있다."
+  ],
+  "limitations": [
+    "형상이 배열과 맞지 않거나 데이터 공급이 느리면 연산기 활용률이 떨어질 수 있다."
+  ],
+  "mnemonic": "적곱후",
+  "mnemonicDetail": [
+    "적재: 입력과 가중치 타일 준비",
+    "곱셈·누산: MXU 배열에서 병렬 처리",
+    "후속: 활성화·형 변환과 결과 저장"
+  ],
+  "drawingSteps": [
+    "입력 타일 적재 → 배열에서 곱셈·누산 → 후속 연산 → 텐서 출력"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안.",
+    "MXU의 시스톨릭 배열 및 곱셈·누산 유닛 구성을 확인했다."
+  ]
 }

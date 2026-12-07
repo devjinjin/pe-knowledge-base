@@ -23,22 +23,27 @@
     {
       "category": "01",
       "element": "상태",
-      "description": "입력·중간 결과를 보존하고 갱신 규칙 설정"
+      "description": "노드들이 공유할 질문·중간 결과와 갱신 규칙 정의"
     },
     {
       "category": "02",
       "element": "노드",
-      "description": "상태를 읽고 처리한 뒤 상태 갱신값 반환"
+      "description": "상태를 읽고 처리 결과를 상태에 반영"
     },
     {
       "category": "03",
-      "element": "간선",
-      "description": "정적 이동 또는 조건에 따라 다음 노드를 선택"
+      "element": "조건부 간선",
+      "description": "현재 상태에 따라 종료 또는 보완 노드로 이동"
     },
     {
       "category": "04",
       "element": "체크포인트",
-      "description": "진행 상태를 기록하고 지원되는 방식으로 실행 재개"
+      "description": "저장을 구성하면 저장된 상태에서 실행을 추적·재개"
+    },
+    {
+      "category": "05",
+      "element": "종료 기준",
+      "description": "성공·오류·반복 한도를 정의하여 무한 순환 방지"
     }
   ],
   "comparisons": [

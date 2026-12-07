@@ -1,25 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" role="img" aria-labelledby="title">
-<title id="title">PCA(주성분 분석) 구성도</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="100%" height="100%" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" role="img" aria-labelledby="title">
+<title id="title">PCA의 주성분과 직교 투영</title>
+<rect width="1040" height="390" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="550" y="34" font-size="23" text-anchor="middle">PCA(주성분 분석)</text>
-<rect x="20" y="55" width="250" height="83" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="145" y="86" font-size="21" text-anchor="middle">중심화</text>
-<text x="145" y="116" font-size="16" text-anchor="middle">특징별 학습 평균을 빼기</text>
-<path d="M271 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="290" y="55" width="250" height="83" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="415" y="86" font-size="21" text-anchor="middle">축 추정</text>
-<text x="415" y="116" font-size="16" text-anchor="middle">공분산 고유분해 또는 SVD</text>
-<path d="M541 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="560" y="55" width="250" height="83" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="685" y="86" font-size="21" text-anchor="middle">성분 선택</text>
-<text x="685" y="116" font-size="16" text-anchor="middle">누적 설명 분산과 검증 성능 확인</text>
-<path d="M811 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="830" y="55" width="250" height="83" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="955" y="86" font-size="21" text-anchor="middle">저차원 투영</text>
-<text x="955" y="116" font-size="16" text-anchor="middle">상위 k개 축으로 점수 계산</text>
-<rect x="20" y="163" width="1060" height="47" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="550" y="192" font-size="18" text-anchor="middle">누적 설명 분산 비율을 참고해 k를 선택하고 같은 변환을 새 데이터에 적용</text>
+<text x="520" y="36" text-anchor="middle" font-size="23">PCA의 주성분과 직교 투영</text>
+<path d="M111.768 329L548.232 77" fill="none" stroke="#008f86" stroke-width="2"/>
+<path d="M262.5 86.09L397.5 319.90999999999997" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="571" y="78" text-anchor="middle" font-size="15">PC1</text>
+<text x="411" y="330" text-anchor="middle" font-size="15">PC2</text>
+<text x="318" y="225" text-anchor="middle" font-size="15">평균</text>
+<path d="M180.115 303.392L174.115 293.000" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="180.115" cy="303.392" r="5" fill="#64748b"/>
+<circle cx="174.115" cy="293.000" r="4" fill="#008f86"/>
+<path d="M207.417 250.679L217.417 268.000" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="207.417" cy="250.679" r="5" fill="#64748b"/>
+<circle cx="217.417" cy="268.000" r="4" fill="#008f86"/>
+<path d="M277.548 262.151L265.048 240.500" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="277.548" cy="262.151" r="5" fill="#64748b"/>
+<circle cx="265.048" cy="240.500" r="4" fill="#008f86"/>
+<path d="M297.251 202.278L305.751 217.000" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="297.251" cy="202.278" r="5" fill="#64748b"/>
+<circle cx="305.751" cy="217.000" r="4" fill="#008f86"/>
+<path d="M345.749 174.278L354.249 189.000" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="345.749" cy="174.278" r="5" fill="#64748b"/>
+<circle cx="354.249" cy="189.000" r="4" fill="#008f86"/>
+<path d="M407.452 187.151L394.952 165.500" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="407.452" cy="187.151" r="5" fill="#64748b"/>
+<circle cx="394.952" cy="165.500" r="4" fill="#008f86"/>
+<path d="M432.583 120.679L442.583 138.000" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="432.583" cy="120.679" r="5" fill="#64748b"/>
+<circle cx="442.583" cy="138.000" r="4" fill="#008f86"/>
+<path d="M491.885 123.392L485.885 113.000" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="491.885" cy="123.392" r="5" fill="#64748b"/>
+<circle cx="485.885" cy="113.000" r="4" fill="#008f86"/>
+<rect x="622" y="105" width="365" height="170" fill="#e8eaed" stroke="#64748b" rx="5"/>
+<text x="805" y="148" text-anchor="middle" font-size="18">중심화 후 분산이 큰 방향</text>
+<text x="805" y="185" text-anchor="middle" font-size="15">PC1에 각 표본을 직교 투영</text>
+<text x="805" y="231" text-anchor="middle" font-size="15">회색: 표본 · 청록: 1차원 점수</text>
 </g>
 </svg>

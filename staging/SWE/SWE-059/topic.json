@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "레만의 소프트웨어 변화 법칙(Lehman’s Laws) 구성도",
+      "title": "환경과 시스템 변화의 피드백",
       "file": "architecture.svg",
-      "alt": "레만의 소프트웨어 변화 법칙(Lehman’s Laws) 구성도"
+      "alt": "환경 변화 -> 시스템 변경; 시스템 변경 -> 복잡도 누적; 복잡도 누적 -> 복잡도 관리; 복잡도 관리 -> 시스템 변경 (유지보수 능력 확보)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "변화",
-      "description": "환경 변화에 맞춰 수정"
+      "element": "환경 변화",
+      "description": "운영 규칙이나 요구의 변화 관찰"
     },
     {
       "category": "02",
-      "element": "복잡도",
-      "description": "변경 누적에 따른 구조 악화 관리"
+      "element": "시스템 적응",
+      "description": "지속 사용을 위해 기능·운영 구조 변경"
     },
     {
       "category": "03",
-      "element": "피드백",
-      "description": "운영 관측을 다음 변경에 반영"
+      "element": "복잡도 누적",
+      "description": "반복 변경으로 의존·예외와 관리 비용 증가 가능"
+    },
+    {
+      "category": "04",
+      "element": "구조 개선",
+      "description": "정비 결과를 다음 변경 계획과 진화 관리에 반영"
     }
   ],
   "comparisons": [
@@ -75,7 +80,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "환경과 상호작용하는 시스템의 경험적 경향으로 이해한다.",
+  "background": "지속적으로 바뀌는 현실 업무에 대응하는 시스템은 변경이 쌓이며 복잡해지기 쉽고 정비 작업으로 이를 억제한다.",
   "purpose": "운영 관측을 다음 변경에 반영",
   "summary": "변화: 환경 변화에 맞춰 수정 / 복잡도: 변경 누적에 따른 구조 악화 관리 / 피드백: 운영 관측을 다음 변경에 반영",
   "advantages": [
@@ -85,8 +90,8 @@
     "환경과 상호작용하는 시스템의 경험적 경향으로 이해한다."
   ],
   "drawingSteps": [
-    "변화 → 복잡도 → 피드백",
-    "환경과 상호작용하는 시스템의 경험적 경향으로 이해한다."
+    "환경 변화 -> 시스템 변경; 시스템 변경 -> 복잡도 누적; 복잡도 누적 -> 복잡도 관리; 복잡도 관리 -> 시스템 변경 (유지보수 능력 확보)",
+    "지속적으로 바뀌는 현실 업무에 대응하는 시스템은 변경이 쌓이며 복잡해지기 쉽고 정비 작업으로 이를 억제한다."
   ],
   "mnemonic": "변복피",
   "mnemonicDetail": [
@@ -94,5 +99,5 @@
     "복잡도",
     "피드백"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

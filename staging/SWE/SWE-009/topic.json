@@ -17,31 +17,36 @@
   ],
   "diagrams": [
     {
-      "title": "요구공학(Requirements Engineering) 구성도",
+      "title": "요구와 수용 검증의 추적",
       "file": "architecture.svg",
-      "alt": "요구공학(Requirements Engineering) 구성도"
+      "alt": "도출·분석 -> 요구 명세; 요구 명세 -> 수용 테스트 (추적 링크); 수용 테스트 -> 검증 결과; 검증 결과 -> 도출·분석 (불일치·변경 시 요구 재검토)"
     }
   ],
   "components": [
     {
       "category": "01",
       "element": "도출",
-      "description": "이해관계자와 업무 맥락 파악"
+      "description": "이해관계자와 업무에서 후보 요구 수집"
     },
     {
       "category": "02",
       "element": "분석",
-      "description": "우선순위·충돌·실현성 검토"
+      "description": "요구 충돌·실현성·우선순위 정리"
     },
     {
       "category": "03",
       "element": "명세",
-      "description": "수용 기준과 함께 요구 기록"
+      "description": "요구 ID와 수용 기준을 변경 이력에 기록"
     },
     {
       "category": "04",
-      "element": "검증·관리",
-      "description": "검토 및 요구·테스트 간 추적"
+      "element": "검증",
+      "description": "요구에서 설계·테스트로 추적 링크 작성"
+    },
+    {
+      "category": "05",
+      "element": "변경 처리",
+      "description": "실패·변경 시 링크로 영향 범위를 찾아 요구를 재검토"
     }
   ],
   "comparisons": [
@@ -80,8 +85,8 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "purpose": "검증 가능한 요구를 합의하고 변경의 영향을 통제",
-  "background": "변경 승인 후 설계 항목과 테스트의 추적 링크를 함께 갱신",
-  "summary": "이해관계자 요구를 도출·분석·명세·검증하고 변경 이력을 추적하는 체계적 활동.",
+  "background": "요구 ID와 테스트 ID를 연결하면 요구 변경 시 영향받는 시험을 식별할 수 있다.",
+  "summary": "요구가 바뀌면 해당 요구의 출처, 수용 기준, 관련 설계와 테스트를 찾아 영향 범위를 판단한다. 검증 결과와 변경 이력을 연결하면 구현이 합의된 요구를 충족하는지 추적할 수 있다.",
   "advantages": [
     "누락과 재작업을 줄이고 변경 영향을 분석 가능"
   ],
@@ -89,8 +94,8 @@
     "관계자 참여와 변경 통제가 부족하면 명세가 낡아짐"
   ],
   "drawingSteps": [
-    "도출 → 분석 → 명세 → 검증·관리",
-    "변경 승인 후 설계 항목과 테스트의 추적 링크를 함께 갱신"
+    "도출·분석 -> 요구 명세; 요구 명세 -> 수용 테스트 (추적 링크); 수용 테스트 -> 검증 결과; 검증 결과 -> 도출·분석 (불일치·변경 시 요구 재검토)",
+    "요구 ID와 테스트 ID를 연결하면 요구 변경 시 영향받는 시험을 식별할 수 있다."
   ],
   "mnemonic": "도분명검",
   "mnemonicDetail": [
@@ -99,5 +104,5 @@
     "명세",
     "검증·관리"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

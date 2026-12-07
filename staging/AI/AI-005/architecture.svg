@@ -1,61 +1,29 @@
-<svg role="img" width="445pt" height="127pt"
- viewBox="0.00 0.00 444.68 126.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 110.84)">
-<title>G</title>
-<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-110.84 428.84,-110.84 428.84,15.84 -15.84,15.84"/>
-
-<g id="node1" class="node">
-<title>n0</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M45,-65C45,-65 12,-65 12,-65 6,-65 0,-59 0,-53 0,-53 0,-41 0,-41 0,-35 6,-29 12,-29 12,-29 45,-29 45,-29 51,-29 57,-35 57,-41 57,-41 57,-53 57,-53 57,-59 51,-65 45,-65"/>
-<text text-anchor="middle" x="28.5" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">특징</text>
-</g>
-
-<g id="node2" class="node">
-<title>n1</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M170,-65C170,-65 104,-65 104,-65 98,-65 92,-59 92,-53 92,-53 92,-41 92,-41 92,-35 98,-29 104,-29 104,-29 170,-29 170,-29 176,-29 182,-35 182,-41 182,-41 182,-53 182,-53 182,-59 176,-65 170,-65"/>
-<text text-anchor="middle" x="137" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">분류 모델</text>
-</g>
-
-<g id="edge1" class="edge">
-<title>n0&#45;&gt;n1</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M57.2,-47C65.49,-47 74.85,-47 84.15,-47"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="84.43,-49.63 91.93,-47 84.43,-44.38 84.43,-49.63"/>
-</g>
-
-<g id="node3" class="node">
-<title>n2</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M295,-65C295,-65 229,-65 229,-65 223,-65 217,-59 217,-53 217,-53 217,-41 217,-41 217,-35 223,-29 229,-29 229,-29 295,-29 295,-29 301,-29 307,-35 307,-41 307,-41 307,-53 307,-53 307,-59 301,-65 295,-65"/>
-<text text-anchor="middle" x="262" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">결정 규칙</text>
-</g>
-
-<g id="edge2" class="edge">
-<title>n1&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M182.06,-47C190.89,-47 200.25,-47 209.31,-47"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="209.34,-49.63 216.84,-47 209.34,-44.38 209.34,-49.63"/>
-</g>
-
-<g id="node4" class="node">
-<title>n3</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M400.5,-95C400.5,-95 354.5,-95 354.5,-95 348.5,-95 342.5,-89 342.5,-83 342.5,-83 342.5,-71 342.5,-71 342.5,-65 348.5,-59 354.5,-59 354.5,-59 400.5,-59 400.5,-59 406.5,-59 412.5,-65 412.5,-71 412.5,-71 412.5,-83 412.5,-83 412.5,-89 406.5,-95 400.5,-95"/>
-<text text-anchor="middle" x="377.5" y="-73.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">범주 A</text>
-</g>
-
-<g id="edge3" class="edge">
-<title>n2&#45;&gt;n3</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M307.21,-58.68C316.35,-61.1 325.95,-63.64 334.99,-66.03"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="334.51,-68.62 342.43,-68 335.85,-63.54 334.51,-68.62"/>
-</g>
-
-<g id="node5" class="node">
-<title>n4</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M401,-36C401,-36 354,-36 354,-36 348,-36 342,-30 342,-24 342,-24 342,-12 342,-12 342,-6 348,0 354,0 354,0 401,0 401,0 407,0 413,-6 413,-12 413,-12 413,-24 413,-24 413,-30 407,-36 401,-36"/>
-<text text-anchor="middle" x="377.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">범주 B</text>
-</g>
-
-<g id="edge4" class="edge">
-<title>n2&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M307.21,-35.7C316.15,-33.42 325.54,-31.02 334.41,-28.75"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="335.11,-31.29 341.72,-26.89 333.81,-26.2 335.11,-31.29"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">분류 점수와 클래스 결정</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="525" y="35" text-anchor="middle" font-size="23">분류 점수와 클래스 결정</text>
+<path d="M235 168L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 168L816 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="790.0" y="120.5" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">조건 충족</text>
+<path d="M761 168L816 243" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="790.0" y="195.5" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">그 외</text>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">입력 특징</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">분류할 표본</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">분류기</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">후보별 점수 계산</text>
+<rect x="556" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="164" text-anchor="middle" font-size="17">결정 규칙</text>
+<text x="658.5" y="184" text-anchor="middle" font-size="13">최대 점수 또는 임계값</text>
+<rect x="819" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="921.5" y="89" text-anchor="middle" font-size="17">양성 판정</text>
+<text x="921.5" y="109" text-anchor="middle" font-size="13">기준 이상</text>
+<rect x="819" y="217" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="239" text-anchor="middle" font-size="17">음성 판정</text>
+<text x="921.5" y="259" text-anchor="middle" font-size="13">기준 미만</text>
 </g>
 </svg>

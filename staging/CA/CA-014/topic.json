@@ -4,12 +4,64 @@
   "domain": "CA",
   "title": "DMA (Direct Memory Access)",
   "english": "",
-  "definition": "CPU를 통하지 않고 주변장치와 주기억장치 사이의 데이터 전송을 담당하는 장치 또는 기술.",
+  "definition": "DMA는 CPU가 전송을 설정하면 DMA 엔진이 주변장치와 메모리 간 데이터를 옮기고 완료 또는 오류를 통지하는 방식이다.",
   "sourceDefinition": "CPU를 통하지 않고 주변장치와 주기억장치 사이의 데이터 전송을 담당하는 장치 또는 기술.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "CPU",
+    "DMA 엔진",
+    "주변장치",
+    "주기억장치"
+  ],
+  "diagrams": [
+    {
+      "title": "DMA (Direct Memory Access) 구성도",
+      "file": "architecture.svg",
+      "alt": "CPU 제어 경로를 표시하고, 주변장치에서 DMA를 거쳐 메모리로 쓰는 예시를 그린 뒤 완료 통지를 표시"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "CPU 설정",
+      "description": "전송 주소·길이·방향과 디스크립터 준비"
+    },
+    {
+      "category": "02",
+      "element": "DMA 전송",
+      "description": "장치 버퍼와 메모리 사이에서 데이터 이동"
+    },
+    {
+      "category": "03",
+      "element": "완료 통지",
+      "description": "인터럽트나 상태 조회로 완료·오류 확인"
+    },
+    {
+      "category": "04",
+      "element": "버퍼 동기화",
+      "description": "CPU와 장치의 버퍼 소유권 및 캐시 일관성 조건 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "CPU 주도 I/O",
+        "DMA"
+      ],
+      "rows": [
+        [
+          "데이터 이동",
+          "CPU가 전송 명령 수행",
+          "DMA 엔진이 버퍼 사이 전송"
+        ],
+        [
+          "CPU 역할",
+          "매 전송 단위에 관여",
+          "전송 설정·완료 처리와 버퍼 동기화"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -17,8 +69,35 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "CA-014",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "Linux kernel — Dynamic DMA mapping",
+      "url": "https://docs.kernel.org/6.16/core-api/dma-api.html",
+      "type": "external-reference"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "설정·완료 처리에는 CPU가 관여하며 전송 중 데이터 이동은 DMA 엔진이 맡는다.",
+  "purpose": "대량 데이터 I/O에서 CPU가 수행하는 복사 작업을 줄인다.",
+  "summary": "대량 데이터 I/O에서 CPU가 수행하는 복사 작업을 줄인다. 설정·완료 처리에는 CPU가 관여하며 전송 중 데이터 이동은 DMA 엔진이 맡는다.",
+  "advantages": [
+    "데이터 전송 중 CPU가 별도의 계산을 수행할 수 있다."
+  ],
+  "limitations": [
+    "장치와 CPU가 버퍼를 공유할 때 일관성과 주소 매핑을 확인한다."
+  ],
+  "mnemonic": "설전통",
+  "mnemonicDetail": [
+    "설정: CPU가 주소·길이·방향 준비",
+    "전송: DMA 엔진이 버퍼 사이 이동",
+    "통지: 완료 또는 오류 전달"
+  ],
+  "drawingSteps": [
+    "CPU 제어 경로를 표시하고, 주변장치에서 DMA를 거쳐 메모리로 쓰는 예시를 그린 뒤 완료 통지를 표시"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안.",
+    "스트리밍 DMA 버퍼에서 CPU와 장치 사이의 동기화 필요성을 확인했다."
+  ]
 }

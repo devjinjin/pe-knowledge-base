@@ -4,12 +4,70 @@
   "domain": "CA",
   "title": "RAID (Redundant Array of Independent Disks)",
   "english": "",
-  "definition": "디스크의 가용성과 성능 향상을 위해 스트라이핑 및 미러링 기술을 이용하는 디스크 고가용성 기술.",
+  "definition": "RAID는 여러 물리 디스크에 데이터를 분산·복제하거나 패리티를 배치해 수준별로 성능·용량·장애 허용 특성을 제공하는 구성이다.",
   "sourceDefinition": "디스크의 가용성과 성능 향상을 위해 스트라이핑 및 미러링 기술을 이용하는 디스크 고가용성 기술.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "논리 볼륨",
+    "RAID 0",
+    "RAID 1",
+    "RAID 5",
+    "배치 결과"
+  ],
+  "diagrams": [
+    {
+      "title": "RAID (Redundant Array of Independent Disks) 구성도",
+      "file": "architecture.svg",
+      "alt": "논리 블록에서 수준별로 분기해 데이터 분산, 복제, 패리티 차이를 표시"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "논리 볼륨",
+      "description": "물리 디스크 여러 대의 배치를 하나의 저장 장치로 제공"
+    },
+    {
+      "category": "02",
+      "element": "스트라이핑",
+      "description": "RAID 0은 블록을 나누며 중복 보호 없음"
+    },
+    {
+      "category": "03",
+      "element": "미러링",
+      "description": "RAID 1은 같은 블록의 복제본 유지"
+    },
+    {
+      "category": "04",
+      "element": "패리티",
+      "description": "RAID 5는 데이터와 분산 패리티를 이용해 디스크 한 대의 손실 복구"
+    },
+    {
+      "category": "05",
+      "element": "위험 구분",
+      "description": "다중 장애, 삭제와 재해는 별도 보호와 백업으로 대비"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "RAID 1",
+        "RAID 5"
+      ],
+      "rows": [
+        [
+          "보호 방식",
+          "동일 데이터 복제",
+          "분산 단일 패리티"
+        ],
+        [
+          "일반 구성의 장애 허용",
+          "두 디스크 미러에서 한 대",
+          "멤버 디스크 한 대"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +77,27 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "RAID 5의 단일 패리티는 디스크 하나가 고장 났을 때 손실 블록 재구성에 쓰인다.",
+  "purpose": "디스크 배치를 조절해 성능과 장애 허용 수준을 맞춘다.",
+  "summary": "디스크 배치를 조절해 성능과 장애 허용 수준을 맞춘다. RAID 5의 단일 패리티는 디스크 하나가 고장 났을 때 손실 블록 재구성에 쓰인다.",
+  "advantages": [
+    "서비스 요구에 맞춰 용량·성능·장애 허용 수준을 선택할 수 있다."
+  ],
+  "limitations": [
+    "RAID 복구 범위를 넘어서는 삭제·손상·재해에는 별도 백업이 필요하다."
+  ],
+  "mnemonic": "분복패",
+  "mnemonicDetail": [
+    "분산: RAID 0 스트라이핑",
+    "복제: RAID 1 미러링",
+    "패리티: RAID 5의 단일 디스크 장애 복구"
+  ],
+  "drawingSteps": [
+    "논리 블록에서 수준별로 분기해 데이터 분산, 복제, 패리티 차이를 표시"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

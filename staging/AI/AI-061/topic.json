@@ -24,22 +24,27 @@
     {
       "category": "01",
       "element": "기본 경로",
-      "description": "동결한 W₀로 입력을 변환"
+      "description": "동결된 W₀가 입력 x를 출력 차원으로 변환"
     },
     {
       "category": "02",
-      "element": "축소 경로",
-      "description": "A가 입력을 저랭크 차원 r로 축소"
+      "element": "어댑터 A",
+      "description": "입력을 r차원으로 투영"
     },
     {
       "category": "03",
-      "element": "확장 경로",
-      "description": "B가 원래 출력 차원으로 확장"
+      "element": "어댑터 B",
+      "description": "r차원 표현을 원래 출력 차원으로 사상"
     },
     {
       "category": "04",
-      "element": "결합",
-      "description": "스케일한 저랭크 출력을 기본 경로 출력에 더함"
+      "element": "합산",
+      "description": "(α/r)BAx를 W₀x에 더함"
+    },
+    {
+      "category": "05",
+      "element": "배포",
+      "description": "조건이 맞으면 ΔW를 원 가중치에 합쳐 추론"
     }
   ],
   "comparisons": [

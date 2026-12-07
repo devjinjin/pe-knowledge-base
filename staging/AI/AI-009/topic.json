@@ -4,40 +4,35 @@
   "title": "메타러닝",
   "english": "Meta-learning",
   "definition": "여러 과업의 학습 경험을 활용해 새로운 과업에 빠르게 적응하도록 학습하는 방법",
-  "background": "보완 학습: MAML은 초기값을 학습하는 대표 사례",
+  "background": "초기값을 학습하는 메타러닝 예시다. 과업 내부의 적응과 여러 과업을 이용한 바깥 학습을 분리한다.",
   "purpose": "소량 예제로 빠른 적응",
   "diagrams": [
     {
-      "title": "메타러닝 개념도",
+      "title": "여러 과업 학습에서 새 과업 적응으로",
       "file": "architecture.svg",
-      "alt": "메타러닝 핵심 구성과 관계"
+      "alt": "학습 과업 A -> 메타 학습; 학습 과업 B -> 메타 학습; 메타 학습 -> 새 과업 지원 표본; 새 과업 지원 표본 -> 새 과업 예측"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "과업 A",
-      "description": "메타 학습용 과업"
+      "element": "학습 과업",
+      "description": "과업마다 적응용 지원 표본과 평가용 질의 표본 구성"
     },
     {
       "category": "02",
-      "element": "과업 B",
-      "description": "메타 학습용 과업"
+      "element": "과업 내 적응",
+      "description": "지원 표본으로 소수 단계 갱신"
     },
     {
       "category": "03",
-      "element": "메타 학습",
-      "description": "공통 초기값 등 학습"
+      "element": "메타 목적",
+      "description": "적응 후 질의 표본 성능을 바깥 최적화에 사용"
     },
     {
       "category": "04",
-      "element": "신규 과업",
-      "description": "적응용 표본"
-    },
-    {
-      "category": "05",
-      "element": "빠른 적응",
-      "description": "목표 과업 모델 구축"
+      "element": "새 과업",
+      "description": "새 과업의 지원 표본으로 적응하고 별도 질의에서 평가"
     }
   ],
   "comparisons": [
@@ -104,12 +99,10 @@
     "AI-006",
     "AI-008"
   ],
-  "diagramType": "branching",
+  "diagramType": "process",
   "drawingSteps": [
-    "과업 A→메타 학습",
-    "과업 B→메타 학습",
-    "메타 학습→빠른 적응",
-    "신규 과업→빠른 적응"
+    "학습 과업 A -> 메타 학습; 학습 과업 B -> 메타 학습; 메타 학습 -> 새 과업 지원 표본; 새 과업 지원 표본 -> 새 과업 예측",
+    "초기값을 학습하는 메타러닝 예시다. 과업 내부의 적응과 여러 과업을 이용한 바깥 학습을 분리한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "과메적",

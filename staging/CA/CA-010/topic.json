@@ -4,12 +4,64 @@
   "domain": "CA",
   "title": "캐시 메모리의 쓰기 정책",
   "english": "",
-  "definition": "캐시 데이터 변경 시 주기억장치에 즉시 반영하는 Write Through 방식과 캐시에 먼저 반영하고 이후 주기억장치에 기록하는 Write Back 방식.",
+  "definition": "캐시 쓰기 정책은 쓰기 적중 시 하위 메모리 계층을 곧바로 갱신할지, 수정 상태로 두었다가 나중에 반영할지 정하는 방식이다.",
   "sourceDefinition": "캐시 데이터 변경 시 주기억장치에 즉시 반영하는 Write Through 방식과 캐시에 먼저 반영하고 이후 주기억장치에 기록하는 Write Back 방식.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "쓰기 적중",
+    "Write Through",
+    "Write Back",
+    "퇴출·클린"
+  ],
+  "diagrams": [
+    {
+      "title": "캐시 메모리의 쓰기 정책 구성도",
+      "file": "architecture.svg",
+      "alt": "쓰기 적중에서 두 정책을 분기시키고 Write Back에만 더티 반영 시점을 연결"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "쓰기 적중",
+      "description": "유효한 캐시 라인의 값 갱신"
+    },
+    {
+      "category": "02",
+      "element": "Write Through",
+      "description": "갱신을 하위 계층에도 전달하고 구현에 따라 버퍼링"
+    },
+    {
+      "category": "03",
+      "element": "Write Back",
+      "description": "더티 상태를 남기고 퇴출·클린 시 하위 계층에 반영"
+    },
+    {
+      "category": "04",
+      "element": "쓰기 미스",
+      "description": "해당 라인을 적재할지의 할당 정책을 별도로 결정"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "Write Through",
+        "Write Back"
+      ],
+      "rows": [
+        [
+          "하위 갱신",
+          "쓰기 적중 시 하위 계층으로 전달",
+          "더티 라인을 퇴출하거나 명시적으로 클린할 때 반영"
+        ],
+        [
+          "동일 라인 반복 쓰기",
+          "하위 전달 요청이 늘어날 수 있음",
+          "여러 변경을 모아 반영 가능"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +71,26 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "쓰기 버퍼는 Write Through의 하위 전달을 비동기로 처리할 수 있다.",
+  "purpose": "쓰기 지연과 하위 계층 트래픽 사이의 균형을 선택한다.",
+  "summary": "쓰기 지연과 하위 계층 트래픽 사이의 균형을 선택한다. 쓰기 버퍼는 Write Through의 하위 전달을 비동기로 처리할 수 있다.",
+  "advantages": [
+    "Write Back은 동일 라인의 연속 쓰기를 한 번의 하위 기록으로 합칠 수 있다."
+  ],
+  "limitations": [
+    "쓰기 미스 시 할당 정책은 쓰기 적중 시 반영 정책과 별개다."
+  ],
+  "mnemonic": "즉후",
+  "mnemonicDetail": [
+    "즉시 전달: Write Through",
+    "후속 반영: Write Back의 더티 라인"
+  ],
+  "drawingSteps": [
+    "쓰기 적중에서 두 정책을 분기시키고 Write Back에만 더티 반영 시점을 연결"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

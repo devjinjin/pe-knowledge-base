@@ -75,10 +75,11 @@
   ],
   "verificationNotes": [
     "확인 필요: 표준 명칭과 연도는 원문 기준이며 현행 판 확인 필요",
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "아키텍처 기술서의 개념·구조에 관한 표준의 범위를 확인한다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "background": "뷰 사이의 대응 관계를 검토한다.",
   "purpose": "모델과 결정 근거 표현",
   "summary": "이해관계자: 관심사 식별 / 관점: 뷰 작성 규약 선택 / 뷰: 모델과 결정 근거 표현",

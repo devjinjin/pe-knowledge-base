@@ -4,13 +4,13 @@
   "title": "역전파(Backpropagation)",
   "english": "Backpropagation",
   "definition": "연쇄법칙을 이용해 손실 함수의 파라미터별 기울기를 역방향으로 계산하는 기법",
-  "background": "보완 학습: 역전파 자체는 가중치 갱신을 수행하지 않음",
+  "background": "순전파는 활성값과 손실을 계산하고 역전파는 연쇄법칙으로 기울기를 계산한다. 가중치를 바꾸는 작업은 최적화기가 맡는다.",
   "purpose": "효율적 기울기 계산",
   "diagrams": [
     {
-      "title": "역전파(Backpropagation) 개념도",
+      "title": "순전파와 역전파의 경로",
       "file": "architecture.svg",
-      "alt": "역전파(Backpropagation) 핵심 구성과 관계"
+      "alt": "입력 -> 중간층; 중간층 -> 예측값; 예측값 -> 손실; 손실 -> 출력층 기울기; 출력층 기울기 -> 중간층 기울기; 중간층 기울기 -> 파라미터별 기울기"
     }
   ],
   "components": [
@@ -105,10 +105,10 @@
     "AI-021",
     "AI-022"
   ],
-  "diagramType": "cycle",
+  "diagramType": "process",
   "drawingSteps": [
-    "입력층→은닉층→출력층→손실",
-    "손실→기울기→은닉층 (역방향)"
+    "입력 -> 중간층; 중간층 -> 예측값; 예측값 -> 손실; 손실 -> 출력층 기울기; 출력층 기울기 -> 중간층 기울기; 중간층 기울기 -> 파라미터별 기울기",
+    "순전파는 활성값과 손실을 계산하고 역전파는 연쇄법칙으로 기울기를 계산한다. 가중치를 바꾸는 작업은 최적화기가 맡는다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "순손역",

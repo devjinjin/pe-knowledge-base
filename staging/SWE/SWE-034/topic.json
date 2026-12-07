@@ -5,7 +5,7 @@
   "category": "SW 개발방법론",
   "title": "DDD(Domain Driven Design)",
   "english": "Domain Driven Design",
-  "definition": "유비쿼터스 언어 사용을 통한 모델링과 개발의 분리 해결, 설계와 구현의 지속적인 수정과정을 반복함으로써 개발 품질을 향상시키는 소프트웨어 설계 방법.",
+  "definition": "도메인 전문가와 개발자가 유비쿼터스 언어를 공유하고, 경계 문맥마다 업무 규칙을 모델과 소프트웨어에 반영하는 설계 접근.",
   "sourceDefinition": "유비쿼터스 언어 사용을 통한 모델링과 개발의 분리 해결, 설계와 구현의 지속적인 수정과정을 반복함으로써 개발 품질을 향상시키는 소프트웨어 설계 방법.",
   "importance": "상",
   "keywords": [
@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "DDD(Domain Driven Design) 구성도",
+      "title": "주문·결제 경계 문맥의 연동",
       "file": "architecture.svg",
-      "alt": "DDD(Domain Driven Design) 구성도"
+      "alt": "주문 문맥 -> 공개 계약; 공개 계약 -> 결제 문맥; 결제 문맥 -> 승인 결과; 승인 결과 -> 주문 문맥 (결과에 따라 주문 상태 갱신)"
     }
   ],
   "components": [
@@ -75,9 +75,9 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "문맥마다 용어의 뜻이 다르면 모델을 분리한다.",
+  "background": "주문과 결제는 각각 용어와 변경 규칙을 가진다. 문맥 사이에는 내부 객체 대신 명시한 계약을 전달한다.",
   "purpose": "불변식의 변경 경계 설정",
-  "summary": "공통 언어: 팀 용어와 모델을 일치 / 경계 문맥: 모델의 의미 범위 설정 / 애그리게이트: 불변식의 변경 경계 설정",
+  "summary": "주문과 결제 문맥은 같은 고객 식별자를 교환하더라도 내부 상태와 불변 규칙을 서로 다르게 유지할 수 있다.",
   "advantages": [
     "검토 초점: 엔티티 - 식별자로 동일성 판단"
   ],
@@ -85,8 +85,8 @@
     "문맥마다 용어의 뜻이 다르면 모델을 분리한다."
   ],
   "drawingSteps": [
-    "공통 언어 → 경계 문맥 → 애그리게이트",
-    "문맥마다 용어의 뜻이 다르면 모델을 분리한다."
+    "주문 문맥 -> 공개 계약; 공개 계약 -> 결제 문맥; 결제 문맥 -> 승인 결과; 승인 결과 -> 주문 문맥 (결과에 따라 주문 상태 갱신)",
+    "주문과 결제는 각각 용어와 변경 규칙을 가진다. 문맥 사이에는 내부 객체 대신 명시한 계약을 전달한다."
   ],
   "mnemonic": "공경애",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "경계 문맥",
     "애그리게이트"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

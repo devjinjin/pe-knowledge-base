@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "탐색적 테스트(Exploratory Testing) 구성도",
+      "title": "차터 기반 탐색적 테스트",
       "file": "architecture.svg",
-      "alt": "탐색적 테스트(Exploratory Testing) 구성도"
+      "alt": "차터 -> 가설·설계; 가설·설계 -> 실행·관찰; 실행·관찰 -> 세션 정리; 실행·관찰 -> 가설·설계 (관찰을 다음 가설에 반영)"
     }
   ],
   "components": [
     {
       "category": "01",
       "element": "차터",
-      "description": "세션 목적과 범위 결정"
+      "description": "세션의 질문·범위와 시간 지정"
     },
     {
       "category": "02",
-      "element": "탐색",
-      "description": "관측에 맞춰 설계와 실행 반복"
+      "element": "시험 가설",
+      "description": "관찰한 위험과 경험으로 다음 시험 선택"
     },
     {
       "category": "03",
-      "element": "정리",
-      "description": "증거와 추가 질문 기록"
+      "element": "실행과 학습",
+      "description": "실행 결과로 다음 가설과 시험을 바꿈"
+    },
+    {
+      "category": "04",
+      "element": "검토",
+      "description": "시험 증거·발견·범위에서 빠진 위험을 인계"
     }
   ],
   "comparisons": [
@@ -75,7 +80,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "세션 종료 시 검증한 범위와 미해결 위험을 남긴다.",
+  "background": "시험 실행 중 얻은 정보로 다음 시험을 바꾼다. 차터와 세션 노트는 검토 가능한 근거로 남긴다.",
   "purpose": "증거와 추가 질문 기록",
   "summary": "차터: 세션 목적과 범위 결정 / 탐색: 관측에 맞춰 설계와 실행 반복 / 정리: 증거와 추가 질문 기록",
   "advantages": [
@@ -85,8 +90,8 @@
     "세션 종료 시 검증한 범위와 미해결 위험을 남긴다."
   ],
   "drawingSteps": [
-    "차터 → 탐색 → 정리",
-    "세션 종료 시 검증한 범위와 미해결 위험을 남긴다."
+    "차터 -> 가설·설계; 가설·설계 -> 실행·관찰; 실행·관찰 -> 세션 정리; 실행·관찰 -> 가설·설계 (관찰을 다음 가설에 반영)",
+    "시험 실행 중 얻은 정보로 다음 시험을 바꾼다. 차터와 세션 노트는 검토 가능한 근거로 남긴다."
   ],
   "mnemonic": "차탐정",
   "mnemonicDetail": [
@@ -94,5 +99,5 @@
     "탐색",
     "정리"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

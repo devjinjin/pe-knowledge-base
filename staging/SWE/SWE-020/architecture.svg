@@ -12,7 +12,7 @@
 <text x="762.5" y="194.0" text-anchor="middle" font-size="15" stroke="#f8f8f8" stroke-width="5" paint-order="stroke">독립 전달</text>
 <rect x="70" y="127" width="160" height="76" rx="7" fill="#e8eaed" stroke="#64748b" stroke-width="2"/>
 <text x="150" y="162" text-anchor="middle" font-size="17">발행자</text>
-<text x="150" y="183" text-anchor="middle" font-size="13">업무 사실을 이벤트로 기록</text>
+<text x="150" y="183" text-anchor="middle" font-size="13">업무 이벤트 기록</text>
 <rect x="440" y="127" width="210" height="76" rx="7" fill="#e0efee" stroke="#009b91" stroke-width="2"/>
 <text x="545" y="162" text-anchor="middle" font-size="17">이벤트 채널</text>
 <text x="545" y="183" text-anchor="middle" font-size="13">브로커·이벤트 로그</text>

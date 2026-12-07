@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "기능점수(Function Point) 구성도",
+      "title": "기능점수의 경계와 기능 유형",
       "file": "architecture.svg",
-      "alt": "기능점수(Function Point) 구성도"
+      "alt": "사용자 관점 -> 데이터 기능; 사용자 관점 -> 트랜잭션 기능; 데이터 기능 -> 점수 계산; 트랜잭션 기능 -> 점수 계산; 점수 계산 -> 산정 결과"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "측정 경계와 사용자가 인식하는 처리 단위를 합의한다.",
+  "background": "장부 내부의 논리 데이터를 ILF로, 다른 시스템이 유지하고 조회하는 외부 참조 데이터를 EIF로 식별한다.",
   "purpose": "선택한 방식의 가중치 합산",
   "summary": "경계 설정: 애플리케이션과 외부 구획 / 기능 식별: 데이터와 트랜잭션 구분 / 점수 산정: 선택한 방식의 가중치 합산",
   "advantages": [
@@ -85,8 +85,8 @@
     "측정 경계와 사용자가 인식하는 처리 단위를 합의한다."
   ],
   "drawingSteps": [
-    "경계 설정 → 기능 식별 → 점수 산정",
-    "측정 경계와 사용자가 인식하는 처리 단위를 합의한다."
+    "사용자 관점 -> 데이터 기능; 사용자 관점 -> 트랜잭션 기능; 데이터 기능 -> 점수 계산; 트랜잭션 기능 -> 점수 계산; 점수 계산 -> 산정 결과",
+    "장부 내부의 논리 데이터를 ILF로, 다른 시스템이 유지하고 조회하는 외부 참조 데이터를 EIF로 식별한다."
   ],
   "mnemonic": "경기점",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "기능 식별",
     "점수 산정"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

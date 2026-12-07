@@ -4,35 +4,40 @@
   "title": "온디바이스 AI",
   "english": "On-device AI",
   "definition": "단말 내부에서 AI 추론 또는 학습을 수행하는 기술",
-  "background": "보완 학습: 클라우드 연계가 병행될 수 있음",
+  "background": "로컬 추론은 서버 왕복 시간을 줄일 수 있다. 단말 전력·메모리 제약과 모델 업데이트 경로는 별도로 관리한다.",
   "purpose": "지연·외부 전송 감소",
   "diagrams": [
     {
-      "title": "온디바이스 AI 개념도",
+      "title": "단말에서 수행하는 로컬 추론",
       "file": "architecture.svg",
-      "alt": "온디바이스 AI 핵심 구성과 관계"
+      "alt": "단말 입력 -> 로컬 전처리; 로컬 전처리 -> 단말 모델; 단말 모델 -> 단말 출력; 모델 배포 -> 단말 모델 (업데이트)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "센서·입력",
-      "description": "단말 데이터"
+      "element": "단말 입력",
+      "description": "센서·마이크·카메라 자료 확보"
     },
     {
       "category": "02",
-      "element": "경량 모델",
-      "description": "단말용 AI 모델"
+      "element": "로컬 전처리",
+      "description": "연산에 필요한 형식과 특징으로 변환"
     },
     {
       "category": "03",
-      "element": "CPU·GPU·NPU",
-      "description": "로컬 연산"
+      "element": "단말 가속기·모델",
+      "description": "CPU·GPU·NPU에서 추론"
     },
     {
       "category": "04",
-      "element": "출력",
-      "description": "단말 내 결과"
+      "element": "단말 출력",
+      "description": "결과를 로컬 서비스에 전달"
+    },
+    {
+      "category": "05",
+      "element": "배포 관리",
+      "description": "메모리·전력 한도와 모델 업데이트 경로 확인"
     }
   ],
   "comparisons": [
@@ -103,9 +108,10 @@
     "AI-012",
     "AI-027"
   ],
-  "diagramType": "flow",
+  "diagramType": "process",
   "drawingSteps": [
-    "센서·입력→경량 모델→CPU·GPU·NPU→출력"
+    "단말 입력 -> 로컬 전처리; 로컬 전처리 -> 단말 모델; 단말 모델 -> 단말 출력; 모델 배포 -> 단말 모델 (업데이트)",
+    "로컬 추론은 서버 왕복 시간을 줄일 수 있다. 단말 전력·메모리 제약과 모델 업데이트 경로는 별도로 관리한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "입경연출",

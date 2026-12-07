@@ -8,31 +8,31 @@
   "purpose": "표본 간 유사도 점수화",
   "diagrams": [
     {
-      "title": "유사도 구성도",
+      "title": "벡터 방향과 집합 중첩 비교",
       "file": "architecture.svg",
-      "alt": "유사도 구성도"
+      "alt": "코사인 유사도는 두 벡터의 각도를 보고, 자카드 유사도는 두 집합의 전체 원소 중 공통 원소 비율을 본다."
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "표본 표현",
-      "description": "문장 벡터 또는 토큰 집합 생성"
+      "element": "벡터 표현",
+      "description": "코사인은 각도를 기준으로 방향 유사성을 계산"
     },
     {
       "category": "02",
-      "element": "척도 결정",
-      "description": "벡터 방향 또는 집합 겹침 비교"
+      "element": "집합 표현",
+      "description": "자카드는 합집합 중 교집합이 차지하는 비율을 계산"
     },
     {
       "category": "03",
-      "element": "점수 계산",
-      "description": "척도별 분모가 0인지 확인"
+      "element": "빈 입력 처리",
+      "description": "영벡터·빈 합집합의 점수 규칙을 명시"
     },
     {
       "category": "04",
-      "element": "순위 결정",
-      "description": "유사도 점수 내림차순으로 정렬"
+      "element": "순위 적용",
+      "description": "표현과 척도를 맞춰 점수를 비교"
     }
   ],
   "comparisons": [
@@ -62,7 +62,7 @@
   "limitations": [
     "표현 방식과 빈 입력 처리에 따라 결과가 달라짐"
   ],
-  "summary": "표본을 벡터나 집합으로 표현하고 비교 목적에 맞는 척도로 닮은 정도를 계산하는 방법.",
+  "summary": "코사인 유사도는 두 벡터 방향의 가까움을 보고 자카드 유사도는 두 집합의 합집합에서 교집합이 차지하는 비율을 본다. 영벡터나 빈 합집합의 점수는 구현 정책으로 정한다.",
   "keywords": [
     "표본 표현",
     "척도 결정",
@@ -75,22 +75,27 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-034",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "SciPy — Distance computations",
+      "url": "https://docs.scipy.org/doc/scipy/reference/spatial.distance.html",
+      "type": "external-reference",
+      "scope": "코사인 유사도는 두 벡터의 각도를 보고, 자카드 유사도는 두 집합의 전체 원소 중 공통 원소 비율을 본다."
     }
   ],
   "sourceId": "AI-034",
   "category": "AI",
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
   ],
   "sourceDefinition": "단어나 문장을 벡터로 표현하고 벡터가 얼마나 유사한지를 수치화하는 척도.",
   "relatedSourceIds": [],
-  "diagramType": "process",
+  "diagramType": "chart",
   "drawingSteps": [
-    "표본 표현 ? 척도 결정 ? 점수 계산 ? 순위 결정",
-    "코사인 x·y / (‖x‖‖y‖)",
-    "자카드 |A∩B| / |A∪B|"
+    "벡터 두 개와 중심각을 그린다.",
+    "집합 A={a,b}, B={b,c}의 공통 원소를 표시한다."
   ],
   "mnemonic": "표척점순",
   "mnemonicDetail": [

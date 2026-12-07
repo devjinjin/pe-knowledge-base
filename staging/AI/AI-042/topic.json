@@ -14,31 +14,36 @@
   ],
   "diagrams": [
     {
-      "title": "VAE(변분 오토인코더) 구성도",
+      "title": "VAE의 잠재 분포와 학습 목적",
       "file": "architecture.svg",
-      "alt": "VAE(변분 오토인코더) 구성도"
+      "alt": "입력 x -> 인코더; 인코더 -> 잠재 표본 z; 인코더 -> KL 항; 잠재 표본 z -> 디코더; KL 항 -> 학습 목적; 디코더 -> 학습 목적"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "입력 인코딩",
-      "description": "입력을 인코더에 전달"
+      "element": "인코더",
+      "description": "입력에 조건부인 잠재 분포의 평균·분산 추정"
     },
     {
       "category": "02",
-      "element": "분포 추정",
-      "description": "평균과 분산 매개변수 추정"
+      "element": "재매개변수화",
+      "description": "표준 잡음으로 z를 구성하여 학습에 기울기 전달"
     },
     {
       "category": "03",
-      "element": "잠재 표본화",
-      "description": "재매개변수화로 z 계산"
+      "element": "디코더",
+      "description": "잠재 표본에서 입력 재구성의 표현 또는 분포 추정"
     },
     {
       "category": "04",
-      "element": "출력 복원",
-      "description": "복원과 KL 항을 함께 최적화"
+      "element": "학습 목적",
+      "description": "복원 항과 사전 분포에 대한 KL 항 결합"
+    },
+    {
+      "category": "05",
+      "element": "생성",
+      "description": "학습한 디코더에 사전 분포에서 뽑은 잠재 표본을 입력"
     }
   ],
   "comparisons": [
@@ -73,9 +78,9 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "평균과 분산 매개변수 추정 / 복원과 KL 항을 함께 최적화",
+  "background": "입력의 잠재 분포에서 표본을 만들고 복원 손실과 사전 분포에 대한 KL 항을 함께 최적화한다.",
   "purpose": "잠재 공간에서 입력의 확률적 구조 학습",
-  "summary": "입력의 잠재 분포를 추정하고 그 분포에서 뽑은 표본으로 입력을 복원하도록 학습하는 생성 모델.",
+  "summary": "평균과 분산으로 잠재 분포를 표현하고 재매개변수화한 표본을 디코더에 넘긴다. 복원 항은 입력 정보를 유지하고 KL 항은 잠재 분포를 사전 분포에 가깝게 만든다.",
   "advantages": [
     "잠재 공간에서 표본 생성 가능"
   ],
@@ -84,16 +89,17 @@
   ],
   "mnemonic": "인분표복",
   "mnemonicDetail": [
-    "입력 인코딩",
-    "분포 추정",
-    "잠재 표본화",
-    "출력 복원"
+    "인코딩: 입력에서 잠재 분포 추정",
+    "분포: 평균·분산 매개변수",
+    "표본화: 재매개변수화로 z 계산",
+    "복원: 복원 오차와 KL 항 최적화"
   ],
   "drawingSteps": [
-    "입력 인코딩 → 분포 추정 → 잠재 표본화 → 출력 복원"
+    "입력 x -> 인코더; 인코더 -> 잠재 표본 z; 인코더 -> KL 항; 잠재 표본 z -> 디코더; KL 항 -> 학습 목적; 디코더 -> 학습 목적",
+    "입력의 잠재 분포에서 표본을 만들고 복원 손실과 사전 분포에 대한 KL 항을 함께 최적화한다."
   ],
   "verificationNotes": [
     "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

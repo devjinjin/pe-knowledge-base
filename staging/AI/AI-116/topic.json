@@ -22,23 +22,33 @@
   "components": [
     {
       "category": "01",
-      "element": "목적·표본",
-      "description": "대상 문제와 필요한 모집단·레이블 요건 결정"
+      "element": "대상과 권리",
+      "description": "학습 목표·모집단·레이블 및 이용 권한 확인"
     },
     {
       "category": "02",
-      "element": "정제·정합성",
-      "description": "결측·중복·형식·레이블 오류 점검"
+      "element": "정제",
+      "description": "중복·형식·결측·레이블 불일치 처리"
     },
     {
       "category": "03",
-      "element": "분할·평가",
-      "description": "개체 또는 시간 기준으로 누수 없이 데이터 분리"
+      "element": "학습 분할",
+      "description": "파라미터 학습에 사용"
     },
     {
       "category": "04",
-      "element": "계보·등록",
-      "description": "출처·버전·이용 권한과 전처리 기록 보존"
+      "element": "검증 분할",
+      "description": "모델·하이퍼파라미터 선택에 사용"
+    },
+    {
+      "category": "05",
+      "element": "시험 분할",
+      "description": "선택이 끝난 뒤 최종 평가에 사용"
+    },
+    {
+      "category": "06",
+      "element": "계보",
+      "description": "개체·시간 단위 분리와 출처·버전·전처리 기록 보존"
     }
   ],
   "comparisons": [

@@ -8,9 +8,9 @@
   "purpose": "비선형 표현 학습",
   "diagrams": [
     {
-      "title": "활성화 함수 개념도",
+      "title": "활성화 함수의 입력과 출력",
       "file": "architecture.svg",
-      "alt": "활성화 함수 핵심 구성과 관계"
+      "alt": "ReLU는 0 이하를 0으로 보내고 양수는 그대로 출력한다. 시그모이드는 출력 범위가 0과 1 사이인 S자 곡선이다."
     }
   ],
   "components": [
@@ -44,14 +44,14 @@
       ],
       "rows": [
         [
-          "출력",
-          "max(0,z)",
-          "0~1 사이"
+          "출력 범위",
+          "0 이상",
+          "0보다 크고 1보다 작음"
         ],
         [
-          "기울기",
-          "양수 영역 1",
-          "포화 시 작아짐"
+          "입력에 따른 기울기",
+          "양수는 1, 음수는 0",
+          "양·음의 큰 입력에서 0에 가까워짐"
         ]
       ]
     }
@@ -81,6 +81,12 @@
       "url": "https://developers.google.com/machine-learning/crash-course",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "Dive into Deep Learning — Multilayer Perceptrons",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html",
+      "type": "external-reference",
+      "scope": "ReLU는 0 이하를 0으로 보내고 양수는 그대로 출력한다. 시그모이드는 출력 범위가 0과 1 사이인 S자 곡선이다."
     }
   ],
   "sourceId": "AI-019",
@@ -98,9 +104,10 @@
     "AI-020",
     "AI-022"
   ],
-  "diagramType": "flow",
+  "diagramType": "chart",
   "drawingSteps": [
-    "입력 x→가중합 z→활성화 f→출력 a"
+    "가중합 z와 출력 a 축을 그린다.",
+    "ReLU 꺾임과 시그모이드의 포화 구간을 대조한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "입가활출",

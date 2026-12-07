@@ -26,18 +26,23 @@
   "components": [
     {
       "category": "01",
-      "element": "지역 거래",
-      "description": "서비스별 저장소에 반영"
+      "element": "로컬 거래",
+      "description": "한 서비스의 변경을 자신의 저장소에 반영"
     },
     {
       "category": "02",
-      "element": "후속 단계",
-      "description": "단계 성공을 전달"
+      "element": "성공 전달",
+      "description": "조정자 또는 이벤트 구독으로 다음 단계 진행"
     },
     {
       "category": "03",
-      "element": "보상",
-      "description": "실패 시 이전 효과를 상쇄"
+      "element": "실패 보상",
+      "description": "완료된 앞 단계의 업무 효과를 역순 등 정한 순서로 상쇄"
+    },
+    {
+      "category": "04",
+      "element": "보상 실패",
+      "description": "상태를 남겨 멱등 재처리와 운영자 확인으로 연결"
     }
   ],
   "comparisons": [

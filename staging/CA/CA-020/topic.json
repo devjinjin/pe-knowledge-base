@@ -4,12 +4,64 @@
   "domain": "CA",
   "title": "CXL 3.0 (Compute Express Link)",
   "english": "",
-  "definition": "PCIe 기반으로 CPU, 가속기, 메모리 간 캐시 일관성과 다중 호스트 메모리 공유 및 패브릭 연결을 지원하는 인터커넥트 규격.",
+  "definition": "CXL 3.0은 PCIe 물리 계층을 이용해 호스트와 장치 간 I/O, 캐시 일관 접근, 메모리 접근을 제공하고 패브릭에서 다중 호스트 연결을 확장한다.",
   "sourceDefinition": "PCIe 기반으로 CPU, 가속기, 메모리 간 캐시 일관성과 다중 호스트 메모리 공유 및 패브릭 연결을 지원하는 인터커넥트 규격.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "호스트 A·B",
+    "CXL 스위치 패브릭",
+    "가속기",
+    "메모리 확장 장치"
+  ],
+  "diagrams": [
+    {
+      "title": "CXL 3.0 (Compute Express Link) 구성도",
+      "file": "architecture.svg",
+      "alt": "호스트와 패브릭을 연결하고 가속기와 확장 메모리의 접근 주체를 표시"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "CXL.io",
+      "description": "장치 탐색·열거·구성 등 기반 I/O"
+    },
+    {
+      "category": "02",
+      "element": "CXL.cache",
+      "description": "장치가 호스트 메모리에 캐시 일관된 접근"
+    },
+    {
+      "category": "03",
+      "element": "CXL.mem",
+      "description": "호스트가 장치에 연결된 메모리에 접근"
+    },
+    {
+      "category": "04",
+      "element": "스위치 패브릭",
+      "description": "호스트와 장치 연결 및 지원되는 메모리 풀링·공유 구성"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "CXL.cache",
+        "CXL.mem"
+      ],
+      "rows": [
+        [
+          "주 접근 방향",
+          "장치에서 호스트 메모리",
+          "호스트에서 장치 메모리"
+        ],
+        [
+          "대표 용도",
+          "가속기의 일관 캐시 접근",
+          "호스트 메모리 용량 확장"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -17,8 +69,35 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "CA-020",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "CXL Consortium — Compute Express Link Specification r3.0",
+      "url": "https://computeexpresslink.org/wp-content/uploads/2024/02/CXL-3.0-Specification.pdf#page=49",
+      "type": "external-reference"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "CXL.mem은 호스트가 장치 메모리에 접근할 때 사용하며 CXL.cache는 장치에서 호스트 메모리에 접근할 때 쓰인다.",
+  "purpose": "호스트와 장치 간 일관 접근과 메모리 확장을 지원한다.",
+  "summary": "호스트와 장치 간 일관 접근과 메모리 확장을 지원한다. CXL.mem은 호스트가 장치 메모리에 접근할 때 사용하며 CXL.cache는 장치에서 호스트 메모리에 접근할 때 쓰인다.",
+  "advantages": [
+    "패브릭에서 여러 호스트와 장치를 연결해 메모리 구성을 유연하게 바꿀 수 있다."
+  ],
+  "limitations": [
+    "메모리 풀의 용량 배정과 여러 호스트의 동일 메모리 공유는 구성 조건이 다르다."
+  ],
+  "mnemonic": "입캐메",
+  "mnemonicDetail": [
+    "입출력: CXL.io로 열거·설정",
+    "캐시: CXL.cache는 장치에서 호스트 메모리 접근",
+    "메모리: CXL.mem은 호스트에서 장치 메모리 접근"
+  ],
+  "drawingSteps": [
+    "호스트와 패브릭을 연결하고 가속기와 확장 메모리의 접근 주체를 표시"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안.",
+    "CXL.io·CXL.cache·CXL.mem의 역할과 가속기·시스템 간 접근 방향을 대조했다."
+  ]
 }

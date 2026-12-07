@@ -5,7 +5,7 @@
   "category": "SW 아키텍처",
   "title": "이벤트 스토밍(Event Storming)",
   "english": "Event Storming",
-  "definition": "이벤트와 브레인스토밍의 합성어로, 도메인 전문가와 개발자 등의 이해관계자가 도메인 이벤트를 통해 서비스 간 의존관계를 식별하는 활동.",
+  "definition": "도메인 전문가와 개발자가 사건을 시간순으로 배치하고 명령·정책·쟁점을 식별해 업무 흐름을 함께 이해하는 워크숍 기법.",
   "sourceDefinition": "이벤트와 브레인스토밍의 합성어로, 도메인 전문가와 개발자 등의 이해관계자가 도메인 이벤트를 통해 서비스 간 의존관계를 식별하는 활동.",
   "importance": "상",
   "keywords": [
@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "이벤트 스토밍(Event Storming) 구성도",
+      "title": "이벤트 스토밍의 주문 흐름",
       "file": "architecture.svg",
-      "alt": "이벤트 스토밍(Event Storming) 구성도"
+      "alt": "명령 -> 이벤트; 이벤트 -> 정책; 정책 -> 명령; 명령 -> 이벤트 (승인); 명령 -> 이벤트 (거절)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "사건",
-      "description": "일어난 업무 사실을 시간순 배치"
+      "element": "명령",
+      "description": "사용자가 요청한 의도 또는 행동"
     },
     {
       "category": "02",
-      "element": "명령",
-      "description": "사건을 일으킨 역할과 행동 연결"
+      "element": "이벤트",
+      "description": "이미 일어난 도메인 사실을 시간순으로 배치"
     },
     {
       "category": "03",
-      "element": "문맥",
-      "description": "정책과 경계 후보 도출"
+      "element": "정책",
+      "description": "사건이 발생했을 때 실행할 다음 명령이나 조건"
+    },
+    {
+      "category": "04",
+      "element": "쟁점",
+      "description": "예외와 용어 불일치를 기록해 현업과 검토"
     }
   ],
   "comparisons": [
@@ -75,9 +80,9 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "이견이 남은 경계를 표시하고 업무 담당자와 재확인한다.",
+  "background": "명령은 의도이고 이벤트는 이미 일어난 사실이다. 정책이 주문 이벤트를 결제 명령으로 이어 주며 실패 분기도 함께 기록한다.",
   "purpose": "정책과 경계 후보 도출",
-  "summary": "사건: 일어난 업무 사실을 시간순 배치 / 명령: 사건을 일으킨 역할과 행동 연결 / 문맥: 정책과 경계 후보 도출",
+  "summary": "과거형 이벤트를 중심으로 누가 어떤 행동을 요청했고 어떤 조건에서 다음 사건으로 이어지는지 확인한다.",
   "advantages": [
     "검토 초점: 이벤트 스토밍 - 업무 사건"
   ],
@@ -85,8 +90,8 @@
     "이견이 남은 경계를 표시하고 업무 담당자와 재확인한다."
   ],
   "drawingSteps": [
-    "사건 → 명령 → 문맥",
-    "이견이 남은 경계를 표시하고 업무 담당자와 재확인한다."
+    "명령 -> 이벤트; 이벤트 -> 정책; 정책 -> 명령; 명령 -> 이벤트 (승인); 명령 -> 이벤트 (거절)",
+    "명령은 의도이고 이벤트는 이미 일어난 사실이다. 정책이 주문 이벤트를 결제 명령으로 이어 주며 실패 분기도 함께 기록한다."
   ],
   "mnemonic": "사명문",
   "mnemonicDetail": [
@@ -94,5 +99,5 @@
     "명령",
     "문맥"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

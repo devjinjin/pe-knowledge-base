@@ -14,31 +14,31 @@
   ],
   "diagrams": [
     {
-      "title": "A2A 프로토콜(Agent to Agent) 구성도",
+      "title": "A2A 메시지와 작업의 응답 분기",
       "file": "architecture.svg",
-      "alt": "카드로 상대의 기능을 확인하고, 작업과 진행 상태 및 결과를 교환한다."
+      "alt": "호출자 -> Agent Card; Agent Card -> 상대 에이전트 (요청); 상대 에이전트 -> 직접 메시지 (직접 응답); 상대 에이전트 -> Task (작업 생성)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "기능 발견",
-      "description": "Agent Card를 확인해 접점과 기능 파악"
+      "element": "Agent Card",
+      "description": "상대의 연결 주소·지원 기능과 능력 발견"
     },
     {
       "category": "02",
-      "element": "요청",
-      "description": "호출자 에이전트가 업무 메시지를 전송"
+      "element": "요청 메시지",
+      "description": "사용자 목표와 과업 데이터 전달"
     },
     {
       "category": "03",
-      "element": "상태",
-      "description": "작업 진행·추가 입력 필요·완료 등 확인"
+      "element": "직접 응답",
+      "description": "단순 요청은 작업 없이 메시지로 반환 가능"
     },
     {
       "category": "04",
-      "element": "산출물",
-      "description": "작업 결과를 받아 후속 과업에 사용"
+      "element": "작업",
+      "description": "장기 처리에는 상태와 결과 산출물 교환"
     }
   ],
   "comparisons": [
@@ -78,7 +78,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
-  "background": "Agent Card는 상대가 제공하는 기능과 접점 정보를 설명한다. 작업이 생성되는 경우 상태를 추적하며 산출물을 받을 수 있다.",
+  "background": "Agent Card는 계약을 발견하는 데 사용한다. 상대는 단순 요청에 메시지로 응답하거나 장기 처리가 필요한 경우 작업을 생성해 상태와 산출물을 제공할 수 있다.",
   "purpose": "서로 다른 플랫폼의 에이전트 사이에서 업무를 요청하고 결과 추적",
   "summary": "독립적으로 구현된 에이전트가 기능을 발견하고 메시지, 작업 상태, 산출물을 교환하는 상호운용 프로토콜. Agent Card는 상대가 제공하는 기능과 접점 정보를 설명한다. 작업이 생성되는 경우 상태를 추적하며 산출물을 받을 수 있다.",
   "advantages": [
@@ -95,10 +95,11 @@
     "산출물"
   ],
   "drawingSteps": [
-    "호출자 에이전트 / Agent Card / A2A 작업 / 산출물 / 상대 에이전트",
-    "카드로 상대의 기능을 확인하고, 작업과 진행 상태 및 결과를 교환한다."
+    "호출자 -> Agent Card; Agent Card -> 상대 에이전트 (요청); 상대 에이전트 -> 직접 메시지 (직접 응답); 상대 에이전트 -> Task (작업 생성)",
+    "Agent Card는 계약을 발견하는 데 사용한다. 상대는 단순 요청에 메시지로 응답하거나 장기 처리가 필요한 경우 작업을 생성해 상태와 산출물을 제공할 수 있다."
   ],
   "verificationNotes": [
     "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "diagramType": "branching"
 }

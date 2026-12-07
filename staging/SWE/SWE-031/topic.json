@@ -73,13 +73,19 @@
       "title": "OMG UML 2.5.1",
       "url": "https://www.omg.org/spec/UML/",
       "type": "external-reference"
+    },
+    {
+      "title": "OMG UML 2.5.1",
+      "url": "https://www.omg.org/spec/UML/2.5.1",
+      "type": "external-reference"
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "포함·확장의 관계 방향을 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "background": "상세 예외 경로는 시나리오 서술에 남긴다.",
   "purpose": "시스템 경계와 포함·확장 표시",
   "summary": "행위자: 시스템 밖 역할 식별 / 목표: 외부에 가치 있는 기능 표현 / 관계: 시스템 경계와 포함·확장 표시",

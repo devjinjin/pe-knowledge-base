@@ -4,13 +4,13 @@
   "title": "손실 함수",
   "english": "Loss Function",
   "definition": "예측값과 목표값 간 차이 등을 수치화하여 학습 목적을 제공하는 함수",
-  "background": "보완 학습: 손실과 평가 지표는 동일하지 않을 수 있음",
+  "background": "손실은 학습에서 최소화할 값을 정의한다. 카테고리 정답의 예측 확률이 낮을수록 교차 엔트로피 손실이 커진다.",
   "purpose": "모델 최적화 기준 제공",
   "diagrams": [
     {
-      "title": "손실 함수 개념도",
+      "title": "정답과 예측에서 손실 계산",
       "file": "architecture.svg",
-      "alt": "손실 함수 핵심 구성과 관계"
+      "alt": "예측 -> 손실 함수; 정답 -> 손실 함수; 손실 함수 -> 손실값; 손실값 -> 학습"
     }
   ],
   "components": [
@@ -98,10 +98,10 @@
     "AI-021",
     "AI-023"
   ],
-  "diagramType": "branching",
+  "diagramType": "process",
   "drawingSteps": [
-    "예측 ŷ→손실 L",
-    "정답 y→손실 L→최적화"
+    "예측 -> 손실 함수; 정답 -> 손실 함수; 손실 함수 -> 손실값; 손실값 -> 학습",
+    "손실은 학습에서 최소화할 값을 정의한다. 카테고리 정답의 예측 확률이 낮을수록 교차 엔트로피 손실이 커진다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "예정손최",

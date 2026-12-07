@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "HAZOP(Hazard and Operability Study) 구성도",
+      "title": "HAZOP의 설계 의도와 가이드워드",
       "file": "architecture.svg",
-      "alt": "HAZOP(Hazard and Operability Study) 구성도"
+      "alt": "설계 의도 -> 편차; 가이드워드 -> 편차; 원인 후보 -> 편차 (원인); 편차 -> 결과 후보 (영향); 원인 후보 -> 보호·조치; 결과 후보 -> 보호·조치"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "노드",
-      "description": "공정 구간과 설계 의도 지정"
+      "element": "노드·설계 의도",
+      "description": "대상 공정 구간의 정상 조건 명시"
     },
     {
       "category": "02",
-      "element": "편차",
-      "description": "가이드워드로 이탈 조건 도출"
+      "element": "가이드워드·편차",
+      "description": "‘없음’, ‘더 많음’ 등의 조건으로 의도와 다른 상태 도출"
     },
     {
       "category": "03",
-      "element": "대응",
-      "description": "원인과 결과 및 보호장치 점검"
+      "element": "원인·결과",
+      "description": "편차의 원인과 예상 영향 정리"
+    },
+    {
+      "category": "04",
+      "element": "보호장치·후속조치",
+      "description": "기존 감지·완화 기능과 추가 검증 책임 기록"
     }
   ],
   "comparisons": [
@@ -49,14 +54,14 @@
       ],
       "rows": [
         [
-          "핵심 차이",
-          "공정 변수의 편차",
-          "기능의 실패 형태"
+          "분석 시작점",
+          "공정에 부여한 설계 의도",
+          "구성요소·기능의 고장 형태"
         ],
         [
-          "활용·사례",
-          "유량 없음",
-          "밸브 고착"
+          "예시",
+          "유량 의도에 ‘없음’ 적용 → 유량 없음",
+          "밸브 열림 실패 → 하류의 유량 저하"
         ]
       ]
     }
@@ -75,7 +80,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "보호장치의 감지와 완화 기능을 확인한다.",
+  "background": "설계 의도에 가이드워드를 적용해 편차를 만들고 원인, 결과, 보호장치와 개선 필요성을 검토한다.",
   "purpose": "원인과 결과 및 보호장치 점검",
   "summary": "노드: 공정 구간과 설계 의도 지정 / 편차: 가이드워드로 이탈 조건 도출 / 대응: 원인과 결과 및 보호장치 점검",
   "advantages": [
@@ -85,8 +90,8 @@
     "보호장치의 감지와 완화 기능을 확인한다."
   ],
   "drawingSteps": [
-    "노드 → 편차 → 대응",
-    "보호장치의 감지와 완화 기능을 확인한다."
+    "설계 의도 -> 편차; 가이드워드 -> 편차; 원인 후보 -> 편차 (원인); 편차 -> 결과 후보 (영향); 원인 후보 -> 보호·조치; 결과 후보 -> 보호·조치",
+    "설계 의도에 가이드워드를 적용해 편차를 만들고 원인, 결과, 보호장치와 개선 필요성을 검토한다."
   ],
   "mnemonic": "노편대",
   "mnemonicDetail": [
@@ -94,5 +99,5 @@
     "편차",
     "대응"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

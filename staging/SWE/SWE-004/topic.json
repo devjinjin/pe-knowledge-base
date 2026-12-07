@@ -17,31 +17,36 @@
   ],
   "diagrams": [
     {
-      "title": "객체지향 설계 원리 구성도",
+      "title": "SOLID 원칙 분류",
       "file": "architecture.svg",
-      "alt": "객체지향 설계 원리 구성도"
+      "alt": "객체지향 설계: 책임·확장·계약·의존 / SRP · 단일 책임: 변경 이유를 하나로 관리 / OCP · 개방 폐쇄: 확장으로 변경 수용 / LSP · 리스코프 치환: 상위 타입 계약 보존 / ISP · 인터페이스 분리: 사용자별 필요한 연산만 노출 / DIP · 의존성 역전: 정책과 구현이 추상에 의존"
     }
   ],
   "components": [
     {
       "category": "01",
       "element": "SRP",
-      "description": "변경 이유를 책임별로 분리"
+      "description": "모듈의 변경 이유가 한 책임에 모이도록 구성"
     },
     {
       "category": "02",
       "element": "OCP",
-      "description": "기존 코드 수정을 줄이고 확장점 제공"
+      "description": "공통 계약과 확장점을 이용해 기존 코드 변경을 줄임"
     },
     {
       "category": "03",
-      "element": "LSP·ISP",
-      "description": "계약 준수와 인터페이스 분리"
+      "element": "LSP",
+      "description": "하위 구현이 상위 타입의 호출 조건과 보장을 보존"
     },
     {
       "category": "04",
+      "element": "ISP",
+      "description": "사용자가 필요하지 않은 연산까지 의존하지 않도록 인터페이스 분리"
+    },
+    {
+      "category": "05",
       "element": "DIP",
-      "description": "상위 정책은 구체 구현 대신 추상에 의존"
+      "description": "상위 정책과 세부 구현이 추상적 계약에 의존"
     }
   ],
   "comparisons": [
@@ -81,7 +86,7 @@
   "verificationStatus": "internal-review",
   "purpose": "동작 계약을 보존하면서 변경 범위를 줄임",
   "background": "하위 타입을 교체했을 때 호출자 계약이 유지되는지 확인",
-  "summary": "SOLID 원리를 활용해 클래스의 책임, 확장 방식, 계약과 의존 방향을 정하는 객체지향 설계 원칙.",
+  "summary": "결제 정책이 특정 결제사 구현을 직접 참조하면 교체가 상위 정책에 전파된다. 공통 계약을 두고 구현마다 계약을 지키게 하면 새 결제사를 추가할 때 상위 변경을 줄일 수 있다.",
   "advantages": [
     "변경 영향과 구현 교체 비용 감소"
   ],
@@ -89,15 +94,15 @@
     "변화 가능성이 낮은 코드에 과도한 추상화가 생길 수 있음"
   ],
   "drawingSteps": [
-    "SRP → OCP → LSP·ISP → DIP",
-    "하위 타입을 교체했을 때 호출자 계약이 유지되는지 확인"
+    "객체지향 설계 -> SRP · 단일 책임 / OCP · 개방 폐쇄 / LSP · 리스코프 치환 / ISP · 인터페이스 분리 / DIP · 의존성 역전",
+    "책임을 분리한 뒤에도 호출 계약과 의존 방향을 함께 점검한다."
   ],
   "mnemonic": "책확계의",
   "mnemonicDetail": [
-    "SRP",
-    "OCP",
-    "LSP·ISP",
-    "DIP"
+    "책임: SRP의 변경 이유",
+    "확장: OCP의 확장점",
+    "계약: LSP의 치환과 ISP의 계약 분리",
+    "의존: DIP의 추상 의존"
   ],
-  "diagramType": "process"
+  "diagramType": "tree"
 }

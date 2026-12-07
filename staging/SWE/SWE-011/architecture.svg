@@ -1,22 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 270" role="img" aria-labelledby="title">
-<title id="title">ISO/IEC 25010:2023 구성도</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="100%" height="100%" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">제품 품질 모델의 계층과 평가</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="570" y="38" font-size="23" text-anchor="middle">ISO/IEC 25010:2023</text>
-<rect x="20" y="62" width="350" height="92" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="195" y="98" font-size="22" text-anchor="middle">품질 특성</text>
-<text x="195" y="129" font-size="17" text-anchor="middle">제품 품질 요구 분류</text>
-<path d="M371 107h21" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="395" y="62" width="350" height="92" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="570" y="98" font-size="22" text-anchor="middle">측정 지표</text>
-<text x="570" y="129" font-size="17" text-anchor="middle">관찰 가능한 수치 선택</text>
-<path d="M746 107h21" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="770" y="62" width="350" height="92" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="945" y="98" font-size="22" text-anchor="middle">수용 기준</text>
-<text x="945" y="129" font-size="17" text-anchor="middle">시험 환경과 목표 명시</text>
-<rect x="20" y="177" width="1100" height="73" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="570" y="205" font-size="18" text-anchor="middle">적용 시 확인</text>
-<text x="570" y="232" font-size="17" text-anchor="middle">품질 특성과 수용 기준을 연결한다.</text>
+<text x="525" y="35" text-anchor="middle" font-size="23">제품 품질 모델의 계층과 평가</text>
+<path d="M235 168L290 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M235 168L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M235 168L290 243" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 93L553 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 93L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">제품 품질 모델</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">9가지 품질 특성</text>
+<rect x="293" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="89" text-anchor="middle" font-size="17">성능 효율성</text>
+<text x="395.5" y="109" text-anchor="middle" font-size="13">하위 특성: 시간 반응성</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">신뢰성</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">하위 특성: 가용성</text>
+<rect x="293" y="217" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="239" text-anchor="middle" font-size="17">기타 7개 특성</text>
+<text x="395.5" y="259" text-anchor="middle" font-size="13">특성과 하위 특성 구분</text>
+<rect x="556" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="89" text-anchor="middle" font-size="17">측정 예</text>
+<text x="658.5" y="109" text-anchor="middle" font-size="13">응답 시간 P95</text>
+<rect x="556" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="164" text-anchor="middle" font-size="17">측정 예</text>
+<text x="658.5" y="184" text-anchor="middle" font-size="13">서비스 가용 시간 비율</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">수용 기준</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">목표와 실측 비교</text>
 </g>
 </svg>

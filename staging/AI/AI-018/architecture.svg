@@ -1,49 +1,29 @@
-<svg role="img" width="378pt" height="127pt"
- viewBox="0.00 0.00 377.68 126.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 110.84)">
-<title>G</title>
-<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-110.84 361.84,-110.84 361.84,15.84 -15.84,15.84"/>
-
-<g id="node1" class="node">
-<title>n0</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M64.5,-95C64.5,-95 31.5,-95 31.5,-95 25.5,-95 19.5,-89 19.5,-83 19.5,-83 19.5,-71 19.5,-71 19.5,-65 25.5,-59 31.5,-59 31.5,-59 64.5,-59 64.5,-59 70.5,-59 76.5,-65 76.5,-71 76.5,-71 76.5,-83 76.5,-83 76.5,-89 70.5,-95 64.5,-95"/>
-<text text-anchor="middle" x="48" y="-73.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">표정</text>
-</g>
-
-<g id="node3" class="node">
-<title>n2</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M209,-65C209,-65 143,-65 143,-65 137,-65 131,-59 131,-53 131,-53 131,-41 131,-41 131,-35 137,-29 143,-29 143,-29 209,-29 209,-29 215,-29 221,-35 221,-41 221,-41 221,-53 221,-53 221,-59 215,-65 209,-65"/>
-<text text-anchor="middle" x="176" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">정서 추정</text>
-</g>
-
-<g id="edge1" class="edge">
-<title>n0&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M76.65,-70.42C90.22,-67.19 107.03,-63.18 122.89,-59.41"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="123.89,-61.87 130.58,-57.58 122.67,-56.76 123.89,-61.87"/>
-</g>
-
-<g id="node2" class="node">
-<title>n1</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M84,-36C84,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 84,0 84,0 90,0 96,-6 96,-12 96,-12 96,-24 96,-24 96,-30 90,-36 84,-36"/>
-<text text-anchor="middle" x="48" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">음성·문맥</text>
-</g>
-
-<g id="edge2" class="edge">
-<title>n1&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M96.28,-28.88C105.11,-30.92 114.39,-33.05 123.35,-35.11"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="122.89,-37.7 130.79,-36.83 124.07,-32.58 122.89,-37.7"/>
-</g>
-
-<g id="node4" class="node">
-<title>n3</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M334,-65C334,-65 268,-65 268,-65 262,-65 256,-59 256,-53 256,-53 256,-41 256,-41 256,-35 262,-29 268,-29 268,-29 334,-29 334,-29 340,-29 346,-35 346,-41 346,-41 346,-53 346,-53 346,-59 340,-65 334,-65"/>
-<text text-anchor="middle" x="301" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">반응 정책</text>
-</g>
-
-<g id="edge3" class="edge">
-<title>n2&#45;&gt;n3</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M221.06,-47C229.89,-47 239.25,-47 248.31,-47"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="248.34,-49.63 255.84,-47 248.34,-44.38 248.34,-49.63"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">정서 추정과 불확실성 처리</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="525" y="35" text-anchor="middle" font-size="23">정서 추정과 불확실성 처리</text>
+<path d="M235 168L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 168L816 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="790.0" y="120.5" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">근거 충분</text>
+<path d="M761 168L816 243" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="790.0" y="195.5" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">근거 부족</text>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">표현 단서</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">말투·텍스트·표정</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">상태의 추정</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">단서로 가능성을 계산</text>
+<rect x="556" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="164" text-anchor="middle" font-size="17">불확실성 확인</text>
+<text x="658.5" y="184" text-anchor="middle" font-size="13">맥락·데이터 편향 점검</text>
+<rect x="819" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="921.5" y="89" text-anchor="middle" font-size="17">지원 응답</text>
+<text x="921.5" y="109" text-anchor="middle" font-size="13">선택지를 제시</text>
+<rect x="819" y="217" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="239" text-anchor="middle" font-size="17">추정 보류</text>
+<text x="921.5" y="259" text-anchor="middle" font-size="13">추가 문맥 또는 확인</text>
 </g>
 </svg>

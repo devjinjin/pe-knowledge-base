@@ -1,25 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" role="img" aria-labelledby="title">
-<title id="title">SVD(특이값 분해) 구성도</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="100%" height="100%" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" role="img" aria-labelledby="title">
+<title id="title">SVD 분해와 상위 성분 절단</title>
+<rect width="1040" height="390" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="550" y="34" font-size="23" text-anchor="middle">SVD(특이값 분해)</text>
-<rect x="20" y="55" width="250" height="83" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="145" y="86" font-size="21" text-anchor="middle">입력 행렬</text>
-<text x="145" y="116" font-size="16" text-anchor="middle">임의의 직사각형 행렬 A</text>
-<path d="M271 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="290" y="55" width="250" height="83" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="415" y="86" font-size="21" text-anchor="middle">특이값 분해</text>
-<text x="415" y="116" font-size="16" text-anchor="middle">좌·우 특이벡터와 특이값 산출</text>
-<path d="M541 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="560" y="55" width="250" height="83" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="685" y="86" font-size="21" text-anchor="middle">성분 절단</text>
-<text x="685" y="116" font-size="16" text-anchor="middle">큰 특이값 k개와 벡터 유지</text>
-<path d="M811 97h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="830" y="55" width="250" height="83" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="955" y="86" font-size="21" text-anchor="middle">저랭크 근사</text>
-<text x="955" y="116" font-size="16" text-anchor="middle">UₖΣₖVₖᵀ로 복원</text>
-<rect x="20" y="163" width="1060" height="47" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="550" y="192" font-size="18" text-anchor="middle">k를 정할 때 누적 특이값 제곱합 비율과 압축 비용을 비교</text>
+<text x="520" y="36" text-anchor="middle" font-size="23">SVD 분해와 상위 성분 절단</text>
+<rect x="65" y="105" width="160" height="125" fill="#e8eaed" stroke="#64748b" rx="5"/>
+<text x="145" y="142" text-anchor="middle" font-size="26">A</text>
+<text x="145" y="173" text-anchor="middle" font-size="16">m×n</text>
+<text x="145" y="202" text-anchor="middle" font-size="14">원본</text>
+<rect x="322" y="105" width="160" height="125" fill="#e8eaed" stroke="#64748b" rx="5"/>
+<text x="402" y="142" text-anchor="middle" font-size="26">U</text>
+<text x="402" y="173" text-anchor="middle" font-size="16">m×r</text>
+<text x="402" y="202" text-anchor="middle" font-size="14">좌 특이벡터</text>
+<rect x="546" y="105" width="160" height="125" fill="#e0efee" stroke="#64748b" rx="5"/>
+<text x="626" y="142" text-anchor="middle" font-size="26">Σ</text>
+<text x="626" y="173" text-anchor="middle" font-size="16">r×r</text>
+<text x="626" y="202" text-anchor="middle" font-size="14">특이값 대각행렬</text>
+<rect x="770" y="105" width="160" height="125" fill="#e8eaed" stroke="#64748b" rx="5"/>
+<text x="850" y="142" text-anchor="middle" font-size="26">Vᵀ</text>
+<text x="850" y="173" text-anchor="middle" font-size="16">r×n</text>
+<text x="850" y="202" text-anchor="middle" font-size="14">우 특이벡터의 전치</text>
+<text x="273" y="170" text-anchor="middle" font-size="26">=</text>
+<text x="514" y="170" text-anchor="middle" font-size="21">×</text>
+<text x="738" y="170" text-anchor="middle" font-size="21">×</text>
+<text x="520" y="267" text-anchor="middle" font-size="15">축소 SVD에서 r=min(m,n). Σ의 특이값은 크기순으로 배열한다.</text>
+<rect x="155" y="285" width="730" height="69" fill="#e0efee" stroke="#64748b" rx="5"/>
+<text x="520" y="311" text-anchor="middle" font-size="19">상위 k개 성분 유지 → Aₖ = UₖΣₖVₖᵀ</text>
+<text x="520" y="339" text-anchor="middle" font-size="14">U의 열 · Σ의 대각 성분 · Vᵀ의 행을 같은 인덱스로 선택</text>
 </g>
 </svg>

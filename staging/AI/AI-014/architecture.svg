@@ -1,61 +1,27 @@
-<svg role="img" width="464pt" height="127pt"
- viewBox="0.00 0.00 463.68 126.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 110.84)">
-<title>G</title>
-<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-110.84 447.84,-110.84 447.84,15.84 -15.84,15.84"/>
-
-<g id="node1" class="node">
-<title>n0</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M78,-95C78,-95 12,-95 12,-95 6,-95 0,-89 0,-83 0,-83 0,-71 0,-71 0,-65 6,-59 12,-59 12,-59 78,-59 78,-59 84,-59 90,-65 90,-71 90,-71 90,-83 90,-83 90,-89 84,-95 78,-95"/>
-<text text-anchor="middle" x="45" y="-73.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">환경 관측</text>
-</g>
-
-<g id="node3" class="node">
-<title>n2</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M203,-65C203,-65 137,-65 137,-65 131,-65 125,-59 125,-53 125,-53 125,-41 125,-41 125,-35 131,-29 137,-29 137,-29 203,-29 203,-29 209,-29 215,-35 215,-41 215,-41 215,-53 215,-53 215,-59 209,-65 203,-65"/>
-<text text-anchor="middle" x="170" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">세계 모델</text>
-</g>
-
-<g id="edge1" class="edge">
-<title>n0&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M90.06,-66.25C98.89,-64.1 108.25,-61.82 117.31,-59.61"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="118.17,-62.1 124.84,-57.77 116.93,-57 118.17,-62.1"/>
-</g>
-
-<g id="node2" class="node">
-<title>n1</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M78,-36C78,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 78,0 78,0 84,0 90,-6 90,-12 90,-12 90,-24 90,-24 90,-30 84,-36 78,-36"/>
-<text text-anchor="middle" x="45" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">행동 조건</text>
-</g>
-
-<g id="edge2" class="edge">
-<title>n1&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M90.06,-28.39C98.89,-30.47 108.25,-32.68 117.31,-34.81"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="116.93,-37.42 124.84,-36.59 118.14,-32.31 116.93,-37.42"/>
-</g>
-
-<g id="node4" class="node">
-<title>n3</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M328,-65C328,-65 262,-65 262,-65 256,-65 250,-59 250,-53 250,-53 250,-41 250,-41 250,-35 256,-29 262,-29 262,-29 328,-29 328,-29 334,-29 340,-35 340,-41 340,-41 340,-53 340,-53 340,-59 334,-65 328,-65"/>
-<text text-anchor="middle" x="295" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">미래 상태</text>
-</g>
-
-<g id="edge3" class="edge">
-<title>n2&#45;&gt;n3</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M215.06,-47C223.89,-47 233.25,-47 242.31,-47"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="242.34,-49.63 249.84,-47 242.34,-44.38 242.34,-49.63"/>
-</g>
-
-<g id="node5" class="node">
-<title>n4</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M420,-65C420,-65 387,-65 387,-65 381,-65 375,-59 375,-53 375,-53 375,-41 375,-41 375,-35 381,-29 387,-29 387,-29 420,-29 420,-29 426,-29 432,-35 432,-41 432,-41 432,-53 432,-53 432,-59 426,-65 420,-65"/>
-<text text-anchor="middle" x="403.5" y="-43.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">검증</text>
-</g>
-
-<g id="edge4" class="edge">
-<title>n3&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M340.24,-47C349.25,-47 358.62,-47 367.27,-47"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="367.48,-49.63 374.98,-47 367.48,-44.38 367.48,-49.63"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">상태·행동으로 다음 상태 예측</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="525" y="35" text-anchor="middle" font-size="23">상태·행동으로 다음 상태 예측</text>
+<path d="M235 93L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M235 243L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="30" y="67" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="89" text-anchor="middle" font-size="17">현재 관측</text>
+<text x="132.5" y="109" text-anchor="middle" font-size="13">현재 상태 표현</text>
+<rect x="30" y="217" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="132.5" y="239" text-anchor="middle" font-size="17">가정한 행동</text>
+<text x="132.5" y="259" text-anchor="middle" font-size="13">조건부 변화 입력</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">세계 모델</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">상태 전이 예측</text>
+<rect x="556" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="164" text-anchor="middle" font-size="17">다음 상태</text>
+<text x="658.5" y="184" text-anchor="middle" font-size="13">잠재 표현 또는 관측</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">사용</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">계획·시뮬레이션</text>
 </g>
 </svg>

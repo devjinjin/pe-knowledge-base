@@ -23,22 +23,22 @@
     {
       "category": "01",
       "element": "GOVERN",
-      "description": "정책·책임·위험관리 문화와 절차 마련"
+      "description": "전 과정에 적용되는 정책·책임·문화와 감독"
     },
     {
       "category": "02",
       "element": "MAP",
-      "description": "사용 맥락·이해관계자·잠재 영향 파악"
+      "description": "시스템의 사용 맥락, 연결된 위험과 영향을 받는 주체 식별"
     },
     {
       "category": "03",
       "element": "MEASURE",
-      "description": "시험과 지표를 통해 위험과 결과 평가"
+      "description": "근거·시험과 지표로 위험과 통제의 상태 평가"
     },
     {
       "category": "04",
       "element": "MANAGE",
-      "description": "위험을 우선순위화하고 대응·회복·모니터링"
+      "description": "우선순위와 대응·회복 결정, 운영 결과를 다음 판단에 반영"
     }
   ],
   "comparisons": [
@@ -89,10 +89,10 @@
   ],
   "mnemonic": "거맵측관",
   "mnemonicDetail": [
-    "GOVERN",
-    "MAP",
-    "MEASURE",
-    "MANAGE"
+    "거버넌스: GOVERN의 정책과 책임",
+    "맵핑: MAP의 사용 맥락과 영향",
+    "측정: MEASURE의 평가와 근거",
+    "관리: MANAGE의 우선순위와 대응"
   ],
   "drawingSteps": [
     "GOVERN / MAP / MEASURE / MANAGE",

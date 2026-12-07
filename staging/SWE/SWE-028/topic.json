@@ -5,7 +5,7 @@
   "category": "SW 품질·표준",
   "title": "McCabe 복잡도",
   "english": "",
-  "definition": "제어 흐름 그래프를 통해 회전수 또는 순환 복잡도를 계산하여 소프트웨어의 복잡도를 계산하는 방법.",
+  "definition": "제어 흐름 그래프에서 선형 독립 경로 수를 나타내며 분기 구조의 복잡도를 측정하는 지표.",
   "sourceDefinition": "제어 흐름 그래프를 통해 회전수 또는 순환 복잡도를 계산하여 소프트웨어의 복잡도를 계산하는 방법.",
   "importance": "상",
   "keywords": [
@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "McCabe 복잡도 구성도",
+      "title": "제어 흐름과 순환 복잡도",
       "file": "architecture.svg",
-      "alt": "McCabe 복잡도 구성도"
+      "alt": "진입 -> 조건; 조건 -> 처리 A (참); 조건 -> 처리 B (거짓); 처리 A -> 종료; 처리 B -> 종료"
     }
   ],
   "components": [
     {
       "category": "01",
       "element": "그래프",
-      "description": "제어 흐름을 노드와 간선으로 표현"
+      "description": "실행 흐름을 노드와 방향 간선으로 표현"
     },
     {
       "category": "02",
-      "element": "계산",
-      "description": "독립 경로 수 산출"
+      "element": "분기",
+      "description": "조건에 따라 참과 거짓 경로를 별도로 연결"
     },
     {
       "category": "03",
+      "element": "계산",
+      "description": "연결된 단일 그래프 예에서 E−N+2"
+    },
+    {
+      "category": "04",
       "element": "활용",
-      "description": "분기 시험과 개선 범위 판단"
+      "description": "구조 시험에서 독립 경로의 범위를 판단"
     }
   ],
   "comparisons": [
@@ -76,9 +81,9 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "연결된 단일 제어 흐름의 복잡도는 E−N+2로 계산한다.",
+  "background": "연결된 흐름 그래프 예시에서 노드 N=5, 간선 E=5이므로 V(G)=5−5+2=2다. 조건 분기 하나가 독립 경로를 하나 늘린다.",
   "purpose": "분기 시험과 개선 범위 판단",
-  "summary": "그래프: 제어 흐름을 노드와 간선으로 표현 / 계산: 독립 경로 수 산출 / 활용: 분기 시험과 개선 범위 판단",
+  "summary": "연결된 단일 흐름 그래프에 노드 5개와 간선 5개가 있으면 E−N+2=2다. 계산에는 실제 제어 흐름과 종료점을 반영한다.",
   "advantages": [
     "검토 초점: 순환 복잡도 - 제어 흐름"
   ],
@@ -86,8 +91,8 @@
     "연결된 단일 제어 흐름의 복잡도는 E−N+2로 계산한다."
   ],
   "drawingSteps": [
-    "그래프 → 계산 → 활용",
-    "연결된 단일 제어 흐름의 복잡도는 E−N+2로 계산한다."
+    "진입 -> 조건; 조건 -> 처리 A (참); 조건 -> 처리 B (거짓); 처리 A -> 종료; 처리 B -> 종료",
+    "연결된 흐름 그래프 예시에서 노드 N=5, 간선 E=5이므로 V(G)=5−5+2=2다. 조건 분기 하나가 독립 경로를 하나 늘린다."
   ],
   "mnemonic": "그계활",
   "mnemonicDetail": [
@@ -95,5 +100,5 @@
     "계산",
     "활용"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

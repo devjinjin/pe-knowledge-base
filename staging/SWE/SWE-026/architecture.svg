@@ -1,22 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 270" role="img" aria-labelledby="title">
-<title id="title">싱글턴 패턴(Singleton Pattern) 구성도</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="100%" height="100%" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">하나의 인스턴스를 공유하는 호출</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="570" y="38" font-size="23" text-anchor="middle">싱글턴 패턴(Singleton Pattern)</text>
-<rect x="20" y="62" width="350" height="92" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="195" y="98" font-size="22" text-anchor="middle">생성 제한</text>
-<text x="195" y="129" font-size="17" text-anchor="middle">외부의 직접 생성 방지</text>
-<path d="M371 107h21" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="395" y="62" width="350" height="92" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="570" y="98" font-size="22" text-anchor="middle">인스턴스</text>
-<text x="570" y="129" font-size="17" text-anchor="middle">범위 내 객체 하나 관리</text>
-<path d="M746 107h21" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="770" y="62" width="350" height="92" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="945" y="98" font-size="22" text-anchor="middle">접근</text>
-<text x="945" y="129" font-size="17" text-anchor="middle">동시 초기화와 접근 제어</text>
-<rect x="20" y="177" width="1100" height="73" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="570" y="205" font-size="18" text-anchor="middle">적용 시 확인</text>
-<text x="570" y="232" font-size="17" text-anchor="middle">단일 프로세스 보장이 분산 환경 전체로 확장되지는 않는다.</text>
+<text x="525" y="35" text-anchor="middle" font-size="23">하나의 인스턴스를 공유하는 호출</text>
+<path d="M235 93L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M235 243L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="30" y="67" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="89" text-anchor="middle" font-size="17">호출자 A</text>
+<text x="132.5" y="109" text-anchor="middle" font-size="13">getInstance() 호출</text>
+<rect x="30" y="217" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="132.5" y="239" text-anchor="middle" font-size="17">호출자 B</text>
+<text x="132.5" y="259" text-anchor="middle" font-size="13">getInstance() 호출</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">공개 접근점</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">없으면 생성·있으면 반환</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">공유 객체</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">같은 참조를 사용</text>
 </g>
 </svg>

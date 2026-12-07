@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "CBAM(Cost Benefit Analysis Method) 구성도",
+      "title": "편익·비용으로 대안 비교",
       "file": "architecture.svg",
-      "alt": "CBAM(Cost Benefit Analysis Method) 구성도"
+      "alt": "설계 대안 -> 편익 산출; 설계 대안 -> 비용 산출; 편익 산출 -> 대안 비교; 비용 산출 -> 대안 비교; 대안 비교 -> 우선순위"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "추정치가 달라질 때 순위가 바뀌는지 검토한다.",
+  "background": "CBAM은 품질 개선의 편익과 비용을 근거로 선택을 돕는다. 추정 불확실성을 함께 보고 숫자 하나에만 의존하지 않는다.",
   "purpose": "공수·일정 대비 편익 평가",
   "summary": "전략: 품질 개선 후보 정리 / 편익: 응답 개선을 효용으로 비교 / 비용: 공수·일정 대비 편익 평가",
   "advantages": [
@@ -85,8 +85,8 @@
     "추정치가 달라질 때 순위가 바뀌는지 검토한다."
   ],
   "drawingSteps": [
-    "전략 → 편익 → 비용",
-    "추정치가 달라질 때 순위가 바뀌는지 검토한다."
+    "설계 대안 -> 편익 산출; 설계 대안 -> 비용 산출; 편익 산출 -> 대안 비교; 비용 산출 -> 대안 비교; 대안 비교 -> 우선순위",
+    "CBAM은 품질 개선의 편익과 비용을 근거로 선택을 돕는다. 추정 불확실성을 함께 보고 숫자 하나에만 의존하지 않는다."
   ],
   "mnemonic": "전편비",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "편익",
     "비용"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

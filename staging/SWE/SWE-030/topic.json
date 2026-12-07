@@ -73,13 +73,19 @@
       "title": "OMG UML 2.5.1",
       "url": "https://www.omg.org/spec/UML/",
       "type": "external-reference"
+    },
+    {
+      "title": "OMG UML 2.5.1",
+      "url": "https://www.omg.org/spec/UML/2.5.1",
+      "type": "external-reference"
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "클래스 구획과 합성 관계의 예를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "background": "연관의 양쪽 다중성을 함께 확인한다.",
   "purpose": "연결 객체 수 표현",
   "summary": "클래스: 이름과 속성 및 연산 표시 / 관계: 연관·합성·일반화 구분 / 다중성: 연결 객체 수 표현",

@@ -4,35 +4,35 @@
   "title": "버티컬 AI",
   "english": "Vertical AI",
   "definition": "특정 산업의 데이터·지식·업무 요구에 특화된 AI",
-  "background": "보완 학습: 반드시 별도 모델을 학습하는 것은 아님",
+  "background": "전문 용어를 아는 것과 산업 현장에서 올바른 결정을 돕는 것은 다르므로 업무 기준에 따라 결과를 검토한다.",
   "purpose": "산업 전문 문제 해결",
   "diagrams": [
     {
-      "title": "버티컬 AI 개념도",
+      "title": "산업 요구·데이터·평가와 서비스",
       "file": "architecture.svg",
-      "alt": "버티컬 AI 핵심 구성과 관계"
+      "alt": "산업 요구 -> 도메인 AI 서비스; 도메인 데이터 -> 도메인 AI 서비스; 서비스 평가 -> 도메인 AI 서비스; 도메인 AI 서비스 -> 업무 적용"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "산업 데이터",
-      "description": "업무 문서·사례"
+      "element": "산업 요구",
+      "description": "우선 과업·규칙·수용 위험 범위 정의"
     },
     {
       "category": "02",
-      "element": "도메인 지식",
-      "description": "전문 규칙·용어"
+      "element": "도메인 자료",
+      "description": "전문 문서·용어와 데이터 사용권 확인"
     },
     {
       "category": "03",
-      "element": "특화 AI",
-      "description": "모델 적응 또는 검색 연계"
+      "element": "서비스 구성",
+      "description": "모델 적응이나 검색을 현장 업무에 결합"
     },
     {
       "category": "04",
-      "element": "업무 서비스",
-      "description": "산업별 문제 해결"
+      "element": "업무 평가",
+      "description": "전문가 판단과 운영 지표로 서비스 성과 확인"
     }
   ],
   "comparisons": [
@@ -92,10 +92,10 @@
     "AI-011",
     "AI-049"
   ],
-  "diagramType": "branching",
+  "diagramType": "process",
   "drawingSteps": [
-    "산업 데이터→특화 AI",
-    "도메인 지식→특화 AI→업무 서비스"
+    "산업 요구 -> 도메인 AI 서비스; 도메인 데이터 -> 도메인 AI 서비스; 서비스 평가 -> 도메인 AI 서비스; 도메인 AI 서비스 -> 업무 적용",
+    "전문 용어를 아는 것과 산업 현장에서 올바른 결정을 돕는 것은 다르므로 업무 기준에 따라 결과를 검토한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "산지도업",

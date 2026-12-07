@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "데브옵스(DevOps) 구성도",
+      "title": "개발과 운영의 공동 피드백",
       "file": "architecture.svg",
-      "alt": "데브옵스(DevOps) 구성도"
+      "alt": "계획 -> 빌드·검증; 빌드·검증 -> 배포; 배포 -> 운영·관측; 운영·관측 -> 계획 (측정·사고 검토를 계획에 반영)"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "도구와 함께 운영 지표와 복구 책임을 합의한다.",
+  "background": "공동 책임 아래 배포 빈도와 실패·복구 지표를 함께 보며 작업을 개선한다.",
   "purpose": "운영 관측을 개선 작업에 반영",
   "summary": "공동 책임: 개발과 운영의 지표 공유 / 자동화: 빌드·검증·배포 연결 / 피드백: 운영 관측을 개선 작업에 반영",
   "advantages": [
@@ -85,8 +85,8 @@
     "도구와 함께 운영 지표와 복구 책임을 합의한다."
   ],
   "drawingSteps": [
-    "공동 책임 → 자동화 → 피드백",
-    "도구와 함께 운영 지표와 복구 책임을 합의한다."
+    "계획 -> 빌드·검증; 빌드·검증 -> 배포; 배포 -> 운영·관측; 운영·관측 -> 계획 (측정·사고 검토를 계획에 반영)",
+    "공동 책임 아래 배포 빈도와 실패·복구 지표를 함께 보며 작업을 개선한다."
   ],
   "mnemonic": "공자피",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "자동화",
     "피드백"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

@@ -8,31 +8,31 @@
   "purpose": "적은 축으로 변동성을 보존",
   "diagrams": [
     {
-      "title": "PCA(주성분 분석) 구성도",
+      "title": "PCA의 주성분과 직교 투영",
       "file": "architecture.svg",
-      "alt": "PCA(주성분 분석) 구성도"
+      "alt": "중심화한 점을 분산이 큰 PC1에 수직으로 투영하여 1차원 좌표를 얻는다. PC2는 PC1과 직교한다."
     }
   ],
   "components": [
     {
       "category": "01",
       "element": "중심화",
-      "description": "특징별 학습 평균을 빼기"
+      "description": "특징별 훈련 평균을 빼고 새 데이터에도 동일한 평균 적용"
     },
     {
       "category": "02",
       "element": "축 추정",
-      "description": "공분산 고유분해 또는 SVD"
+      "description": "공분산의 고유분해나 중심화 행렬의 SVD"
     },
     {
       "category": "03",
       "element": "성분 선택",
-      "description": "누적 설명 분산과 검증 성능 확인"
+      "description": "설명 분산과 과업 성능에 따라 k 결정"
     },
     {
       "category": "04",
-      "element": "저차원 투영",
-      "description": "상위 k개 축으로 점수 계산"
+      "element": "직교 투영",
+      "description": "표본을 상위 k개 축에 투영해 좌표를 계산"
     }
   ],
   "comparisons": [
@@ -67,7 +67,7 @@
   "limitations": [
     "큰 분산이 분류에 유용하다는 보장은 없음"
   ],
-  "summary": "중심화한 데이터의 분산을 큰 순서로 설명하는 직교축을 구하고 상위 축에 투영하는 비지도 선형 차원 축소 기법.",
+  "summary": "학습 데이터의 평균으로 중심화한 뒤 직교축을 추정한다. 설명 분산과 과업 성능으로 사용할 축 수를 정하고 새 입력에는 학습 시 평균과 축을 그대로 사용한다.",
   "keywords": [
     "중심화",
     "축 추정",
@@ -80,27 +80,33 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-038",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "scikit-learn — PCA",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html",
+      "type": "external-reference",
+      "scope": "중심화한 점을 분산이 큰 PC1에 수직으로 투영하여 1차원 좌표를 얻는다. PC2는 PC1과 직교한다."
     }
   ],
   "sourceId": "AI-038",
   "category": "AI",
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
   ],
   "sourceDefinition": "고차원 공간의 데이터 분산을 최대한 보존하는 새로운 직교 축으로 변환하는 차원 축소 알고리즘.",
   "relatedSourceIds": [],
-  "diagramType": "process",
+  "diagramType": "chart",
   "drawingSteps": [
-    "중심화 ? 축 추정 ? 성분 선택 ? 저차원 투영",
-    "누적 설명 분산 비율을 참고해 k를 선택하고 같은 변환을 새 데이터에 적용"
+    "평균을 지나고 서로 직교하는 PC1과 PC2를 그린다.",
+    "표본에서 PC1로 수선을 그리고 교점을 점수로 표시한다."
   ],
   "mnemonic": "중축성투",
   "mnemonicDetail": [
-    "중심화",
-    "축 추정",
-    "성분 선택",
-    "저차원 투영"
+    "중심화: 학습 평균을 빼기",
+    "축: 분산이 큰 직교 방향 탐색",
+    "성분: 설명 분산과 과업 성능으로 선택",
+    "투영: 학습한 축으로 새 점 변환"
   ]
 }

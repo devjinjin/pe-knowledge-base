@@ -5,7 +5,7 @@
   "category": "개발·운영 자동화",
   "title": "SRE(Site Reliability Engineering)",
   "english": "Site Reliability Engineering",
-  "definition": "대규모 시스템의 안정성 확보를 위해 인프라의 자동화와 자가치유 기능을 제공하는 소프트웨어 엔지니어링 기술.",
+  "definition": "소프트웨어 엔지니어링을 운영에 적용해 서비스 신뢰성을 측정하고, 목표 수준과 변경 속도의 균형을 관리하는 접근.",
   "sourceDefinition": "대규모 시스템의 안정성 확보를 위해 인프라의 자동화와 자가치유 기능을 제공하는 소프트웨어 엔지니어링 기술.",
   "importance": "상",
   "keywords": [
@@ -16,9 +16,9 @@
   ],
   "diagrams": [
     {
-      "title": "SRE(Site Reliability Engineering) 구성도",
+      "title": "SLI와 오류 예산 판단",
       "file": "architecture.svg",
-      "alt": "SRE(Site Reliability Engineering) 구성도"
+      "alt": "SLI 관측 -> SLO 비교; SLO 비교 -> 오류 예산; 오류 예산 -> 예산 범위 내 (예산 남음); 오류 예산 -> 예산 초과 (초과)"
     }
   ],
   "components": [
@@ -66,16 +66,21 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-038 / Scan_20261121_225734.pdf 8페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "Google SRE — Service Best Practices",
+      "url": "https://sre.google/sre-book/service-best-practices/",
+      "type": "external-reference"
     }
   ],
   "verificationNotes": [
     "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "오류 예산 소진 시 안정성 개선과 변경 속도를 재검토한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "관측 기간을 정하고 실패에 허용한 0.1%와 실제 소비한 비율을 비교한다.",
   "purpose": "허용 실패량으로 변경 판단",
-  "summary": "SLI: 사용자 경험 지표 실측 / SLO: 목표값과 평가 기간 정의 / 오류 예산: 허용 실패량으로 변경 판단",
+  "summary": "측정 지표 SLI와 목표 SLO를 정한 뒤 관측 기간의 실패 허용량을 오류 예산으로 관리한다. 자동화는 반복 운영 업무와 장애 대응을 개선하는 수단이다.",
   "advantages": [
     "검토 초점: SLI - 실제 측정치"
   ],
@@ -83,8 +88,8 @@
     "오류 예산 소진 시 안정성 개선과 변경 속도를 재검토한다."
   ],
   "drawingSteps": [
-    "SLI → SLO → 오류 예산",
-    "오류 예산 소진 시 안정성 개선과 변경 속도를 재검토한다."
+    "SLI 관측 -> SLO 비교; SLO 비교 -> 오류 예산; 오류 예산 -> 예산 범위 내 (예산 남음); 오류 예산 -> 예산 초과 (초과)",
+    "관측 기간을 정하고 실패에 허용한 0.1%와 실제 소비한 비율을 비교한다."
   ],
   "mnemonic": "SS오",
   "mnemonicDetail": [
@@ -92,5 +97,5 @@
     "SLO",
     "오류 예산"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

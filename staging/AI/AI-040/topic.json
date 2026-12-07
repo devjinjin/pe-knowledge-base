@@ -8,9 +8,9 @@
   "purpose": "행렬의 주요 구조를 적은 성분으로 근사",
   "diagrams": [
     {
-      "title": "SVD(특이값 분해) 구성도",
+      "title": "SVD 분해와 상위 성분 절단",
       "file": "architecture.svg",
-      "alt": "SVD(특이값 분해) 구성도"
+      "alt": "A를 UΣVᵀ로 분해하고 상위 k개의 특이값과 대응 좌우 벡터를 함께 잘라 저랭크 근사를 만든다."
     }
   ],
   "components": [
@@ -67,7 +67,7 @@
   "limitations": [
     "작은 특이값 방향의 정보가 소실될 수 있음"
   ],
-  "summary": "행렬을 A = UΣVᵀ로 분해하고 상위 특이값과 대응 벡터만 유지해 저랭크 근사를 만드는 방법.",
+  "summary": "특이값은 각 성분의 크기다. 큰 특이값과 대응하는 좌우 벡터를 짝으로 보존하면 원래 행렬의 주요 구조를 적은 수의 성분으로 표현할 수 있다.",
   "keywords": [
     "입력 행렬",
     "특이값 분해",
@@ -80,27 +80,33 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-040",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "NumPy — Singular Value Decomposition",
+      "url": "https://numpy.org/doc/stable/reference/generated/numpy.linalg.svd.html",
+      "type": "external-reference",
+      "scope": "A를 UΣVᵀ로 분해하고 상위 k개의 특이값과 대응 좌우 벡터를 함께 잘라 저랭크 근사를 만든다."
     }
   ],
   "sourceId": "AI-040",
   "category": "AI",
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
   ],
   "sourceDefinition": "행렬을 좌특이벡터·특이값·우특이벡터로 분해하여 중요한 정보만 유지하도록 차원을 축소하는 기법.",
   "relatedSourceIds": [],
-  "diagramType": "process",
+  "diagramType": "matrix",
   "drawingSteps": [
-    "입력 행렬 ? 특이값 분해 ? 성분 절단 ? 저랭크 근사",
-    "k를 정할 때 누적 특이값 제곱합 비율과 압축 비용을 비교"
+    "각 행렬의 형태와 곱셈 순서를 적는다.",
+    "Σ의 상위 k개에 대응하는 U의 열과 Vᵀ의 행을 남긴다."
   ],
   "mnemonic": "입분절근",
   "mnemonicDetail": [
-    "입력 행렬",
-    "특이값 분해",
-    "성분 절단",
-    "저랭크 근사"
+    "입력: 직사각형 행렬 A",
+    "분해: UΣVᵀ로 표현",
+    "절단: 상위 k개 대응 성분 유지",
+    "근사: UₖΣₖVₖᵀ로 재구성"
   ]
 }

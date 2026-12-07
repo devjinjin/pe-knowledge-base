@@ -5,7 +5,7 @@
   "category": "디자인 패턴·모델링",
   "title": "UML(Unified Modeling Language)",
   "english": "Unified Modeling Language",
-  "definition": "특정 언어나 공정에 종속되지 않고 보다 높은 수준의 자동화 기반 소프트웨어 시스템 아키텍처를 묘사하기 위한 표준 모델링 언어.",
+  "definition": "소프트웨어 및 시스템의 구조·행위·상호작용을 표현하는 범용 표준 모델링 언어.",
   "sourceDefinition": "특정 언어나 공정에 종속되지 않고 보다 높은 수준의 자동화 기반 소프트웨어 시스템 아키텍처를 묘사하기 위한 표준 모델링 언어.",
   "importance": "상",
   "keywords": [
@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "UML(Unified Modeling Language) 구성도",
+      "title": "UML 다이어그램 분류",
       "file": "architecture.svg",
-      "alt": "UML(Unified Modeling Language) 구성도"
+      "alt": "UML -> 구조 다이어그램; UML -> 행위 다이어그램; 구조 다이어그램 -> 구조 예; 행위 다이어그램 -> 행위 예; 행위 다이어그램 -> 상호작용 예"
     }
   ],
   "components": [
@@ -68,16 +68,22 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-029 / Scan_20261121_225734.pdf 6페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "OMG UML 2.5.1",
+      "url": "https://www.omg.org/spec/UML/2.5.1",
+      "type": "external-reference"
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "구조와 행위 다이어그램의 분류를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "다이어그램 사이에 개념 이름을 일관되게 사용한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "시퀀스 다이어그램은 행위 다이어그램 중 상호작용에 속하며, 클래스 다이어그램은 타입과 관계의 정적 구조를 표현한다.",
   "purpose": "참여자 간 메시지 표현",
-  "summary": "구조: 클래스와 구성요소 관계 표현 / 행위: 상태와 활동 흐름 표현 / 상호작용: 참여자 간 메시지 표현",
+  "summary": "클래스 다이어그램은 정적 구조를, 상태 다이어그램은 상태 전이를, 시퀀스 다이어그램은 참가자 사이의 메시지 순서를 나타낸다.",
   "advantages": [
     "검토 초점: 구조 다이어그램 - 정적 구성"
   ],
@@ -85,8 +91,8 @@
     "다이어그램 사이에 개념 이름을 일관되게 사용한다."
   ],
   "drawingSteps": [
-    "구조 → 행위 → 상호작용",
-    "다이어그램 사이에 개념 이름을 일관되게 사용한다."
+    "UML -> 구조 다이어그램; UML -> 행위 다이어그램; 구조 다이어그램 -> 구조 예; 행위 다이어그램 -> 행위 예; 행위 다이어그램 -> 상호작용 예",
+    "시퀀스 다이어그램은 행위 다이어그램 중 상호작용에 속하며, 클래스 다이어그램은 타입과 관계의 정적 구조를 표현한다."
   ],
   "mnemonic": "구행상",
   "mnemonicDetail": [
@@ -94,5 +100,5 @@
     "행위",
     "상호작용"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

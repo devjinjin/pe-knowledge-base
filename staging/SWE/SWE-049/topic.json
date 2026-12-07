@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "경험 기반 테스트(Experience-based Testing) 구성도",
+      "title": "경험 기반 시험의 세 입력 근거",
       "file": "architecture.svg",
-      "alt": "경험 기반 테스트(Experience-based Testing) 구성도"
+      "alt": "과거 결함 -> 시험 사례; 경험 목록 -> 시험 사례; 차터와 관찰 -> 시험 사례; 시험 사례 -> 기록"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "경험 기반 발견을 구조·명세 기반 시험 결과와 함께 본다.",
+  "background": "결함 이력, 검증 목록, 실행 중 관찰은 각각 다른 근거로 추가 시험을 이끌어 낸다.",
   "purpose": "발견 사실과 재현 조건 보존",
   "summary": "경험: 과거 오류와 업무 특성 확인 / 가설: 오류 추정 또는 점검 항목 도출 / 기록: 발견 사실과 재현 조건 보존",
   "advantages": [
@@ -85,8 +85,8 @@
     "경험 기반 발견을 구조·명세 기반 시험 결과와 함께 본다."
   ],
   "drawingSteps": [
-    "경험 → 가설 → 기록",
-    "경험 기반 발견을 구조·명세 기반 시험 결과와 함께 본다."
+    "과거 결함 -> 시험 사례; 경험 목록 -> 시험 사례; 차터와 관찰 -> 시험 사례; 시험 사례 -> 기록",
+    "결함 이력, 검증 목록, 실행 중 관찰은 각각 다른 근거로 추가 시험을 이끌어 낸다."
   ],
   "mnemonic": "경가기",
   "mnemonicDetail": [

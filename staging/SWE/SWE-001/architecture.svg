@@ -1,25 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 239" role="img" aria-labelledby="title">
-<title id="title">소프트웨어 개발 방법론 구성도</title>
-<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="100%" height="100%" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">방법 선택과 운영 피드백</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="620" y="37" font-size="24" text-anchor="middle">소프트웨어 개발 방법론</text>
-<rect x="20" y="55" width="285" height="96" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="162" y="92" font-size="21" text-anchor="middle">맥락 분석</text>
-<text x="162" y="122" font-size="16" text-anchor="middle">변경 가능성과 위험 파악</text>
-<path d="M306 102h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="325" y="55" width="285" height="96" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="467" y="92" font-size="21" text-anchor="middle">방법 선정</text>
-<text x="467" y="122" font-size="16" text-anchor="middle">순차 또는 반복형 선택</text>
-<path d="M611 102h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="630" y="55" width="285" height="96" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="772" y="92" font-size="21" text-anchor="middle">수행 정의</text>
-<text x="772" y="122" font-size="16" text-anchor="middle">역할·활동·산출물 설정</text>
-<path d="M916 102h17" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
-<rect x="935" y="55" width="285" height="96" rx="8" fill="#e8eaed" stroke="#64748b"/>
-<text x="1077" y="92" font-size="21" text-anchor="middle">결과 검토</text>
-<text x="1077" y="122" font-size="16" text-anchor="middle">검수와 운영 피드백</text>
-<rect x="20" y="174" width="1200" height="45" rx="8" fill="#e0efee" stroke="#009b91"/>
-<text x="620" y="202" font-size="18" text-anchor="middle">변경이 잦으면 짧은 반복 주기로 요구를 확인</text>
+<text x="525" y="35" text-anchor="middle" font-size="23">방법 선택과 운영 피드백</text>
+<path d="M235 168L290 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M235 168L290 243" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 93L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 243L553 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M761 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M921.5 194V386H132.5V197" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="527.0" y="407" text-anchor="middle" font-size="14">다음 계획에 반영</text>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">사업 조건</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">위험·변경 빈도</text>
+<rect x="293" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="89" text-anchor="middle" font-size="17">순차형</text>
+<text x="395.5" y="109" text-anchor="middle" font-size="13">요구 안정·단계 승인</text>
+<rect x="293" y="217" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="239" text-anchor="middle" font-size="17">반복형</text>
+<text x="395.5" y="259" text-anchor="middle" font-size="13">변경 많음·짧은 검증</text>
+<rect x="556" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="658.5" y="164" text-anchor="middle" font-size="17">수행 방식</text>
+<text x="658.5" y="184" text-anchor="middle" font-size="13">역할·산출물 지정</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">운영 검토</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">결과·피드백 수집</text>
 </g>
 </svg>

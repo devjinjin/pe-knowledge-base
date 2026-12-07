@@ -4,12 +4,70 @@
   "domain": "CA",
   "title": "캐시 메모리 사상 방식 (매핑)",
   "english": "",
-  "definition": "주기억장치에서 필요한 정보를 캐시 기억장치에 대응시켜 저장하고 교환하는 기법.",
+  "definition": "캐시 사상은 메모리 블록 주소에서 캐시의 후보 위치를 정하고, 후보 라인의 태그와 유효 비트로 적중 여부를 판정하는 규칙이다.",
   "sourceDefinition": "주기억장치에서 필요한 정보를 캐시 기억장치에 대응시켜 저장하고 교환하는 기법.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "메모리 주소",
+    "직접 사상",
+    "집합 연관",
+    "완전 연관",
+    "적중 여부"
+  ],
+  "diagrams": [
+    {
+      "title": "캐시 메모리 사상 방식 (매핑) 구성도",
+      "file": "architecture.svg",
+      "alt": "주소 → 사상 방식별 후보 선택 → 유효·태그 비교 → 적중이면 오프셋 접근"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "주소 구획",
+      "description": "태그·인덱스·블록 내부 오프셋 사용"
+    },
+    {
+      "category": "02",
+      "element": "직접 사상",
+      "description": "인덱스로 한 후보 라인 결정"
+    },
+    {
+      "category": "03",
+      "element": "집합 연관",
+      "description": "집합을 고르고 그 안의 웨이에서 탐색"
+    },
+    {
+      "category": "04",
+      "element": "완전 연관",
+      "description": "전체 라인에 배치 가능하고 모든 후보 태그를 조사"
+    },
+    {
+      "category": "05",
+      "element": "적중 판정",
+      "description": "태그와 유효 비트가 맞으면 오프셋으로 원하는 데이터 선택"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "직접 사상",
+        "집합 연관 사상"
+      ],
+      "rows": [
+        [
+          "후보",
+          "인덱스로 지정한 라인 하나",
+          "인덱스로 지정한 집합의 여러 웨이"
+        ],
+        [
+          "충돌",
+          "동일 인덱스가 같은 라인을 경쟁",
+          "같은 집합에서 여러 블록 공존 가능"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +77,28 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "같은 집합에 여러 주소가 자주 몰리면 용량이 남아 있어도 충돌 미스가 발생할 수 있다.",
+  "purpose": "각 메모리 블록의 캐시 배치 후보와 적중 판정 비용을 결정한다.",
+  "summary": "각 메모리 블록의 캐시 배치 후보와 적중 판정 비용을 결정한다. 같은 집합에 여러 주소가 자주 몰리면 용량이 남아 있어도 충돌 미스가 발생할 수 있다.",
+  "advantages": [
+    "연관도를 조절해 태그 비교 비용과 충돌 가능성을 절충할 수 있다."
+  ],
+  "limitations": [
+    "오프셋은 라인이 선택된 뒤 블록 내부 위치를 지정한다."
+  ],
+  "mnemonic": "직집완태",
+  "mnemonicDetail": [
+    "직접: 후보 라인 하나",
+    "집합 연관: 집합 내 웨이",
+    "완전 연관: 전체 라인",
+    "태그: 유효 비트와 비교"
+  ],
+  "drawingSteps": [
+    "주소 → 사상 방식별 후보 선택 → 유효·태그 비교 → 적중이면 오프셋 접근"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

@@ -4,12 +4,80 @@
   "domain": "CA",
   "title": "Pipeline (파이프라인)",
   "english": "",
-  "definition": "CPU의 명령어 처리를 여러 작업 단계로 나누고 중첩 수행하여 단위 시간당 처리하는 명령어 수를 높이는 CPU 처리 기술.",
+  "definition": "파이프라인은 명령어 처리를 단계로 분할하고 서로 다른 명령을 단계별로 겹쳐 수행해 처리량을 높이는 방식이다.",
   "sourceDefinition": "CPU의 명령어 처리를 여러 작업 단계로 나누고 중첩 수행하여 단위 시간당 처리하는 명령어 수를 높이는 CPU 처리 기술.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "IF",
+    "ID",
+    "EX",
+    "MEM",
+    "WB"
+  ],
+  "diagrams": [
+    {
+      "title": "Pipeline (파이프라인) 구성도",
+      "file": "architecture.svg",
+      "alt": "IF·ID·EX·MEM·WB를 시간축에 그리고 다음 명령을 한 사이클씩 뒤에 배치"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "IF",
+      "description": "PC를 사용해 다음 명령 인출"
+    },
+    {
+      "category": "02",
+      "element": "ID",
+      "description": "명령 해독과 피연산자 읽기"
+    },
+    {
+      "category": "03",
+      "element": "EX",
+      "description": "ALU 연산·분기 판단이나 유효 주소 계산"
+    },
+    {
+      "category": "04",
+      "element": "MEM",
+      "description": "로드·스토어에서 데이터 메모리 접근"
+    },
+    {
+      "category": "05",
+      "element": "WB",
+      "description": "필요한 경우 레지스터에 결과 반영"
+    },
+    {
+      "category": "06",
+      "element": "중첩",
+      "description": "다음 명령을 한 사이클 뒤에 시작해 서로 다른 단계를 동시에 사용"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "단계 비중첩 처리",
+        "이상적 5단계 파이프라인"
+      ],
+      "rows": [
+        [
+          "개별 명령 지연",
+          "5사이클 가정",
+          "5사이클 가정"
+        ],
+        [
+          "완료 시점 예",
+          "5·10·15번째 사이클",
+          "5·6·7번째 사이클"
+        ],
+        [
+          "완료 간격",
+          "5사이클마다 한 명령",
+          "파이프라인을 채운 뒤 매 사이클 한 명령"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +87,29 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "시간축에서 I2의 IF와 I1의 ID가 같은 사이클에 놓인다.",
+  "purpose": "여러 명령을 겹쳐 단위 시간당 완료 건수를 높인다.",
+  "summary": "여러 명령을 겹쳐 단위 시간당 완료 건수를 높인다. 시간축에서 I2의 IF와 I1의 ID가 같은 사이클에 놓인다.",
+  "advantages": [
+    "처리 단계의 자원을 연속 사이클에 활용할 수 있다."
+  ],
+  "limitations": [
+    "단계 불균형, 레지스터 지연, 해저드로 실제 처리량이 줄어든다."
+  ],
+  "mnemonic": "인해실메기",
+  "mnemonicDetail": [
+    "인출: IF",
+    "해독: ID",
+    "실행: EX",
+    "메모리: MEM",
+    "기록: WB"
+  ],
+  "drawingSteps": [
+    "IF·ID·EX·MEM·WB를 시간축에 그리고 다음 명령을 한 사이클씩 뒤에 배치"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

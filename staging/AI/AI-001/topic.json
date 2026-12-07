@@ -4,35 +4,35 @@
   "title": "기계학습(Machine Learning)",
   "english": "Machine Learning",
   "definition": "데이터에서 패턴을 학습해 미관측 입력에 대한 예측·판단을 수행하는 기술",
-  "background": "보완 학습: 지도학습은 정답이 필요하지만 모든 ML이 정답을 요구하는 것은 아님",
+  "background": "평가 데이터는 학습과 분리한다. 이미 배운 표본에서의 성능과 미관측 입력에 대한 일반화 성능은 다를 수 있다.",
   "purpose": "데이터 기반 일반화",
   "diagrams": [
     {
-      "title": "기계학습(Machine Learning) 개념도",
+      "title": "기계학습의 학습·평가와 새 입력",
       "file": "architecture.svg",
-      "alt": "기계학습(Machine Learning) 핵심 구성과 관계"
+      "alt": "학습 데이터 -> 학습 알고리즘; 학습 알고리즘 -> 학습된 모델; 미관측 입력 -> 학습된 모델 (추론 입력); 학습된 모델 -> 학습 외 평가; 학습된 모델 -> 실제 추론"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "데이터",
-      "description": "학습 사례와 특징"
+      "element": "학습 자료",
+      "description": "입력 특성과 학습 신호를 준비하고 평가 자료와 분리"
     },
     {
       "category": "02",
       "element": "학습 알고리즘",
-      "description": "목적에 따라 모델 적합"
+      "description": "과업 목표에 맞춰 패턴과 파라미터 추정"
     },
     {
       "category": "03",
-      "element": "모델",
-      "description": "학습된 예측 함수"
+      "element": "학습 모델",
+      "description": "검증 후 적용할 예측 함수 또는 표현"
     },
     {
       "category": "04",
-      "element": "평가",
-      "description": "독립 데이터로 일반화 확인"
+      "element": "평가·추론",
+      "description": "보지 못한 자료로 성능을 확인하고 새 입력에 적용"
     }
   ],
   "comparisons": [
@@ -45,18 +45,13 @@
       "rows": [
         [
           "학습 신호",
-          "외부 정답",
-          "데이터 구조"
+          "입력과 정답의 관계",
+          "입력 데이터의 구조"
         ],
         [
           "목표",
-          "예측",
-          "패턴·표현 발견"
-        ],
-        [
-          "예시",
-          "분류·회귀",
-          "군집·차원 축소"
+          "새 입력의 목표값 추정",
+          "군집·저차원 표현 등 구조 발견"
         ]
       ]
     }
@@ -104,10 +99,10 @@
     "AI-003",
     "AI-004"
   ],
-  "diagramType": "cycle",
+  "diagramType": "branching",
   "drawingSteps": [
-    "데이터→학습 알고리즘→모델→평가",
-    "평가→학습 알고리즘 (개선)"
+    "학습 데이터 -> 학습 알고리즘; 학습 알고리즘 -> 학습된 모델; 미관측 입력 -> 학습된 모델 (추론 입력); 학습된 모델 -> 학습 외 평가; 학습된 모델 -> 실제 추론",
+    "평가 데이터는 학습과 분리한다. 이미 배운 표본에서의 성능과 미관측 입력에 대한 일반화 성능은 다를 수 있다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "데학모평",

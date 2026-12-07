@@ -4,12 +4,70 @@
   "domain": "CA",
   "title": "CPU 처리 과정",
   "english": "",
-  "definition": "CPU가 하나의 명령어를 실행하는 데 필요한 과정으로, 명령어 실행부터 종료까지 반복되는 처리 과정.",
+  "definition": "명령어 사이클은 PC가 가리키는 명령을 인출·해독하고, 필요한 연산이나 메모리 접근을 수행한 뒤 결과와 다음 PC를 반영하는 반복 처리다.",
   "sourceDefinition": "CPU가 하나의 명령어를 실행하는 데 필요한 과정으로, 명령어 실행부터 종료까지 반복되는 처리 과정.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "인출",
+    "해독",
+    "실행",
+    "메모리 접근",
+    "결과 반영"
+  ],
+  "diagrams": [
+    {
+      "title": "CPU 처리 과정 구성도",
+      "file": "architecture.svg",
+      "alt": "PC → 인출 → 해독 → 실행 → 필요한 경우 메모리 접근 → 결과 및 다음 PC 반영"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "인출",
+      "description": "PC에 해당하는 명령 바이트를 읽고 순차 주소 후보를 구함"
+    },
+    {
+      "category": "02",
+      "element": "해독",
+      "description": "연산 코드·피연산자·주소 지정 방식 식별"
+    },
+    {
+      "category": "03",
+      "element": "실행",
+      "description": "계산, 유효 주소 또는 분기 조건과 목표 결정"
+    },
+    {
+      "category": "04",
+      "element": "메모리 접근",
+      "description": "로드·스토어에 필요한 읽기·쓰기 수행"
+    },
+    {
+      "category": "05",
+      "element": "결과 반영",
+      "description": "명령이 바꾸는 상태를 반영하고 다음 PC 선택"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "순차 명령",
+        "조건 분기"
+      ],
+      "rows": [
+        [
+          "다음 PC",
+          "다음 명령 주소",
+          "조건이 참이면 분기 목표, 거짓이면 순차 주소"
+        ],
+        [
+          "실행 결과",
+          "연산 결과나 메모리 상태 반영",
+          "조건 검사와 제어 흐름 변경"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +77,29 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "순차 실행은 다음 명령 주소를 사용하고 분기는 조건에 따라 주소를 바꾼다.",
+  "purpose": "명령 효과와 다음 실행 주소를 결정한다.",
+  "summary": "명령 효과와 다음 실행 주소를 결정한다. 순차 실행은 다음 명령 주소를 사용하고 분기는 조건에 따라 주소를 바꾼다.",
+  "advantages": [
+    "인출부터 다음 PC 반영까지 명령어의 상태 변화를 설명할 수 있다."
+  ],
+  "limitations": [
+    "구현에 따라 여러 명령이 서로 다른 단계에서 동시에 처리될 수 있다."
+  ],
+  "mnemonic": "인해실메결",
+  "mnemonicDetail": [
+    "인출: PC가 가리키는 명령 읽기",
+    "해독: 연산과 피연산자 결정",
+    "실행: 계산·분기 판단",
+    "메모리: 로드·스토어만 접근",
+    "결과: 상태와 다음 PC 반영"
+  ],
+  "drawingSteps": [
+    "PC → 인출 → 해독 → 실행 → 필요한 경우 메모리 접근 → 결과 및 다음 PC 반영"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

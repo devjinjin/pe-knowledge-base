@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" role="img" aria-labelledby="title">
+<title id="title">Pipeline (파이프라인) 구성도</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1040" height="360" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="520" y="36" text-anchor="middle" font-size="23">Pipeline (파이프라인) 구성도</text>
+<text x="205" y="82" text-anchor="middle" font-size="15">T1</text>
+<text x="323" y="82" text-anchor="middle" font-size="15">T2</text>
+<text x="441" y="82" text-anchor="middle" font-size="15">T3</text>
+<text x="559" y="82" text-anchor="middle" font-size="15">T4</text>
+<text x="677" y="82" text-anchor="middle" font-size="15">T5</text>
+<text x="795" y="82" text-anchor="middle" font-size="15">T6</text>
+<text x="913" y="82" text-anchor="middle" font-size="15">T7</text>
+<text x="60" y="125" text-anchor="middle" font-size="16">I1</text>
+<rect x="150" y="96" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="205.0" y="119" text-anchor="middle" font-size="17">IF</text>
+<text x="205.0" y="140" text-anchor="middle" font-size="13">명령어 인출</text>
+<rect x="268" y="96" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="323.0" y="119" text-anchor="middle" font-size="17">ID</text>
+<text x="323.0" y="140" text-anchor="middle" font-size="13">명령 해독</text>
+<rect x="386" y="96" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="441.0" y="119" text-anchor="middle" font-size="17">EX</text>
+<text x="441.0" y="140" text-anchor="middle" font-size="13">실행·주소 계산</text>
+<rect x="504" y="96" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="559.0" y="119" text-anchor="middle" font-size="17">MEM</text>
+<text x="559.0" y="140" text-anchor="middle" font-size="13">메모리 접근</text>
+<rect x="622" y="96" width="110" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="677.0" y="119" text-anchor="middle" font-size="17">WB</text>
+<text x="677.0" y="140" text-anchor="middle" font-size="13">결과 기록</text>
+<text x="60" y="191" text-anchor="middle" font-size="16">I2</text>
+<rect x="268" y="162" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="323.0" y="185" text-anchor="middle" font-size="17">IF</text>
+<text x="323.0" y="206" text-anchor="middle" font-size="13">명령어 인출</text>
+<rect x="386" y="162" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="441.0" y="185" text-anchor="middle" font-size="17">ID</text>
+<text x="441.0" y="206" text-anchor="middle" font-size="13">명령 해독</text>
+<rect x="504" y="162" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="559.0" y="185" text-anchor="middle" font-size="17">EX</text>
+<text x="559.0" y="206" text-anchor="middle" font-size="13">실행·주소 계산</text>
+<rect x="622" y="162" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="677.0" y="185" text-anchor="middle" font-size="17">MEM</text>
+<text x="677.0" y="206" text-anchor="middle" font-size="13">메모리 접근</text>
+<rect x="740" y="162" width="110" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="795.0" y="185" text-anchor="middle" font-size="17">WB</text>
+<text x="795.0" y="206" text-anchor="middle" font-size="13">결과 기록</text>
+<text x="60" y="257" text-anchor="middle" font-size="16">I3</text>
+<rect x="386" y="228" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="441.0" y="251" text-anchor="middle" font-size="17">IF</text>
+<text x="441.0" y="272" text-anchor="middle" font-size="13">명령어 인출</text>
+<rect x="504" y="228" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="559.0" y="251" text-anchor="middle" font-size="17">ID</text>
+<text x="559.0" y="272" text-anchor="middle" font-size="13">명령 해독</text>
+<rect x="622" y="228" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="677.0" y="251" text-anchor="middle" font-size="17">EX</text>
+<text x="677.0" y="272" text-anchor="middle" font-size="13">실행·주소 계산</text>
+<rect x="740" y="228" width="110" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="795.0" y="251" text-anchor="middle" font-size="17">MEM</text>
+<text x="795.0" y="272" text-anchor="middle" font-size="13">메모리 접근</text>
+<rect x="858" y="228" width="110" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="913.0" y="251" text-anchor="middle" font-size="17">WB</text>
+<text x="913.0" y="272" text-anchor="middle" font-size="13">결과 기록</text>
+<path d="M150 310H986" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="568" y="339" text-anchor="middle" font-size="16">시간</text>
+</g>
+</svg>

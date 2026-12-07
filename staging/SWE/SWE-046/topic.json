@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "블랙박스 테스트(Black-box Testing) 구성도",
+      "title": "블랙박스 경계값 예시",
       "file": "architecture.svg",
-      "alt": "블랙박스 테스트(Black-box Testing) 구성도"
+      "alt": "명세 -> 경계값 선정; 경계값 선정 -> 하한 사례; 경계값 선정 -> 범위 내부; 경계값 선정 -> 상한 사례"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "경계 전후의 입력과 정확한 경계값을 분리한다.",
+  "background": "명세에서 정한 경계를 기준으로 입력과 기대 결과를 선정한다. 같은 원리로 승인 금액·수량 범위를 시험할 수 있다.",
   "purpose": "기대 결과와 관측값 비교",
   "summary": "명세: 입출력과 규칙 파악 / 도출: 대표 구간과 경계 선택 / 대조: 기대 결과와 관측값 비교",
   "advantages": [
@@ -85,8 +85,8 @@
     "경계 전후의 입력과 정확한 경계값을 분리한다."
   ],
   "drawingSteps": [
-    "명세 → 도출 → 대조",
-    "경계 전후의 입력과 정확한 경계값을 분리한다."
+    "명세 -> 경계값 선정; 경계값 선정 -> 하한 사례; 경계값 선정 -> 범위 내부; 경계값 선정 -> 상한 사례",
+    "명세에서 정한 경계를 기준으로 입력과 기대 결과를 선정한다. 같은 원리로 승인 금액·수량 범위를 시험할 수 있다."
   ],
   "mnemonic": "명도대",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "도출",
     "대조"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

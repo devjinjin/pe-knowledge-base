@@ -17,22 +17,27 @@
     {
       "category": "01",
       "element": "특징 벡터",
-      "description": "학습 표본을 벡터로 표현"
+      "description": "같은 척도에서 표본을 표현"
     },
     {
       "category": "02",
-      "element": "마진 최적화",
-      "description": "여백 최대화와 위반 비용을 함께 고려"
+      "element": "결정 경계",
+      "description": "분리 초평면과 양쪽 마진을 학습"
     },
     {
       "category": "03",
-      "element": "결정 경계",
-      "description": "서포트 벡터가 경계 결정에 관여"
+      "element": "서포트 벡터",
+      "description": "마진에 닿거나 위반하는 표본 중 경계 결정에 영향을 주는 점"
     },
     {
       "category": "04",
-      "element": "분류 결과",
-      "description": "새 표본이 경계의 어느 쪽인지 판정"
+      "element": "소프트 마진",
+      "description": "위반 비용과 마진 사이 절충을 C로 조정"
+    },
+    {
+      "category": "05",
+      "element": "예측",
+      "description": "새 표본의 결정 점수 부호를 기준으로 클래스 선택"
     }
   ],
   "comparisons": [
@@ -67,7 +72,7 @@
   "limitations": [
     "특징 스케일과 커널·규제 설정에 민감"
   ],
-  "summary": "분류 경계와 가장 가까운 표본 사이의 여백을 최대화하는 지도학습 모델. 소프트 마진으로 일부 위반을 허용하며, 회귀에는 SVR 변형을 사용한다.",
+  "summary": "결정경계는 경계 가까이에 있거나 마진을 위반한 표본의 영향을 받는다. 소프트 마진의 C는 위반을 허용하는 정도와 경계 여백 사이의 절충을 조절한다.",
   "keywords": [
     "특징 벡터",
     "마진 최적화",

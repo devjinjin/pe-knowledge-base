@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "리뷰(Review) 구성도",
+      "title": "리뷰와 시정 확인",
       "file": "architecture.svg",
-      "alt": "리뷰(Review) 구성도"
+      "alt": "대상·기준 배포 -> 검토 회의; 검토 회의 -> 수정; 수정 -> 수정 확인; 수정 확인 -> 수정 (미해결이면 보완 요청)"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "지적 사항에 담당자와 조치 완료 기준을 연결한다.",
+  "background": "사전 검토에서 찾은 사항의 논의 결과와 시정 완료 증거를 연결해 추적한다.",
   "purpose": "조치 검증과 기록",
   "summary": "준비: 대상과 관점 설정 / 검토: 결함과 변경 의견 제기 / 후속: 조치 검증과 기록",
   "advantages": [
@@ -85,8 +85,8 @@
     "지적 사항에 담당자와 조치 완료 기준을 연결한다."
   ],
   "drawingSteps": [
-    "준비 → 검토 → 후속",
-    "지적 사항에 담당자와 조치 완료 기준을 연결한다."
+    "대상·기준 배포 -> 검토 회의; 검토 회의 -> 수정; 수정 -> 수정 확인; 수정 확인 -> 수정 (미해결이면 보완 요청)",
+    "사전 검토에서 찾은 사항의 논의 결과와 시정 완료 증거를 연결해 추적한다."
   ],
   "mnemonic": "준검후",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "검토",
     "후속"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

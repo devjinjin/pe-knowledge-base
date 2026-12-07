@@ -8,9 +8,9 @@
   "purpose": "데이터 간 근접도 판단",
   "diagrams": [
     {
-      "title": "거리 공식(Distance Formula) 구성도",
+      "title": "거리 공식의 경로 비교",
       "file": "architecture.svg",
-      "alt": "거리 공식(Distance Formula) 구성도"
+      "alt": "A에서 B까지 직선의 유클리드 거리 5와 축을 따라 이동하는 맨해튼 거리 7을 대조한다."
     }
   ],
   "components": [
@@ -62,7 +62,7 @@
   "limitations": [
     "특징의 단위와 척도에 민감"
   ],
-  "summary": "두 표본의 좌표 차이를 선택한 거리 척도로 집계해 근접성을 판단하는 방법.",
+  "summary": "두 좌표의 차이가 각각 3과 4이면 유클리드 거리는 5이고 맨해튼 거리는 7이다. 같은 표본이라도 척도와 특징 단위에 따라 이웃 순서가 달라질 수 있다.",
   "keywords": [
     "벡터 준비",
     "척도 선택",
@@ -75,28 +75,33 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-033",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "SciPy — Distance computations",
+      "url": "https://docs.scipy.org/doc/scipy/reference/spatial.distance.html",
+      "type": "external-reference",
+      "scope": "A에서 B까지 직선의 유클리드 거리 5와 축을 따라 이동하는 맨해튼 거리 7을 대조한다."
     }
   ],
   "sourceId": "AI-033",
   "category": "AI",
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
+  "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "원본 ID·제목·정의 대조. 상세 설명과 구성도 공식 검증 미완료."
   ],
   "sourceDefinition": "두 데이터 간의 차이나 거리를 측정하여 데이터 간 근접성을 판단하는 방법.",
   "relatedSourceIds": [],
-  "diagramType": "process",
+  "diagramType": "chart",
   "drawingSteps": [
-    "벡터 준비 ? 척도 선택 ? 차이 집계 ? 거리 활용",
-    "유클리드 √Σ(xᵢ−yᵢ)²",
-    "맨해튼 Σ|xᵢ−yᵢ|"
+    "같은 축 척도로 A=(0,0)과 B=(3,4)를 찍는다.",
+    "직선과 가로 3·세로 4의 꺾인 경로를 그린다."
   ],
   "mnemonic": "벡척집활",
   "mnemonicDetail": [
-    "벡터 준비",
-    "척도 선택",
-    "차이 집계",
-    "거리 활용"
+    "벡터: 대응하는 특징 정렬",
+    "척도: 유클리드·맨해튼 등 결정",
+    "집계: 좌표 차이의 제곱 또는 절댓값 합산",
+    "활용: 적합한 거리로 이웃 선정"
   ]
 }

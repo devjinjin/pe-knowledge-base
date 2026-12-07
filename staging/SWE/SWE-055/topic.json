@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "리그레션 테스트(Regression Testing) 구성도",
+      "title": "변경과 회귀 검증 범위",
       "file": "architecture.svg",
-      "alt": "리그레션 테스트(Regression Testing) 구성도"
+      "alt": "변경 대상 -> 직접 영향; 변경 대상 -> 간접 영향; 직접 영향 -> 회귀 범위; 간접 영향 -> 회귀 범위; 회귀 범위 -> 회귀 확인"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "변경 위험에 따라 핵심 회귀 범위를 조정한다.",
+  "background": "결함 수정 자체를 확인하는 재시험과 연관된 기존 동작의 회귀 시험을 구분한다.",
   "purpose": "기존 동작 유지 확인",
   "summary": "영향 분석: 변경의 파급 범위 식별 / 케이스 선정: 정상 기능과 통합 경로 선택 / 재실행: 기존 동작 유지 확인",
   "advantages": [
@@ -85,8 +85,8 @@
     "변경 위험에 따라 핵심 회귀 범위를 조정한다."
   ],
   "drawingSteps": [
-    "영향 분석 → 케이스 선정 → 재실행",
-    "변경 위험에 따라 핵심 회귀 범위를 조정한다."
+    "변경 대상 -> 직접 영향; 변경 대상 -> 간접 영향; 직접 영향 -> 회귀 범위; 간접 영향 -> 회귀 범위; 회귀 범위 -> 회귀 확인",
+    "결함 수정 자체를 확인하는 재시험과 연관된 기존 동작의 회귀 시험을 구분한다."
   ],
   "mnemonic": "영케재",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "케이스 선정",
     "재실행"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

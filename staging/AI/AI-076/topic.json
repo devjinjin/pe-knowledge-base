@@ -22,17 +22,22 @@
     {
       "category": "01",
       "element": "분자",
-      "description": "실제로도 양성인 TP"
+      "description": "양성으로 예측한 것 중 실제 양성 TP"
     },
     {
       "category": "02",
       "element": "분모",
-      "description": "모델이 양성으로 예측한 TP + FP"
+      "description": "양성 예측 TP+FP"
     },
     {
       "category": "03",
-      "element": "활용",
-      "description": "오탐 비용이 높은 과업에서 FP와 함께 확인"
+      "element": "미정의 조건",
+      "description": "양성 예측이 하나도 없을 때의 처리 정책을 기록"
+    },
+    {
+      "category": "04",
+      "element": "오류 관점",
+      "description": "거짓 양성이 늘면 다른 조건이 같을 때 정밀도가 낮아짐"
     }
   ],
   "comparisons": [
@@ -49,9 +54,9 @@
           "실제 양성 TP + FN"
         ],
         [
-          "놓치는 오류",
-          "FN은 직접 반영되지 않음",
-          "FP는 직접 반영되지 않음"
+          "직접 반영하는 오류",
+          "거짓 양성 FP",
+          "거짓 음성 FN"
         ]
       ]
     }
@@ -83,9 +88,9 @@
   ],
   "mnemonic": "적예오",
   "mnemonicDetail": [
-    "분자",
-    "분모",
-    "활용"
+    "적중: 실제 양성인 예측 양성 TP",
+    "예측 양성: TP+FP",
+    "오탐: FP가 분모에 포함"
   ],
   "drawingSteps": [
     "분모는 예측 양성 열의 TP + FP다. FP가 늘면 다른 조건이 같을 때 정밀도가 낮아진다."

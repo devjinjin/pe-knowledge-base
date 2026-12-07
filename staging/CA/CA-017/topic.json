@@ -4,12 +4,64 @@
   "domain": "CA",
   "title": "워치독 타이머 (Watchdog Timer)",
   "english": "",
-  "definition": "프로세스의 동작을 감시하여 비정상 동작이 발견되면 시스템을 리셋하고 복구하기 위해 사용하는 장치.",
+  "definition": "워치독 타이머는 정해진 시간 안에 정상 실행 신호를 받으면 타이머를 갱신하고 시간 초과 시 설정한 복구 동작을 수행한다.",
   "sourceDefinition": "프로세스의 동작을 감시하여 비정상 동작이 발견되면 시스템을 리셋하고 복구하기 위해 사용하는 장치.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "감시 시작",
+    "정상 신호 확인",
+    "갱신",
+    "시간 초과"
+  ],
+  "diagrams": [
+    {
+      "title": "워치독 타이머 (Watchdog Timer) 구성도",
+      "file": "architecture.svg",
+      "alt": "타이머 시작 → 신호 여부 분기 → 정상 시 재시작, 만료 시 복구"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "기간 설정",
+      "description": "감시 대상의 정상 지연을 고려해 타임아웃 지정"
+    },
+    {
+      "category": "02",
+      "element": "정상 신호",
+      "description": "만료 전 갱신을 받으면 카운터 초기화"
+    },
+    {
+      "category": "03",
+      "element": "만료",
+      "description": "제한 시간 동안 신호가 없으면 설정된 동작 수행"
+    },
+    {
+      "category": "04",
+      "element": "복구 확인",
+      "description": "초기화 후 상태를 확인하고 단순 반복 리셋의 원인을 추적"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "정상 갱신",
+        "타이머 만료"
+      ],
+      "rows": [
+        [
+          "조건",
+          "제한 시간 안에 신호 도착",
+          "제한 시간까지 신호 없음"
+        ],
+        [
+          "결과",
+          "카운터 재설정",
+          "설정된 인터럽트나 리셋 요청"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -17,8 +69,36 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "CA-017",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "Linux kernel — Watchdog driver API",
+      "url": "https://docs.kernel.org/watchdog/watchdog-api.html",
+      "type": "external-reference"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "partial-external-review",
+  "background": "갱신 신호는 감시 대상이 실제로 정상인지 검증한 결과를 반영해야 한다.",
+  "purpose": "응답 불능이 지속될 때 정해진 복구를 시작한다.",
+  "summary": "응답 불능이 지속될 때 정해진 복구를 시작한다. 갱신 신호는 감시 대상이 실제로 정상인지 검증한 결과를 반영해야 한다.",
+  "advantages": [
+    "애플리케이션이 멈춰도 독립 타이머가 복구를 요청할 수 있다."
+  ],
+  "limitations": [
+    "갱신만 담당하는 작업이 계속 살아 있으면 다른 기능의 오류를 놓칠 수 있다."
+  ],
+  "mnemonic": "설갱만복",
+  "mnemonicDetail": [
+    "설정: 감시 시간 지정",
+    "갱신: 정상 신호로 카운터 재설정",
+    "만료: 제한 시간 동안 신호 없음",
+    "복구: 리셋 또는 인터럽트 요청"
+  ],
+  "drawingSteps": [
+    "타이머 시작 → 신호 여부 분기 → 정상 시 재시작, 만료 시 복구"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안.",
+    "정기적인 갱신이 멈추면 시간 초과로 시스템 복구가 시작되는 동작을 확인했다."
+  ]
 }

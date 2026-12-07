@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "위험 기반 테스트(Risk-based Testing) 구성도",
+      "title": "위험 수준에 따른 시험 우선순위",
       "file": "architecture.svg",
-      "alt": "위험 기반 테스트(Risk-based Testing) 구성도"
+      "alt": "발생 가능성과 영향이 모두 큰 영역부터 시험하며, 중간 위험과 낮은 위험으로 검증 범위를 확대한다."
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "위험 점수의 근거와 범위 제외 결정을 기록한다.",
+  "background": "분류 기준과 점수 산정 근거를 기록해 우선순위를 재현할 수 있게 하고 새 증거가 생기면 갱신한다.",
   "purpose": "변경과 결함에 따라 우선순위 수정",
   "summary": "식별: 실패 가능성과 영향 평가 / 배정: 위험 수준별 시험 강도 결정 / 재평가: 변경과 결함에 따라 우선순위 수정",
   "advantages": [
@@ -85,8 +85,9 @@
     "위험 점수의 근거와 범위 제외 결정을 기록한다."
   ],
   "drawingSteps": [
-    "식별 → 배정 → 재평가",
-    "위험 점수의 근거와 범위 제외 결정을 기록한다."
+    "발생 가능성을 가로축, 영향을 세로축에 배치",
+    "두 조건이 모두 높은 구역을 우선 시험",
+    "시험 결과에 따라 위험 등급과 범위를 갱신"
   ],
   "mnemonic": "식배재",
   "mnemonicDetail": [
@@ -94,5 +95,5 @@
     "배정",
     "재평가"
   ],
-  "diagramType": "process"
+  "diagramType": "matrix"
 }

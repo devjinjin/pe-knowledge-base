@@ -4,35 +4,35 @@
   "title": "정서 인공지능",
   "english": "Affective Computing",
   "definition": "행동·표현 단서에서 정서 관련 상태를 추정하고 반응하는 컴퓨팅 기술",
-  "background": "보완 학습: 관측 단서로 실제 내면 감정을 확정할 수 없음",
+  "background": "관찰한 행동과 실제 내적 상태는 같다고 단정하기 어렵다. 맥락이나 문화에 따라 이견이 클 때는 추정을 보류한다.",
   "purpose": "상호작용 맥락 반영",
   "diagrams": [
     {
-      "title": "정서 인공지능 개념도",
+      "title": "정서 추정과 불확실성 처리",
       "file": "architecture.svg",
-      "alt": "정서 인공지능 핵심 구성과 관계"
+      "alt": "표현 단서 -> 상태의 추정; 상태의 추정 -> 불확실성 확인; 불확실성 확인 -> 지원 응답 (근거 충분); 불확실성 확인 -> 추정 보류 (근거 부족)"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "표정",
-      "description": "시각 단서"
+      "element": "관찰 단서",
+      "description": "표정·말투·텍스트의 맥락 파악"
     },
     {
       "category": "02",
-      "element": "음성·문맥",
-      "description": "청각·언어 단서"
+      "element": "추정",
+      "description": "단서에 따른 상태 후보 계산"
     },
     {
       "category": "03",
-      "element": "정서 추정",
-      "description": "불확실한 상태 추론"
+      "element": "불확실성",
+      "description": "문화 차이·개인차·불충분한 정보 확인"
     },
     {
       "category": "04",
-      "element": "반응 정책",
-      "description": "상황에 맞는 응답"
+      "element": "서비스 응답",
+      "description": "충분한 근거에서만 지원 반응을 제공하고 필요 시 판단 보류"
     }
   ],
   "comparisons": [
@@ -94,8 +94,8 @@
   ],
   "diagramType": "branching",
   "drawingSteps": [
-    "표정→정서 추정",
-    "음성·문맥→정서 추정→반응 정책"
+    "표현 단서 -> 상태의 추정; 상태의 추정 -> 불확실성 확인; 불확실성 확인 -> 지원 응답 (근거 충분); 불확실성 확인 -> 추정 보류 (근거 부족)",
+    "관찰한 행동과 실제 내적 상태는 같다고 단정하기 어렵다. 맥락이나 문화에 따라 이견이 클 때는 추정을 보류한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "표음추반",

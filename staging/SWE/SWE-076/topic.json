@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "정보시스템 감리결과보고서 구성도",
+      "title": "감리 보고서의 발견과 권고",
       "file": "architecture.svg",
-      "alt": "정보시스템 감리결과보고서 구성도"
+      "alt": "점검 기준 -> 현황과 증거; 현황과 증거 -> 판단과 영향; 판단과 영향 -> 권고·추적"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "기준",
-      "description": "대상과 적용 근거 명시"
+      "element": "적용 기준",
+      "description": "평가 기준과 계약·지침의 근거를 명시"
     },
     {
       "category": "02",
-      "element": "발견",
-      "description": "현황·증거·영향 설명"
+      "element": "사실·증거",
+      "description": "관찰한 사실과 증거 위치를 기록"
     },
     {
       "category": "03",
-      "element": "권고",
-      "description": "조치와 검증 방법 제시"
+      "element": "판단과 영향",
+      "description": "사실을 기준과 대조하고 위험을 설명"
+    },
+    {
+      "category": "04",
+      "element": "권고와 확인",
+      "description": "조치 주체와 완료 조건을 지정하고 후속 자료로 검증"
     }
   ],
   "comparisons": [
@@ -68,16 +73,23 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-076 / Scan_20261121_225734.pdf 15페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "행정안전부 — 정보시스템 감리기준 제2조",
+      "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000243290&chrClsCd=010201",
+      "type": "external-reference",
+      "scope": "고시의 감리보고서 정의에서 감리수행결과보고서와 시정조치확인보고서의 구분을 확인했다."
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "고시의 감리보고서 정의에서 감리수행결과보고서와 시정조치확인보고서의 구분을 확인했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "각 권고에 해당하는 이행 확인 자료를 명시한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "측정 로그나 승인 기록처럼 재확인 가능한 근거를 제시하고 권고 조치의 완료 판단 조건을 명시한다.",
   "purpose": "조치와 검증 방법 제시",
-  "summary": "기준: 대상과 적용 근거 명시 / 발견: 현황·증거·영향 설명 / 권고: 조치와 검증 방법 제시",
+  "summary": "감리수행결과보고서는 점검 내용과 판단 근거를 담는다. 시정조치확인보고서는 이후에 제출된 개선 조치의 확인 결과를 담으므로 두 보고서의 작성 목적과 시점을 구분한다.",
   "advantages": [
     "검토 초점: 발견 사항 - 현재 기준의 격차"
   ],
@@ -85,8 +97,8 @@
     "각 권고에 해당하는 이행 확인 자료를 명시한다."
   ],
   "drawingSteps": [
-    "기준 → 발견 → 권고",
-    "각 권고에 해당하는 이행 확인 자료를 명시한다."
+    "점검 기준 -> 현황과 증거; 현황과 증거 -> 판단과 영향; 판단과 영향 -> 권고·추적",
+    "측정 로그나 승인 기록처럼 재확인 가능한 근거를 제시하고 권고 조치의 완료 판단 조건을 명시한다."
   ],
   "mnemonic": "기발권",
   "mnemonicDetail": [

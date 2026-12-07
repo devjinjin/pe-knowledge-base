@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "오픈소스 거버넌스(Open Source Governance) 구성도",
+      "title": "오픈소스 정책과 사용 증거",
       "file": "architecture.svg",
-      "alt": "오픈소스 거버넌스(Open Source Governance) 구성도"
+      "alt": "사용 정책 -> 구성 목록; 구성 목록 -> 의무 확인; 구성 목록 -> 후속 감사; 의무 확인 -> 판정·시정; 후속 감사 -> 판정·시정"
     }
   ],
   "components": [
@@ -75,7 +75,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "배포하기 전에 목록과 의무 이행 증거를 대조한다.",
+  "background": "기록된 구성 목록을 실제 배포물과 대조하고 구성요소별 요구사항을 충족했는지 증거를 확인한다.",
   "purpose": "의무 사항과 변경 통제",
   "summary": "정책: 라이선스와 승인 기준 정리 / 자산: 직접·전이 의존성 식별 / 후속: 의무 사항과 변경 통제",
   "advantages": [
@@ -85,8 +85,8 @@
     "배포하기 전에 목록과 의무 이행 증거를 대조한다."
   ],
   "drawingSteps": [
-    "정책 → 자산 → 후속",
-    "배포하기 전에 목록과 의무 이행 증거를 대조한다."
+    "사용 정책 -> 구성 목록; 구성 목록 -> 의무 확인; 구성 목록 -> 후속 감사; 의무 확인 -> 판정·시정; 후속 감사 -> 판정·시정",
+    "기록된 구성 목록을 실제 배포물과 대조하고 구성요소별 요구사항을 충족했는지 증거를 확인한다."
   ],
   "mnemonic": "정자후",
   "mnemonicDetail": [
@@ -94,5 +94,5 @@
     "자산",
     "후속"
   ],
-  "diagramType": "process"
+  "diagramType": "branching"
 }

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" role="img" aria-labelledby="title">
+<title id="title">결함 허용 시스템 (FTS, Fault Tolerant System) 구성도</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1040" height="360" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="520" y="36" text-anchor="middle" font-size="23">결함 허용 시스템 (FTS, Fault Tolerant System) 구성도</text>
+<path d="M190 173L347 93" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M190 173L347 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M190 173L347 253" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M520 93L792 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M520 173L792 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M520 253L792 173" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="20" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="105.0" y="168" text-anchor="middle" font-size="17">입력</text>
+<text x="105.0" y="189" text-anchor="middle" font-size="13">동일 작업 분배</text>
+<rect x="350" y="65" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="435.0" y="88" text-anchor="middle" font-size="17">모듈 A</text>
+<text x="435.0" y="109" text-anchor="middle" font-size="13">결과 A</text>
+<rect x="350" y="145" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="435.0" y="168" text-anchor="middle" font-size="17">모듈 B</text>
+<text x="435.0" y="189" text-anchor="middle" font-size="13">결과 B</text>
+<rect x="350" y="225" width="170" height="56" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="435.0" y="248" text-anchor="middle" font-size="17">모듈 C</text>
+<text x="435.0" y="269" text-anchor="middle" font-size="13">결과 C</text>
+<rect x="795" y="145" width="170" height="56" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="880.0" y="168" text-anchor="middle" font-size="17">다수결·격리</text>
+<text x="880.0" y="189" text-anchor="middle" font-size="13">일치 결과와 보고</text>
+</g>
+</svg>

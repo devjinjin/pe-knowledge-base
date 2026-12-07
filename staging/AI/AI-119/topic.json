@@ -4,9 +4,13 @@
   "domain": "AI",
   "title": "생성형 인공지능 서비스 이용자 보호 가이드라인",
   "english": "",
-  "definition": "AI 서비스의 고지·위험 대응·불법·유해정보 예방·이용자 보호 등을 안내하는 실무 지침.",
+  "definition": "생성형 AI 서비스에서 이용자가 AI 사용 사실과 주의사항을 이해하고, 유해 출력과 피해 위험에 대응할 수 있도록 지원하는 지침이다.",
   "sourceDefinition": "AI 서비스의 고지·위험 대응·불법·유해정보 예방·이용자 보호 등을 안내하는 실무 지침.",
-  "keywords": [],
+  "keywords": [
+    "이용 안내",
+    "예방 조치",
+    "위험 대응"
+  ],
   "diagrams": [
     {
       "title": "생성형 인공지능 서비스 이용자 보호 가이드라인 구성도",
@@ -14,8 +18,44 @@
       "alt": "AI 서비스/이용자 접점 | 이용 안내/AI 활용 사실 고지 | 예방 조치/불법·유해정보 점검 | 위험 대응/문제 접수·조치 | 이용자 보호/안전한 이용 지원"
     }
   ],
-  "components": [],
-  "comparisons": [],
+  "components": [
+    {
+      "category": "1",
+      "element": "이용 안내",
+      "description": "AI 사용과 이용상 주의점 제시"
+    },
+    {
+      "category": "2",
+      "element": "예방 조치",
+      "description": "위험한 출력의 발생 가능성을 사전 점검"
+    },
+    {
+      "category": "3",
+      "element": "위험 대응",
+      "description": "신고·문의 접수 및 후속 조치"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "사전 예방",
+        "사후 대응"
+      ],
+      "rows": [
+        [
+          "시점",
+          "문제 발생 전",
+          "신고나 탐지 이후"
+        ],
+        [
+          "수단",
+          "사전 안내·위험 점검",
+          "접수·검토·조치 및 개선"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -30,9 +70,27 @@
       "type": "external-reference"
     }
   ],
-  "contentStatus": "definition-only",
+  "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "방송통신위원회 발표 자료를 참고했다. 구성도는 이용자 고지와 위험 예방·대응을 요약한다."
+  ],
+  "background": "안내는 이용 단계에서 제공하며 위험 예방과 신고 대응도 운영 과정에 포함한다.",
+  "purpose": "생성형 서비스 이용 중 발생할 수 있는 위해와 피해를 줄인다.",
+  "summary": "응답이 생성형 AI가 작성한 것임을 이용자에게 안내하고, 유해 응답 신고를 받은 경우 접수·검토·조치의 이력을 남긴다. 반복되는 신고 유형은 예방 통제와 서비스 안내 개선에 반영한다.",
+  "advantages": [
+    "이용자가 생성형 AI의 관여를 인지하고 문제를 제기할 수 있다."
+  ],
+  "limitations": [
+    "필터링 후에도 누락·오탐이 발생할 수 있어 신고와 개선 절차가 필요하다."
+  ],
+  "mnemonic": "고예대",
+  "mnemonicDetail": [
+    "고지: AI 사용 사실과 주의사항",
+    "예방: 유해·위험 출력 점검",
+    "대응: 신고 접수·조치 및 개선"
+  ],
+  "drawingSteps": [
+    "서비스 접점 → 이용 안내·예방 조치·위험 대응 → 이용자 보호"
   ]
 }

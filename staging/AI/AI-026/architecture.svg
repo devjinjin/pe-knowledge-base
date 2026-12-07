@@ -1,67 +1,32 @@
-<svg role="img" width="538pt" height="95pt"
- viewBox="0.00 0.00 537.68 94.68" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 78.84)">
-<title>G</title>
-<polygon fill="#f8f8f8" stroke="transparent" points="-15.84,15.84 -15.84,-78.84 521.84,-78.84 521.84,15.84 -15.84,15.84"/>
-
-<g id="node1" class="node">
-<title>n0</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M75,-36C75,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 75,0 75,0 81,0 87,-6 87,-12 87,-12 87,-24 87,-24 87,-30 81,-36 75,-36"/>
-<text text-anchor="middle" x="43.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">미니배치</text>
-</g>
-
-<g id="node2" class="node">
-<title>n1</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M206,-63C206,-63 134,-63 134,-63 128,-63 122,-57 122,-51 122,-51 122,-39 122,-39 122,-33 128,-27 134,-27 134,-27 206,-27 206,-27 212,-27 218,-33 218,-39 218,-39 218,-51 218,-51 218,-57 212,-63 206,-63"/>
-<text text-anchor="middle" x="170" y="-41.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">평균·분산</text>
-</g>
-
-<g id="edge1" class="edge">
-<title>n0&#45;&gt;n1</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M87.35,-27.29C96.03,-29.17 105.27,-31.18 114.3,-33.14"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="113.93,-35.74 121.81,-34.77 115.04,-30.61 113.93,-35.74"/>
-</g>
-
-<g id="node3" class="node">
-<title>n2</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M313,-36C313,-36 265,-36 265,-36 259,-36 253,-30 253,-24 253,-24 253,-12 253,-12 253,-6 259,0 265,0 265,0 313,0 313,0 319,0 325,-6 325,-12 325,-12 325,-24 325,-24 325,-30 319,-36 313,-36"/>
-<text text-anchor="middle" x="289" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">정규화</text>
-</g>
-
-<g id="edge5" class="edge">
-<title>n0&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M87.33,-16.89C105.25,-16.43 122,-16 122,-16 122,-16 218,-16 218,-16 218,-16 230.49,-16.36 244.92,-16.77"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="245.02,-19.4 252.59,-16.99 245.17,-14.15 245.02,-19.4"/>
-</g>
-
-<g id="edge2" class="edge">
-<title>n1&#45;&gt;n2</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M218.25,-34.1C227.18,-32.04 236.47,-29.89 245.25,-27.87"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="246.09,-30.36 252.81,-26.12 244.91,-25.25 246.09,-30.36"/>
-</g>
-
-<g id="node4" class="node">
-<title>n3</title>
-<path fill="#e0efee" stroke="#009b91" stroke-width="2" d="M402,-36C402,-36 372,-36 372,-36 366,-36 360,-30 360,-24 360,-24 360,-12 360,-12 360,-6 366,0 372,0 372,0 402,0 402,0 408,0 414,-6 414,-12 414,-12 414,-24 414,-24 414,-30 408,-36 402,-36"/>
-<text text-anchor="middle" x="387" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#008f86">γ·β</text>
-</g>
-
-<g id="edge3" class="edge">
-<title>n2&#45;&gt;n3</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M325.2,-18C334.06,-18 343.54,-18 352.32,-18"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="352.33,-20.63 359.83,-18 352.33,-15.38 352.33,-20.63"/>
-</g>
-
-<g id="node5" class="node">
-<title>n4</title>
-<path fill="#e8eaed" stroke="#64748b" stroke-width="1.4" d="M494,-36C494,-36 461,-36 461,-36 455,-36 449,-30 449,-24 449,-24 449,-12 449,-12 449,-6 455,0 461,0 461,0 494,0 494,0 500,0 506,-6 506,-12 506,-12 506,-24 506,-24 506,-30 500,-36 494,-36"/>
-<text text-anchor="middle" x="477.5" y="-14.2" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16.00" fill="#334155">출력</text>
-</g>
-
-<g id="edge4" class="edge">
-<title>n3&#45;&gt;n4</title>
-<path fill="none" stroke="#64748b" stroke-width="1.4" d="M414.07,-18C422.51,-18 432.02,-18 441.02,-18"/>
-<polygon fill="#64748b" stroke="#64748b" stroke-width="1.4" points="441.26,-20.63 448.76,-18 441.26,-15.38 441.26,-20.63"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">배치 정규화의 학습·추론 통계</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#334155">
+<text x="525" y="35" text-anchor="middle" font-size="23">배치 정규화의 학습·추론 통계</text>
+<path d="M235 93L290 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 93L816 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M235 243L290 243" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 243L816 243" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M395.5 119V214" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="453" y="172.0" text-anchor="middle" font-size="12" stroke="#f8f8f8" stroke-width="4" paint-order="stroke">통계 저장</text>
+<rect x="30" y="67" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="89" text-anchor="middle" font-size="17">학습 입력</text>
+<text x="132.5" y="109" text-anchor="middle" font-size="13">미니배치 활성값</text>
+<rect x="293" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="89" text-anchor="middle" font-size="17">배치 통계 산출</text>
+<text x="395.5" y="109" text-anchor="middle" font-size="13">평균·분산과 이동 통계</text>
+<rect x="819" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="921.5" y="89" text-anchor="middle" font-size="17">학습 정규화</text>
+<text x="921.5" y="109" text-anchor="middle" font-size="13">배치 통계·학습된 축척</text>
+<rect x="30" y="217" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="132.5" y="239" text-anchor="middle" font-size="17">추론 입력</text>
+<text x="132.5" y="259" text-anchor="middle" font-size="13">새 활성값</text>
+<rect x="293" y="217" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="239" text-anchor="middle" font-size="17">저장 통계</text>
+<text x="395.5" y="259" text-anchor="middle" font-size="13">학습 시 이동 평균·분산</text>
+<rect x="819" y="217" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="239" text-anchor="middle" font-size="17">추론 정규화</text>
+<text x="921.5" y="259" text-anchor="middle" font-size="13">저장 통계·학습된 축척</text>
 </g>
 </svg>

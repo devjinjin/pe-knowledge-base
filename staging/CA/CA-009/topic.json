@@ -4,12 +4,70 @@
   "domain": "CA",
   "title": "캐시 플러시 (Cache Flush)",
   "english": "",
-  "definition": "캐시 메모리 전체 또는 일부를 비우거나 무효화하여 캐시 데이터를 정리하는 동작.",
+  "definition": "캐시 플러시는 지정 라인의 수정 데이터를 하위 계층에 반영하거나 캐시 내용을 무효화하는 유지보수 작업이며 세부 효과는 명령마다 다르다.",
   "sourceDefinition": "캐시 메모리 전체 또는 일부를 비우거나 무효화하여 캐시 데이터를 정리하는 동작.",
-  "keywords": [],
-  "diagrams": [],
-  "components": [],
-  "comparisons": [],
+  "keywords": [
+    "범위 지정",
+    "클린",
+    "무효화",
+    "클린+무효화",
+    "유지보수 결과"
+  ],
+  "diagrams": [
+    {
+      "title": "캐시 플러시 (Cache Flush) 구성도",
+      "file": "architecture.svg",
+      "alt": "대상 선택 → 클린·무효화·조합 중 명령에 맞는 동작 → 완료 확인"
+    }
+  ],
+  "components": [
+    {
+      "category": "01",
+      "element": "대상 지정",
+      "description": "유지보수할 캐시 라인이나 주소 범위 결정"
+    },
+    {
+      "category": "02",
+      "element": "클린",
+      "description": "수정된 데이터가 하위 계층에 반영되도록 함"
+    },
+    {
+      "category": "03",
+      "element": "무효화",
+      "description": "라인을 유효하지 않게 만들어 이후 접근에서 채움"
+    },
+    {
+      "category": "04",
+      "element": "클린 후 무효화",
+      "description": "데이터 반영 후 라인 제거"
+    },
+    {
+      "category": "05",
+      "element": "동기화",
+      "description": "완료와 관측 범위는 명령 및 아키텍처 규칙으로 확인"
+    }
+  ],
+  "comparisons": [
+    {
+      "headers": [
+        "구분",
+        "클린",
+        "무효화"
+      ],
+      "rows": [
+        [
+          "더티 데이터",
+          "하위 계층에 반영",
+          "명령의 의미에 따라 폐기 가능"
+        ],
+        [
+          "이후 읽기",
+          "유효하면 기존 라인 적중 가능",
+          "다시 인출"
+        ]
+      ]
+    }
+  ],
   "relatedTopics": [],
   "relatedSourceIds": [],
   "references": [
@@ -19,6 +77,27 @@
       "type": "uploaded-study-note"
     }
   ],
-  "contentStatus": "definition-only",
-  "verificationStatus": "source-only"
+  "contentStatus": "detailed-draft",
+  "verificationStatus": "internal-review",
+  "background": "디바이스가 메모리를 읽기 전에 CPU 수정분을 반영하는 상황이 클린의 예다.",
+  "purpose": "캐시 라인의 수정 데이터 반영과 재인출을 필요한 시점에 제어한다.",
+  "summary": "캐시 라인의 수정 데이터 반영과 재인출을 필요한 시점에 제어한다. 디바이스가 메모리를 읽기 전에 CPU 수정분을 반영하는 상황이 클린의 예다.",
+  "advantages": [
+    "적용 범위를 지정해 필요한 라인에만 유지보수 작업을 수행할 수 있다."
+  ],
+  "limitations": [
+    "완료 시점과 배리어 요구 사항은 명령과 공유 범위에 따라 달라진다."
+  ],
+  "mnemonic": "범클무",
+  "mnemonicDetail": [
+    "범위: 주소 또는 전체 지정",
+    "클린: 더티 데이터 반영",
+    "무효화: 라인 폐기와 다음 접근 시 재인출"
+  ],
+  "drawingSteps": [
+    "대상 선택 → 클린·무효화·조합 중 명령에 맞는 동작 → 완료 확인"
+  ],
+  "verificationNotes": [
+    "원문 정의 기반 학습용 초안."
+  ]
 }

@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "TDD(Test Driven Development) 구성도",
+      "title": "TDD의 Red–Green–Refactor",
       "file": "architecture.svg",
-      "alt": "TDD(Test Driven Development) 구성도"
+      "alt": "Red -> Green; Green -> Refactor; Refactor -> 행동 확인; 행동 확인 -> Red (다음 요구로 반복)"
     }
   ],
   "components": [
@@ -85,8 +85,7 @@
     "예상한 이유로 실패했는지 먼저 확인한다."
   ],
   "drawingSteps": [
-    "Red → Green → Refactor",
-    "예상한 이유로 실패했는지 먼저 확인한다."
+    "Red -> Green; Green -> Refactor; Refactor -> 행동 확인; 행동 확인 -> Red (다음 요구로 반복)"
   ],
   "mnemonic": "RGR",
   "mnemonicDetail": [
@@ -94,5 +93,5 @@
     "Green",
     "Refactor"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

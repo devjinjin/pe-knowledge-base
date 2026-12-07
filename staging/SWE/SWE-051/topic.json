@@ -18,26 +18,31 @@
   ],
   "diagrams": [
     {
-      "title": "테스트 오라클(Test Oracle) 구성도",
+      "title": "테스트 오라클의 결과 비교",
       "file": "architecture.svg",
-      "alt": "테스트 오라클(Test Oracle) 구성도"
+      "alt": "기대 결과 -> 비교·판정; 관측 결과 -> 비교·판정; 비교·판정 -> 판정 기록"
     }
   ],
   "components": [
     {
       "category": "01",
-      "element": "근거",
-      "description": "기대값을 얻을 방법 선택"
+      "element": "기대값",
+      "description": "명세·규칙·참조 구현 중 근거 선택"
     },
     {
       "category": "02",
-      "element": "관찰",
-      "description": "출력과 상태 수집"
+      "element": "실제값",
+      "description": "대상 구현의 출력과 필요한 상태 수집"
     },
     {
       "category": "03",
+      "element": "비교 기준",
+      "description": "동일 조건, 허용 오차 및 비결정성 처리 방식 설정"
+    },
+    {
+      "category": "04",
       "element": "판정",
-      "description": "허용 오차를 반영해 비교"
+      "description": "일치·불일치·증거 부족을 구분해 기록"
     }
   ],
   "comparisons": [
@@ -75,7 +80,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "background": "비결정적 결과에는 허용 조건이나 통계적 기준을 둔다.",
+  "background": "기대 결과가 실제 출력에 의존해 구성되면 오류를 놓칠 수 있다. 독립된 근거와 허용 기준을 정한다.",
   "purpose": "허용 오차를 반영해 비교",
   "summary": "근거: 기대값을 얻을 방법 선택 / 관찰: 출력과 상태 수집 / 판정: 허용 오차를 반영해 비교",
   "advantages": [
@@ -85,8 +90,8 @@
     "비결정적 결과에는 허용 조건이나 통계적 기준을 둔다."
   ],
   "drawingSteps": [
-    "근거 → 관찰 → 판정",
-    "비결정적 결과에는 허용 조건이나 통계적 기준을 둔다."
+    "기대 결과 -> 비교·판정; 관측 결과 -> 비교·판정; 비교·판정 -> 판정 기록",
+    "기대 결과가 실제 출력에 의존해 구성되면 오류를 놓칠 수 있다. 독립된 근거와 허용 기준을 정한다."
   ],
   "mnemonic": "근관판",
   "mnemonicDetail": [

@@ -18,9 +18,9 @@
   ],
   "diagrams": [
     {
-      "title": "공통감리 절차 구성도",
+      "title": "감리 결과와 시정 확인",
       "file": "architecture.svg",
-      "alt": "공통감리 절차 구성도"
+      "alt": "계획 -> 현장 점검; 현장 점검 -> 결과 보고; 결과 보고 -> 조치 확인; 조치 확인 -> 결과 보고 (미완료 항목 기록·재확인)"
     }
   ],
   "components": [
@@ -73,16 +73,23 @@
       "title": "NIA",
       "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=25210&cbIdx=99860&parentSeq=25210",
       "type": "external-reference"
+    },
+    {
+      "title": "행정안전부 — 정보시스템 감리기준",
+      "url": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000243290&chrClsCd=010201",
+      "type": "external-reference",
+      "scope": "단계별 감리와 시정조치 확인을 구분했다."
     }
   ],
   "verificationNotes": [
-    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료."
+    "원문 정의와 출처 메모를 보존한 학습용 상세 초안. 공식 검증 미완료.",
+    "단계별 감리와 시정조치 확인을 구분했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review",
-  "background": "쟁점별 확인 사실과 판단 근거를 구분한다.",
+  "verificationStatus": "partial-external-review",
+  "background": "발견 사항에 대응하는 조치 계획과 완료 증거를 연결한다.",
   "purpose": "권고 보고와 조치 확인",
-  "summary": "착수: 대상과 일정 및 자료 확정 / 현장: 인터뷰와 증거 점검 / 후속: 권고 보고와 조치 확인",
+  "summary": "계약과 감리계획에 따라 자료와 증거를 점검해 감리 결과를 보고한다. 시정조치가 필요한 경우 사업자가 제출한 조치 증거를 감리법인이 확인하고 후속 보고에 기록한다.",
   "advantages": [
     "검토 초점: 현장 감리 - 현황과 위험 확인"
   ],
@@ -90,8 +97,8 @@
     "쟁점별 확인 사실과 판단 근거를 구분한다."
   ],
   "drawingSteps": [
-    "착수 → 현장 → 후속",
-    "쟁점별 확인 사실과 판단 근거를 구분한다."
+    "계획 -> 현장 점검; 현장 점검 -> 결과 보고; 결과 보고 -> 조치 확인; 조치 확인 -> 결과 보고 (미완료 항목 기록·재확인)",
+    "발견 사항에 대응하는 조치 계획과 완료 증거를 연결한다."
   ],
   "mnemonic": "착현후",
   "mnemonicDetail": [
@@ -99,5 +106,5 @@
     "현장",
     "후속"
   ],
-  "diagramType": "process"
+  "diagramType": "cycle"
 }

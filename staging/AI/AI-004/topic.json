@@ -17,22 +17,22 @@
     {
       "category": "01",
       "element": "에이전트",
-      "description": "행동 선택"
+      "description": "관측 또는 상태에 따라 행동 선택"
     },
     {
       "category": "02",
       "element": "환경",
-      "description": "상태 변화"
+      "description": "행동에 따라 다음 상태와 보상 반환"
     },
     {
       "category": "03",
       "element": "상태·보상",
-      "description": "관측 및 학습 신호"
+      "description": "관측과 학습 신호를 구분"
     },
     {
       "category": "04",
       "element": "정책",
-      "description": "상태에 따른 행동 규칙"
+      "description": "즉시 보상만이 아니라 기대 누적 보상을 고려해 학습"
     }
   ],
   "comparisons": [

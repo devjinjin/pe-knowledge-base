@@ -4,13 +4,13 @@
   "title": "드롭아웃(Dropout)",
   "english": "Dropout",
   "definition": "학습 중 활성값 일부를 확률적으로 제거하여 과적합을 완화하는 규제화 기법",
-  "background": "보완 학습: inverted dropout은 학습 시 스케일 보정, 추론 시 제거 없음",
+  "background": "p는 비활성화 확률이다. 학습 중 유지된 활성값에 1/(1−p)를 곱하고 평가 모드에서는 입력을 그대로 전달한다.",
   "purpose": "일반화 개선",
   "diagrams": [
     {
-      "title": "드롭아웃(Dropout) 개념도",
+      "title": "드롭아웃의 학습과 추론",
       "file": "architecture.svg",
-      "alt": "드롭아웃(Dropout) 핵심 구성과 관계"
+      "alt": "학습 활성값 -> 무작위 마스크; 무작위 마스크 -> 학습 출력; 추론 활성값 -> 전체 성분; 전체 성분 -> 추론 출력"
     }
   ],
   "components": [
@@ -22,12 +22,12 @@
     {
       "category": "02",
       "element": "무작위 마스크",
-      "description": "일부 활성값 제거"
+      "description": "확률 p로 비활성화"
     },
     {
       "category": "03",
       "element": "유지 활성값",
-      "description": "스케일 조정된 출력"
+      "description": "유지 성분을 1/(1−p) 배율"
     },
     {
       "category": "04",
@@ -90,7 +90,8 @@
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
     "inverted dropout은 학습 시 스케일 보정, 추론 시 제거 없음",
-    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료."
+    "원문 정의는 sourceDefinition에 보존. 보완 정의 및 구성도는 학습용 초안. 전체 답안 공식 검증 미완료.",
+    "p는 비활성화 확률이다. 학습 중 유지된 활성값에 1/(1−p)를 곱하고 평가 모드에서는 입력을 그대로 전달한다."
   ],
   "importPolicy": "merge-after-id-and-schema-review",
   "sourceDefinition": "신경망의 과적합을 방지하기 위해 학습 중 일부 뉴런을 무작위로 비활성화하는 기법.",
@@ -98,10 +99,10 @@
     "AI-025",
     "AI-026"
   ],
-  "diagramType": "branching",
+  "diagramType": "process",
   "drawingSteps": [
-    "입력 활성값→무작위 마스크→유지 활성값",
-    "입력 활성값→추론 (평가 모드)"
+    "학습 활성값 -> 무작위 마스크; 무작위 마스크 -> 학습 출력; 추론 활성값 -> 전체 성분; 전체 성분 -> 추론 출력",
+    "p는 비활성화 확률이다. 학습 중 유지된 활성값에 1/(1−p)를 곱하고 평가 모드에서는 입력을 그대로 전달한다."
   ],
   "drawingTimeSeconds": 40,
   "mnemonic": "입마유추",

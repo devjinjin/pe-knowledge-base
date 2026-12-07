@@ -1,26 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 360" role="img" aria-labelledby="title">
-<title id="title">ISO/IEC 42119-2 구성도</title>
-<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs>
-<rect width="1120" height="360" fill="#f8f8f8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 425" role="img" aria-labelledby="title">
+<title id="title">ISO/IEC TS 42119-2:2025와 AI 시험</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#64748b"/></marker></defs>
+<rect width="1050" height="425" fill="#f8f8f8"/>
 <g font-family="Malgun Gothic, sans-serif" fill="#334155">
-<text x="560" y="32" text-anchor="middle" font-size="23">ISO/IEC 42119-2 구성도</text>
-<path d="M226 135.697L344 107.303" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<path d="M226 184.619L344 213.381" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<path d="M546 101.517L764 141.483" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<path d="M546 219.243L764 178.757" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)"/>
-<rect x="25" y="130" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
-<text x="125" y="156" text-anchor="middle" font-size="19">29119 계열</text>
-<text x="125" y="178" text-anchor="middle" font-size="14">기존 시험 체계</text>
-<rect x="345" y="53" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
-<text x="445" y="79" text-anchor="middle" font-size="19">시험 절차</text>
-<text x="445" y="101" text-anchor="middle" font-size="14">29119-2</text>
-<rect x="345" y="208" width="200" height="60" rx="7" fill="#e8eaed" stroke="#64748b"/>
-<text x="445" y="234" text-anchor="middle" font-size="19">문서화</text>
-<text x="445" y="256" text-anchor="middle" font-size="14">29119-3</text>
-<rect x="765" y="130" width="200" height="60" rx="7" fill="#e0efee" stroke="#64748b"/>
-<text x="865" y="156" text-anchor="middle" font-size="19">AI 시스템 적용</text>
-<text x="865" y="178" text-anchor="middle" font-size="14">위험에 맞게 조정</text>
-<rect x="25" y="310" width="1070" height="36" rx="6" fill="#e0efee"/>
-<text x="560" y="333" text-anchor="middle" font-size="16">42119-2는 기존 시험 체계를 AI에 적용하는 기술시방서다.</text>
+<text x="525" y="35" text-anchor="middle" font-size="23">ISO/IEC TS 42119-2:2025와 AI 시험</text>
+<path d="M235 168L290 93" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M235 168L290 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M235 168L290 243" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 93L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 168L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M498 243L816 168" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="30" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="132.5" y="164" text-anchor="middle" font-size="17">AI 시스템 위험</text>
+<text x="132.5" y="184" text-anchor="middle" font-size="13">기능·피해·사용 환경</text>
+<rect x="293" y="67" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="89" text-anchor="middle" font-size="17">시험 프로세스</text>
+<text x="395.5" y="109" text-anchor="middle" font-size="13">29119-2의 절차 적용</text>
+<rect x="293" y="142" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="164" text-anchor="middle" font-size="17">시험 문서화</text>
+<text x="395.5" y="184" text-anchor="middle" font-size="13">29119-3의 산출물 적용</text>
+<rect x="293" y="217" width="205" height="52" rx="6" fill="#e8eaed" stroke="#64748b"/>
+<text x="395.5" y="239" text-anchor="middle" font-size="17">시험 설계 기법</text>
+<text x="395.5" y="259" text-anchor="middle" font-size="13">29119-4의 기법 검토</text>
+<rect x="819" y="142" width="205" height="52" rx="6" fill="#e0efee" stroke="#008f86"/>
+<text x="921.5" y="164" text-anchor="middle" font-size="17">AI 시험 계획</text>
+<text x="921.5" y="184" text-anchor="middle" font-size="13">위험에 맞춰 조합</text>
 </g>
 </svg>
