@@ -3,7 +3,9 @@
   "domain": "AI",
   "title": "지식 증류(Knowledge Distillation)",
   "english": "Knowledge Distillation",
-  "definition": "교사 모델의 예측 분포 등 지식을 학생 모델의 학습 목표로 전달하는 기법",
+  "keyPhrase": "큰 모델의 지식 전달",
+  "definition": "교사 모델의 예측 분포나 중간 표현을 학생 모델의 학습 신호로 활용하여 모델 경량화와 성능 유지를 도모하는 기법",
+  "studyExplanation": "큰 모델이 사진을 보고 ‘고양이 80%, 여우 15%, 개 5%’라고 판단했다고 해 보겠습니다. 작은 모델은 정답인 고양이뿐 아니라 여우와도 조금 비슷하다는 큰 모델의 판단을 함께 배우므로, 정답 이름만 보여 줄 때보다 더 많은 힌트를 얻습니다.",
   "background": "보완 학습: 학생이 반드시 작아야 하는 것은 아니며 정답 손실 병행 가능",
   "purpose": "모델 경량화 및 지식 전달",
   "diagrams": [

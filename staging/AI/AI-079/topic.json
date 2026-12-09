@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "MRR@K(Mean Reciprocal Rank)",
   "english": "Mean Reciprocal Rank at K",
-  "definition": "질의별 상위 K개 안에서 처음으로 나온 관련 문서의 순위 역수를 구하고, 없으면 0을 부여해 평균한 지표.",
+  "keyPhrase": "첫 정답 순위의 역수",
+  "definition": "질의별 상위 K개 안에서 처음으로 나온 관련 문서의 순위 역수를 구하고, 없으면 0을 부여해 평균한 지표",
+  "studyExplanation": "첫 번째 질문의 정답이 검색 결과 1위, 두 번째의 정답이 3위라면 점수는 각각 1과 1/3입니다. 이 둘을 평균 내므로 정답이 검색 결과 앞쪽에 나올수록 점수가 높습니다.",
   "sourceDefinition": "질의별 첫 번째 정답 문서의 순위에 대한 역수를 구해 평균하는 검색 순위 평가 지표.",
   "keywords": [
     "컷오프",

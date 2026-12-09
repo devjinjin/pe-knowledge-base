@@ -5,7 +5,9 @@
   "category": "SW 테스트",
   "title": "키워드 드리븐 테스팅(Keyword Driven Testing)",
   "english": "Keyword Driven Testing",
-  "definition": "키워드 테스트 케이스를 조합하여 해석기·사전식 이용한 ISO/IEC/IEEE 29119 Part 5에 명시된 소프트웨어 국제표준 테스트 기법으로, 재사용 가능한 키워드·데이터로 분리하여 실행하는 자동화 기법.",
+  "keyPhrase": "키워드로 시험 절차 표현",
+  "definition": "키워드 테스트 케이스를 조합하여 해석기·사전식 이용한 ISO/IEC/IEEE 29119 Part 5에 명시된 소프트웨어 국제표준 테스트 기법으로, 재사용 가능한 키워드·데이터로 분리하여 실행하는 자동화 기법",
+  "studyExplanation": "예를 들어 로그인 키워드를 입력·클릭·결과 검사 함수로 매핑한다. 테스트 사례는 키워드와 인수에 집중한다.",
   "sourceDefinition": "키워드 테스트 케이스를 조합하여 해석기·사전식 이용한 ISO/IEC/IEEE 29119 Part 5에 명시된 소프트웨어 국제표준 테스트 기법으로, 재사용 가능한 키워드·데이터로 분리하여 실행하는 자동화 기법.",
   "importance": "상",
   "keywords": [

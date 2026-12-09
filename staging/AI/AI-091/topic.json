@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "AI RMF(AI Risk Management Framework)",
   "english": "NIST AI Risk Management Framework",
-  "definition": "AI 시스템의 개발·배포·사용에서 위험을 관리하고 신뢰성을 높이기 위한 NIST의 자발적 프레임워크.",
+  "keyPhrase": "AI 위험의 식별·측정·관리",
+  "definition": "AI 시스템의 개발·배포·사용에서 위험을 관리하고 신뢰성을 높이기 위한 NIST의 자발적 프레임워크",
+  "studyExplanation": "AI로 문서를 분류하기 전에 책임자를 정하고, 어디에 쓰이며 누가 영향을 받는지 살펴봅니다. 실제 오류를 재고 확인된 문제를 줄이는 작업까지 이어 가는 관리 틀입니다.",
   "sourceDefinition": "AI 시스템의 신뢰성과 안전성을 확보하기 위해 전 생명주기의 위험을 식별·측정·관리하는 NIST의 위험관리 프레임워크.",
   "keywords": [
     "GOVERN",

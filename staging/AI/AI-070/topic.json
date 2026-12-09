@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "VLM(Vision Language Model)",
   "english": "Vision-Language Model",
-  "definition": "이미지나 영상의 시각 표현을 텍스트 표현과 연결해 시각·언어 과업을 수행하는 모델.",
+  "keyPhrase": "영상과 언어의 연결",
+  "definition": "이미지나 영상의 시각 표현을 텍스트 표현과 연결하여 시각·언어 과업을 수행하는 모델",
+  "studyExplanation": "사진을 보여 주면서 ‘빨간 물체가 몇 개야?’라고 물을 수 있는 모델입니다. 사진 속 물체를 찾는 능력과 질문의 뜻을 이해하고 답하는 능력을 연결합니다.",
   "sourceDefinition": "이미지와 자연어를 함께 처리하여 장면을 설명하거나 시각적 질의응답을 수행하는 멀티모달 모델.",
   "keywords": [
     "시각 인코더",

@@ -5,7 +5,9 @@
   "category": "SW 테스트",
   "title": "화이트박스 테스트(White-box Testing)",
   "english": "White-box Testing",
-  "definition": "코드의 제어 흐름·분기·조건·경로 등 내부 구조를 기준으로 수행하는 테스트 기법.",
+  "keyPhrase": "내부 구조와 경로로 시험",
+  "definition": "코드의 제어 흐름·분기·조건·경로 등 내부 구조를 기준으로 수행하는 테스트 기법",
+  "studyExplanation": "할인 계산 코드의 내부를 보고 ‘회원이면 할인’과 ‘회원이 아니면 할인 없음’이라는 두 경로를 찾습니다. 두 조건을 각각 지나도록 시험 데이터를 만듭니다.",
   "sourceDefinition": "코드의 제어 흐름·분기·조건·경로 등 내부 구조를 기준으로 수행하는 테스트 기법.",
   "importance": "상",
   "keywords": [

@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "AX(AI Transformation)",
   "english": "AI Transformation",
-  "definition": "AI를 활용해 조직의 업무 흐름, 의사결정, 역할과 운영 방식을 재설계하고 성과를 검증하는 전환.",
+  "keyPhrase": "AI 기반 업무 전환",
+  "definition": "AI를 활용하여 조직의 업무 흐름, 의사결정, 역할과 운영 방식을 재설계하고 성과를 검증하는 전환",
+  "studyExplanation": "민원 담당자에게 요약 도구를 주는 데서 더 나아가, 민원 접수부터 AI 분류와 담당자 확인, 답변 전달까지 업무 순서를 새로 짤 수 있습니다. 처리 시간이 줄었는지와 오류가 늘지 않았는지도 함께 봅니다.",
   "sourceDefinition": "AI 도입을 넘어 업무 프로세스·의사결정·역량·운영 방식을 재설계하여 성과를 창출하는 전환.",
   "keywords": [
     "과업 진단",

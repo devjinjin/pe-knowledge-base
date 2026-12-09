@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "TTS(Test-Time Scaling)",
   "english": "Test-Time Scaling",
-  "definition": "추론 단계에서 연산 예산을 늘리거나 입력별로 재배분해 성능을 개선하는 전략과 그 경험적 관계.",
+  "keyPhrase": "추론 계산량과 성능",
+  "definition": "추론 단계에서 연산 예산을 늘리거나 입력별로 재배분해 성능을 개선하는 전략과 그 경험적 관계",
+  "studyExplanation": "간단한 질문에는 짧게 계산하고, 어려운 퍼즐에는 여러 풀이를 시도하도록 계산 시간을 더 주는 방식입니다. 시간을 더 쓰면 품질이 얼마나 나아지는지 확인하는 것도 이 개념에 들어갑니다.",
   "sourceDefinition": "모델 추론 단계에서 더 높은 성능을 얻기 위해 추론 시간과 연산 자원을 확장하는 기법.",
   "keywords": [
     "난도 추정",

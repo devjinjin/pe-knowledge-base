@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "AI TRiSM",
   "english": "AI Trust, Risk and Security Management",
-  "definition": "AI의 신뢰성·위험·보안 요구를 조직의 거버넌스 정책과 기술 통제로 연결해 개발·배포·운영에 적용하는 접근.",
+  "keyPhrase": "AI 신뢰·위험·보안 관리",
+  "definition": "AI의 신뢰성·위험·보안 요구를 조직의 거버넌스 정책과 기술 통제로 연결하여 개발·배포·운영에 적용하는 접근",
+  "studyExplanation": "회사에서 AI 상담을 운영한다면 누가 답변 품질을 확인하고, 개인정보가 나오면 어떻게 차단하며, 신고가 들어오면 누가 대응할지 정합니다. 이런 책임과 기술적 보호를 함께 관리하는 접근입니다.",
   "sourceDefinition": "AI 모델의 신뢰성·위험·보안·개인정보보호 등을 개발부터 운영까지 관리하는 거버넌스 접근 방식.",
   "keywords": [
     "신뢰성 검증",

@@ -5,7 +5,9 @@
   "category": "SW 테스트",
   "title": "백투백 테스트(Back-to-Back Testing)",
   "english": "Back-to-Back Testing",
-  "definition": "동일 입력에 대한 서로 다른 구현·버전의 출력 결과를 비교해 동등성을 검증하는 테스트.",
+  "keyPhrase": "두 구현의 출력 비교",
+  "definition": "같은 입력에 대한 서로 다른 구현·버전의 출력 결과를 비교하여 같은 결과가 나오는지 확인하는 테스트",
+  "studyExplanation": "핵심 차이에 초점을 맞추면, 백투백에서 확인할 점은 ‘구현 간 비교’이고 기대값 기반에서 확인할 점은 ‘명세 기대값과 비교’입니다.",
   "sourceDefinition": "동일 입력에 대한 서로 다른 구현·버전의 출력 결과를 비교해 동등성을 검증하는 테스트.",
   "importance": "상",
   "keywords": [

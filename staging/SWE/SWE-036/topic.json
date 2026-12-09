@@ -5,7 +5,9 @@
   "category": "SW 개발방법론",
   "title": "SDD(Spec Driven Development)",
   "english": "Spec Driven Development",
-  "definition": "명세를 기준으로 구현·검증·변경의 일관성과 추적성을 확보하는 개발·접근법으로, 명세에 기초해 AI가 구현 테스트·문서 생성 등을 돕는 개발 방식.",
+  "keyPhrase": "명세에서 시작하는 개발",
+  "definition": "명세를 기준으로 구현·검증·변경의 일관성과 추적성을 확보하는 개발·접근법으로, 명세에 기초해 AI가 구현 테스트·문서 생성 등을 돕는 개발 방식",
+  "studyExplanation": "핵심 차이에 초점을 맞추면, 명세 주도에서 확인할 점은 ‘검토된 명세’이고 구현 중심에서 확인할 점은 ‘코드와 후속 문서’입니다.",
   "sourceDefinition": "명세를 기준으로 구현·검증·변경의 일관성과 추적성을 확보하는 개발·접근법으로, 명세에 기초해 AI가 구현 테스트·문서 생성 등을 돕는 개발 방식.",
   "importance": "상",
   "keywords": [

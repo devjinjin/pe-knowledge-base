@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "PagedAttention",
   "english": "PagedAttention",
-  "definition": "추론 중 생성되는 KV 캐시를 고정 크기 논리 블록으로 나누고 블록 테이블로 비연속 GPU 메모리 블록에 매핑하는 어텐션 기법.",
+  "keyPhrase": "KV 캐시를 블록으로 관리",
+  "definition": "언어 모델 추론의 KV 캐시를 고정 크기 블록으로 분할하고 논리·물리 블록 매핑으로 GPU 메모리의 단편화와 낭비를 줄이는 어텐션 메모리 관리 기법",
+  "studyExplanation": "사람마다 답변 길이가 다른데 모든 사람에게 큰 책상 하나씩을 미리 잡아 두면 빈자리가 많이 생깁니다. PagedAttention은 모델이 이전 글을 기억하는 데 쓰는 메모리를 작은 칸으로 나누어, 답변이 길어질 때 필요한 칸만 더 배정하는 방식입니다.",
   "sourceDefinition": "KV 캐시를 메모리 페이지 단위로 관리하여 LLM 추론 시 GPU 메모리 사용 효율을 높이는 기술.",
   "keywords": [
     "논리 블록",

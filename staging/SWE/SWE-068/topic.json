@@ -5,7 +5,9 @@
   "category": "안전·위험 분석",
   "title": "HAZOP(Hazard and Operability Study)",
   "english": "Hazard and Operability Study",
-  "definition": "대상 공정 전문가들이 모여 공정변수와 가이드워드 조합을 통해 이탈의 원인과 영향을 분석하는 위험성 분석 기법.",
+  "keyPhrase": "정상 조건에서 벗어난 위험 분석",
+  "definition": "대상 공정 전문가들이 모여 공정변수와 가이드워드 조합을 통해 이탈의 원인과 영향을 분석하는 위험성 분석 기법",
+  "studyExplanation": "분석 시작점에 초점을 맞추면, HAZOP에서 확인할 점은 ‘공정에 부여한 설계 의도’이고 FMEA에서 확인할 점은 ‘구성요소·기능의 고장 형태’입니다.",
   "sourceDefinition": "대상 공정 전문가들이 모여 공정변수와 가이드워드 조합을 통해 이탈의 원인과 영향을 분석하는 위험성 분석 기법.",
   "importance": "상",
   "keywords": [

@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "혼동행렬(Confusion Matrix)",
   "english": "Confusion Matrix",
-  "definition": "실제 클래스와 예측 클래스 조합별 건수를 교차 집계한 표. 이진 분류에서는 TP·FP·FN·TN으로 판정 결과를 나타낸다.",
+  "keyPhrase": "실제와 예측의 교차표",
+  "definition": "실제 범주와 예측 범주의 조합별 표본 건수를 교차 집계하여 분류 오류의 유형과 평가 지표를 산출하는 행렬",
+  "studyExplanation": "실제로 스팸인 메일을 모델이 정상이라고 표시했다면 실제 스팸 행과 예측 정상 열의 칸에 한 건을 더합니다. 이렇게 세면 정답 수만으로는 보이지 않는 오류의 종류까지 확인할 수 있습니다.",
   "sourceDefinition": "분류 모델의 예측 결과를 실제 정답과 비교하여 TP·TN·FP·FN으로 표현하는 평가표.",
   "keywords": [
     "실제 레이블",

@@ -4,7 +4,9 @@
   "domain": "CA",
   "title": "DMA (Direct Memory Access)",
   "english": "",
-  "definition": "DMA는 CPU가 전송을 설정하면 DMA 엔진이 주변장치와 메모리 간 데이터를 옮기고 완료 또는 오류를 통지하는 방식이다.",
+  "keyPhrase": "CPU 대신 데이터 옮기기",
+  "definition": "CPU의 전송 설정 이후 전용 제어기가 주변장치와 주기억장치 간 블록 전송을 수행하고 결과를 통지하는 입출력 방식",
+  "studyExplanation": "큰 파일을 장치에서 메모리로 옮길 때 CPU가 매번 값을 하나씩 읽고 쓸 필요는 없습니다. CPU가 출발지와 목적지를 정해 주면 별도 장치가 데이터를 옮기고, 끝나면 알려 주는 동안 CPU는 다른 일을 할 수 있습니다.",
   "sourceDefinition": "CPU를 통하지 않고 주변장치와 주기억장치 사이의 데이터 전송을 담당하는 장치 또는 기술.",
   "keywords": [
     "CPU",

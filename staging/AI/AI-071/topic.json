@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "파운데이션 모델(Foundation Model)",
   "english": "Foundation Model",
-  "definition": "폭넓은 데이터로 학습되어 여러 다운스트림 과업에 적응해 활용될 수 있는 기반 모델.",
+  "keyPhrase": "여러 과제에 쓰는 기반 모델",
+  "definition": "폭넓은 데이터로 학습되어 여러 다운스트림 과업에 적응해 활용될 수 있는 기반 모델",
+  "studyExplanation": "언어를 폭넓게 배운 모델 하나에서 번역기, 요약기, 상담 도우미를 만들 수 있습니다. 여러 과제에 공통으로 필요한 능력을 먼저 배우고 필요한 용도에 맞춰 쓰는 기반입니다.",
   "sourceDefinition": "대규모 데이터를 학습하여 다양한 하위 과제에 전이·적응할 수 있는 범용 기반 모델.",
   "keywords": [
     "광범위 사전학습",

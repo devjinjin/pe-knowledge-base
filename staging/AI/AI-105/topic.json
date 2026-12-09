@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "MAS(Multi-Agent System)",
   "english": "Multi-Agent System",
-  "definition": "둘 이상의 에이전트가 역할을 나누고 메시지나 공유 상태를 통해 상호작용하며 과업을 수행하는 시스템.",
+  "keyPhrase": "여러 에이전트의 협력",
+  "definition": "둘 이상의 에이전트가 역할을 나누고 메시지나 공유 상태를 통해 상호작용하며 과업을 수행하는 시스템",
+  "studyExplanation": "여행 계획을 만들 때 한 AI는 교통편, 다른 AI는 숙소를 찾고, 각 결과를 모아 세 번째가 일정을 조정할 수 있습니다. 각 참가자가 맡은 일과 공유할 결과를 나누는 것이 핵심입니다.",
   "sourceDefinition": "여러 에이전트가 서로 상호작용하고 협력 또는 경쟁하여 복잡한 문제를 분산적으로 해결하는 시스템.",
   "keywords": [
     "역할 분담",

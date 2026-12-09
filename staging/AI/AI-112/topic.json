@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "공공 AX 전략",
   "english": "Public Sector AI Transformation Strategy",
-  "definition": "국민 수요와 공공업무의 특성에 맞춰 AI를 적용하고 공공서비스의 제공 방식과 운영 체계를 재설계하는 전략.",
+  "keyPhrase": "공공 업무의 AI 전환",
+  "definition": "국민 수요와 공공업무의 특성에 맞춰 AI를 적용하고 공공서비스의 제공 방식과 운영 체계를 재설계하는 전략",
+  "studyExplanation": "공공기관이 AI 민원 안내를 도입할 때 시민이 필요한 내용을 더 빨리 찾는지 볼 수 있습니다. 안내가 틀렸을 때 사람 담당자에게 연결되는지, 서비스를 쓰기 어려운 시민도 도움을 받을 수 있는지도 중요합니다.",
   "sourceDefinition": "공공서비스의 특성과 AI 적용 목적에 따라 기존 서비스 수행 방식을 전환하여 공공서비스 혁신을 추진하는 전략.",
   "keywords": [
     "서비스 선정",

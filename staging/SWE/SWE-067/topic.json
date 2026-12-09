@@ -5,7 +5,9 @@
   "category": "안전·위험 분석",
   "title": "FMEA(Failure Mode and Effects Analysis)",
   "english": "Failure Mode and Effects Analysis",
-  "definition": "구성요소별 고장 형태·원인·영향을 분석하여 위험을 예방하고 우선순위화하는 귀납적 기법으로, 시스템의 고장 모드를 도출하고 영향도에 따라 우선순위를 결정한다.",
+  "keyPhrase": "개별 고장과 영향 분석",
+  "definition": "구성요소별로 어떻게 고장 날 수 있는지, 그 원인과 영향은 무엇인지 살펴 대응 순서를 정하는 분석 기법",
+  "studyExplanation": "핵심 차이에 초점을 맞추면, FMEA에서 확인할 점은 ‘부품 또는 기능’이고 FTA에서 확인할 점은 ‘원치 않는 상위 사건’입니다.",
   "sourceDefinition": "구성요소별 고장 형태·원인·영향을 분석하여 위험을 예방하고 우선순위화하는 귀납적 기법으로, 시스템의 고장 모드를 도출하고 영향도에 따라 우선순위를 결정한다.",
   "importance": "상",
   "keywords": [

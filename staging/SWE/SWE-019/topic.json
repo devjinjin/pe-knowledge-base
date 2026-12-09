@@ -5,7 +5,9 @@
   "category": "SW 아키텍처",
   "title": "API 게이트웨이(API Gateway)",
   "english": "API Gateway",
-  "definition": "클라이언트가 요청한 API 서비스를 내부에서 처리 가능한 API 형태로 변환·전달하는 게이트웨이.",
+  "keyPhrase": "API 요청의 공통 입구",
+  "definition": "클라이언트가 요청한 API 서비스를 내부에서 처리 가능한 API 형태로 변환·전달하는 게이트웨이",
+  "studyExplanation": "쇼핑 앱이 상품·배송·결제 서버를 찾아가게 하는 대신, 공통 입구 한 곳으로 요청을 보낼 수 있습니다. 입구에서 로그인 여부를 확인하고 알맞은 서비스로 요청을 전달합니다.",
   "sourceDefinition": "클라이언트가 요청한 API 서비스를 내부에서 처리 가능한 API 형태로 변환·전달하는 게이트웨이.",
   "importance": "상",
   "keywords": [

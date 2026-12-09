@@ -5,7 +5,9 @@
   "category": "SW 규모·사업비",
   "title": "기능점수(Function Point)",
   "english": "Function Point",
-  "definition": "정보처리 규모와 기능의 복잡도 요인에 의거한 소프트웨어 규모 산정 방식.",
+  "keyPhrase": "사용자 기능의 규모",
+  "definition": "정보처리 규모와 기능의 복잡도 요인에 의거한 소프트웨어 규모 산정 방식",
+  "studyExplanation": "핵심 차이에 초점을 맞추면, 데이터 기능에서 확인할 점은 ‘논리 데이터 그룹’이고 트랜잭션 기능에서 확인할 점은 ‘입력·출력·조회’입니다.",
   "sourceDefinition": "정보처리 규모와 기능의 복잡도 요인에 의거한 소프트웨어 규모 산정 방식.",
   "importance": "상",
   "keywords": [

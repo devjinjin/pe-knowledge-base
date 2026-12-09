@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "정확도(Accuracy)",
   "english": "Accuracy",
-  "definition": "분류 결과 전체에서 실제와 예측 레이블이 일치한 비율.",
+  "keyPhrase": "전체 중 맞힌 비율",
+  "definition": "전체 분류 표본 중 실제 범주와 예측 범주가 일치한 표본의 비율",
+  "studyExplanation": "100개에 답해 95개를 맞혔다면 정확도는 95%입니다. 다만 드문 종류를 제대로 찾는지가 중요할 때는 맞힌 개수만으로 부족하고, 종류별로 어떤 실수를 했는지 확인합니다.",
   "sourceDefinition": "전체 데이터 중 올바르게 예측한 비율.",
   "keywords": [
     "분자",

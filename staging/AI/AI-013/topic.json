@@ -3,7 +3,9 @@
   "domain": "AI",
   "title": "VLA(Vision-Language-Action) 모델",
   "english": "Vision-Language-Action Model",
-  "definition": "시각 관측과 언어 지시를 결합해 행동 출력을 생성하는 모델",
+  "keyPhrase": "영상·지시에서 행동으로",
+  "definition": "시각 관측과 자연어 지시를 입력받아 물리 환경에서 실행할 제어 명령이나 행동 시퀀스를 생성하는 멀티모달 모델",
+  "studyExplanation": "로봇에게 ‘오른쪽의 파란 컵을 집어’라고 말하면, 모델은 카메라 화면과 지시를 함께 해석합니다. 화면에서 컵을 찾은 뒤 팔을 움직여야 할 방향이나 동작을 출력합니다.",
   "background": "같은 언어 목표라도 현재 관측이 달라지면 다른 행동을 출력한다. 실제 적용에서는 제어기와 안전 조건을 별도로 둔다.",
   "purpose": "언어 지시 기반 로봇 행동",
   "diagrams": [

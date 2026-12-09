@@ -5,7 +5,9 @@
   "category": "SW 테스트",
   "title": "위험 기반 테스트(Risk-based Testing)",
   "english": "Risk-based Testing",
-  "definition": "위험을 측정하여 우선순위가 높은 부분에 주어진 테스팅 자원을 집중해 전체 영향을 줄이기 위한 테스트 전략.",
+  "keyPhrase": "위험이 큰 부분부터 시험",
+  "definition": "위험을 측정해 우선순위가 높은 부분에 주어진 테스팅 자원을 집중해 전체 영향을 줄이기 위한 테스트 전략",
+  "studyExplanation": "핵심 차이에 초점을 맞추면, 고위험에서 확인할 점은 ‘다중 기법 적용’이고 저위험에서 확인할 점은 ‘대표 표본 확인’입니다.",
   "sourceDefinition": "위험을 측정하여 우선순위가 높은 부분에 주어진 테스팅 자원을 집중해 전체 영향을 줄이기 위한 테스트 전략.",
   "importance": "상",
   "keywords": [

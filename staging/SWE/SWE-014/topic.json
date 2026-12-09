@@ -5,7 +5,9 @@
   "category": "SW 아키텍처",
   "title": "유틸리티 트리(Utility Tree)",
   "english": "Utility Tree",
-  "definition": "품질 속성을 시나리오로 분해하고 중요도·난이도 등을 평가하는 계층적 분석 구조.",
+  "keyPhrase": "품질 요구의 우선순위 트리",
+  "definition": "품질 속성을 구체적인 품질 시나리오로 계층 분해하고 중요도와 구현 난이도에 따라 평가 우선순위를 결정하는 분석 도구",
+  "studyExplanation": "핵심 차이에 초점을 맞추면, 속성에서 확인할 점은 ‘평가 영역’이고 시나리오에서 확인할 점은 ‘측정 사례’입니다.",
   "sourceDefinition": "품질 속성을 시나리오로 분해하고 중요도·난이도 등을 평가하는 계층적 분석 구조.",
   "importance": "상",
   "keywords": [

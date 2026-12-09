@@ -3,7 +3,9 @@
   "domain": "AI",
   "title": "거리 공식(Distance Formula)",
   "english": "Distance Formula",
-  "definition": "두 표본의 좌표 차이를 선택한 거리 척도로 집계해 근접성을 판단하는 방법.",
+  "keyPhrase": "두 점 사이의 간격",
+  "definition": "두 표본의 좌표 차이를 선택한 거리 척도로 집계해 근접성을 판단하는 방법",
+  "studyExplanation": "오른쪽으로 3칸, 위로 4칸 떨어진 곳을 생각해 보세요. 직선으로 가면 5칸이고, 바둑판처럼 가로와 세로 길만 따라가면 3+4=7칸입니다. 목적에 따라 어느 거리를 쓸지 정합니다.",
   "background": "거리 척도에 따라 같은 데이터에서도 가까운 이웃의 순서가 달라질 수 있다.",
   "purpose": "데이터 간 근접도 판단",
   "diagrams": [

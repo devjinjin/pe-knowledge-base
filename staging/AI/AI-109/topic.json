@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "UCP(Universal Commerce Protocol)",
   "english": "Universal Commerce Protocol",
-  "definition": "에이전트·플랫폼과 판매자가 상품 탐색부터 장바구니·체크아웃·주문 관리까지 상거래 기능을 연결하는 공개 규약.",
+  "keyPhrase": "에이전트 상거래 연결",
+  "definition": "에이전트·플랫폼과 판매자가 상품 탐색부터 장바구니·체크아웃·주문 관리까지 상거래 기능을 연결하는 공개 규약",
+  "studyExplanation": "AI 쇼핑 도우미가 다른 판매자의 상품, 재고, 배송 옵션을 알아보고 주문까지 연결하려면 공통된 방식이 필요합니다. UCP는 구매 과정 전반에서 서로 어떤 정보를 주고받을지 정하는 방식입니다.",
   "sourceDefinition": "AI 에이전트의 상품 탐색부터 주문까지 지원하는 개방형 상거래 프로토콜.",
   "keywords": [
     "기능 확인",

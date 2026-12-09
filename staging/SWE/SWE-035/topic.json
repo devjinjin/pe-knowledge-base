@@ -5,7 +5,9 @@
   "category": "SW 개발방법론",
   "title": "TDD(Test Driven Development)",
   "english": "Test Driven Development",
-  "definition": "테스트 케이스를 먼저 개발하고 이를 통과하는 실제 코드를 나중에 개발하는 애자일 방법.",
+  "keyPhrase": "테스트부터 작성하는 개발",
+  "definition": "요구 동작을 검증하는 테스트를 우선 작성한 뒤 통과하는 최소 구현과 리팩토링을 반복하는 개발 방법",
+  "studyExplanation": "가격과 개수를 받아 합계를 계산하는 기능이라면, 먼저 단가 500원에 3개의 합계가 1,500원이어야 한다는 테스트를 적습니다. 그 테스트를 통과할 코드를 만들고 동작을 유지하면서 정리합니다.",
   "sourceDefinition": "테스트 케이스를 먼저 개발하고 이를 통과하는 실제 코드를 나중에 개발하는 애자일 방법.",
   "importance": "상",
   "keywords": [

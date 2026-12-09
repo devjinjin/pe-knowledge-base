@@ -5,7 +5,9 @@
   "category": "SW 테스트",
   "title": "리그레션 테스트(Regression Testing)",
   "english": "Regression Testing",
-  "definition": "프로그램 수정·확장 후 변경 부분만 테스트하는 것이 아니라 기존 기능도 같이 테스트하여 오류를 검증하는 테스트.",
+  "keyPhrase": "변경 후 기존 기능 재검사",
+  "definition": "소프트웨어 변경 후 기존 기능이나 연관 기능에 의도하지 않은 결함이 발생했는지 확인하는 테스트",
+  "studyExplanation": "배송비 오류를 고친 뒤 그 오류가 해결됐는지를 다시 시험합니다. 여기에 쿠폰 적용이나 반품처럼 배송비 변경의 영향을 받을 수 있는 다른 기능도 다시 시험하는 부분이 리그레션 테스트입니다.",
   "sourceDefinition": "프로그램 수정·확장 후 변경 부분만 테스트하는 것이 아니라 기존 기능도 같이 테스트하여 오류를 검증하는 테스트.",
   "importance": "상",
   "keywords": [

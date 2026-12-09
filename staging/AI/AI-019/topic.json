@@ -3,7 +3,9 @@
   "domain": "AI",
   "title": "활성화 함수",
   "english": "Activation Function",
-  "definition": "뉴런의 가중합을 변환해 출력값을 결정하는 함수",
+  "keyPhrase": "뉴런 출력 결정",
+  "definition": "인공 뉴런의 가중합에 적용해 출력값을 결정하고 신경망에 비선형 표현력을 부여하는 함수",
+  "studyExplanation": "가중치를 곱하고 더한 값이 −2라고 합시다. ReLU 함수를 적용하면 이 값은 0이 되고, 입력값이 3이라면 그대로 3이 다음 단계로 전달됩니다.",
   "background": "보완 학습: 모든 활성화 함수가 비선형인 것은 아니며 출력층은 선형도 가능",
   "purpose": "비선형 표현 학습",
   "diagrams": [

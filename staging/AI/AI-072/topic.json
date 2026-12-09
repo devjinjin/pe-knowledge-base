@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "클래스 불균형(Class Imbalance)",
   "english": "Class Imbalance",
-  "definition": "클래스별 표본 빈도가 크게 달라 학습과 평가가 다수 클래스에 치우칠 수 있는 상태.",
+  "keyPhrase": "범주별 표본 수 격차",
+  "definition": "클래스별 표본 빈도가 크게 달라 학습과 평가가 다수 클래스에 치우칠 수 있는 상태",
+  "studyExplanation": "정상 물건이 990개, 불량이 10개일 때 전부 정상이라고만 답해도 99%를 맞힙니다. 그런데 불량은 하나도 찾지 못했으므로, 드문 범주도 성능을 따로 확인해야 합니다.",
   "sourceDefinition": "분류 데이터에서 특정 클래스의 표본 수가 다른 클래스보다 과도하게 많거나 적은 데이터 상태.",
   "keywords": [
     "분포 진단",

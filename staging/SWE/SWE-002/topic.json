@@ -5,7 +5,9 @@
   "category": "SW 개발방법론",
   "title": "AI DLC(AI Driven SDLC)",
   "english": "AI Driven SDLC",
-  "definition": "AI가 요구 분석·구현·운영 활동을 제안하거나 수행하고 사람이 판단과 검증을 맡는 AI 중심 개발 생명주기.",
+  "keyPhrase": "AI를 포함한 개발 전 과정",
+  "definition": "AI가 요구 분석·구현·운영 활동을 제안하거나 수행하고 사람이 판단과 검증을 맡는 AI 중심 개발 생명주기",
+  "studyExplanation": "AI가 회의록에서 요구를 뽑고 코드를 제안하고 시험 초안을 만드는 동안, 사람은 요구가 맞는지와 변경을 승인할지 판단합니다. 이렇게 시작부터 운영까지 AI와 사람이 어떤 역할을 맡는지 정합니다.",
   "sourceDefinition": "소프트웨어 개발 생명주기를 AI 에이전트 중심 협업 프로세스로 재작성한 방법으로, AI가 주도하고 사람이 검증하는 방법론.",
   "importance": "상",
   "keywords": [

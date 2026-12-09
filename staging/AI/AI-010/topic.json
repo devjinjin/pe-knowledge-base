@@ -3,7 +3,9 @@
   "domain": "AI",
   "title": "버티컬 AI",
   "english": "Vertical AI",
+  "keyPhrase": "산업 맞춤 AI",
   "definition": "특정 산업의 데이터·지식·업무 요구에 특화된 AI",
+  "studyExplanation": "일반 AI에게 공장 설비의 이상 기록을 보여 주면 상황을 파악하기 어려울 수 있습니다. 제조에 맞춘 AI는 설비 이름, 정비 이력과 작업 절차를 함께 참고해 현장에서 쓸 수 있는 답을 내도록 설계합니다.",
   "background": "전문 용어를 아는 것과 산업 현장에서 올바른 결정을 돕는 것은 다르므로 업무 기준에 따라 결과를 검토한다.",
   "purpose": "산업 전문 문제 해결",
   "diagrams": [

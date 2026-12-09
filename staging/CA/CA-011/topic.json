@@ -4,7 +4,9 @@
   "domain": "CA",
   "title": "MESI 프로토콜",
   "english": "",
-  "definition": "MESI는 각 캐시 라인을 Modified, Exclusive, Shared, Invalid 상태로 추적하고 로컬 접근과 다른 코어의 요청에 따라 전이시킨다.",
+  "keyPhrase": "캐시 복사본의 네 상태",
+  "definition": "캐시의 각 줄을 수정·독점·공유·무효 상태로 구분해 여러 코어가 공유하는 값의 일관성을 유지하는 규약",
+  "studyExplanation": "수정 책임과 복제본의 공유 여부를 라인마다 추적한다. 클린 복제본에 초점을 맞추면, Exclusive에서 확인할 점은 ‘이 캐시만 보유’이고 Shared에서 확인할 점은 ‘다른 캐시도 보유할 수 있음’입니다.",
   "sourceDefinition": "캐시 일관성을 유지하기 위해 별도의 상태 플래그를 할당한 뒤, 플래그 상태를 확인하여 데이터의 유효성을 판단하는 프로토콜.",
   "keywords": [
     "I · Invalid",

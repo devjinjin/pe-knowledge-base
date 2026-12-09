@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "자연어 처리(NLP)",
   "english": "Natural Language Processing",
-  "definition": "사람이 사용하는 언어를 컴퓨터로 분석하고 생성하는 기술 분야.",
+  "keyPhrase": "사람의 언어를 처리",
+  "definition": "사람이 사용하는 언어를 컴퓨터로 분석하고 생성하는 기술 분야",
+  "studyExplanation": "‘배송이 언제 오나요?’를 읽고 배송 문의로 분류하거나 다른 언어로 번역하는 작업입니다. 같은 문장을 받아도 분류는 문의의 종류를, 번역은 목적 언어의 문장을 내놓습니다.",
   "sourceDefinition": "인간의 언어를 기계가 분석하고 이해·생성할 수 있는 형태로 처리하는 인공지능 기술.",
   "keywords": [
     "입력 준비",

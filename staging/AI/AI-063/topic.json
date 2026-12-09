@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "TTC(Test-Time Compute)",
   "english": "Test-Time Compute",
-  "definition": "모델이 답을 내는 시점에 생성·탐색·검증 등에 사용하는 연산량. 추가 예산은 후보를 더 만들거나 검증하는 데 사용할 수 있다.",
+  "keyPhrase": "답변 시점에 추가 계산",
+  "definition": "모델이 답을 내는 시점에 생성·탐색·검증 등에 사용하는 연산량",
+  "studyExplanation": "한 번 떠오른 답을 바로 내는 경우와 답 후보를 다섯 개 만들어 점검한 뒤 고르는 경우를 비교해 보세요. 모델이 답변할 때 사용한 계산의 양이 TTC입니다.",
   "sourceDefinition": "추론 시 추가적인 계산·탐색·검증·반복 등을 수행하여 응답 품질을 개선하는 접근 방식.",
   "keywords": [
     "예산",

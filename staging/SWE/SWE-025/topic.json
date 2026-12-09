@@ -5,7 +5,9 @@
   "category": "디자인 패턴·모델링",
   "title": "디자인 패턴(Design Pattern)",
   "english": "Design Pattern",
-  "definition": "소프트웨어 개발 문제 해결 사례를 분류하고 문제 유형별 가장 적합한 설계를 일반화한 패턴.",
+  "keyPhrase": "반복 설계 문제의 해법",
+  "definition": "소프트웨어 개발 문제 해결 사례를 분류하고 문제 유형별 가장 적합한 설계를 일반화한 패턴",
+  "studyExplanation": "핵심 차이에 초점을 맞추면, 생성 패턴에서 확인할 점은 ‘객체 생성’이고 행위 패턴에서 확인할 점은 ‘객체 간 책임’입니다.",
   "sourceDefinition": "소프트웨어 개발 문제 해결 사례를 분류하고 문제 유형별 가장 적합한 설계를 일반화한 패턴.",
   "importance": "상",
   "keywords": [

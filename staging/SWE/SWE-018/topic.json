@@ -5,7 +5,9 @@
   "category": "SW 아키텍처",
   "title": "MSA(Microservice Architecture)",
   "english": "Microservice Architecture",
-  "definition": "업무 기능을 독립 배포 가능한 서비스로 분리하고 API·메시지로 연계하는 아키텍처.",
+  "keyPhrase": "독립 배포 가능한 서비스",
+  "definition": "업무 기능을 독립적으로 개발·배포할 수 있는 서비스로 분리하고 경량 통신으로 협력시키는 소프트웨어 아키텍처",
+  "studyExplanation": "쇼핑몰에서 결제와 상품 조회를 별도 서비스로 만들면 결제 기능을 고칠 때 상품 조회까지 함께 배포할 필요가 줄어듭니다. 서비스 사이에서 주문 상태를 맞추고 장애를 처리하는 일은 따로 필요합니다.",
   "sourceDefinition": "업무 기능을 독립 배포 가능한 서비스로 분리하고 API·메시지로 연계하는 아키텍처.",
   "importance": "상",
   "keywords": [

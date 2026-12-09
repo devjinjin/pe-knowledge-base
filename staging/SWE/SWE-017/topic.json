@@ -5,7 +5,9 @@
   "category": "SW 아키텍처",
   "title": "MVVM(Model-View-ViewModel)",
   "english": "Model-View-ViewModel",
-  "definition": "모델·뷰·뷰모델로 기능을 분리하고 데이터 바인딩을 통해 뷰와 뷰모델 간의 통신을 자동화하는 패턴.",
+  "keyPhrase": "화면과 화면 상태 분리",
+  "definition": "모델·뷰·뷰모델로 기능을 분리하고 데이터 바인딩을 통해 뷰와 뷰모델 간의 통신을 자동화하는 패턴",
+  "studyExplanation": "쇼핑 화면에서 검색어를 입력하면 검색 결과 목록이나 ‘불러오는 중’ 표시가 바뀝니다. 화면은 어떤 내용을 보여 줄지에 집중하고, 화면에 필요한 상태와 동작은 뷰모델이 관리합니다.",
   "sourceDefinition": "모델·뷰·뷰모델로 기능을 분리하고 데이터 바인딩을 통해 뷰와 뷰모델 간의 통신을 자동화하는 패턴.",
   "importance": "상",
   "keywords": [

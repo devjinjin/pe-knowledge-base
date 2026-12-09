@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "정밀도(Precision)",
   "english": "Precision",
-  "definition": "양성으로 예측한 표본 중 실제 양성인 표본의 비율.",
+  "keyPhrase": "양성 예측 중 실제 양성",
+  "definition": "양성으로 예측한 표본 중 실제 양성 표본이 차지하는 비율",
+  "studyExplanation": "스팸이라고 표시한 메일 10개 중 8개가 실제 스팸이라면 정밀도는 80%입니다. 기준이 되는 수는 모델이 스팸이라고 표시한 10개입니다.",
   "sourceDefinition": "모델이 정답이라고 예측한 결과 중 실제 정답인 비율.",
   "keywords": [
     "분자",

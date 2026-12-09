@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "AI BOM(AI Bill of Materials)",
   "english": "AI Bill of Materials",
-  "definition": "AI 시스템 또는 모델의 구성요소와 데이터·모델의 출처, 버전, 의존 관계 등을 릴리스 단위로 기록하는 구성 명세.",
+  "keyPhrase": "AI 구성요소 목록",
+  "definition": "AI 시스템 또는 모델의 구성요소와 데이터·모델의 출처, 버전, 의존 관계 등을 릴리스 단위로 기록하는 구성 명세",
+  "studyExplanation": "AI 서비스 하나에 챗봇 모델, 문서 검색 모델, 학습 자료가 들어 있다면 각각의 출처와 버전을 표로 남깁니다. 문제가 생겼을 때 어떤 구성품이 어느 서비스에 들어갔는지 찾기 쉬워집니다.",
   "sourceDefinition": "AI 시스템을 구성하는 데이터·모델·소프트웨어 라이브러리·인프라 등 구성요소를 체계적으로 목록화하는 관리 문서.",
   "keywords": [
     "범위 식별",

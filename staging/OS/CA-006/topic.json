@@ -4,7 +4,9 @@
   "domain": "OS",
   "title": "MMU (Memory Management Unit)",
   "english": "Memory Management Unit",
-  "definition": "CPU가 낸 가상주소를 물리주소로 변환하고 메모리 접근 권한을 검사하는 하드웨어 장치.",
+  "keyPhrase": "가상주소 변환과 접근 검사",
+  "definition": "CPU가 생성한 가상주소를 물리주소로 변환하고 메모리 접근 권한과 매핑의 유효성을 검증하는 하드웨어 장치",
+  "studyExplanation": "프로그램마다 ‘100번지’를 사용하는 것처럼 보이더라도 실제로는 서로 다른 메모리 위치가 배정될 수 있습니다. MMU는 이 주소를 바꾸고 다른 프로그램의 공간에 접근할 권한이 있는지도 확인합니다.",
   "sourceDefinition": "CPU가 생성한 가상주소를 페이지 테이블을 이용하여 물리주소로 변환하고, 메모리 접근 권한을 검사하는 장치.",
   "keywords": [
     "주소 분해",

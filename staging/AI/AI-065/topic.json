@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "MLPerf",
   "english": "MLPerf",
-  "definition": "MLCommons가 제시하는 워크로드와 품질·실행 규칙에 따라 머신러닝 시스템 성능을 측정·비교하는 벤치마크 모음.",
+  "keyPhrase": "AI 성능 공통 측정",
+  "definition": "MLCommons가 제시하는 워크로드와 품질·실행 규칙에 따라 머신러닝 시스템 성능을 측정·비교하는 벤치마크 모음",
+  "studyExplanation": "두 컴퓨터로 AI 모델 속도를 비교하려면 같은 문제를 풀고 같은 품질 기준을 통과시켜야 공정합니다. MLPerf는 이런 과제와 측정 조건을 맞춰 훈련 속도나 추론 성능을 비교하게 합니다.",
   "sourceDefinition": "AI 하드웨어와 소프트웨어의 학습 및 추론 성능을 다양한 조건에서 평가하는 벤치마크.",
   "keywords": [
     "규칙",

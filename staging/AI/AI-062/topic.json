@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "MoE(Mixture of Experts)",
   "english": "Mixture of Experts",
-  "definition": "입력에 따라 라우터가 전문가를 선택하고, 선택된 전문가의 출력을 조합하는 모델 구조. 희소 MoE는 일부 전문가만 활성화한다.",
+  "keyPhrase": "입력별 일부 전문가 사용",
+  "definition": "입력에 따라 라우터가 전문가를 선택하고, 선택된 전문가의 출력을 조합하는 모델 구조",
+  "studyExplanation": "고객센터에서 환불 문의는 환불 담당에게, 배송 문의는 배송 담당에게 보내는 상황과 비슷합니다. 모델 안에서도 입력을 보고 관련된 일부 계산 부품을 골라 쓰고 그 결과를 합칠 수 있습니다.",
   "sourceDefinition": "여러 전문가 모델 중 입력에 적합한 일부 모델을 선택해 연산을 수행하는 모델 아키텍처.",
   "keywords": [
     "입력 표현",

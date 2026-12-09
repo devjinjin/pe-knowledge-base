@@ -4,7 +4,9 @@
   "domain": "AI",
   "title": "ACP(Agentic Commerce Protocol)",
   "english": "Agentic Commerce Protocol",
-  "definition": "구매자와 AI 에이전트, 판매자가 체크아웃 상태와 구매자 선택 및 결제에 필요한 정보를 교환해 구매를 완료하는 공개 규약.",
+  "keyPhrase": "에이전트 결제 연동",
+  "definition": "구매자와 AI 에이전트, 판매자가 체크아웃 상태와 구매자 선택 및 결제에 필요한 정보를 교환하여 구매를 완료하는 공개 규약",
+  "studyExplanation": "AI 쇼핑 도우미가 장바구니를 넘긴 뒤 판매자가 배송비와 재고를 확인하고, 구매자가 승인한 조건으로 결제를 이어가는 상황입니다. ACP는 이 과정에서 상태와 선택 내용을 교환하는 데 쓰입니다.",
   "sourceDefinition": "AI 에이전트의 안전한 결제와 거래를 지원하는 개방형 결제 프로토콜.",
   "keywords": [
     "세션 생성",

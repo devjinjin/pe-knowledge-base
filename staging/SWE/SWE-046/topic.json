@@ -5,7 +5,9 @@
   "category": "SW 테스트",
   "title": "블랙박스 테스트(Black-box Testing)",
   "english": "Black-box Testing",
-  "definition": "내부 구현 고려 없이 요구사항과 입출력 관계를 검증하는 테스트 기법.",
+  "keyPhrase": "입출력과 명세로 시험",
+  "definition": "내부 구현 고려 없이 요구사항과 입출력 관계를 검증하는 테스트 기법",
+  "studyExplanation": "계산기의 내부 코드는 모르는 상태에서 2+3을 눌러 5가 나오는지 봅니다. 어떤 입력에 어떤 결과가 나와야 하는지는 명세에서 정합니다.",
   "sourceDefinition": "내부 구현 고려 없이 요구사항과 입출력 관계를 검증하는 테스트 기법.",
   "importance": "상",
   "keywords": [

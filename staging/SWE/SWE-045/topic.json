@@ -5,7 +5,9 @@
   "category": "SW 테스트",
   "title": "리뷰(Review)",
   "english": "Review",
-  "definition": "요구사항·설계·코드 등 산출물을 실행 없이 검토하여 결함을 발견하는 정적 시험 기법.",
+  "keyPhrase": "산출물 공동 검토",
+  "definition": "요구사항·설계·코드 등 산출물을 실행 없이 검토하여 결함을 발견하는 정적 시험 기법",
+  "studyExplanation": "핵심 차이에 초점을 맞추면, 정적 리뷰에서 확인할 점은 ‘실행 없이 검토’이고 동적 테스트에서 확인할 점은 ‘실행 결과 관측’입니다.",
   "sourceDefinition": "요구사항·설계·코드 등 산출물을 실행 없이 검토하여 결함을 발견하는 정적 시험 기법.",
   "importance": "상",
   "keywords": [
