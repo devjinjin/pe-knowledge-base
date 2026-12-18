@@ -6,10 +6,10 @@
   "title": "위험 기반 테스트(Risk-based Testing)",
   "english": "Risk-based Testing",
   "keyPhrase": "위험이 큰 부분부터 시험",
-  "definition": "위험을 측정해 우선순위가 높은 부분에 주어진 테스팅 자원을 집중해 전체 영향을 줄이기 위한 테스트 전략",
+  "definition": "테스트 자원이 한정된 환경에서, 위험도 높은 부분을 집중 테스트하여 효과성을 극대화한 테스트 기법",
   "studyExplanation": "핵심 차이에 초점을 맞추면, 고위험에서 확인할 점은 ‘다중 기법 적용’이고 저위험에서 확인할 점은 ‘대표 표본 확인’입니다.",
   "sourceDefinition": "위험을 측정하여 우선순위가 높은 부분에 주어진 테스팅 자원을 집중해 전체 영향을 줄이기 위한 테스트 전략.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "SW 테스트",
     "고위험",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-052 / Scan_20261121_225734.pdf 10페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "소공!310",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!586",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -97,5 +107,6 @@
     "배정",
     "재평가"
   ],
-  "diagramType": "matrix"
+  "diagramType": "matrix",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 소공!310\n\n```text\n테스트 자원이 한정된 환경에서, 위험도 높은 부분을 집중 테스트하여 효과성을 극대화한 테스트 기법\n\n[절차 및 산출물]\n1) 위험식별(Risk item) 2) 위험분석(PI 메트릭(Metric)) 3) 위험 대응 계획(위험 대응 목록)\n4) 테스트 계획(마스터 테스트 계획서) 5) 분석/모니터링(위험 관리 대장)\n[대응전략] [ISFS]\nITA(Intensive Test Area): 테스트 필요\nSTA(Severe Test Area) : 반드시 테스트\nFTA(Fundamental Test Area): 테스트 생략 가능\nSTTA(Strong Test Area): 테스트 필요\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!586\n\n[절차 및 산출물] [식분대계모]\n1) 위험식별(Risk item) 2) 위험분석(PI 메트릭(Metric)) 3) 위험 대응 계획(위험 대응 목록)\n4) 테스트 계획(마스터 테스트 계획서) 5) 분석/모니터링(위험 관리 대장)\n[대응전략] [스타이프]\nSTA(Severe Test Area) : 반드시 테스트\nSTTA(Strong Test Area): 테스트 필요\nITA(Intensive Test Area): 테스트 필요\nFTA(Fundamental Test Area): 테스트 생략 가능\n[테스트 수행 전략]\n1) 업무중심: STA → STTA → ITA → FTA\n2) 사용자 중심: STA → ITA → STTA → FTA"
 }

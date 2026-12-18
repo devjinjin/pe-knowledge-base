@@ -5,7 +5,7 @@
   "title": "암호화",
   "english": "Encryption",
   "keyPhrase": "키로 내용을 읽기 어렵게",
-  "definition": "암호 알고리즘과 키를 이용하여 평문을 암호문으로 변환해 비인가 열람으로부터 정보의 기밀성을 보호하는 기술",
+  "definition": "메시지의 내용이 불명확하도록 평문(Plain text)을 재구성하여 암호화된 문장(Cipher text)으로 만드는 과정",
   "studyExplanation": "문서가 저장된 장치나 파일을 다른 사람이 가져가더라도, 알맞은 키가 없으면 내용을 읽기 어렵게 처리할 수 있습니다. 따라서 보호할 문서와 그 문서를 여는 키가 모두 같은 곳에서 노출되지 않도록 관리합니다.",
   "sourceDefinition": "키를 사용해 평문을 암호문으로 변환하여 인가되지 않은 열람을 어렵게 하는 기술.",
   "background": "보호할 자료와 키",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "암호화",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!4",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!314",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!4\n\n```text\n메시지의 내용이 불명확하도록 평문(Plain text)을 재구성하여 암호화된 문장(Cipher text)으로 만드는 과정\n\n[목표] [기무가부인] 기밀성, 무결성, 가용성, 부인방지, 인증\n[원리] [대블치확압혼확]\n대체(Substitution),블록화(Blocking), 치환(Transposition),확산(Diffusion), 압축(Compaction),\n혼돈(confusion), 확장(Expansion)\n[분류] [양단] [대블스 비타소이]  [해DA]\n[양단] 양방향, 단방향\n양 : [대블스 비타소이] 대칭키, 블럭, 스트림 / 비대칭키, 타원곡선, 소인수분해, 이산대수\n단 : [해DA] 해시, MDC, MAC\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!314\n\n[목표] [기무가부인] 기밀성, 무결성, 가용성, 부인방지, 인증\n[원리] [대블치확압혼확]\n대체(Substitution),블록화(Blocking), 치환(Transposition),확산(Diffusion), 압축(Compaction),\n혼돈(confusion), 확장(Expansion)\n[분류] [양단] [대블스 비타소이]  [해DA]\n[양단] 양방향, 단방향\n1. 양방향 : [대블스 비타소이] \n1) 대칭키: 블럭, 스트림\n2) 비대칭키: 타원곡선, 소인수분해, 이산대수\n2. 단방향 : [해DA] 해시, MDC, MAC",
+  "importance": "중"
 }

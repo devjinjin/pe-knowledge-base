@@ -5,7 +5,7 @@
   "title": "TF-IDF",
   "english": "Term Frequency–Inverse Document Frequency",
   "keyPhrase": "드물지만 문서에 중요한 단어",
-  "definition": "문서 내 단어 빈도와 코퍼스의 역문서 빈도를 결합하여 문서별 단어 중요도를 산출하는 가중치 산정 기법",
+  "definition": "정보검색과 텍스트 마이닝에서 이용하는 가중치로, 여러 문서로 이루어진 문서군이 있을 때 어떤 단어가 특정 문서 내에서 얼마나 중요한 것인지를 나타내는 통계적 수치",
   "studyExplanation": "‘그리고’처럼 거의 모든 문서에 나오는 말은 어떤 문서의 주제를 알려 주기 어렵습니다. 반대로 한 문서에 ‘태양광’이 여러 번 나오고 다른 문서에는 드물다면 그 문서를 특징짓는 단어일 가능성이 큽니다.",
   "sourceDefinition": "문서 안의 단어 빈도와 말뭉치에서의 희소성을 곱해 단어의 문서별 중요도를 가중하는 방법.",
   "background": "기본식 idf=ln(N/df)를 쓰면 총 10개 문서 중 2개에 등장한 단어의 idf는 ln 5다. 한 문서에서 3번 나오면 가중치는 3 ln 5다. 라이브러리는 평활화나 상수항으로 식을 바꿀 수 있다.",
@@ -104,6 +104,11 @@
       "title": "scikit-learn - Feature extraction",
       "url": "https://scikit-learn.org/stable/modules/feature_extraction.html",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!436",
+      "type": "workbook"
     }
   ],
   "relatedSourceIds": [],
@@ -112,5 +117,7 @@
     "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!436\n\n[절차] [D단불영계] DTM 작성 -> 단어빈도(TF) 계산 -> 불용어 처리 -> 영문서빈도 (IDF) 산출 -> TF-IDF 계산\n[구성] TF(한 문서내 빈도수), DF(전체 문서내 빈도수), IDF(DF의 역수)\n[산출방식]\n1) TF : 불린(Boolean) 빈도, 로그 스케일 빈도, 증가 빈도  /   2) DF : 단어 등장 빈도 계산\n3) IDF : DF 값의 역수 계산   /   4) TF-IDF : TF 값 x IDF 값"
 }

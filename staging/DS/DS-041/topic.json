@@ -5,7 +5,7 @@
   "title": "라이트닝 네트워크",
   "english": "Lightning Network",
   "keyPhrase": "결제 채널로 체인 밖 거래",
-  "definition": "비트코인 위에서 결제 채널의 잔액 상태를 장부 밖에서 갱신하고 필요한 경우 기본 장부에 정산하는 네트워크",
+  "definition": "비트코인의 속도문제 해결 위해 개별 거래를 별도의 채널(off-chain)에서 처리하고 결과 값만 블록체인에 기록하는 결재 프로토콜(on-chain)",
   "studyExplanation": "상점 결제는 열린 채널을 경유해 처리하고 채널을 닫을 때 잔액을 기본 장부에 반영한다. 핵심 차이에 초점을 맞추면, 온체인에서 확인할 점은 ‘거래를 기본 장부에 포함’이고 채널에서 확인할 점은 ‘상태 갱신을 오프체인 처리’입니다.",
   "sourceDefinition": "비트코인 위에서 결제 채널의 잔액 상태를 장부 밖에서 갱신하고 필요한 경우 기본 장부에 정산하는 네트워크다.",
   "background": "기본 장부에 자금 예치",
@@ -68,13 +68,7 @@
   "limitations": [
     "유동성·경로 가용성과 분쟁 감시, 온체인 혼잡을 고려한다."
   ],
-  "mnemonic": "채갱라종",
-  "mnemonicDetail": [
-    "채널",
-    "갱신",
-    "라우팅",
-    "종료"
-  ],
+  "mnemonic": "온오지펀컴",
   "drawingSteps": [
     "채널 ? 갱신",
     "갱신 ? 라우팅",
@@ -92,6 +86,16 @@
       "url": "https://github.com/lightning/bolts",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!346",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!157",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 1,
-  "requestOrder": 41
+  "requestOrder": 41,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!346\n\n```text\n[라이트닝 네트워크 정의] 처리속도 해결위해 개별거래를 오프체인에서 처리 후 결과만 블록체인에 기록하는 프로토콜\n[특징] \n-거래수수료 절감, 빠른 처리 속도, 높은 확장성\n[프로세스]\n-On-Chain>Off-Chain>On-Chain\n[구성] [온오지펀컴]\n-체인: 온체인, 오프체인, 지불채널\n-트랜잭션\n  >Funding Transaction: 거래내역\n  >Commitment(약속) Transaction: 블록체인이 기록되지 않는 거래\n[문제] Off-Chain 거래기록 조작\n[해결] 타임스탬프 사용, 모니터링 제도 도입\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!157\n\n[특징] 거래수수료 절감, 빠른 처리 속도, 높은 확장성\n[프로세스] [개오해종] ① 채널 개설(Opening a Channel) -> ② 오프체인 거래 수행(Off-Chain Transactions) -> ③ HTLC(Hash Time Locked Contract) 사용 -> ④ 채널 종료(Closing a Channel)\n[구성] [체트]\n1) 체인 : [온프지] 온체인, 오프체인, 지불채널\n2) 트랜잭션 : [펀컴] Funding Transaction, Commitment Transaction\n[문제] Off-Chain 거래기록 조작\n[해결] 타임스탬프 사용, 모니터링 제도 도입",
+  "importance": "하"
 }

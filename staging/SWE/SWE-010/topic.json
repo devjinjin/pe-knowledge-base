@@ -6,10 +6,10 @@
   "title": "ISO/IEC/IEEE 42010:2022",
   "english": "",
   "keyPhrase": "관점에 따른 구조 설명",
-  "definition": "아키텍처의 관심사·관점·뷰 등 아키텍처 기술서의 구성과 표현 요구사항을 규정한 국제표준",
+  "definition": "SW 집약적 시스템의 아키텍처에서 표현해야 하는 내용 및 이들간 관계를 제공하는 아키텍처 명세 위한 표준 메타 모델",
   "studyExplanation": "핵심 차이에 초점을 맞추면, 관점에서 확인할 점은 ‘규약’이고 뷰에서 확인할 점은 ‘표현 결과’입니다.",
   "sourceDefinition": "아키텍처의 관심사·관점·뷰 등 아키텍처 기술서의 구성과 표현 요구사항을 규정한 국제표준.",
-  "importance": "상",
+  "importance": "하",
   "keywords": [
     "SW 아키텍처",
     "관점",
@@ -73,6 +73,11 @@
       "title": "ISO/IEC/IEEE 42010:2022",
       "url": "https://www.iso.org/standard/74393.html",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!545",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -101,5 +106,6 @@
     "관점",
     "뷰"
   ],
-  "diagramType": "process"
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!545\n\n[IEEE1471] [MESSA + CVVAR + LM]\n - Mission(임무) / Environment(환경) / System(시스템) / Stakeholder(이해관계자) / Architecture \n - Concerns(관심) / View(견해) / Viewpoint(관점) / Architectural description(아키텍처 기술서) / Rationale(결정 근거)\n - Library viewpoint(조직내표준) / Model\n[IEEE42010:2022] [환 대아 관이설근대방 관점뷰측 모구범]\n1) 환경(Environment)\n2) 대상(Entity of Interest), 아키텍처(Architecture)\n3) 이해관계자 관점(Stakeholder Perspective), 이해관계자(Stakeholder), 설명(Architecture Description), 근거(Architecture Rationale), 대응(Correspondence), 대응방법(Correspondence Method)\n4) 관심(Concern)\n5) 관점(Architecture Viewpoint), 뷰(Architecture View), 측면(Architecture Aspect)\n6) 모델종류(Model Kind), 구성요소(View Component), 범례(Legend)\n[IEEE42010:2011] [SA SAR 3C 2V 2M}\n- System-of-interest, Architecture  /  - Stakeholder, Architecture Description, Architecture Rationale\n- Concern, Correspondence Rule, Correspondence  / - Architecture Viewpoint, Architecture View\n- Model Kind, Architecture Model"
 }

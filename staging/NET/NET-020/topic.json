@@ -68,13 +68,7 @@
   "limitations": [
     "FEC의 정정 능력과 ARQ의 왕복 지연을 기준으로 혼합 오류 제어를 설계한다."
   ],
-  "mnemonic": "송FB전",
-  "mnemonicDetail": [
-    "송신",
-    "FEC",
-    "BEC",
-    "전달"
-  ],
+  "mnemonic": "블비 해리컨터 / 오정 / 패블C첵 / SGSAH (쓱-싹)",
   "drawingSteps": [
     "송신 ? FEC",
     "송신 ? BEC",
@@ -87,6 +81,11 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "FEC / BEC (Forward / Backward Error Correction)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!485",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +96,6 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 20
+  "requestOrder": 20,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!485\n\n```text\n[FEC 주요 기법] [블비 해리컨터]\n데이터 송신시 잉여비트를 추가하여 수신측에서 오류검출, 복원기법\n1) 블록 \n- 해밍코드 : 필요한 수 만큼의 패리티 비트 설정, 2^p > m+p+1\n m 데이터비트수, p 패리티비트수, 2^(n-1)\n SSD의 ECC, 데이터 센터, 디지털저작권, 양자암호화\n- RS(Read Solomon) CODE : 비 2진 순환부호, 랜덤오류와 연집오류 (Burst Error) 정정\n2) 비블록\n- 컨볼루션코드: 길쌈부호, 이전 전송 부호를 재사용, 메모리를 갖는 존재\n- 터보코드 : 길쌈 부호를 랜덤 병렬 연접한 부호, 이해 어려움\n[BEC 오류 검출과 정정 기법]\n수신측 데이터 오류 발생시, 송신측에 재전송 요청하여 오류복원 기법\n1) 오류 검출 기법 [패블C첵]\n- 패리티검사 : 프레임 맨뒤에 1개 패리티비트 추가\n- 블록합(Block Sum) : 이차원 패리티 검사, 가로와 세로로 두 번 검사\n- 순환증복검사 : CRC 코드 XOR 계산, 이진 나눗셈 기반 (burst error), 데이터워드, 코드워드\n- Checksum : 보수화, 16비트 워드 단위, 단순한 방식\n2) 오류 정정(ARQ) 기법 [SGSAH] (쓱-싹)\n- Stop & wait ARQ : 오류 재전송 ACK 확인 후 전송\n- Go Back N ARQ : 오류발생한 프레임 이후 재전송(오류가 발생한 시점)\n- Selective ARQ : 오류 발생 프레임만 재전송(오류가 발생했던 패킷만)\n- Adaptive ARQ: 적응적으로 ARQ 횟수를 줄여(프레임 길이 동적 변경)\n- Hybrid ARQ: FEC 적용해 오류 수정, 수정안된 프레임만 재전송\nARQ+FEC, Link Adaptation, 복호화 성능개선, 변조기법\nType 1 ARQ : 에러수정 가능범위(FEC), 에러수정불가(폐기/재전송)\nType 2 ARQ : 오류패킷 보존, 전체 Data재전송(이전과 동일)\nType 3 ARQ : 오류패킷 보존, 잉여비트 증가 재전송\n```"
 }

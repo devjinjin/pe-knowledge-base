@@ -5,7 +5,7 @@
   "title": "서비스 프리미티브(Service Primitive)",
   "english": "OSI Service Primitive",
   "keyPhrase": "계층 서비스 호출의 기본 동작",
-  "definition": "통신 계층이 바로 아래 계층의 기능을 쓸 때 나타나는 기본 동작",
+  "definition": "OSI 참조모델에서 통신계층에 의해 제공되는 서비스의 인터페이스를 표현하는 방법",
   "studyExplanation": "서비스를 요청하거나, 상대 요청을 알리거나, 응답하거나, 결과를 확인하는 동작을 구분한다. 핵심 차이에 초점을 맞추면, 확인형에서 확인할 점은 ‘응답과 확인을 포함할 수 있음’이고 비확인형에서 확인할 점은 ‘요청과 통지가 중심’입니다.",
   "sourceDefinition": "인접 계층의 서비스 접점에서 요청·통지·응답·확인을 통해 서비스 사용과 결과를 나타내는 추상 동작이다.",
   "background": "발신 사용자의 요청",
@@ -68,13 +68,7 @@
   "limitations": [
     "프리미티브는 서비스 접점의 추상 동작이며 프로토콜 패킷과 일대일 대응을 가정하지 않는다."
   ],
-  "mnemonic": "RIRC",
-  "mnemonicDetail": [
-    "Request",
-    "Indication",
-    "Response",
-    "Confirm"
-  ],
+  "mnemonic": "요지응확 / 계동방파",
   "drawingSteps": [
     "발신 사용자가 접점에서 요청",
     "제공자가 상대에게 통지",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "서비스 프리미티브(Service Primitive)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!507",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!442",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 3
+  "requestOrder": 3,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!507\n\n```text\n[서비스프리미티브 정의] OSI7 계층에서 서비스이용자-제공자간 서비스 연결의 개념적 프로토콜\n[구성요소] [요지응확]\n서비스제공자, 서비스이용자, SAP(Service Access Point), 신호종류 \n요구<Request>, 지시<Indicator>, 응답<Response>, 확인<Confirmation>\n[표현사례] [계동방파]\nT.CONNECT.request(called address, calling address, ..., user data) \n①서비스제공계층(L,N,T,S) ②수행되는 동작이름 ③프리미티브 방향 ④파라미터(주소, 사용자데이터, 원하는 서비스형태, 데이터 최대크기)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!442\n\n[구성] 서비스제공자, 서비스 이용자, SAP(Service Access Point)\n[표현] [계동방파] 통신계층, 동작이름, 프리미티브 방향, 파라미터\n[방향] [요지응확] 요청(Request), 지시(Indication), 응답(Response), 확인(Confirm)\n[동작] \nSDU(Service Data unit) + PCI(Protocol control information) = PDU(protocol data unit)\nICI(interface control information) + SDU(Service Data unit) = IDU(interface data unit)\n\n[PDU (Protocol Data Unit)] 네트워크의 각 계층에서 데이터를 송수신할 때 사용하는 기본 데이터 단위로 프로토콜에 필요한 제어정보(헤더, 트레일러 등)로 구성된 데이터 블록",
+  "importance": "하"
 }

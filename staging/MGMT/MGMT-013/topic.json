@@ -5,7 +5,7 @@
   "title": "IT 거버넌스",
   "english": "Governance of IT",
   "keyPhrase": "IT 방향과 책임·감독",
-  "definition": "조직의 통치기구가 전략과 가치·위험·책임 기준에 따라 IT 이용을 평가·지시·감독하는 거버넌스 체계",
+  "definition": "기업의 전략 및 목표를 달성할 수 있도록 IT자원 및 프로세스를 통제, 관리하는 체계",
   "studyExplanation": "이사회가 클라우드 전환 위험과 기대효과를 평가하고 기준을 정하면 경영진이 실행한 뒤 성과를 보고한다. 핵심 차이에 초점을 맞추면, 거버넌스에서 확인할 점은 ‘평가·지시·감독’이고 관리에서 확인할 점은 ‘계획·실행·일상 통제’입니다.",
   "sourceDefinition": "조직의 통치기구가 IT 사용이 전략·가치·위험·책무에 부합하도록 의사결정 방향과 감독 체계를 운영한다.",
   "background": "이해관계자·위험·성과 검토",
@@ -68,13 +68,7 @@
   "limitations": [
     "의사결정 권한, 예외 승인, 실제 결과의 보고 주기와 책임을 명확히 한다."
   ],
-  "mnemonic": "평지관감",
-  "mnemonicDetail": [
-    "평가",
-    "지시",
-    "관리",
-    "감독"
-  ],
+  "mnemonic": "리프조 전가위자성 / 기개운유평 / ISO/IEC 38500 / 평지모 책준전구성인",
   "drawingSteps": [
     "거버넌스의 결정과 관리의 실행",
     "통치기구: 평가 — 전략·IT 기회·위험 검토 → 지시 — 정책·우선순위·권한 결정 → 감독 — 성과와 준수 판단",
@@ -93,6 +87,16 @@
       "url": "https://committee.iso.org/sites/jtc1sc40/home/projects/wg-1/published-wg1/content-left-area/isoiec-sc-40-wg-1-develops-the-s/white-paper-on-the-differences-b.html",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!69",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!218",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -109,5 +113,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 13
+  "requestOrder": 13,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!69\n\n```text\n[IT 거버넌스정의] 기업전략 목표를 달성할 수 있도록 IT자원 및 프로세스를 통제하는 체계\n[구성요소] [리프조]\n-리더십, 프로세스, 조직구조\n[도메인 프레임워크] [전가위자성] \n                  가치전달\n전략적연계-  위험관리 - 성과측정\n                  자원관리\n[참조모델] [기개운유평]\n기획: EA/ITA, 개발: CMMI, SPICE, 운영:ITIL, 유지보수: SLA/SLM, 평가: IT BSC\n[프레임워크 유형]\n-IT Governance 모델, 도메인 프레임워크 \n-COBIT, Val IT, Risk IT, 의사결정프레임워크\n[로버트 슬로우 IT생산성 패러독스] IT투자가 증가함에도 불구하고 생산성의 정체, 감소하는 현상 [IT투자딜레마]\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!218\n\n[3요소] [리조프] 리더십, 조직구조, 프로세스\n[절차] [설식수산] 1) 프로세스 및 통제 체제 설계  2) 통제 대상 식별  3) 통제지침, 절차 수립  4) 최종 산출물 및 Master Plan수립\n[IT Governance 프레임워크] [모도의코발리]\n1) IT Governance 모델 / 2) 도메인 프레임워크: [전가위자성] 전략적 연계, 가치전달, 위험관리, 자원관리, 성과측정 /  \n3) 의사결정영역 프레임워크 4) COBIT / 5) Val IT   6) Risk IT\n[참조모델] COBIT, EA/ITA, CMMI/SPICE, ITIL, IT BSC\n[효과 측정지표]\n1. 전략적 측면 효과 측정지표\n1) 전략 일치도: 비즈니스 목표 달성률, IT와 비즈니스 목표 연계도\n2) 컴플라이언스: 규제 준수 감사 결과, 컴플라이언스 위반 건수\n3) 혁신도: 신기술 도입 성공률, 혁신 프로젝트 성과, 비즈니스 기회 창출\n4) 프로젝트 성공률: 프로젝트 완료율, 예산 준수율, 일정 준수율\n2. 운영측면 효과 측정지표\n1) 위험관리 효과성: 보안사고 발생 건수, 리스크 평가 결과, 보안 감사 결과\n2) 자원 최적화: 비용 절감액, 자원 활용률, 비용 대비 성과 지수(CPI)\n3) 운영성과: 시스템 가용성, 다운타임 시간, SLA 준수율\n4) 사용자 만족도: 설문결과, 서비스 문의 응답/해결 시간\n[효과 측정 방법론]\n1. 정량적, 정성적 IT 투자 측면 효과 측정 방법론\n1) 정량적: EVA(Economic Value Added), TCO(Total Cost of Ownership), EVS(Economic Value Source), TEI(Total Economic Impact), TVO(Total Value of Opportunity)\n2) 정성적: IO(Information Orientation), IPM(IT Portfolio Management), IE(Information Economics), BCG Matrix, Value Chain\n2. 전략적인 측면 IT 효과 측정 방법론\n1) 다중 접근: BSC, IT-BSC\n2) 통계 산술: ROV(Real Option Valuation), AIE(Applied Information Economics)",
+  "importance": "상"
 }

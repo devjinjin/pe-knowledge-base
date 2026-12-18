@@ -5,7 +5,7 @@
   "title": "TCP 와 UDP 비교",
   "english": "TCP vs UDP",
   "keyPhrase": "신뢰 전송과 데이터그램",
-  "definition": "연결을 맺고 순서와 신뢰성을 관리하는 TCP와, 개별 메시지를 연결 없이 보내는 UDP의 전송 방식 비교",
+  "definition": "TCP\n네트워크를 상호 연결시켜 정보를 전송할 수 있도록 하는 기능을 가진 다수의 프로토콜이 모여있는 4계층의 통신 프로토콜\n\nUDP\nIP를 사용하는 네트워크에서 컴퓨터들간 메시지를 교환할 때 연결과정 없이 제한된 서비스만을 제공하는 비연결지향 통신 프로토콜 (RFC768)",
   "studyExplanation": "파일을 내려받을 때는 조각이 빠지거나 순서가 뒤바뀌면 안 되므로 TCP 같은 신뢰성 있는 전송 방식이 적합합니다. 실시간 음성에서는 늦게 온 소리를 기다리느라 통화가 끊기는 것보다, 앱이 일부 손실을 감수하고 UDP로 계속 보낼 수 있습니다.",
   "sourceDefinition": "TCP는 연결형 신뢰적 바이트 스트림을, UDP는 메시지 경계를 유지하는 비연결형 데이터그램을 제공한다.",
   "background": "전달·지연 조건 결정",
@@ -87,6 +87,11 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "TCP 와 UDP 비교",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!446",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +102,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 7
+  "requestOrder": 7,
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!446\n\nTCP\n[특징] 스트림지향성, 가상회선 연결, 전 이중전송연결\n[스택] [소데-시-엑-결예제길-체급-패] Source Port / Destination Port, Sequence Number, AckKnowledge Number, Header Length / Reserve / Flag / Window Size, Check Sum / Urgent Pointer, Option & Padding\n[기능] [연순오흐혼] 연결제어, 순서제어, 오류제어, 흐름제어, 혼잡제어\n[Handshake]\n1) 3-Way Handshake : 초기연결시도(SYN) -> 서버응답(SYN+ACK) -> 클라이언트 응답(ACK)\n2) 4-Way Handshake : 연결해제 요청(FIN) -> 연결해제 요청 확인(ACK) -> 데이터 수신 확인(ACK) \n                            -> 연결해제 합의 확인(FIN) -> 연결해제 합의 확인(ACK)\n    (상태) Fin-WAIT-1, Fin-WAIT-2, TIME-WAIT, CLOSED\n[제어Flag] [UAPRSF, 유아(인이) 피알(하네) SF(영화를)] URF, ACK, PSH, RST, SYN, FIN\n\nUDP\n[특징] 비연결성/비신뢰성/Connectionless / 무관계 서비스 / 빠른 전송 속도 / 4계층 / 낮은 신뢰성\n[스택] [소데길체] Source Port, Destination Port, Total Length, Check Sum\n[제공서비스] 프로세스 대 프로세스 통신, 비연결 서비스, 오류검출, 의사헤더(Pseudo Header)"
 }

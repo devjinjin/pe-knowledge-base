@@ -5,7 +5,7 @@
   "title": "IT 투자성과 평가",
   "english": "IT Investment Performance Evaluation",
   "keyPhrase": "IT 투자 전후 성과 확인",
-  "definition": "IT 투자로 기대한 효과와 투입 원가를 투자 전후에 측정하고 개선·확대·중단의 근거로 활용하는 평가 활동",
+  "definition": "기업의 매출을 증대하기 위해 관리지표를 활용해 IT 투자에 대한 효과를 정량적, 정성적으로 평가하는 기법",
   "studyExplanation": "자동화 도입 전후 처리시간과 운영비를 비교하면서 처리량 변화, 전환 비용 및 서비스 오류를 함께 분석한다. 핵심 차이에 초점을 맞추면, 사전평가에서 확인할 점은 ‘대안과 기대 효과 검토’이고 사후평가에서 확인할 점은 ‘실제 비용과 실현 성과 검증’입니다.",
   "sourceDefinition": "IT 투자로 기대한 효과와 투입 원가를 투자 전후에 측정하고 개선·확대·중단의 근거로 활용한다.",
   "background": "기준선·목표·책임 설정",
@@ -99,6 +99,11 @@
       "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!233",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -115,5 +120,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 29
+  "requestOrder": 29,
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!233\n\n[IT 투자관리 활동] [기투구프성경]\n1) IT 기획 : 우선 순위 설정, 타당성 검토\n2) IT 투자 : KPI/CSF 점검, 투자 여부 결정\n3) 시스템 구축 : 프로젝트 관리, 시스템 구현\n4) 업무 프로세스 : 프로세스 점검, 프로세스 최적화\n5) 업무 성과 : 투자 효과 산출, KPI/CSF 수정\n6) 경영 성과 : 투자 종합 평가, 의견 수렴 및 반영\n[프레임워크] [평시성분]\n1) 평가단계: [사중후] 사전평가, 중간평가, 사후평가\n2) 시행추진단계: 정보화 사업준비, 정보화 사업수행, 정보화 사업완료\n3) 성과추진단계: BSC (Balanced Score Card)\n4) 분석기법: 순현재가치(NPV), 투자수익률(ROI), 회수기간(Payback Period)\n[평가지표] [투품이효]\n1) 투자 지표: 투자비용, 이익\n2) 품질 지표: 시스템 품질, 정보 품질\n3) 이용 지표: 시스템 활용도, 사용자 만족도\n4) 효과 지표: 프로세스 개선율, 업무 절감 시간\n[정량적 IT 투자 평가 항목] [ET ET 인트로P] EVA(Economic Value Added), TCO(Total Cost of Ownership), EVS(Economic Value Source), TEI(Total Economic Impact), IRR(Internal Rate of Return), NPV(Net Present Value), TVO(Total Value of Opportunity), ROI(Return of Investment), PP(Payback Period)\n[정성적 IT 투자 평가 항목] [BGV] IO(Information Orientation), IPM(IT Portfolio Management), IE(Information Economics), BCG Matrix, GE Matrix, Value Chain\n[복합적 IT 투자 평가 항목]\n1) 다중 접근 : BSC(Balanced Score Card), IT-BSC(IT Balanced Scroe Card)\n2) 통계 산술 : ROV(Real Option Valuation), AIE(Applied Information Economics)\n[IT 투자성과 평가 측정 기법(분석방법론)] [실비다]\n1) 실물 옵션 가치 평가(Real Option Valuation) : [블이몬] 블랙-숄즈(Black-Scholes) 모형, 이항모형, 몬테카를로 평가모델\n2) 비용 편익 분석(Cost Benefit Analysis) : 비용편익비율(Benefit-cost ratio), ROI(Return On Investment), NPV(Net Present Value), IRR(Internal Rate of Return), PP(Payback Period)\n3) 다층분석 (Multi-Criteria Analysis) : 재무적 관점, 비즈니스 연계관점, 기술적 관점, 리스크 관점, 투자대안 우선 순위 산출\n\n[ALE(Annual Loss Expectancy)] 특정 위험 사건이 발생할 경우 연간 예상되는 손실의 평균적인 값을 나타내는 정량적 위험평가를 위한 지표\n[공식] ALE(연간예상손실액) = SLE(단일예상손실액) * ARO(연간발생률)\n1) ALE: SLE (Single Loss Expectancy), ARO (Annual Rate of Occurrence)\n2) SLE: AV (Asset Value), EF (Exposure Factor)"
 }

@@ -5,7 +5,7 @@
   "title": "데이터 프로파일링",
   "english": "Data Profiling",
   "keyPhrase": "데이터의 값과 분포 살피기",
-  "definition": "데이터의 형식, 분포, 결측·중복, 값 사이 관계를 조사해 실제 상태와 위험을 파악하는 활동",
+  "definition": "데이터의 구조, 내용, 품질 분석을 통해 데이터의 비일관성을 발견하고 중요 정보와 통계값을 수집하는 정보 분석 기법. 데이터 현황분석을 위한 자료 수집",
   "studyExplanation": "처음 받은 고객 표에서 비어 있는 칸의 수, 중복 고객 번호, 날짜의 최솟값과 최댓값을 살펴볼 수 있습니다. 데이터의 현재 상태를 파악해야 어디를 고칠지도 정할 수 있습니다.",
   "sourceDefinition": "데이터의 형식, 분포, 결측·중복, 값 사이 관계를 조사해 실제 상태와 위험을 파악하는 활동.",
   "background": "대표 범위 확보",
@@ -87,6 +87,11 @@
       "title": "사용자 요청 데이터베이스 토픽 목록",
       "locator": "데이터 프로파일링",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "7주차_DB데이터 분석!135",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -95,5 +100,6 @@
     "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 7주차_DB데이터 분석!135\n\n```text\n데이터의 구조, 내용, 품질 분석을 통해 데이터의 비일관성을 발견하고 \n중요 정보와 통계값을 수집하는 정보 분석 기법. 데이터 현황분석을 위한 자료 수집\n절차 : 수유수리종 데구관\n```"
 }

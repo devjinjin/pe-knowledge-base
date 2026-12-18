@@ -6,10 +6,10 @@
   "title": "MVVM(Model-View-ViewModel)",
   "english": "Model-View-ViewModel",
   "keyPhrase": "화면과 화면 상태 분리",
-  "definition": "모델·뷰·뷰모델로 기능을 분리하고 데이터 바인딩을 통해 뷰와 뷰모델 간의 통신을 자동화하는 패턴",
+  "definition": "모델, 뷰, 뷰 모델로 기능을 분리하고, data binding을 통하여 뷰와 뷰 모델 간의 통신을 자동화하는 아키텍처 패턴",
   "studyExplanation": "쇼핑 화면에서 검색어를 입력하면 검색 결과 목록이나 ‘불러오는 중’ 표시가 바뀝니다. 화면은 어떤 내용을 보여 줄지에 집중하고, 화면에 필요한 상태와 동작은 뷰모델이 관리합니다.",
   "sourceDefinition": "모델·뷰·뷰모델로 기능을 분리하고 데이터 바인딩을 통해 뷰와 뷰모델 간의 통신을 자동화하는 패턴.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "SW 아키텍처",
     "MVVM",
@@ -70,6 +70,11 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-017 / Scan_20261121_225734.pdf 4페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!552",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -96,5 +101,6 @@
     "ViewModel",
     "Model"
   ],
-  "diagramType": "process"
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!552\n\n[특징] 유지관리 효율성 향상, 팀 공동 작업 지원\n[장점] 의존성 분리, 적은 코드 분량, 모듈화\n[단점] 설계 어려움, 거대한 ViewModel, 이해의 어려움\n[구성요소] [뷰모 뷰모] View, Model, View Model\n[동작 절차] [요데화] 요청 절차, 데이터 처리, 화면 처리"
 }

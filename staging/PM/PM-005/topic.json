@@ -5,7 +5,7 @@
   "title": "요구사항 명세서 SRS",
   "english": "Software Requirements Specification",
   "keyPhrase": "검증 가능한 요구 기록",
-  "definition": "소프트웨어가 해야 할 일, 갖춰야 할 품질, 다른 시스템과 연결하는 방식과 제약을 나중에 확인할 수 있도록 기록한 문서",
+  "definition": "특정 목적을 위해 사용자가 필요로 하는 조건이나 능력을 명시하는 것으로 계획서, 제안요청서, 명세서 등 제시된 문서에 맞추어 대상 소프트웨어가 갖추어야 할 조건이나 능력을 기술한 내용",
   "studyExplanation": "빠른 조회라는 요구를 동시 사용자 100명에서 95백분위 응답 2초 이내로 정량화한다. 핵심 차이에 초점을 맞추면, SRS에서 확인할 점은 ‘시스템이 충족할 요구’이고 설계 명세에서 확인할 점은 ‘구현 구조와 의사결정’입니다.",
   "sourceDefinition": "소프트웨어 기능, 품질속성, 인터페이스와 제약을 검증 가능한 요구사항으로 명세한 문서다.",
   "background": "요구와 업무 목표 검토",
@@ -68,13 +68,7 @@
   "limitations": [
     "서로 충돌하는 요구와 측정 환경·예외를 확인하고 변경 이력을 유지한다."
   ],
-  "mnemonic": "입명검추",
-  "mnemonicDetail": [
-    "입력",
-    "명세",
-    "검증",
-    "추적"
-  ],
+  "mnemonic": "[명완검일수추개]",
   "drawingSteps": [
     "입력 ? 명세",
     "명세 ? 검증",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "요구사항 명세서 SRS",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "프관!53",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!509",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 5
+  "requestOrder": 5,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 프관!53\n\n```text\n특정 목적을 위해 사용자가 필요로 하는 조건이나 능력을 명시하는 것으로 계획서, 제안요청서, 명세서 등 제시된 문서에 맞추어 대상 소프트웨어가 갖추어야 할 조건이나 능력을 기술한 내용\n\n[원리] 명확성, 완전성, 검증가능성, 일관성, 수정용이성, 추적가능성, 개발 후 이용성\n[요구사항 명세서 평가 기준(IEEE Std. 830 요구사항 명세서 속성)] [중검추명일 완수정]\n - 중요도/안정 우선순위, 검토가능, 추적가능, 명확성, 일관성, 완전성, 수정가능, 정확성  \n[요구사항 명세서 작성시 주의사항(Gilbert가 제안)] [이상기제 테품] \n 이해성, 상호성, 기능정의, 제약조건, 테스트 기준, 품질 측정\n[SRS 목차] [개기제인]\n1) 개요(Introduction): 범위(Scope), 목적(Purpose), 시스템 개요(System), 일반 제약사항(Constraints)\n2) 기능적 요구사항: 기능요구사항(Functional Requirement), 외부 인터페이스 요구사항(External Interface Requirement)\n3) 기타 요구 및 제약 사항: 성능 요구사항(Performance Requirement), HW 요구 사항, 논리적 데이터베이스 요구사항(Logical Database Requirement), 소프트웨어 시스템 속성(Software System Attribute)\n4) 인수 조건 : 기능 및 성능 시험\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!509\n\n[원리] 명확성, 완전성, 검증가능성, 일관성, 수정용이성, 추적가능성, 개발 후 이용성\n[요구사항 명세서 평가 기준(IEEE Std. 830 요구사항 명세서 속성)] [중검추명일 완수정]\n - 중요도/안정 우선순위, 검토가능, 추적가능, 명확성, 일관성, 완전성, 수정가능, 정확성  \n[요구사항 명세서 작성시 주의사항(Gilbert가 제안)] [이상기제 테품] \n 이해성, 상호성, 기능정의, 제약조건, 테스트 기준, 품질 측정\n[SRS 목차] [개기제인]\n1) 개요(Introduction): 범위(Scope), 목적(Purpose), 시스템 개요(System), 일반 제약사항(Constraints)\n2) 기능적 요구사항: 기능요구사항(Functional Requirement), 외부 인터페이스 요구사항(External Interface Requirement)\n3) 기타 요구 및 제약 사항: 성능 요구사항(Performance Requirement), HW 요구 사항, 논리적 데이터베이스 요구사항(Logical Database Requirement), 소프트웨어 시스템 속성(Software System Attribute)\n4) 인수 조건 : 기능 및 성능 시험",
+  "importance": "상"
 }

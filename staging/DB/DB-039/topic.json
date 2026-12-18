@@ -5,7 +5,7 @@
   "title": "데이터 전처리",
   "english": "Data Preprocessing",
   "keyPhrase": "분석 전 데이터 준비",
-  "definition": "원시 자료를 분석이나 모델 입력 요구에 맞게 정제·변환하는 절차",
+  "definition": "수집된 데이터의 불완전(incomplete), 불일치(inconsistent) 요소 및 잡음(noise)을 제거하여 데이터 분석 및 처리에 적합한 형식으로 변환함으로써 자료의 정합성과 가치를 확보하기 위한 데이터 처리 기법",
   "studyExplanation": "날짜 형식을 통일하고 필요한 열을 뽑고 빈칸을 처리하면 분석 도구가 자료를 읽기 쉬워집니다. 원자료를 분석에 사용할 수 있는 형태로 준비하는 과정입니다.",
   "sourceDefinition": "원시 자료를 분석이나 모델 입력 요구에 맞게 정제·변환하는 절차.",
   "background": "형식·분포 파악",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 데이터베이스 토픽 목록",
       "locator": "데이터 전처리",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "7주차_DB데이터 분석!133",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!281",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 7주차_DB데이터 분석!133\n\n```text\n[정의] 정확하고 신뢰 할 수 있는 데이터 마이닝 결과를 추출하기 위하여 데이터의 \n        분석 및 처리에 적합한 형식으로 데이터를 조작하는 과정 \n[절차] 데이터 정제, 데이터 통합, 데이터 정리, 데이터 변환\n[기법]정통변축(CITR)\n- 데이터 정제 - 결이피 ( 결측값 처리, 이상값 처리, Feature Engineering )\n- 데이터 통합 - 식충중통 ( 개체 식별 문제, 데이터값 충돌, 해결 중복 처리, 통계 )\n- 데이터 변환 - 평속응정이노 ( 평활화, 속성구축, 응집, 정규화, 이산화, 노이즈 제거 ) \n- 데이터 축소 - 웨주클회 ( 웨이블릿 변환, 주성분 분석, 클러스터링, 회귀 및 로그 선형 모델 )\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!281\n\n[절차] [정통변정반] 데이터 정제, 데이터 통합, 데이터변화, 데이터 정리, 반복\n[기법] [여변정통축]\n1) 데이터 여과(Filtering) : [오중저] 오류제거, 중복성, 저품질 제거\n2) 데이터 변환(Transformation) : [정집요평일노신] 정규화, 집계, 요약, 평활화, 일반화, 데이터 노이즈 제거, 신규 속성 추가\n3) 데이터 정제(Cleansing) : [결잡이불] 결측치 대체, 잡음 데이터의 평활, 이상치의 확인 및 제거, 불일치 해결\n4) 데이터 통합(Integration) : [로일] 로그 파일 및 데이터 통합, 일관성 있는 데이터 변환\n5) 데이터 축소(Reduction) : [웨주클샘회] 웨이블릿 변환, PCA, 클러스터링, 샘플링, 회귀 및 로그 선형 모델\n[세부기법] [결샘범특피]\n1) 결측치 처리: [제대] 결측치 삭제, 결측치 대체\n2) 샘플링: [단층집계] 단순확률 추출, 층화 확률 추출, 집락(군집) 추출, 계통 추출\n3) 범주형 데이터 인코딩: [원라] 원-핫 인코딩(One-Hot Encoding), 라벨 인코딩(Label Encoding)\n4) 특징 (Feature) 선택: [그랜특] 그리드 서치 알고리즘, 랜덤 포레스트, 특징(Feature) 추출\n5) 피처 스케일링: [표정] 표준화(Standardization), 정규화(Normalization), \n[고려사항] 정밀성(accuracy), 완전성(completeness), 일관성(consistency), 적시성(timeliness), \n               신빙성(believability), 해석성(interpretability)\n\n[전처리(Pre-processing) 과정 유형] 필터링(Filtering), 데이터 유형 변환(Data Type Transformation), 정제(Cleansing)\n[후처리(Post-processing) 과정 유형] 변환(Transformation), 통합(Integration), 축소(Reduction)",
+  "importance": "중"
 }

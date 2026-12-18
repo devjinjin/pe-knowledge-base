@@ -5,7 +5,7 @@
   "title": "양자컴퓨터(Quantum Computer)",
   "english": "Quantum Computer",
   "keyPhrase": "양자 상태를 이용한 계산",
-  "definition": "큐비트라는 정보 단위의 양자 상태를 바꾸는 연산을 수행하고, 마지막 상태를 측정해 특정 계산 문제의 답을 구하는 컴퓨터",
+  "definition": "기존 컴퓨터가 0과 1만 구분할 수 있는 반면, 0과 1을 동시에 나타낼 수 있는 QUBIT 기반으로 양자 얽힘, 중첩, 이동 등 양자 성질을 기반으로 연산을 진행하는 차세대 컴퓨터",
   "studyExplanation": "같은 회로를 여러 번 실행해 결과의 확률 분포를 추정하고 고전 계산 기준과 비교한다. 핵심 차이에 초점을 맞추면, 물리 큐비트에서 확인할 점은 ‘장치에서 직접 구현’이고 논리 큐비트에서 확인할 점은 ‘오류정정으로 보호된 단위’입니다.",
   "sourceDefinition": "큐비트 상태에 게이트 등 연산을 적용하고 측정하여 특정 계산 문제를 푸는 컴퓨터다.",
   "background": "큐비트 상태 준비",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "양자컴퓨터(Quantum Computer)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!768",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!195",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +106,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 79
+  "requestOrder": 79,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!768\n\n```text\n0과 1을 동시에 공존시키며 양자 얽힘, 중첩, 이동 등 양자 성질을 기반으로 연산을 진행하는 차세대 컴퓨터\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!195\n\n[구현 방법] [초이다양] 초전도 루프, 이온 트랩, 다이아몬드 점 결합, 양자 어닐링\n\n[양자 어닐링] 니오븀 링 반 시계방향으로 전류가 흐르면 1, 시계 방향으로 전류가 흐르면 0 으로 가정하고, 절대 영도 상태의 조건에서 중첩 상태가 됨\n[양자 어닐링(quantum annealing)의 절차] 1) 중첩상태  2) 횡 자기장 방사  3) 횡 자기장 조절  4) 관측\n[구성] 니오븀-링, 절대영도, 횡 자기장",
+  "importance": "상"
 }

@@ -5,7 +5,7 @@
   "title": "스마트시티 데이터 거버넌스",
   "english": "Smart City Data Governance",
   "keyPhrase": "도시 데이터 공유와 책임",
-  "definition": "도시 데이터의 책임·품질·표준·공유·보호 규칙을 여러 기관과 시민 서비스에 적용하는 체계",
+  "definition": "스마트시티 프로젝트에 배포된 센서 및 기타 기술을 통해 수집한 데이터에 대한 접근 및 사용과 관련하여 사적 및 공적 이익의 규형을 맞출 수 있는 규제 및 도구",
   "studyExplanation": "교통 데이터 공개를 생각해 보세요. 누가 데이터를 고치고 얼마나 자주 갱신할지, 공개 자료에서 개인의 이동을 드러내지 않으려면 어디까지 보여 줄지 정하는 일이 데이터 거버넌스에 해당합니다.",
   "sourceDefinition": "도시 데이터의 책임·품질·표준·공유·보호 규칙을 여러 기관과 시민 서비스에 적용하는 체계다.",
   "background": "수집·관리 책임 지정",
@@ -87,6 +87,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "스마트시티 데이터 거버넌스",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!186",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +102,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 70
+  "requestOrder": 70,
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!186\n\n[거버넌스 프레임워크] [정데생품]\n1) 정보 보호: 데이터 최소화, 보안조치\n2) 데이터 보안: 데이터 암호화, 접근 제어, 백업 및 복구\n3) 데이터 생명주기: 생성 및 저장, 사용 및 공유\n4) 데이터 품질: 신뢰성, 일관성, 활용성"
 }

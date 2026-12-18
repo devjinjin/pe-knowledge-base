@@ -5,7 +5,7 @@
   "title": "LDM(Local Dynamic Map)",
   "english": "Local Dynamic Map",
   "keyPhrase": "도로 주변 정보를 갱신하는 지도",
-  "definition": "차량 주변의 도로 형태처럼 잘 바뀌지 않는 정보와 차량·보행자의 위치처럼 수시로 바뀌는 정보를 한 지도에 모아 갱신하는 방식",
+  "definition": "정보수집의대상범위내에있는고정물체(예: 노변시설및장치) 또는이동물체(예: 차량, 보행자등)에관한 정적(static), 일시적(temporary), 동적(dynamic) 정보를모두관리할수있는동적인공간데이터저장소",
   "studyExplanation": "최근 수신 차량 위치가 만료되면 위험 판단에 사용하지 않고 새 측정과 대조한다. 핵심 차이에 초점을 맞추면, 정적 지도에서 확인할 점은 ‘장기간 유지되는 지리 정보’이고 LDM에서 확인할 점은 ‘시간에 따라 갱신되는 주변 교통 상태 포함’입니다.",
   "sourceDefinition": "차량·인프라의 로컬 교통 맥락을 지도와 동적 객체 등 여러 시간 특성의 정보로 통합한다.",
   "background": "도로·차선 구조",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "LDM(Local Dynamic Map)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!766",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,6 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 24
+  "requestOrder": 24,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!766\n\n```text\n정보수집의대상범위내에있는고정물체(예: 노변시설및장치) 또는이동물체(예: 차량, 보행자등)에관한 정적(static), 일시적(temporary), 동적(dynamic) 정보를모두관리할수있는동적인공간데이터저장소\n```"
 }

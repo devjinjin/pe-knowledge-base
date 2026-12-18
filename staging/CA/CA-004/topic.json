@@ -5,7 +5,7 @@
   "title": "Pipeline (파이프라인)",
   "english": "",
   "keyPhrase": "명령 처리 단계 겹치기",
-  "definition": "명령어 실행을 복수 단계로 분할하고 서로 다른 명령어의 단계별 처리를 중첩하여 처리량을 높이는 구조",
+  "definition": "명령어(Instruction)의 처리 과정을 여러 단계로 세분화하여 동시에 서로 다른 작업들이 수행되도록 하여 병렬성을 높이는 명령어수준 병렬 기법",
   "studyExplanation": "세탁과 건조를 나누어 처리하면 첫 번째 빨래가 건조되는 동안 두 번째 빨래를 세탁할 수 있습니다. CPU도 한 명령을 실행하는 동안 다음 명령을 읽어 같은 시간에 더 많은 명령을 처리합니다.",
   "sourceDefinition": "CPU의 명령어 처리를 여러 작업 단계로 나누고 중첩 수행하여 단위 시간당 처리하는 명령어 수를 높이는 CPU 처리 기술.",
   "keywords": [
@@ -87,6 +87,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "CA-004",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!753",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!618",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -100,18 +110,13 @@
   "limitations": [
     "단계 불균형, 레지스터 지연, 해저드로 실제 처리량이 줄어든다."
   ],
-  "mnemonic": "인해실메기",
-  "mnemonicDetail": [
-    "인출: IF",
-    "해독: ID",
-    "실행: EX",
-    "메모리: MEM",
-    "기록: WB"
-  ],
+  "mnemonic": "FDEW 단슈스칼V",
   "drawingSteps": [
     "IF·ID·EX·MEM·WB를 시간축에 그리고 다음 명령을 한 사이클씩 뒤에 배치"
   ],
   "verificationNotes": [
     "원문 정의 기반 학습용 초안."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!753\n\n```text\n[Pipeline 파이프라인 정의] 명령어처리 세분화하여 동시에 수행되도록 하는 병렬처리기법\n[명령어 파이프라인] [FDEW]\n-Instruction: Fetch, Decode, Excution, Write Back\n[유형] [단슈스칼V]\n-단일 Pipeline: 1개 명령어 중첩\n-Super Pipeline: 명령어 중첩, 엇갈리게 수행\n-Super Scalar: 2개이상 명령어 병렬처리\n-Super Pipelined Super Scalar: 명령어 중첩, 엇갈리게 병렬처리\n-VLIW: 컴파일시 동시처리 부분찾아서 압축, 병렬처리\n-공식: T=m(단계) + (n-1)\n* VLIW(Very Long Instruction Word)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!618\n\n[특징] 명령어 처리, 성능 최적화, 처리 향상\n[기법] Pipeline, Super Pipeline, Super Scalar, Super Pipelined Super Scalar, VLIW\n[속도 향상도] 비 파이프라인 사용시간 / 파이프라인 사용시간 = T1 / Tn = nk / k +(n-1)",
+  "importance": "중"
 }

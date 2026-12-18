@@ -6,10 +6,10 @@
   "title": "DDD(Domain Driven Design)",
   "english": "Domain Driven Design",
   "keyPhrase": "업무 모델 중심 설계",
-  "definition": "도메인 전문가와 개발자가 유비쿼터스 언어를 공유하고, 경계 문맥마다 업무 규칙을 모델과 소프트웨어에 반영하는 설계 접근",
+  "definition": "개발 참여자가 공통의 언어(유비쿼터스 언어) 사용을 통해 모델링과 개발의 불일치를 해결하고, 설계와 구현은 계속적인 수정 과정을 반복함으로써 개발 품질을 향상시키는 소프트웨어 설계 방법",
   "studyExplanation": "주문과 결제 문맥은 같은 고객 식별자를 교환하더라도 내부 상태와 불변 규칙을 서로 다르게 유지할 수 있다. 핵심 차이에 초점을 맞추면, 엔티티에서 확인할 점은 ‘식별자로 동일성 판단’이고 값 객체에서 확인할 점은 ‘속성 값으로 판단’입니다.",
   "sourceDefinition": "유비쿼터스 언어 사용을 통한 모델링과 개발의 분리 해결, 설계와 구현의 지속적인 수정과정을 반복함으로써 개발 품질을 향상시키는 소프트웨어 설계 방법.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "SW 개발방법론",
     "엔티티",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-034 / Scan_20261121_225734.pdf 7페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!179",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!568",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -90,11 +100,7 @@
     "주문 문맥 -> 공개 계약; 공개 계약 -> 결제 문맥; 결제 문맥 -> 승인 결과; 승인 결과 -> 주문 문맥 (결과에 따라 주문 상태 갱신)",
     "주문과 결제는 각각 용어와 변경 규칙을 가진다. 문맥 사이에는 내부 객체 대신 명시한 계약을 전달한다."
   ],
-  "mnemonic": "공경애",
-  "mnemonicDetail": [
-    "공통 언어",
-    "경계 문맥",
-    "애그리게이트"
-  ],
-  "diagramType": "cycle"
+  "mnemonic": "모유컨 이커에바마 계구모",
+  "diagramType": "cycle",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!179\n\n```text\n[DDD정의] 도메인 중심으로 설계하여 느슨한 결합과 높은 응집도를 위한 가벼운 설계기법\n[특징] [모유컨]\n-Model Driven Design\n-Ubiquitous Language\n-Context Map\n[구성]\n-전략적 설계(Strategic Design): 분석단계, 기본설계, 마이크로 서비스 도출\n-전술적 설계(Tactical Design): 설계단계, 상세설계, 마이크로서비스 내부설계\n[전략적 설계 절차] [이커에바마]\n-이벤트도출, 커맨드도출(이벤트 트리거), 에그리게이트식별(이벤트 발생자), \n-바운디드컨텍스트식별(경계식별), 마이크로서비스 도출\n[전술적 설계 절차] [계구모]\n-계층 구조: User Interface, Application, Domain, Infrastructure\n-구현 패턴: 엔티티(Entity), 값 객체(Value Object), 서비스(Service), 어그리거트(Aggregate), 팩토리(Factory), 레파지토리(Repository): 도메인 이벤트(Domain Event)\n-모델 관리: Module, Refactoring\n설계와 구현은 계속적인 수정 과정을 반복\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!568\n\n[특징] [모유] Model Driven Design, Ubiquitous Language\n[도메인 주도 설계 계층 구조 계층별] [프애도인] Presentation Layer, Application Layer, Domain Layer, Infrastructure Layer\n[구성] [전술] 전략적 설계(Strategic Design), 전술적 설계(Tactical Design)\n[전략적 설계 절차] [유경식통마]\n1) 유비쿼터스 언어 정의 2) Context 경계 정의 3) Bounded Context 식별 및 Context Map 작성 4) Bounded Context 매핑 유형 활용하여 통합 5) MicroService 후보\n[전술적 설계 절차] [상모분이코]\n1) Bounded Context 내부 상세 모델링 2) Model Driven Design 3) 계층형 아키텍처를 통한 도메인 모델 분리 4) 도메인 이벤트를 통해 도메인을 명확히 모델링 5) 최종 소스 코드 작성\n[구성요소]\n1) 전략적 설계: [유컨바맵도모] Ubiquitous Language, Context, Bounded Context, Context Map, Domain Model, Model\n2) 전술적 설계: [엔값집 이팩레저] Entity, Value Object, Aggregate(집합), Domain Events, Factories, Repositories, Layered Architecture\n[전술적 설계 상세 구성]\n1) 계층 구조: [유애도인] User Interface, Application, Domain, Infrastructure\n2) 구현 패턴:  [엔값집 서팩레도] 엔티티(Entity), 값 객체(Value Object), 집합(Aggregate), 서비스(Service), 팩토리(Factory), 레파지토리(Repository), 도메인 이벤트(Domain Event)\n3) 모델 관리: [모리] Module, Refactoring\n\n[Bounded Context 매핑 유형]\n1) 파트너쉽(Partnership), 2) 고객-공급자(Customer-Supplier), 3) 공유커널(Shared Kernel), 4) 공개 호스트 서비스(Open Host Service), \n5) 공표된 언어(Published Language), 6) 충돌발지계층(Anticorruption Layer), 7) 준수자(Conformist), 8) 매핑 안함(Separate Ways)"
 }

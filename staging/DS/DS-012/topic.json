@@ -68,13 +68,7 @@
   "limitations": [
     "참조 모델의 기능을 실제 가용성·보안·규모 요구에 맞춰 선택한다."
   ],
-  "mnemonic": "접서데운",
-  "mnemonicDetail": [
-    "접점",
-    "서비스",
-    "데이터",
-    "운영"
-  ],
+  "mnemonic": "(코종설B 빌무포동 폐환로관)",
   "drawingSteps": [
     "요청 경로: 사용자 → 게이트웨이 → 워크로드 → 데이터",
     "관리 경로: CI/CD·정책이 실행계에 반영되고 관측 결과를 수집",
@@ -91,6 +85,11 @@
       "url": "https://saas.go.kr/govcloud/mainpage/community/resourceroom/RSRC2026020209000050",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!180",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -102,5 +101,6 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 12
+  "requestOrder": 12,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!180\n\n```text\n[참조아키텍처]\n1) 어플리케이션 실행영역: 클라우드 네이티브 어플리케이션, 컨테이너, 컨테이너 런타임\n2) 백앤드 서비스영역: DB, Cache, MoM, 외부 서비스, 내부 서비스\n3) 실행환경: API Gateway, 컨테이너 오케스트레이션, 서비스메시\n4) 개발환경: CI/CD\n5) 운영 지원서비스 영역: 인프라 모니터링, 애플리케이션 로그 모니터링\n6) 클라우드 인프라 영역: IaaS, PaaS\n[참조아키텍처]\n1) 애플리케이션 개발 및 실행 : Application Definition / Development, Orchestration & Management, Runtime\n2) 환경구성 : Provisioning, Infrastructure(Bare Metal / Cloud)\n[Cloud Native Landscape 참조 아키텍처]\n1) Application Definition and Development : Database, Streaming & Messaging, Application Definition & Image Build, Continuous Integration & Delivery\n2) Orchestration & Management : Scheduling & Orchestration, Coordination & Service Discovery, Service Proxy, API Gateway, Service Mesh, \n3) Runtime : Cloud Native Storage, Container Runtime, Cloud Native Network, \n4) Provisioning : Automation & Configuration, Container Registry, \n5) Observability and Analysis : Monitoring, Logging, Tracing\n[개발 방법론 12 Factors]  (코종설B 빌무포동 폐환로관)\n1) 코드 베이스(One Codebase, One Application) / 2) 종속성(Dependency Management)  / 3) 설정(Configuration, Credentials)\n4) Back-end 서비스(Backing Services)  / 5) 빌드, 릴리즈, 실행(Design, Build, Release, Run)\n6) 무상태 프로세스(Stateless Processes)  /  7) 포트 바인딩(Port Binding)  /  8) 동시성(Concurrency)  /  9) 폐기 가능(Disposability)\n10) 개발, 프로덕션 환경 일치(Environment Parity)  /  11) 로그(Logs)  /  12) 관리 프로세스(Administrative Processes)\n[클라우드 네이티브 적합성 검토 항목]\n1) 정책/업무: 정책 및 업무 변화에 대한 민첩한 대응, 디지털 혁신 및 지능화 지원\n2) 서비스: 서비스 개선 요구사항 적시 대응, 접속지연, 서비스 장애문제 신속한 해결, 소규모 서비스 분리 및 독립적 운영, 다양한 플랫폼 환경에서의 이식성 보장\n3) 조직: 개발·운영 협업 조직체계구현, 전문인력 역량 강화\n4) 프로세스: 코딩-빌드-테스트-배포파이프라인 자동화\n5) 기술: 기술 반영 용이성 확보\n```"
 }

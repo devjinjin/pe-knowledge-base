@@ -5,7 +5,7 @@
   "title": "SDP(Software Defined Perimeter)",
   "english": "Software Defined Perimeter",
   "keyPhrase": "인증된 연결에만 자원 공개",
-  "definition": "승인된 주체와 장치에만 특정 애플리케이션 접근 경로를 동적으로 제공하는 접근 아키텍처",
+  "definition": "어플리케이션 연결이 허용되기 이전에 사용자의 상태 및 ID를 기반으로 선 인증, 후 연결 방식의 신뢰적 보안연결을 제공하는 클라우드 환경의 네트워크 접근제어 프레임워크",
   "studyExplanation": "협력사는 검증된 장치에서 지정 앱 하나에만 접속하고 다른 내부 서비스로 연결되지 않는다. 핵심 차이에 초점을 맞추면, IP 기반 VPN에서 확인할 점은 ‘주로 네트워크 경로 제공’이고 SDP에서 확인할 점은 ‘주체와 앱 단위 접근 경로’입니다.",
   "sourceDefinition": "승인된 주체와 장치에만 특정 애플리케이션 접근 경로를 동적으로 제공하는 접근 아키텍처다.",
   "background": "계정과 단말 증거 제시",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "SDP(Software Defined Perimeter)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!469",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!396",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!469\n\n```text\n어플리케이션 연결이 허용되기 이전에 사용자의 상태 및 ID를 기반으로 선 인증, 후 연결 방식의 신뢰적 보안연결을 제공하는 클라우드 환경의 네트워크 접근제어 프레임워크\n\n[특징] 선 인증/ 후 연결 방식, IP 기반이 아닌 신원 중심 액세스 제어 제공, 암호화된 세그먼트 관리를 제공, \n        동적정책관리 제공, 단순 및 일관성\n[메커니즘]\n1) 인증: ① 접속요청, ② 정보전달, ③ 접속허가\n2) 연결: ④ 보안접속, ⑤ 허용 서비스 접속\n[구성]\n1) SDP Agent: PKI, SAML, OAuth\n2) SDP Controller: Zero Trust, RBAC\n3) SDP Gateway: IPSec, SPA(단일 패킷인증)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!396\n\n[특징] 선 인증/ 후 연결 방식, IP 기반이 아닌 신원 중심 액세스 제어 제공, 암호화된 세그먼트 관리를 제공, \n        동적정책관리 제공, 단순 및 일관성\n[메커니즘]\n1) 인증: ① 접속요청, ② 정보전달, ③ 접속허가\n2) 연결: ④ 보안접속, ⑤ 허용 서비스 접속\n[구성] [ACG]\n1) SDP Agent: PKI, SAML, OAuth\n2) SDP Controller: Zero Trust, RBAC\n3) SDP Gateway: IPSec, SPA(단일 패킷인증)",
+  "importance": "상"
 }

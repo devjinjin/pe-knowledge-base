@@ -5,7 +5,7 @@
   "title": "데이터 레이크",
   "english": "Data Lake",
   "keyPhrase": "원본 중심의 대규모 저장소",
-  "definition": "정형·반정형·비정형 데이터를 다양한 활용을 위해 대규모로 보관하는 저장 환경",
+  "definition": "조직 내/외부 다양한 원천시스템으로부터 수집된 데이터의 크기, 유형, 속도가 상이한 다양한 데이터를 수집하고 원하는 형태로 활용을 지원하는 빅데이터 저장소",
   "studyExplanation": "센서 기록, 사진, 문서처럼 서로 다른 자료를 먼저 원래 형태에 가깝게 보관합니다. 나중에 사용할 목적이 생기면 필요한 자료를 골라 읽고 분석에 맞게 가공합니다.",
   "sourceDefinition": "정형·반정형·비정형 데이터를 다양한 활용을 위해 대규모로 보관하는 저장 환경.",
   "background": "파일·이벤트·문서",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 데이터베이스 토픽 목록",
       "locator": "데이터 레이크",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "DB!202",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,6 @@
     "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · DB!202\n\n```text\n조직 내/외부 다양한 원천시스템으로부터 수집된 데이터의 크기, 유형, 속도가 상이한 다양한 데이터를 수집하고 원하는 형태로 활용을 지원하는 빅데이터 저장소\n\n[구성]\n1) 데이터 수집 : 정형데이터, 비정형데이터\n2) 데이터 관리 : 데이터 품질관리, Master Data관리\n3) 데이터 저장 : 데이터 통합 저장\n4) 데이터 활용 지원 : 분석 샌드박스, 데이터 셀프 서비스\n```"
 }

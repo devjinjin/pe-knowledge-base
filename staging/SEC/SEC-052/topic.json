@@ -5,7 +5,7 @@
   "title": "디지털 워터마킹",
   "english": "Digital Watermarking",
   "keyPhrase": "콘텐츠에 숨긴 식별 표식",
-  "definition": "디지털 콘텐츠에 사람이 보거나 검출기가 읽을 수 있는 표식을 넣어 저작권·출처 확인을 돕는 기술",
+  "definition": "이미지 등의 매체에 로고나 텍스트 형태의 식별자를 추가하거나 사람이 인지할 수 없는 패턴을 삽입하여 콘텐츠의 출처 및 소유권 확인하는 기술",
   "studyExplanation": "이미지에 제작자를 나타내는 표식을 넣고 압축 후에도 검출되는지 확인한다. 핵심 차이에 초점을 맞추면, 가시 표시에서 확인할 점은 ‘사람이 즉시 식별’이고 비가시 표시에서 확인할 점은 ‘별도 검출로 신호 확인’입니다.",
   "sourceDefinition": "디지털 콘텐츠에 사람이 보거나 검출기가 읽을 수 있는 표식을 넣어 저작권·출처 확인을 돕는 기술.",
   "background": "표식의 목적 정의",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "디지털 워터마킹",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!563",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!362",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!563\n\n```text\n오디오, 비디오, 이미지 등의 콘텐츠 에 특정마크를 삽입하여, 불법복제 시 소유권 정보를 추적할 수 있는 정보은닉 기술\n\n[특징] [비견기대복] 비가시성 (invisibility) / 견고성 (Robustness) / 기밀성 / 대용량 / 복잡성 / 효율성 / 명확성\n[유형]\n1) 기술 : 디지털 워터마킹, 스테가노그래피, 핑거프린팅\n2) 강도 : 강성(Robust), 연성(Fragile)\n3) 인지여부 : 가시적, 비가시적\n4) 저작물 : 이미지, 오디오, 비디오, 벡터, 텍스트\n[기술유형] [공주] 공간영역, 주파수\n1) 삽입기술 : 공간영역 삽입(Spatial Domain Method), 주파수영역에 삽입(Frequency Domain Method )\n2) 검출기술 : 공개형 방식(Blind), 비공개형 방식(Non-blind)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!362\n\n[특징] [비견기대복] 비가시성 (invisibility) / 견고성 (Robustness) / 기밀성 / 대용량 / 복잡성 / 효율성 / 명확성\n[유형] [디스핑] [강연] [가비] [이오비벡]\n1) 기술 : 디지털 워터마킹, 스테가노그래피, 핑거프린팅\n2) 강도 : 강성(Robust), 연성(Fragile)\n3) 인지여부 : 가시적, 비가시적\n4) 저작물 : 이미지, 오디오, 비디오, 벡터, 텍스트\n[인지가능 워터마크 장단점]\n1) 장점: 억제 효과, 구현의 용이성, 즉각적인 확인\n2) 단점: 미적 영향, 제거에 대한 취약, 제한적 보안\n[인지불가능 워터마크 장단점]\n1) 장점: 미적 보존, 강화된 보안\n2) 단점: 복잡성 증가, 탐지 도구 의존\n\n[이미지 워터마크] [공변학]\n1) 공간 기반: LSB(Least Significant Bit)\n2) 변환 기반: DCT(Discrete Cosine Transform), DWT(Discrete Wavelet transform), Edge Masking\n3) 학습 기반: Stable Signature\n[오디오 워터마크] [시주]\n1) 시간 영역: Audio Seal, Time Aligned, Echo Based\n2) 주파수 영역: WavMark, Spread Spectrum, QIM, Patch Work, PerTH\n[텍스트 워터마크] [학추]\n1) 학습 시점: 학습 기반 워터마크\n2) 추론 시점: 로짓 생성 워터마크, 토큰 샘플링 워터마크",
+  "importance": "하"
 }

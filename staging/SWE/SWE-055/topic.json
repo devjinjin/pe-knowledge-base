@@ -6,10 +6,10 @@
   "title": "리그레션 테스트(Regression Testing)",
   "english": "Regression Testing",
   "keyPhrase": "변경 후 기존 기능 재검사",
-  "definition": "소프트웨어 변경 후 기존 기능이나 연관 기능에 의도하지 않은 결함이 발생했는지 확인하는 테스트",
+  "definition": "결함 정정 이후 SW 변경의 결과로 새롭게 만들어지거나, 이전 결함으로 인해 발견되지 않았던 또 다른 결함을 발견하는 테스트",
   "studyExplanation": "배송비 오류를 고친 뒤 그 오류가 해결됐는지를 다시 시험합니다. 여기에 쿠폰 적용이나 반품처럼 배송비 변경의 영향을 받을 수 있는 다른 기능도 다시 시험하는 부분이 리그레션 테스트입니다.",
   "sourceDefinition": "프로그램 수정·확장 후 변경 부분만 테스트하는 것이 아니라 기존 기능도 같이 테스트하여 오류를 검증하는 테스트.",
-  "importance": "상",
+  "importance": "하",
   "keywords": [
     "SW 테스트",
     "재테스트",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-055 / Scan_20261121_225734.pdf 10페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "소공!314",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!589",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -96,5 +106,6 @@
     "케이스 선정",
     "재실행"
   ],
-  "diagramType": "branching"
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 소공!314\n\n```text\n결함 정정 이후 SW 변경의 결과로 새롭게 만들어지거나, 이전 결함으로 인해 발견되지 않았던 또 다른 결함을 발견하는 테스트\n\n[검출] [리파사부] Ripple Effect(파급효과), Side Effect(부작용)\n[유형] [리셀프] Retest All(TC전부) / Selective Test(범위지정) / Priority Test (핵심기능 위주)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!589\n\n[검출] [리파사부] Ripple Effect(파급효과), Side Effect(부작용)\n[유형] [리셀프] Retest All(TC전부) / Selective Test(범위지정) / Priority Test (핵심기능 위주)"
 }

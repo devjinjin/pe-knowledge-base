@@ -5,7 +5,7 @@
   "title": "레이더(RADAR) & 라이다(LiDAR)",
   "english": "Radar and LiDAR",
   "keyPhrase": "전파와 빛으로 거리 감지",
-  "definition": "전파 반사로 거리·속도 등을 추정하는 레이더와 빛 반사로 거리·형상을 파악하는 라이다 센서",
+  "definition": "RADAR:\n마이크로파(극 초단파)정도의 전자기파를 물체에 반사시킨 후 반사 결과를 인식하여 물체와의 거리, 방향, 고도를 측정하는 센서\n\n라이다(LIDAR):\n레이저 펄스를 쏘고 반사되어 돌아오는 시간을 측정하여 반사체의 위치좌표를 측정하는 센서",
   "studyExplanation": "차량은 레이더의 상대속도와 라이다 점군의 형상을 결합해 장애물 후보를 추적한다. 핵심 차이에 초점을 맞추면, 레이더에서 확인할 점은 ‘속도 측정 및 악천후 강인성에 강점’이고 라이다에서 확인할 점은 ‘높은 공간 형태 해상도’입니다.",
   "sourceDefinition": "레이더는 전파 반사로 거리·속도 등을, 라이다는 빛 반사로 거리와 형상을 추정한다.",
   "background": "신호 방사·반사 수신",
@@ -87,6 +87,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "레이더(RADAR) & 라이다(LiDAR)",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "4주차_디지털서비스(2)!91",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!139",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 23
+  "requestOrder": 23,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 4주차_디지털서비스(2)!91\n\n```text\n무선 탐지와 거리측정의 약어로 마이크로파(극 초단파)정도의 전자기파를 물체에 \n반사시킨 후 반사결과를 인식하여 물체와의 거리, 방향, 고도를 측정하는 센서\n\n같은 시트 92행 라이다\n- (LiDAR, Light Detection and Ranging)\n레이저를 발사하여 산란되거나 반사되는 레이저가 돌아오는 시간과 강도, 주파수의 변화,\n편광 상태의 변화 등으로 측정 대상물의 거리와 농도, 속도, 형상 등 측정 기법 또는 장치\n레이저 발사, 거리, 속도, 형상 측정 기법 및 장치, Lens, Object, 연혁, 기술 종류\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!139\n\nRADAR\n[레전라사빛] 레이다(RADAR)는 전자기파, 라이다(LiDAR)는 사각지대 및 빛/레이저\n[구성] [송안수신통] 송신기, 안테나, 수신기, 신호처리기, 통제기\n[알고리즘] [씨파디추] CFAR, DBF, 추적 알고리즘\n\n라이다(LIDAR)\n[특징] 직진성 / 높은 밀도, 짧은 주기 / 3차원 영상 모델링\n[구성] [소옵디] Source, Optics, Detectors\n[종류] [TP어회스]\n1) 변조방식 : TOF방식, PS(Phase Shift) 방식\n2) 구성방식 : 어레이형, 회전형, STUD 방식\n[동작방식 종류] Elastic-backscatter lidar, Raman lidar, Differential-absorption lidar(DIAL), Resonance fluorescence lidar, \n            Doppler lidar, Laser rangefinder, Imaging lidar",
+  "importance": "하"
 }

@@ -5,7 +5,7 @@
   "title": "TLS/SSL",
   "english": "Transport Layer Security",
   "keyPhrase": "응용 통신의 전송 구간 보호",
-  "definition": "전송 중 데이터의 기밀성과 무결성, 통신 상대 인증을 제공하는 TLS 계열 보안 프로토콜",
+  "definition": "SSL\n클라이언트와 서버 간 안전한 데이터 송수신을 위해 응용 및 전송계층 사이에서 보안통신을 지원하는 프로토콜\n\n전송 계층 보안(TLS)\n웹 서버와 브라우저 간의 안전한 통신을 위해 서버인증, 클라이언트 인증, 기밀성을 보장하는 기술",
   "studyExplanation": "웹사이트에 로그인할 때 비밀번호가 통신 중 그대로 보이지 않도록 보호하고, 연결한 곳이 의도한 사이트인지 확인하는 데 쓰입니다. 브라우저와 서버 사이의 전송 구간을 보호합니다.",
   "sourceDefinition": "전송 중 데이터의 기밀성과 무결성, 통신 상대 인증을 제공하는 TLS 계열 보안 프로토콜.",
   "background": "이름과 인증서 검증",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "TLS/SSL",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "6주차_디지털 시큐리티!183",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!352",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 6주차_디지털 시큐리티!183\n\n```text\nSSL v3.0을 기반으로 IETF가 만든 차세대 인터넷 표준 암호화 통신 프로토콜\n1.지원 가능한 알고리즘 서로 교환, 2.키 교환, 인증\n3.대칭키 암호로 암호화하고 메시지 인증, 해시함수, 대칭키, 인증, 키교환\nDTLS(Datagram Transport Layer Security) : \n데이터그램 환경에서의 패킷 손실이나 재배열등의 특징을 반영한 \nTLS기반의 응용계층 보안 프로토콜\n클서인키요돈 인키확스완 스완\n클라이언트 헬로, 서버 헬로, 인증서, 키 교환, 인증서 요청, Done\n인증서, 키 교환, 인증서 확인, 암호 스팩 변경, 완료, \n암호 스팩 변경, 완료\n\nSSL 상위버전으로 구성요소로 핸싸얼래 동일\nClient Hello 패킷의 SNI를 통한 Https Application Firewall 구현\n\n같은 시트 180행 SSL\n- (Secure Sockets Layer)\n웹 브라우저와 서버 양단간 통신 시 응용계층 및 TCP 전송계층 사이에서\n보안 안정성 제공을 위한 보안 프로토콜\n스택 구성요소 - 핸싸얼레(4가지 Protocol)\nHandshake :  서버와 클라이언트 간의 상호 인증 및 암호 키 교환,\nMAC 방식/압축방식, 협상, 세션키 생성\nChange Cipher Spec : Hanshake 에서 협상된 압축, MAC, 암호화 방식\n적용 사항을 수신자에게 전달\nAlert : 암호, 압축, 메시지 인증 오류, 인증 실패 등 에러발생 전달\nRecord : 응용 데이터, 제어 메시지를 레코드 단위로 TCP계층에 전달,\n기밀성, 무결성 제공\nSSL Offloading : 서버대신 SSL Handshake, 데이터 암복호화를 수행\nOpenSSL : 암호화 알고리즘과 SSL 프로토콜을 구현하고 있는 라이브러리 집합\nOpenSSL 보안 취약점 : 하트 블러드 공격\nOSI 4~7계층\n\n[운영mode] 익서상\n익명모드(AN,모두 공개키 인증서 없음,보안취약),\n서버인증모드(SA서버만 공개키인증서), \n상호인증모드(MA,모두 공개키인증서)\n[보안효과] 스피변\nSniffing방지, 피싱방지, 변조방지\n[보안이슈] PDFH2\nPOODLE 공격(SSL 3.0 보안 취약), DROWN 공격(SSL 2.0 보안취약),\nFREAK 공격(RSA 사용 유도 통한 무작위 키 유출 공격 취약), \nHEIST 공격(자바스크립트 브라우저 취약점),\nHeartbleed 공격(OpenSSL 라이브러리 오구현 취약점)\n[보안이슈대응] PDFH2\nPOODLE 공격(SSL 3.0 사용금지), DROWN 공격(SSL 2.0 사용금지),\nFREAK 공격(최신 보안패치), HEIST 공격(3쿠키 비허용),\nHeartbleed 공격(최신 보안패치, SSL 인증서 재발급)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!352\n\nSSL\n[특징] 공개키 기반 인증방식, 3가지 인증모드 지원(익명, 서버, 상호), 다양한 암호알고리즘 지원, 핸드쉐이크를 통한 통신\n[SSL관련 프로토콜] SSL, TLS, WTLS\n[암호 알고리즘]\n1) 비대칭키(공개키) : DH/DHE-DSS/RSA, RSA, DH, Fortezza, 등\n2) 대칭키 : RC4, RC5, IDEA, DES, 3DES, ChaCha20, Camellia 등\n3) Hash함수(MAC) : HMAC-SHA384, HMAC-md5, HMAC-SHA, 등\n[스택] [핸체알레] Handshake Protocol, Change Cipher Spec Protocol, Alert Protocol, Record Protocol\n[동작]\n1) Client Hello  /  2) Server Hello\n3) Server Certification (optional) / 4) Server Key Exchange(optional)\n5) Certificate Request (optional) / 6) Server Hello Done\n7) Client Certification (optional) / 8) Client Key Exchange\n9) Certificate Verify (optional)   / 10) (Server) Change Cipher Spec\n11) (Server) Finished             / 12) (Client) Change Cipher Spec\n13) (Client) Finished             /  14) Message 전송\n[보안이슈] HEIST 공격, DROWN 공격, FREAK 공격, POODLE공격, Heartbleed 취약점\n\n전송 계층 보안(TLS)\n[기능] 상호인증, 메시지 인증, 키교환, 종단간 통신\n[프로토콜 구성요소] [핸체알레] \n1) Handshake 프로토콜 : 키 교환방식 협상, 암호방식 협상, HMAC 방식 협상, 압축방식 협상\n2) Change Cipher Sepc 메시지 : Type\n3) Alert 메시지 : Alert level, alert description\n4) record 프로토콜 : 메시지 분할, 압축, 메시지 인증, 메시지 암호화\n5) Application 메시지 : Application protocol\n[핸드쉐이크 과정]\n1) TLS 1.2: ClientHello, 서버 인증서 및 키 교환 메시지, 클라이언트 키 교환, ChangeCipherSpec, Finished\n2) TLS 1.3: ClientHello, ServerHello + Finished, Finished, (옵션) 0-RTT\n[TLS 1.2 보안취약점]\n1) 암호 알고리즘: SHA-1, MD5 등의 취약 알고리즘 허용, Forward Secrecy 미지원 가능\n2) 프로토콜 구조: 다운그레이드 공격 가능, 핸드쉐이크 평문 구간 존재\n3) 구현 복잡성 및 성능: 구현 오류 가능성, 핸드쉐이크 다단계로 인한 지연\n[TLS 1.3 개선]\n1) 암호 알고리즘: SHA-1, MD5 등 취약 알고리즘 완전 제거, SHA-2 계열만 허용, ECDHE 방식만 허용, Forward Secrecy 강제 적용\n2) 프로토콜 구조: 버전 협상 구조 간소화, downgrade 방지 필드 삽입, ServerHello 이후 모든 메시지 암호화\n3) 구현 복잡성 및 성능: 암호 스위트 간소화 및 구조 단순화, 1-RTT 핸드쉐이크, 0-RTT 지원 (재연결 시)\n\n[mTLS(Mutual TLS)] 클라이언트 및 서버 모두 네트워크 연결의 양쪽 끝에서 클라이언트 인증서와 연결된 비공개 키를 가졌는지 확인함으로써 자신이 누구인지 증명하는 표준 프로토콜\n[특징] 높은 보안성, 추가 검증 불필요, 별도 인증서 관리\n[기술요소] 공개키/개인키, TLS 인증서, TLS 핸드셰이크\n[동작 절차] 1. Client 연결 요청, 2. Server TLS 제시, 3. 인증서 확인, 4. Client TLS 제시, 5. 인증서 확인, 6. 권한 부여, 7. 암호 통신\n[공격방어] Spoofing attack, Credential stuffing, Phishing attack, Malicious API requests",
+  "importance": "상"
 }

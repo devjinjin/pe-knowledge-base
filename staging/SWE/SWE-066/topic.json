@@ -6,7 +6,7 @@
   "title": "FTA(Fault Tree Analysis)",
   "english": "Fault Tree Analysis",
   "keyPhrase": "고장 원인을 거꾸로 분석",
-  "definition": "막고 싶은 고장을 맨 위에 놓고 논리 게이트를 써서 어떤 원인 조합으로 발생하는지 거슬러 찾는 분석 기법",
+  "definition": "위험으로부터 위험의 원인을 트리다이어그램을 통해서 찾아나가는 연역적이고 정성/정량적으로 분석하는 기법",
   "studyExplanation": "핵심 차이에 초점을 맞추면, FTA에서 확인할 점은 ‘결과에서 원인’이고 FMEA에서 확인할 점은 ‘고장 형태에서 영향’입니다.",
   "sourceDefinition": "위험의 원인을 트리 다이어그램을 통해 찾아내는 연역적·정성/정량적 분석기법으로, 최상위 고장 사건을 논리 게이트로 분해하여 원인 조합을 추적한다.",
   "importance": "상",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-066 / Scan_20261121_225734.pdf 13페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "소공!442",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!600",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -96,5 +106,6 @@
     "논리 분해",
     "분석"
   ],
-  "diagramType": "process"
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 소공!442\n\n```text\n위험으로부터 위험의 원인을 트리다이어그램을 통해서 찾아나가는 연역적이고 정성/정량적으로 분석하는 기법\n\n[특징] 원인분석, Top-down, 정량적 평가, 사상/게이트 기호, 논리게이트, MCS(Minimal Cut Set), MPS(Minimal Path Set)\n[절차]\n-Step 1 : Top 이벤트 설정 위험도를 고려하여 해석할 Top 이벤트 설정\n-Step 2 : 특성 파악 시스템의 공정과 작업내용등 파악, 위험 관련 상세 조사\n-Step 3 : FT 작성 Fault Tree 다이어그램 작성\n-Step 4 : FT 구조 분석(정성적) MCS, MPS 분석 및 Top이벤트에 영향을 미치는 기본 사상 파악\n-Step 5 : FT 정량화 발생빈도, 고장율, 에러 데이터 등을 정리하여 발생확률 조사\n-Step 6 : 해석 결과의 평가 위험 수준 파악 및 대책 수립\n[구성]\n1) 사상기호 : [입출사기부] 전입, 전출, 사상, 기본사상, 부전개 사상\n2) 게이트 기호 : AND 게이트, OR 게이트, Priority AND 게이트, Exclusive OR 게이트\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!600\n\n[특징] 원인분석, Top-down, 정량적 평가, 사상/게이트 기호, 논리게이트, MCS(Minimal Cut Set), MPS(Minimal Path Set)\n[절차]\n-Step 1 : Top 이벤트 설정 위험도를 고려하여 해석할 Top 이벤트 설정\n-Step 2 : 특성 파악 시스템의 공정과 작업내용등 파악, 위험 관련 상세 조사\n-Step 3 : FT 작성 Fault Tree 다이어그램 작성\n-Step 4 : FT 구조 분석(정성적) MCS, MPS 분석 및 Top이벤트에 영향을 미치는 기본 사상 파악\n-Step 5 : FT 정량화 발생빈도, 고장율, 에러 데이터 등을 정리하여 발생확률 조사\n-Step 6 : 해석 결과의 평가 위험 수준 파악 및 대책 수립\n[구성]\n1) 사상기호 : [사기전출부] 사상, 기본사상, 전입, 전출, 부전개 사상\n2) 게이트 기호 : [앤오우익] AND 게이트, OR 게이트, Priority AND 게이트, Exclusive OR 게이트"
 }

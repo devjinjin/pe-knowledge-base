@@ -5,7 +5,7 @@
   "title": "가치사슬",
   "english": "Value Chain",
   "keyPhrase": "활동별로 가치가 생기는 곳",
-  "definition": "생산·판매와 같은 주활동과 인력·기술 같은 지원활동의 연결에서 비용이나 고객 가치가 달라지는 곳을 찾는 분석 방식",
+  "definition": "소비자에게 가치를 제공함에 있어서 부가가치 창출에 직간접적으로 관련된 일련의 활동, 기능, 프로세스를 연계하여 분석하는 기법",
   "studyExplanation": "반품 데이터를 서비스에서 생산으로 환류해 결함 원인을 개선하면 고객 경험과 품질비용을 같이 개선할 수 있다. 핵심 차이에 초점을 맞추면, 가치사슬에서 확인할 점은 ‘활동이 만드는 가치와 비용’이고 공급망에서 확인할 점은 ‘조직 사이 공급·흐름 조정’입니다.",
   "sourceDefinition": "제품과 서비스의 가치를 만드는 주활동·지원활동과 그 연결을 분석해 원가 우위 또는 차별화 기회를 찾는다.",
   "background": "인프라·인사·기술·조달",
@@ -92,6 +92,16 @@
       "url": "https://www.isc.hbs.edu/strategy/business-strategy/Pages/the-value-chain.aspx",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "1주차_IT 경영전략!63",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!222",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -110,5 +120,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 17
+  "requestOrder": 17,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 1주차_IT 경영전략!63\n\n```text\n사용한 자원보다 더 많은 가치 재화와 서비스를 생산하기 위해 자원을 결합하는 과정\n- 핵심역량이 아닌 기능은 Outsourcing\n'연관 토픽 : Eco-System\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!222\n\n[구성] [주지] 주활동 지원활동\n1) 주활동 : [내생외마서] 내부로지스틱스, 생산활동, 외부로지스틱스, 마케팅 및 판매, 서비스\n2) 지원활동 : [기인기조] 기업하부구조, 인적자원관리, 기술개발, 조달\n[분석방법] [세중비연] 세분화 -> 중요도 파악 -> 비용 결정 요인 -> 비용 연관성\n[경쟁우위 평가기법] 내부 코스트 분석(Internal Cost Analysis), 내부 차별화 분석(Internal Differentiation Analysis), \n                            수직적 연계 분석(Vertical Linkage Analysis)",
+  "importance": "하"
 }

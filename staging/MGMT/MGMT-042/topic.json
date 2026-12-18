@@ -5,7 +5,7 @@
   "title": "시빅 해킹",
   "english": "Civic Hacking",
   "keyPhrase": "시민 문제를 기술로 해결",
-  "definition": "시민·공공기관·개발자가 공개데이터와 허가된 디지털 도구를 활용하여 지역사회 문제의 해결책을 공동 제작하는 활동",
+  "definition": "시민과 전문가들이 새로운 도구와 접근 방법을 사용하여 신속하고 창의적으로 협업함으로써 그들의 도시 또는 정부시스템을 개선시켜 나가는 사회운동",
   "studyExplanation": "휠체어 이용자와 함께 공개 지도 데이터의 이동 경로를 점검하고 장벽 신고 시제품을 검증한다. 핵심 차이에 초점을 맞추면, 해커톤에서 확인할 점은 ‘짧은 기간의 협업 실험’이고 시빅 해킹에서 확인할 점은 ‘문제 정의부터 지속 운영까지 확장 가능’입니다.",
   "sourceDefinition": "시민·공공기관·개발자가 공개데이터와 허가된 디지털 도구를 활용해 지역사회 문제의 해결책을 공동 제작하는 활동이다.",
   "background": "시민 문제와 이해관계자",
@@ -68,13 +68,7 @@
   "limitations": [
     "공공데이터 라이선스, 민감 위치정보, 정보 접근성과 결과물의 유지 책임을 검토한다."
   ],
-  "mnemonic": "발데공운",
-  "mnemonicDetail": [
-    "발굴",
-    "데이터",
-    "공동제작",
-    "운영"
-  ],
+  "mnemonic": "프디시 오웹 U설 데A",
   "drawingSteps": [
     "시민 문제와 공공데이터 활용을 시범 운영으로 연결",
     "공공 문제 → 데이터·허가 / 공동 설계",
@@ -97,6 +91,16 @@
       "url": "https://www.oecd.org/en/publications/tackling-civic-participation-challenges-with-emerging-technologies_ec2ca9a2-en/full-report/component-7.html",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!49",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!245",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -107,5 +111,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 42
+  "requestOrder": 42,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!49\n\n```text\n[시빅해킹 정의] 시민협업 바탕으로 ICT 활용해 사회적이슈를 해결하는 사회운동\n[특징] 공개 데이터 활용, 개발자 주축의 활동, 공공의 가치 변화\n[참여주체/기술요소]  [프디시 오웹 U설 데A]\n1)프로그래머 : Open Source, Web 2.0\n2)디자이너 : UI / UX Design(인운이견), 설계 원칙(호접개접편효신)\n3)시민 : 공공 데이터, 공공 API\n[사례]\n코로나 마스크 지도, 서울버스도착 APP\n[시빅해킹 vs 리빙랩 vs SOS랩]\n배경 : 정부 사회문제 해결 한계, 시민참여 가속\n특징 : 시민협업 사회운동 / 사회주체 주도형연구소 / 소프트웨어 해결 연구소\n목적 : 시민협업 사회문제해결 / 사회주체 참여문제해결 / SW로 사회문제해결\n방향성 : Bottom up / Bottom up / Top down&Bottom up\n절차 : 아이디어>도구>해결책 / 기탐실평창 / 조개구실공사\n한계 : 별도API서버 / 정부주도 / 명확한 방법론 부재\n극복방안 : 공공데이터 개방 / 최종사용자중심 / SOS랩가이드 배포\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!245\n\n[특징] 공개 데이터 활용, 개발자 주축의 활동, 공공의 가치 변화\n[구성]\n1) 활동 핵심(Civic) : 시민, 기업가, 정부, 지방단체, 전문가, 헤커톤\n2) 해결 도구(Tool) : 공공데이터, 오픈 소스, 커뮤니티\n3) 해결 방안(Hacker) : IT 솔루션, 피드백, IT 플랫폼\n[참여주체/기술요소]\n1) 참여자 : [개기디시] 개발자, 기획자, 디자이너, 시민\n2) 기술: [오공A] 오픈소스, 공공데이터, OpenAPI  \n[상세기술]\n1) 프로그래머 : Open Source, Web 2.0\n2) 디자이너 : UI / UX Design, 설계 원칙\n3) 시민 : 공공 데이터, 공공 API",
+  "importance": "하"
 }

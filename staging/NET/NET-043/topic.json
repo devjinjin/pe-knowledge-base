@@ -5,7 +5,7 @@
   "title": "Wi-Fi 8 (IEEE 802.11bn)",
   "english": "Wi-Fi 8 / IEEE P802.11bn UHR",
   "keyPhrase": "무선 연결 신뢰성 향상",
-  "definition": "IEEE P802.11bn은 혼잡과 이동 상황에서 무선 LAN 신뢰성을 높이려는 Ultra High Reliability 개정 프로젝트",
+  "definition": "향상된 효율성을 핵심목표로 UHR(Ultra High Reliability, 극도로 높은 신뢰성)을 제공하는 차세대 Wi-Fi 표준",
   "studyExplanation": "밀집 사무실에서 AP 사이를 이동할 때 평균 속도뿐 아니라 지연 상위 백분위와 패킷 손실을 평가한다. 핵심 차이에 초점을 맞추면, 11be에서 확인할 점은 ‘발행된 EHT 개정’이고 P802.11bn에서 확인할 점은 ‘표준화가 진행 중인 UHR 프로젝트’입니다.",
   "sourceDefinition": "IEEE P802.11bn은 혼잡과 이동 상황에서 무선 LAN 신뢰성을 높이려는 Ultra High Reliability 개정 프로젝트다.",
   "background": "혼잡·셀 경계·이동성",
@@ -92,6 +92,11 @@
       "url": "https://www.ieee802.org/11/Reports/tgbn_update.htm",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!482",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 43
+  "requestOrder": 43,
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!482\n\n[특징] 초고신뢰, 다수의 AP 협업, 스마트한 전력관리\n[요구사항]\n1) 최대 채널 대역폭: 320 Mbps\n2) 주파수 대역(GHz): 2.4, 5 및 6 Gbps\n3) 최대 PHY 속도: 46Gbps\n4) 변조: 4096 QAM\n5) 공간 스트림 수: 16\n6) MU-MIMO: UL & DL\n[기능]\n1) Cross Layer (MAC–PHY 연계): DSO (Dynamic Sub-band Operation, NPCA (Non-Primary Channel Access)\n2) MAC Layer: MAPC (Multi-AP Coordination), ELA(Enhanced Link Adaptation)\n3) PHY Layer: DRU (Distributed tone Resource Units , ELR (Enhanced Long Range, UEQM (Unequal Modulation\n[기술]\n1) 연결 안정성 측면: Ultra High Reliability(UHR), Multi-AP Coordination(MAPC), Coordinated Beamforming(Co-BF)\n2) 사용자 경험 측면: mmWave 지원 (42~71GHz), QoS 최적화 기반 통신 제어"
 }

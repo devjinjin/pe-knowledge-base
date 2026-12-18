@@ -5,7 +5,7 @@
   "title": "인텐트 기반 네트워킹(Intent-Based Networking)",
   "english": "Intent-Based Networking",
   "keyPhrase": "운영 의도를 정책으로 변환",
-  "definition": "운영자가 네트워크에 원하는 결과와 제약 조건을 입력하면 설정으로 옮기고, 실제 네트워크가 그 조건에 맞게 동작하는지 계속 확인하는 방식",
+  "definition": "네트워크 관리자의 의도(Intent)를 인공지능 기술로 파악하여 인터넷을 구성하는 유선망과 무선망 설정을 자동으로 수행하는 네트워크 기술",
   "studyExplanation": "서비스 구간 분리 의도를 ACL 등으로 변환하고 관측된 연결 상태를 대조해 불일치를 탐지한다. 핵심 차이에 초점을 맞추면, 구성 기반에서 확인할 점은 ‘장비별 설정을 직접 지정’이고 인텐트 기반에서 확인할 점은 ‘결과와 제약을 선언’입니다.",
   "sourceDefinition": "운영자가 원하는 결과와 제약을 선언하면 시스템이 정책 설정으로 변환하고 실제 상태가 의도를 만족하는지 보증한다.",
   "background": "원하는 결과·제약 표현",
@@ -93,6 +93,16 @@
       "url": "https://www.rfc-editor.org/rfc/rfc9315.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!580",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!476",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +114,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 37
+  "requestOrder": 37,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!580\n\n```text\n관리자의 의도(intent)대로 인공지능을 기반으로 네트워크 를 운영하는 데 필요한 작업을 수행하고 자동화하여 동적으 로 환경을 구성하는 자율 네트워크\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!476\n\n[특징] 의도 기반, 자동화 및 폐쇄 루프 운영, AI 기반, 애플리케이션 중심\n[구성]\n1) 의도 전달: 사용자 또는 네트워크 관리 시스템(NMS)\n2) 상위 정책: 번역 및 최적화 모듈\n3) 하위 정책: 활성화 및 설정 모듈\n4) 모니터링: 모니터링 및 검정 모듈\n5) 동작: 인프라스트럭처\n6) 피드백: 폐쇄 루프 의도 제어(Closed-Loop Intent Control)\n[기술]\n1) 의도 번역: 자연어 처리(NLP), 정책 모델링, SDN 컨트롤러 통합\n2) 의도 적용: 오케스트레이션 플랫폼, 자동화 스크립트, 컨테이너 및 가상화\n3) 의도 모니터링: 실시간 데이터 수집, 머신러닝 기반 분석, 대시보드\n4) 의도 검정: 모델링 및 시뮬레이션, 정합성 검사(Compliance Check), LLM 기반 검증\n5) 의도 재설정: 폐쇄 루프 컨트롤(Closed-loop Intent Control), 자동화(Self-Handling), 적응형 네트워크\n\n[IBS(Intent-Based System)] 네트워크 관리자 및 NMS의 의도(Intent)의 자동적인 실행을 위해 IBS 제어기, IBS 네트워크 기술을 이용하는 의도 관리 기능 지원 시스템",
+  "importance": "중"
 }

@@ -5,7 +5,7 @@
   "title": "쿠버네티스(Kubernetes)",
   "english": "Kubernetes",
   "keyPhrase": "컨테이너 배치와 상태 관리",
-  "definition": "컨테이너 워크로드의 선언적 목표 상태를 기반으로 배치·확장·장애 복구를 자동화하는 오케스트레이션 플랫폼",
+  "definition": "컨테이너화된 Worker Node와 서비스 관리를 자동화하고 이식성 및 확장성 있는 오픈 소스 기반 플랫폼",
   "studyExplanation": "웹 서비스용 컨테이너를 세 개 유지하도록 설정하면 하나가 멈췄을 때 쿠버네티스는 새 컨테이너를 띄워 개수를 맞춥니다. 운영자는 실행할 상태를 정하고, 도구는 실제 환경이 그 상태에 맞도록 조정합니다.",
   "sourceDefinition": "API와 제어 루프가 선언적 워크로드 상태를 유지하도록 컨테이너 배치·확장·복구를 관리한다.",
   "background": "선언과 상태 접점",
@@ -68,13 +68,7 @@
   "limitations": [
     "관리형도 애플리케이션 권한·네트워크·자원 정책을 설계해야 한다."
   ],
-  "mnemonic": "A제스워",
-  "mnemonicDetail": [
-    "API 서버",
-    "제어기",
-    "스케줄러",
-    "워커"
-  ],
+  "mnemonic": "에스컨이 팟큐프컨독 CU모클",
   "drawingSteps": [
     "API 서버에 선언 제출",
     "제어기가 상태를 조정하고 스케줄러가 노드 선택",
@@ -92,6 +86,16 @@
       "url": "https://kubernetes.io/docs/concepts/overview/components/",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!326",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!120",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 4
+  "requestOrder": 4,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!326\n\n```text\n[쿠버네티스 정의] 컨테이너화된 어플리케이션 배포, 관리하기 위한 오케스트레이션 플랫폼\n[구성요소]  [에스컨이 팟큐프컨독 CU모클]\n1)Master\n - api-server: 외부 request 수신\n - scheduler: 요청에 대한 적합한 node 선출\n - controller-manager: 노드 상태 파악하고 관리) \n - etcd: master/worker의 상태 key/value\n2)Worker Node\n - Pod: 컨터이너 집합, pod 단위배포\n - kubelet: api-server로부터 요청받고 실행,노드 제어\n - kube-proxy: pod간 route, load balancing관리\n - Container\n - docker: container engine\n3)기타 :  CLI(kubectl), UI, 모니터링, 클러스터(레벨 로깅, DNS)\n-kubectl: 외부에서 kubenetes 명령어 전송\n[쿠버네티스, 스웜, 메소스 비교]\n구분 : 구글 K8S / 도커 Swarm / 아파치 Mesos\n핵심요소 : 안정적 / 쉬움 / 화려함\n기술지원 : CNCF협조 / 기능 간결 / MS드라이브\n호스트 : 1천 Nodes / 1천 Nodes / 1만 Nodes\n라이선스 : 아파치 / 아파치 / 아파치\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!120\n\n[구성] [마워유애]\n1) Master Node(Control Plane) : [컨클AES] Kubu Controller Manager, Cloud Controller Manager, Kubu API Server, etcd, Kubu Scheduler, \n2) Worker Node : [쿠프런팟] Kubelet, Kube-Proxy, 컨테이너런타입, Pod \n3) User : kubectl\n4) 애드온 : [D대모로] DNS, Dashboard, 컨테이너리소스 모니터링, 클러스터-레벨 로깅\n[기능] 복수 호스트 관리, 빈 패킹(bin packing), 어플리케이션 자동화, stateful 어플리케이션, 확장성, 복구 자동화\n\n[HPA(Horizontal Pod Autoscaler)] 쿠버네티스에서 애플리케이션의 부하에 따라 Pod의 개수를 자동으로 늘리거나 줄이는 오토 스케일링 기능\n[유형] Vertical Pod Autoscaler, Horizontal Pod Autoscaler",
+  "importance": "중"
 }

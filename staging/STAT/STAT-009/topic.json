@@ -5,7 +5,7 @@
   "title": "이상치",
   "english": "Outlier",
   "keyPhrase": "다른 값에서 크게 벗어남",
-  "definition": "나머지 관측과 비교하여 매우 멀거나 모델이 예상하는 패턴과 크게 어긋나는 값",
+  "definition": "입력오류, 데이터 처리 오류 등의 이유로 특정 범위에서 벗어난 데이터값",
   "studyExplanation": "가게의 일일 방문객이 계속 100명 안팎이었는데 하루만 1,000명으로 기록됐다면 이유를 확인해야 합니다. 단순 입력 오류일 수도 있고, 행사 때문에 실제로 방문이 급증한 날일 수도 있습니다.",
   "sourceDefinition": "나머지 관측과 비교해 매우 멀거나 모델이 예상하는 패턴과 크게 어긋나는 값.",
   "background": "탐지 / 원인 확인 / 오류 / 유효 값",
@@ -85,6 +85,11 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "이상치",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!493",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -93,5 +98,7 @@
     "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!493\n\n[이상값 발생원인] [입측실고표] 데이터 입력오류, 측정오류, 실험오류, 고의적 이상값, 표본추출 에러\n[이상값 유형] [입부필의]\n1) 제거 필요 : 잘못 입력된 데이터, 부합하지 않는 데이터\n2) 제거 불필요 : 분석 필요 데이터, 의도된 이상값\n[이상값 검출/처리] [정박대제] 정규분포, Boxplot, 대치, 제거\n1) 검출 방법 : [박정최밀 우분군] Boxplot 이용, 정규분포 이용, 최근접이웃(NN(Nearest neighbor)), 밀도(Density), 우도(Likelihood), 분산(Variance), 군집화(Clustering)\n2) 처리 방법 : [제대하표절극] 제거, 대체, 하한/상한값 대체, 표준편차 대체, 절대 편차 대체, 극 백분위수 대체"
 }

@@ -5,7 +5,7 @@
   "title": "다중화(Multiplexing)",
   "english": "Multiplexing",
   "keyPhrase": "한 통로에 여러 신호 전달",
-  "definition": "여러 채널을 시간·주파수·파장·코드 등으로 분리하여 공통 매체를 공유하고 받는 쪽에서 분리하는 전송 방식",
+  "definition": "[다중화(Multiplexing)] 데이터링크의 효율성을 극대화하기 위해 다수의 디바이스가 단일데이터링크를 공유하여 전송하는 효율적인 데이터 기법, 하위 계층의 신호를 모아서 상위계층의 신호를 만드는 과정\n[역다중화(Demultiplexing)] 수신된 다중화된 신호에서 원래의 신호를 복원하는 방법",
   "studyExplanation": "광섬유 WDM은 여러 파장의 신호를 한 광섬유에 실은 뒤 수신단에서 파장별로 분리한다. 핵심 차이에 초점을 맞추면, TDM에서 확인할 점은 ‘시간 슬롯을 분할’이고 FDM에서 확인할 점은 ‘주파수 대역을 분할’입니다.",
   "sourceDefinition": "여러 채널을 시간·주파수·파장·코드 등으로 분리해 공통 매체를 공유하고 수신 측에서 분리한다.",
   "background": "서로 다른 채널 결합",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "다중화(Multiplexing)",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!462",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 23
+  "requestOrder": 23,
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!462\n\n[다중화기술] \n[SFTWO] (SF는 두명이본다) SDM-FDM-TDM-WDM-OTDM\n[주시공코파] 주파수분할, 시분할, 공간분할, 코드분할, 파장분할"
 }

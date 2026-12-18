@@ -4,7 +4,7 @@
   "title": "무감독학습(비지도학습)",
   "english": "Unsupervised Learning",
   "keyPhrase": "정답 없이 패턴 찾기",
-  "definition": "정답 레이블이 없는 데이터에서 분포·유사도 등의 구조를 학습하여 군집이나 저차원 표현을 도출하는 기계학습 방법",
+  "definition": "입력값에 대한 목표치가 주어지지 않는 기계학습",
   "studyExplanation": "고객에게 미리 이름표를 붙이지 않고 구매 횟수와 금액만 주어도 비슷한 사람끼리 묶을 수 있습니다. 모형이 만든 묶음이 각각 어떤 고객층인지는 결과를 본 사람이 해석합니다.",
   "background": "비지도학습에서 군집화는 유사한 표본의 묶음을, 차원 축소는 주요 특징을 보존한 새로운 표현을 출력한다.",
   "purpose": "잠재 구조 발견",
@@ -83,6 +83,11 @@
       "url": "https://scikit-learn.org/stable/user_guide.html",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!675",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-003",
@@ -107,12 +112,7 @@
     "비지도학습에서 군집화는 유사한 표본의 묶음을, 차원 축소는 주요 특징을 보존한 새로운 표현을 출력한다."
   ],
   "drawingTimeSeconds": 40,
-  "mnemonic": "비구군잠",
-  "mnemonicDetail": [
-    "비라벨 데이터",
-    "구조 학습",
-    "군집",
-    "잠재 표현"
-  ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "mnemonic": "군축 민디핸섬 피카 적간",
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!675\n\n```text\n[비지도학습 정의] 입력값에 대한 목표치가 주어지지 않는 기계학습\n[군집화] [군축 민디핸섬 피카 적간] Clustering\n-K-means: n개의 데이터를 K개의 군집으로 분류하기 위해 거리 기반 반복 계산\n     >중심점이 변하지 않을때까지 계속 반복, K개수설정>초기중심점, 군집, 중심재설정, 재할당, 반복\n-DBSCAN: 중심이동, 밀도기반 군집화, 밀도\n-EM Clustering: 정규분포 기반 E-Step, M-Step 반복 군집화, 최적파라미터 찾기\n-SOM: 자기조직학습, 차원축소, 클러스터링 동시수행\n[차원축소] Reduce Dimension\n-PCA(Principal Component Analysis): 주성분분석, 3차원 > 2차원\n-ICA(Independent Component Analysis) : 주어진 특징에서 새로운 특징 추출\n[적대적학습]\n-GAN: 생성자(Generator)와 판별자(Discriminator)가 서로 경쟁하는 과정을 통해 정보를 학습\n-DCGAN: Deep Convolutional GAN\n```"
 }

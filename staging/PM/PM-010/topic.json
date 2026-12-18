@@ -5,7 +5,7 @@
   "title": "CCM (Critical Chain Management)",
   "english": "Critical Chain Method",
   "keyPhrase": "자원 제약과 일정 버퍼",
-  "definition": "활동 의존성과 자원 제약을 고려하여 임계사슬을 식별하고 버퍼 소비로 납기 위험을 통제하는 일정 관리 기법",
+  "definition": "과도하게 설정된 버퍼를 통합버퍼로 책정하고, 버퍼의 소진율을 모니터링하여 전체 프로젝트 일정을 관리하는 기법",
   "studyExplanation": "서로 독립인 작업 두 개라도 한 사람이 둘 다 맡으면 동시에 끝낼 수 없습니다. 작업 순서에 사람이나 장비의 한도를 함께 적용하고, 일정에 넣은 여유가 얼마나 남았는지 봅니다.",
   "sourceDefinition": "활동 의존성과 자원 제약을 함께 반영해 임계사슬을 정하고 버퍼 소비로 납기 위험을 관리한다.",
   "background": "작업 의존관계 연결",
@@ -68,13 +68,7 @@
   "limitations": [
     "버퍼가 진척보다 빠르게 줄어드는지 추적하고 운영 목적과 계산법을 합의한다."
   ],
-  "mnemonic": "네자버통",
-  "mnemonicDetail": [
-    "네트워크",
-    "자원",
-    "버퍼",
-    "통제"
-  ],
+  "mnemonic": "자원제약사항, 버퍼 / 파자후학 프피리",
   "drawingSteps": [
     "네트워크 ? 자원",
     "자원 ? 버퍼",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "CCM (Critical Chain Management)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!102",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!514",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 10
+  "requestOrder": 10,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!102\n\n```text\n[CCM 정의] 자원제약사항 고려하여 프로젝트에 버퍼를 두어 일정을 관리하는 방법\n[일정지연사유] [파자후학]\n파킨슨법칙(일정모두 소진), 자기방어(완료숨김),후행공정(작업준비미흡), 학생증후군(벼락치기)\n[CCM의 버퍼관리] [프피리]\n-프로젝트버퍼(합산): 각버퍼모음(안전,모니터링,행동), 종료마지막에 둠\n-피딩버퍼(NonCP> CP): Non CP에 버퍼두어 CP작업 즉시 착수,\n-리소스버퍼(CP사이): CP작업 사전 알림, 알림버퍼\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!514\n\n[버퍼]  [프피자]  [안모행]\n- 프로젝트 버퍼 (안전영역-자유사용, 모니터링 영역, 행동영역-버퍼 통제)\n- 피딩 버퍼(Feeding buffer)  / - 자원 버퍼(Resource buffer)",
+  "importance": "중"
 }

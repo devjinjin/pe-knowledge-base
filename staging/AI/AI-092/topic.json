@@ -5,7 +5,7 @@
   "title": "튜링 테스트",
   "english": "Turing Test",
   "keyPhrase": "대화에서 사람처럼 보이는가",
-  "definition": "평가자가 상대의 정체를 모른 채 문자로 대화하고 응답을 기반으로 사람과 기계를 구분할 수 있는지 보는 행동 평가 방식",
+  "definition": "주어진 문제 해결적 사고 상황에서 판단자가 기계의 출력과 사람의 출력을 구별할 수 없다면, 그 기계는 인간과 같은 사고를 하였다고 규정할 수 있다는 테스트",
   "studyExplanation": "채팅 상대의 모습을 보지 못하는 사람이 여러 질문을 한 뒤 상대가 사람인지 기계인지 맞혀 보는 시험입니다. 사람처럼 답을 잘한다는 결과만으로 사실을 정확히 말한다는 결론을 내릴 수는 없습니다.",
   "sourceDefinition": "평가자가 문자 기반 상호작용을 통해 기계와 인간을 구별할 수 있는지 판단하는 인공지능 평가 방식.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "Alan Turing — Computing Machinery and Intelligence",
       "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
       "type": "external-reference"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!208",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!82",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +112,7 @@
   ],
   "verificationNotes": [
     "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!208\n\n```text\n주어진 문제 해결적 사고 상황에서 판단자가 기계의 출력과 사람의 출력을 구별할 수 없다면, 그 기계는 인간과 같은 사고를 하였다고 규정할 수 있다는 테스트\n\n[절차] 테스트환경구축 > 테스트수행 > 태스트평가\n[활용] 이미지인식(Captcha, 구텐베르크) , 의료(Eliza, Parry)\n\n[Reverse Turing Test 종류] 캡차(CAPTCHA), 리캡차(reCAPTCHA), 노캡차 리캡차 (noCAPTCHA reCAPTCHA)\n[Reverse Turing Test 절차] ① 임의 숫자/문자 생성 ② 의도적 왜곡 추가 ③ 입력 ④ 판별\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!82\n\n[절차] 테스트환경구축 > 테스트수행 > 태스트평가\n[활용] 이미지인식(Captcha, 구텐베르크) , 의료(Eliza, Parry)\n\n[Reverse Turing] 일반적으로 사람이 테스트를 통과하도록 요구하는 구조로, 기계와 사람의 역할이 기존 튜링 테스트와 반대, 기계(컴퓨터)가 아닌 사람이 응답자임을 증명하도록 설계된 테스트\n[유형]\n1) 시각: 텍스트 CAPTCHA, 이미지 CAPTCHA, 퍼즐 CAPTCHA\n2) 행동: 지연 기반 테스트, 행동 분석\n3) 청각: 음성 CAPTCHA\n4) 주관적: 심리적/창의적 질문\n[Reverse Turing Test 절차] ① 임의 숫자/문자 생성 ② 의도적 왜곡 추가 ③ 입력 ④ 판별",
+  "importance": "하"
 }

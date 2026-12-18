@@ -5,7 +5,7 @@
   "title": "QoS(Quality of Service)",
   "english": "Quality of Service",
   "keyPhrase": "트래픽별 전송 품질 관리",
-  "definition": "음성 통화나 파일 다운로드처럼 용도가 다른 데이터에 그에 맞는 전송 자원을 배정해, 지연 시간이나 손실률 등 품질 목표를 맞추는 방식",
+  "definition": "한정된 네트워크 망의 대역폭을 효율적으로 사용하게 하고, 네트워크 트래픽을 정책 별로 제어하여 인터넷 종단간 서비스 품질을 향상 시키는 기술",
   "studyExplanation": "같은 회선에서 큰 파일 내려받기와 화상 회의가 동시에 진행될 때, 회의 음성이 늦게 도착하면 대화가 어렵습니다. 데이터 종류에 따라 지연이나 손실을 다르게 관리해 필요한 품질을 맞춥니다.",
   "sourceDefinition": "네트워크가 지연·지터·손실·처리량 목표에 맞춰 트래픽을 분류하고 전송 자원을 차등 적용한다.",
   "background": "흐름·서비스 유형 판단",
@@ -92,6 +92,16 @@
       "url": "https://www.rfc-editor.org/rfc/rfc2475.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!227",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!466",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +113,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 27
+  "requestOrder": 27,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!227\n\n```text\n한정된 네트워크 망의 대역폭을 효율적으로 사용하게 하고, 네트워크 트래픽을 정책 별로 제어하여 인터넷 종단간 서비스 품질을 향상 시키는 기술\n\n[QoS 지표] [대지패지] 대역폭, 지연, 패킷손실, 지터\n[QoS 관리기술] [큐트혼보] \n1) Queue 관리 : FIFO Queuing, Priority Queuing, WRR, WFQ\n2) 트래픽 쉐이빙 : Leaky Bucket, Token Bucket\n3) 혼잡회피/사전패킷 폐기 : RED, WRED, Tail Drop\n4) Qos 보장모델 : 차등 서비스(DiffServ), 통합 서비스(IntServ)\n[QoS 구현기술] [C압멀트] CDN, 압축 전송, 멀티 라우팅, 트래픽 엔지니어링\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!466\n\n[QoS 지표] [대지패지] 대역폭, 지연, 패킷손실, 지터\n1. 일반 인터넷\n1) 현상 기준: 지연, 지터, 패킷 손실\n2) 처리 능력: 대역폭, 신뢰성, 가용성\n2. 무선 인터넷 망\n1) 트래픽: 트래픽 우선 순위, 최대 지속 트래픽 속도, 최대 트래픽 버스트 크기\n2) 회선 변경: 셀 손실율, 최대 지연 시간, 허용 지터\n[QoS 관리기술] [큐트혼보] \n1) Queue 관리 : [FPCW] FIFO Queuing, Priority Queuing, CQ, WRR, WFQ, CBWFQ, LLQ\n2) 트래픽 쉐이빙 : [리토하] Leaky Bucket, Token Bucket, Hybrid Bucket\n3) 혼잡회피/사전패킷 폐기 : [TWR] Tail Drop, WRED, RED \n4) Qos 보장모델 : [디인] 차등 서비스(DiffServ), 통합 서비스(IntServ)\n[QoS 구현기술] [C압멀트] CDN, 압축 전송, 멀티 라우팅, 트래픽 엔지니어링",
+  "importance": "상"
 }

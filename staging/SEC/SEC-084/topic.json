@@ -5,7 +5,7 @@
   "title": "전자증거개시제도(e-Discovery)",
   "english": "Electronic Discovery",
   "keyPhrase": "전자자료의 수집과 증거 제출",
-  "definition": "법적 절차에 필요한 전자정보를 식별·보존·수집하고 검토와 제출 과정을 추적하는 제도",
+  "definition": "소송 또는 규제 요구에 대응하기 위해 디지털 형태로 존재하는 전자적 자료(ESI, Electronically Stored Information)를 수집, 준비, 검토, 구성, 생산하여 개시하는 절차",
   "studyExplanation": "분쟁의 기간과 담당자를 정해 해당 이메일을 보존하고 제출 전 관련성과 비공개 대상 여부를 검토한다. 핵심 차이에 초점을 맞추면, 보존에서 확인할 점은 ‘변경과 삭제 방지’이고 제출에서 확인할 점은 ‘요구 형식과 범위에 맞춰 제공’입니다.",
   "sourceDefinition": "법적 절차에 필요한 전자정보를 식별·보존·수집하고 검토와 제출 과정에 추적성을 확보한다.",
   "background": "관련 자료의 삭제 중단",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "전자증거개시제도(e-Discovery)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!596",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!394",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!596\n\n```text\n소송 또는 규제 요구에 대응하기 위해 디지털 형태로 존재하는 전자적 자료(ESI, Electronically Stored Information)를 수집, 준비, 검토, 구성, 생산하여 개시하는 절차\n\n[추진절차]\n1) 소스 : 정보관리(Information Management)\n2) 모니터링 및 아카이빙 : 식별(Identification), 보존(Preservation), 수집(Collection)\n3) 증거 개시 : 처리(Processing), 검토(Review), 분석(Analysis)\n4) 보고 : 산출(Production), 제출(Presentation)\n[구축절차] \n1) 평가 : 1) 준비, 2) 평가, 3) As-Is 분석\n2) 계획 및 파일럿 : 4) e-Discovery 모델링, 5) 파일럿, 6) 프로세스 설계, 7) 아키텍처 설계\n3) 구현 : 8) e-Discovery 구현\n\n[한국형 증거수집제도(K-Discovery)] 특허권자가 자신의 권리를 지킬 수 있도록 권리 침해 시 전문가 사실조사, 법정 외 증인신문 등이 가능한 새로운 증거수집 절차\n[절차] 1) 전문가 사실조사 2) 증언녹취 3) 자료보전 명령\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!394\n\n[추진절차]\n1) 소스 : 정보관리(Information Management)\n2) 모니터링 및 아카이빙 : 식별(Identification), 보존(Preservation), 수집(Collection)\n3) 증거 개시 : 처리(Processing), 검토(Review), 분석(Analysis)\n4) 보고 : 산출(Production), 제출(Presentation)\n[구축절차] \n1) 평가 : 1) 준비, 2) 평가, 3) As-Is 분석\n2) 계획 및 파일럿 : 4) e-Discovery 모델링, 5) 파일럿, 6) 프로세스 설계, 7) 아키텍처 설계\n3) 구현 : 8) e-Discovery 구현\n\n[한국형 증거수집제도(K-Discovery)] 특허권자가 자신의 권리를 지킬 수 있도록 권리 침해 시 전문가 사실조사, 법정 외 증인신문 등이 가능한 새로운 증거수집 절차\n[절차] 1) 전문가 사실조사 2) 증언녹취 3) 자료보전 명령",
+  "importance": "중"
 }

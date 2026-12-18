@@ -5,7 +5,7 @@
   "title": "DRaaS",
   "english": "Disaster Recovery as a Service",
   "keyPhrase": "서비스형 재해 복구",
-  "definition": "외부 사업자로부터 시스템·데이터 복제, 장애 시 전환, 복구 후 복귀 기능을 제공받는 재해 복구 서비스",
+  "definition": "클라우드 서비스를 이용하여 데이터, 어플리케이션 등을 백업한 후 재해와 정전, 사이버공격, 기타 비즈니스 장애가 발생하는 경우 데이터 복제, 호스팅, 복구 등을 제공하는 서비스",
   "studyExplanation": "클라우드 DR 서비스에서 장애 전환 훈련을 실행하고 이름 해석, 인증, 외부 연동이 함께 복구되는지 확인한다. 핵심 차이에 초점을 맞추면, 백업 서비스에서 확인할 점은 ‘사본 생성·복원 중심’이고 DRaaS에서 확인할 점은 ‘실행 환경·전환·복귀까지 포함 가능’입니다.",
   "sourceDefinition": "외부 제공자의 복구 인프라와 운영 기능을 이용해 보호 대상 워크로드의 복제·전환·복귀를 서비스로 제공받는다.",
   "background": "RTO·RPO와 책임 합의",
@@ -68,13 +68,7 @@
   "limitations": [
     "공급자의 책임 범위와 리전 장애, 네트워크 의존성, 이관 조건을 검토한다."
   ],
-  "mnemonic": "계보전복",
-  "mnemonicDetail": [
-    "계약",
-    "보호",
-    "전환",
-    "복귀"
-  ],
+  "mnemonic": "온오RCF 관지디",
   "drawingSteps": [
     "DRaaS 공급자와 고객의 분리된 책임",
     "고객 책임: 고객 범위 정의 — 업무 의존성과 목표 지정 → 전환 승인 — 재해 선언과 이용자 통지 → 업무 인수 — 정합성·정상 처리 확인",
@@ -105,6 +99,16 @@
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!16",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!214",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -127,5 +131,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 9
+  "requestOrder": 9,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!16\n\n```text\n[DRaaS정의] DR모델 중 클라우드를 기반으로 하는 재해복구 방식\n[구성도 및 구성요소] [온클RCF]\n1)센터: On-premise, Cloud DR Center\n2)백업: Replication, CDP(Continuous Data Protection) 트랙잭션캡쳐 > 별도 저장 > 장애시복구\n3)센터전환: Fail Over, Fail Back\n* COST(절감), RTO(절감), RPO(증대)\n[유형] [관지디]\n-관리형(전체 외부아웃소싱), 지원형(기업DR통제, 외부지원) , DIY형(기업 DR과정전체 자체관리)\n[사례] \n-MS Azure Site Recovery\n-AWS, CMP Based Cloud DR(OpsNow)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!214\n\n[기본모델] [관지D] 관리형 DRaaS, 지원형 DRaaS, DIY형 DRaaS\n[구성요소]\n1) 기능구성 관점: Off Premise, CDP, Replication, Failover/Failback\n2) SLA 관점: RTO, RPO",
+  "importance": "하"
 }

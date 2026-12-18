@@ -5,7 +5,7 @@
   "title": "자연어 처리(NLP)",
   "english": "Natural Language Processing",
   "keyPhrase": "사람의 언어를 처리",
-  "definition": "사람이 사용하는 언어를 컴퓨터로 분석하고 생성하는 기술 분야",
+  "definition": "인간의 언어를 기계적으로 분석해서 컴퓨터가 이해할 수 있는 형태로 만들거나 혹은 컴퓨터가 처리한 이해할 수 있는 언어로 표현하는 제반 기술",
   "studyExplanation": "‘배송이 언제 오나요?’를 읽고 배송 문의로 분류하거나 다른 언어로 번역하는 작업입니다. 같은 문장을 받아도 분류는 문의의 종류를, 번역은 목적 언어의 문장을 내놓습니다.",
   "sourceDefinition": "인간의 언어를 기계가 분석하고 이해·생성할 수 있는 형태로 처리하는 인공지능 기술.",
   "keywords": [
@@ -71,6 +71,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-043",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!736",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!40",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -84,18 +94,14 @@
   "limitations": [
     "언어·도메인 편차와 표현의 모호성"
   ],
-  "mnemonic": "입토문결",
-  "mnemonicDetail": [
-    "입력 준비",
-    "토큰화",
-    "문맥 처리",
-    "결과 산출"
-  ],
+  "mnemonic": "화인이 대데 언음 / 형구의담 / 원워임워벡 / 담계어문형",
   "drawingSteps": [
     "입력 준비 → 토큰화 → 문맥 처리 → 결과 산출"
   ],
   "verificationNotes": [
     "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
   ],
-  "diagramType": "process"
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!736\n\n```text\n[NLP 정의] 인간의 자연어를 이해하고 상호 작용하기 위한 인공지능 기술\n[개념도] [화인이 대데 언음]\n화자-음성인식(STT)-언어이해(NLU)-대화관리(DB)\n       음성합성(TTS)-언어생성(NLG)\n[구성요소]\nNLP : 형태소 분석 > 구문 분석 > 의미 분석 > 담론 분석\n1) NLU (Natural Language Understanding) : [형구의담]\n- 자연어 표현을 기계가 이해할 수 있는 다른 표현으로 변환 기술\n- One-hot인코딩, Word Embedding(CBOW, Skip-gram), Word2Vec, MRC\n2) NLG (Nautral Language Generation) : [담계어문형]\n- 기계가 이해한 표현을 다시 인간이 이해할 수 있는 자연어로 생성하는 기술\n- 담론생성, 문장 계획, 어휘 선택, 문장 생성, 형태 생성\n* 한국어 자연어처리가 어려운이유\n교착어, 띄어쓰기, 평서문 의문문, 주어생략, 한자기반언어\n[Textless NLP, GSLM] 언어 인공지능 모델을 학습에 직접적인 음성을 활용하는 자연어 처리 기술\nS2u(사운드유닛변환), uLM, u2S(음성파형매핑), ASR(자동음성인식), LM(언어모델)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!40\n\n[구성] [인합 이생 대규]\n1) 음성변환 : 음성인식(STT), 음성합성(TTS)\n2) 언어처리 : 언어이해(NLU), 언어생성(NLG)\n3) 대화관리 : 머신러닝 대화관리, 규칙기반 대화관리\n[주요기술]\n1) NLU : [형구의담] 형태소 분석, 구문 분석, 의미 분석, 담론 분석\n2) NLG : [담-문어문형] 담론생성, 문장 계획, 어휘 선택, 문장 생성, 형태 생성\n[세부기술] \n1) NLU : [원워문 시워M대] One-hot Vector Encoding, Word Embedding(CBOW, SKIN-GRAM), 문장 분류,\n            Seq2Seq(Attention, Input Feeding, Copying Mechanism), Word2Vec(CBOW, SKIN-GRAM), \n            MRC(Pointer Network, Match-LSTM), 대화 모델\n2) 대화 관리 : [대답] 대화 관리, 답변 생성(검색기반, 생성기반)\n3) NLG : Discourse Generation, Sentence Planning, Lexical Choice, Sentence Generation, Morphological Generation",
+  "importance": "상"
 }

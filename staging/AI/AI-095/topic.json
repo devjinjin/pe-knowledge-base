@@ -5,7 +5,7 @@
   "title": "ISO/IEC 29119-11",
   "english": "ISO/IEC TR 29119-11:2020",
   "keyPhrase": "AI 기반 시스템 테스트 지침",
-  "definition": "AI 기반 시스템의 특수한 시험 난점을 설명하고 생명주기 전반의 시험 접근법을 안내하는 기술보고서",
+  "definition": "AI 기반 시스템을 도입하고 테스트하는 방법에 대한 지침을 제공하기 위한 ISO/IEC 기술보고서",
   "studyExplanation": "AI 요약은 표현이 달라도 둘 다 좋은 답일 수 있어서 정답 하나만 준비하기 어렵습니다. 중요한 사실이 빠지거나 틀리지 않았는지 같은 판단 기준을 시험에 넣는 등 AI의 특수한 어려움을 다룹니다.",
   "sourceDefinition": "AI 기반 시스템을 테스트하는 방법에 대한 지침을 제공하는 소프트웨어 테스트 국제표준.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "ISO — ISO/IEC TR 29119-11:2020",
       "url": "https://www.iso.org/standard/79016.html",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!85",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "핵심 개념을 공개 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!85\n\n[기법] 조합테스트(Combination testing), 백투백 테스트(Back-to-back testing), A/B testing, 변성 테스트(Metamorphic testing), \n         탐색적 테스트(Exploratory testing)\n[Metamorphic testing 단계별 처리방법] \n소스 입력 데이터 준비 -> 팔로업 입력 데이터 가공 -> 테스트 소프트웨어 입력 -> 출력 데이터 관계 평가"
 }

@@ -5,7 +5,7 @@
   "title": "어텐션 메커니즘",
   "english": "Attention Mechanism",
   "keyPhrase": "중요한 정보에 더 주목",
-  "definition": "질의와 키의 관련도를 가중치로 변환하고 값의 가중합을 구해 필요한 문맥 정보를 선택적으로 반영하는 메커니즘",
+  "definition": "언어모델에서 디코더의 출력 단어를 예측하는 매 시점(time step)에 예측해야 할 단어와 연관이 있는 입력 단어에 좀 더 집중하도록 구조화하는 방법",
   "studyExplanation": "‘장터에서 사과를 샀다’에서 ‘샀다’를 처리할 때, 문장의 모든 단어를 똑같이 보기보다 목적어인 ‘사과’를 더 참고할 수 있습니다. 이런 관련성의 차이가 어텐션 가중치에 반영됩니다.",
   "sourceDefinition": "Query와 Key의 연관도를 계산하고 Value를 가중합하여 중요한 정보에 집중하도록 하는 신경망 연산.",
   "keywords": [
@@ -71,6 +71,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-045",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!146",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!42",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -98,5 +108,7 @@
   "verificationNotes": [
     "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
   ],
-  "diagramType": "process"
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!146\n\n```text\n언어모델에서 디코더의 출력 단어를 예측하는 매 시점(time step)에 예측해야 할 단어와 연관이 있는 입력 단어에 좀 더 집중하도록 구조화하는 방법\n\n[기본 이론] Key-Query-Value\n[어텐션 메커니즘] 어텐션 함수(스코어 함수), 어텐션 분포, 어텐션 값(Attention Value)\n[절차]\n1. 어텐션 스코어 도출 : 1) St 를 전치(transpose)하고 각 은닉 상태와 내적(dot product) 수행 2) 결과값은 스칼라 값\n2. 어텐션 분포 도출 : 1) 소프트맥스 결과값은 어텐션 가중치로 이용 2) 소프트맥스로 더할 경우 1 출력\n3. 어텐션 값 도출 : 1) 각 인코더의 가중치, 은닉상태 가중치 합산 및 값 도출  2) 어텐션 값과 은닉상태 연결\n4. 출력 : 1) 출력층 연산의 입력이 되는 새로운 벡터를 계산\n           2) 새로운 벡터를 출력층의 입력으로 사용하여 예측벡터를 도출\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!42\n\n[기본 이론] Key-Query-Value\n[어텐션 메커니즘] [함분값] 어텐션 함수(스코어 함수), 어텐션 분포, 어텐션 값(Attention Value)\n[절차] [스분값출] 1. 어텐션 스코어 도출 -> 2. 어텐션 분포 도출 -> 3. 어텐션 값 도출 -> 4. 출력",
+  "importance": "상"
 }

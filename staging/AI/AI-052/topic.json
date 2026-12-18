@@ -5,7 +5,7 @@
   "title": "컨텍스트 엔지니어링",
   "english": "Context Engineering",
   "keyPhrase": "모델에 줄 정보 구성",
-  "definition": "과업에 필요한 지시·이력·검색 문서·도구 결과를 선택·구성하여 제한된 문맥 창에 제공하는 설계 기법",
+  "definition": "대규모 언어 모델(LLM)의 입력과 작동 방식에 있어, 사용자 의도와 목적에 따라 문맥(Context)을 정형화, 조작, 구성하여 정확도·일관성·목적 적합성을 향상시키는 기법",
   "studyExplanation": "신입 상담원에게 ‘친절하게 응대하라’는 말만 주는 대신, 최신 환불 규정과 그 고객의 주문 기록을 펼쳐 주면 정확한 답을 하기 쉽습니다. AI에도 질문에 맞는 자료를 골라 함께 제공하는 일입니다.",
   "sourceDefinition": "시스템 지침·사용자 대화 이력·검색 결과·도구 출력 등을 선별하고 배치하여 모델에 제공하는 문맥을 최적화하는 활동.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "Anthropic — Effective context engineering for AI agents",
       "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!49",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "핵심 개념을 논문 또는 공식 문서와 대조한 학습 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!49\n\n[특징] 맥락 재구성 기반의 사용자 중심 대화 최적화, 시스템화된 정보 구조 설계 및 흐름 제어 가능\n[기술]\n1) 문맥 강화 기술: Retrieval-Augmented Generation (RAG), Semantic Indexing\n2) 구조화 구성 기술: Slot Filling, Task Memory, Context Framing\n3) 실행 기반 기술: Tool Use, Function Calling, API Orchestration"
 }

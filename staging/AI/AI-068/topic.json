@@ -5,7 +5,7 @@
   "title": "AutoML",
   "english": "Automated Machine Learning",
   "keyPhrase": "모델 탐색 자동화",
-  "definition": "과업과 평가지표 및 실행 예산을 정한 뒤 모델·하이퍼파라미터 등의 후보를 자동으로 탐색하고 검증 결과에 따라 선택하는 기법",
+  "definition": "머신러닝 모델링 과정의 전체 또는 일부를 별도의 인공지능을 활용하여 자동화하는 기술",
   "studyExplanation": "같은 고객 이탈 데이터를 여러 알고리즘과 설정으로 학습시킨 뒤, 미리 정한 채점 기준으로 비교합니다. AutoML은 사람이 이 후보들을 하나씩 바꿔 보는 일을 자동으로 수행합니다.",
   "sourceDefinition": "특징 선택·알고리즘 선택·하이퍼파라미터 탐색 등 머신러닝 개발 절차를 자동화하는 기술.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "Wang et al. — FLAML: A Fast and Lightweight AutoML Library",
       "url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/1ccc3bfa05cb37b917068778f3c4523a-Abstract.html",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!728",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!65",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -89,18 +99,14 @@
   "limitations": [
     "탐색 편향·데이터 누수·연산 비용을 별도로 관리해야 함"
   ],
-  "mnemonic": "범후검선",
-  "mnemonicDetail": [
-    "범위 정의",
-    "후보 실행",
-    "검증·갱신",
-    "선택·최종평가"
-  ],
+  "mnemonic": "AI민주화 / 피하신 / 도차케민보 / 그랜베 / 진검전성 / 과생전반인",
   "drawingSteps": [
     "탐색 조건 / 후보 학습 / 검증 점수 / 최종 평가",
     "검증 결과로 다음 후보를 고른다. 최종 테스트 세트는 탐색에 쓰지 않는다."
   ],
   "verificationNotes": [
     "공식 자료로 핵심 개념을 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!728\n\n```text\n[AutoML 정의] ML모델링 과정에서 특징추출, 하이퍼파라미터 설정을 자동화하는 기술\n[특징] AI민주화 / 간결 인터페이스 / 시간 및 비용 절감\n[AutoML 개념도]\n학습데이터-피처엔지니어링-(정규화)하이퍼파라미터 최적화-(미세튜닝)신경망구조탐색\n테스트데이터(입력)-모델(최적화알고리즘)-(결과)예측\n[AutoML 구성요소별 주요 기법] [피하신]\n1)피처엔지니어링 : 도메인 엔지니어링, 차원축소(PCA), k-means, Min-max스케쥴링, BoW(Bag of Words) [도차케민보]\n2)하이퍼파라미터 최적화 : 그리드 서치(Grid Search), 랜덤 서치(Random Search), 베이지안 최적화 [그랜베]\n3)신경망 구조 탐색 : 진화알고리즘 기반 탐색, 검색 공간, 검색전략, 성능 추정전략, 강화학습 [진검전성]\n[현황] Cloud AutoML(Google), Azure ML(MS), SageMaker(Amazon)\n[AutoML 필요성] [과생전반인]\n- AI구현에서 데이터 과학 전문성 요구 증가\n- 머신러닝 생선성 강화 필요 : AI플랫폼 기반 머신러닝 파이프라인 서비스 생산성 강화\n- 전이학습 기반 및 한계 : 학습 모델 재사용에 따른 오류 방지 대응\n- 반복적인 AI개발 작업 최소화로 인한 생산성 제고\n- 데이터 과학 분야 인재 부족 : 알고리즘 개선에 필요한 비즈니스 도메인 전문가 부족\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!65\n\n[구성 및 기법] [그랜베-도차탐-강진경]\n1) 학습 하이퍼 파라미터 최적화(Hyperparameter Optimization) : 그리드 서치(Grid Search), 랜덤 서치(Random Search), 베이지안 최적화\n2) 의미있는 특성 추출(Feature Engineering) : 도메인 엔지니어링, 차원축소(PCA), 탐색적 데이터 분석(EDA)\n3) 신경망 아키텍처 탐색(NAS: Neural Architecture Search) : 강화 학습(Reinforcement Learning) 기반 탐색, 진화알고리즘(Evolutionary Algorithms) 기반 탐색, 경사 하강법기반 탐색\n[AutoML 의 모델링 과정] [수전 변선 모하 평]\n1) Data Preparation : 1. 데이터 수집(Data Collection), 2. 데이터 전처리(Data Cleaning)\n2) Feature Engineering : 3. 변수 개발(Feature Construction), 4. 변수 선택(Feature Selection)\n3) Model Generation : 5. 모델 선택(Model Selection) 및 아키텍처 탐색(Architecture Searching), 6. 하이퍼파라미터 최적화(Hyperparameter Optimization; HPO)\n4) Model Evaluation : 7. 모델 평가(Model Evaluation)\n[적용분야]\n1) 적용분야 : 분류(Classification), 회귀(Regression), 시계열(Time series)\n2) 향후전망 : 인력 및 비용 절감, 데이터과학자의 직무와 수요의 변화",
+  "importance": "중"
 }

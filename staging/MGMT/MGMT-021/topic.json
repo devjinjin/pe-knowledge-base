@@ -5,7 +5,7 @@
   "title": "MECE",
   "english": "Mutually Exclusive, Collectively Exhaustive",
   "keyPhrase": "중복 없이 빠짐없이 분류",
-  "definition": "정해진 모집단을 중복 없이 나누고 모든 항목이 포함되도록 논점을 구조화하는 원칙",
+  "definition": "서로 중복되는 것이 없으며 누락되는 것도 없이 문제의 전체를 파악하는 사고방식 또는 방법론",
   "studyExplanation": "문의를 ‘결제’, ‘배송’, ‘기타’로 나눌 때 같은 문의를 두 곳에 세지 않고, 어느 곳에도 들어가지 않는 문의도 없어야 합니다. 겹치지 않고 빠짐없이 나누는 기준입니다.",
   "sourceDefinition": "정의된 모집단을 중복 없이 나누고 모든 항목이 포함되도록 논점을 구조화하는 원칙이다.",
   "background": "모집단과 분류 기준 정의",
@@ -94,6 +94,11 @@
       "url": "https://www.youtube.com/watch?v=UzoxJVkorNY",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "경영전탹!60",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -108,5 +113,6 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 21
+  "requestOrder": 21,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 경영전탹!60\n\n```text\n서로 중복되는 것이 없으며 누락되는 것도 없이 문제의 전체를 파악하는 사고방식 또는 방법론\n\n[분석절차] 초기 가설 설정(1단계), 핵심 요인 파악(2단계), 해결책 산출 및 제시(3단계)\n[방법론] 5Force 모델, 7S 모델, BCG 매트릭스, Value Chain, 4C\n```"
 }

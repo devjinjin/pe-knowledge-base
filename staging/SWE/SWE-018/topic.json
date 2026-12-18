@@ -6,7 +6,7 @@
   "title": "MSA(Microservice Architecture)",
   "english": "Microservice Architecture",
   "keyPhrase": "독립 배포 가능한 서비스",
-  "definition": "업무 기능을 독립적으로 개발·배포할 수 있는 서비스로 분리하고 경량 통신으로 협력시키는 소프트웨어 아키텍처",
+  "definition": "서비스 단위의 독립적인 세부단위로 분할해 작은 어플리케이션으로 쪼개어 변경/조합이 가능하도록 만든 아키텍처",
   "studyExplanation": "쇼핑몰에서 결제와 상품 조회를 별도 서비스로 만들면 결제 기능을 고칠 때 상품 조회까지 함께 배포할 필요가 줄어듭니다. 서비스 사이에서 주문 상태를 맞추고 장애를 처리하는 일은 따로 필요합니다.",
   "sourceDefinition": "업무 기능을 독립 배포 가능한 서비스로 분리하고 API·메시지로 연계하는 아키텍처.",
   "importance": "상",
@@ -80,6 +80,16 @@
       "title": "Microsoft Azure Architecture Center - Data considerations for microservices",
       "url": "https://learn.microsoft.com/azure/architecture/microservices/design/data-considerations",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!176",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!553",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -100,11 +110,7 @@
     "클라이언트 -> 주문 서비스; 클라이언트 -> 재고 서비스; 주문 서비스 -> 주문 저장소; 재고 서비스 -> 재고 저장소; 주문 서비스 -> 재고 서비스 (API 또는 이벤트)",
     "각 서비스가 계약을 통해 협력하고 내부 데이터와 배포 주기를 관리한다. 다른 서비스의 데이터는 공개 API나 이벤트로 얻는다."
   ],
-  "mnemonic": "경계운",
-  "mnemonicDetail": [
-    "경계",
-    "계약",
-    "운영"
-  ],
-  "diagramType": "branching"
+  "mnemonic": "API GW, LB, Ployglot / SAGA / 도비테",
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!176\n\n```text\n[MSA 정의] 작고, 독립배포 가능한 서비스를 조합하여 설계하는 분산 환경 아키텍처\n[구성도]\n-클라이언트 - API GW - 각Micro Service - 각DB\n[구성요소]\n-Client Layer: UX/UI/Protocol - APP, REST/SOAP\n-Application Layer: GW, Orchastration - 인증/LB\n-Persistence Layer: Ployglot(시스템적합 언어 DB사용), NoSQL, ORDBMS\n[MSA 구현 패턴] Circuit breaker 패턴 / Service discovery 패턴\n[구축절차] [도비테]\n1)DDD(Domain Driven Design) 통한 분석\n >발견과 분해: 이벤트 스토밍, 이벤트 도출 의존관계식별\n >상호 연결: 서비스간 관계 맵핑 >전략적 판단: 핵심/비핵심 분류 >코드 구현: 설계진행\n2)비즈니스 설계 및 구현\n >인프라 설계> 핵사고날 아키텍처 도출>PoC Scrum 수행>주요 도구 정의&참조\n3)테스트 & 모니터링\n >CI/CD 검증, 장애 대응력 검증, 아키텍처 검증, 모니터링 검증\n[SoA vs 마이크로 서비스 아키텍처 비교]\n통신방식 :  SOAP, XML, UDDI, WSDL, HTTP / REST, JSON, CRUD, URL\nI/F : ESB, EAI / API Gateway, Service Mesh\n장애민감도 : 장애민감도 Up, 공유정책 / 장애민감도 Down, 서비스별 독립\n특징 : 컴포넌트 공유, 재가용성 극대 / Ploy glot, SAGA\n*MSA컨설팅 방법론 [준환현목이]\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!553\n\n[특징] 경량화, 다양한 아키텍처, 컴포넌트 구성, 진화적디자인\n[원칙] 명확한 모듈 경계, 독립적 배포, 기술 다양성\n[구성] [유게서퍼] User/Client(Web), API Gateway, API Server, Persistence(RDB, NoSQL)\n[기술] [CAP]\n1) Client Layer: Rest API, Orchestration\n2) Application Layer: API GW, Containerization\n3) Persistence Layer: Polyglot, 대용량 분산 DB\n[구축절차] [D비테]\n1) DDD 통한 분석: 발견과 분해, 상호 연결, 전략적 판단, 코드 구현\n2) 비즈니스 설계 및 구현: 인프라 설계, 핵사고날 아키텍처 도출, PoC Scrum 수행, 주요 도구 정의&참조\n3) 테스트 & 모니터링: CI/CD 검증, 장애 대응력 검증, 아키텍처 검증, 모니터링 검증\n\n\n[서비스 메쉬(Service Mesh)] 서비스 앞 단에 경량화된 프록시를 배치하여 서비스 간의 통신을 제어하는 아키텍처 패턴(Architecture Pattern)\n[구성] \n1) 아키텍처 : Control Plane, Data Plane   /  2) 컴포넌트 : Sidecar Proxy, Service Discovery, Circuit Breaker\n3) 비즈니스 : Business Logic"
 }

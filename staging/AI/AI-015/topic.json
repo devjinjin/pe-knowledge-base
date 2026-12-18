@@ -4,7 +4,7 @@
   "title": "온디바이스 AI",
   "english": "On-device AI",
   "keyPhrase": "기기 안에서 AI 실행",
-  "definition": "단말 내부에서 AI 추론 또는 학습을 수행하는 기술",
+  "definition": "멀리 떨어진 클라우드 서버를 거치지 않고 스마트기기 자체적으로 정보를 수집하고 연산할 수 있는 AI 기술",
   "studyExplanation": "휴대전화가 인터넷 연결 없이 사진 속 글자를 읽는 경우입니다. 사진을 서버로 보내지 않아도 되지만, 휴대전화 안에서 실행할 수 있도록 모델이 메모리와 전력에 맞아야 합니다.",
   "background": "로컬 추론은 서버 왕복 시간을 줄일 수 있다. 단말 전력·메모리 제약과 모델 업데이트 경로는 별도로 관리한다.",
   "purpose": "지연·외부 전송 감소",
@@ -93,11 +93,21 @@
       "url": "https://deepmind.google/models/model-cards/gemini-robotics-on-device-2/",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!240",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!12",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-015",
   "category": "AI · 기계학습 기본 개념",
-  "importance": "상",
+  "importance": "하",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -123,5 +133,6 @@
     "연산",
     "출력"
   ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!240\n\n```text\n멀리 떨어진 클라우드 서버를 거치지 않고 스마트기기 자체적으로 정보를 수집하고 연산할 수 있는 AI 기술\n\n[특징] 빠른 응답 속도, 개인정보 보호, 저전력/저비용\n[하드웨어기술]\n1) 국내 : 인공지능 가속기, NeuroMem 기술, NPU(Neural Processing Unit), AI SoC 솔루션\n2) 국외 : 뉴럴 엔진, Volta GPU, NVDLA, NNP, 엣지 TPU\n[소프트웨어기술]\n1) 경량 AI 모델 : 모델 구조 변경, 합성곱 필터 변경, 자동 모델 탐색\n2) AI 모델 경량화 기술 : 모델 압축, 모델 압축 자동 탐색\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!12\n\n[특징] 빠른 응답 속도, 개인정보 보호, 저전력/저비용\n[하드웨어기술]\n1) 국내 : 인공지능 가속기, NeuroMem 기술, NPU(Neural Processing Unit), AI SoC 솔루션\n2) 국외 : 뉴럴 엔진, Volta GPU, NVDLA, NNP, 엣지 TPU\n[소프트웨어기술]\n1) 경량 AI 모델 : 모델 구조 변경, 합성곱 필터 변경, 자동 모델 탐색\n2) AI 모델 경량화 기술 : 모델 압축, 모델 압축 자동 탐색"
 }

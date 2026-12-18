@@ -5,7 +5,7 @@
   "title": "OAuth 2.0",
   "english": "OAuth 2.0 Authorization Framework",
   "keyPhrase": "제한된 권한의 위임",
-  "definition": "자원 소유자의 승인에 따라 클라이언트가 제한된 범위의 접근 권한을 위임받도록 하는 인가 프레임워크",
+  "definition": "웹, 모바일, 어플리케이션에서 제3의 앱이 자원의 소유자인 서비스 이용자를 대신하여 서비스를 요청할 수 있도록 자원 접근 권한을 위임하는 프로토콜",
   "studyExplanation": "사진 인화 서비스가 사용자의 사진을 읽을 필요가 있다면, 사진 서비스에 쓰는 비밀번호를 받는 대신 지정한 사진을 읽을 권한만 받을 수 있습니다. 허용 범위가 바뀌면 권한을 회수하거나 다시 부여할 수 있습니다.",
   "sourceDefinition": "리소스 소유자의 권한 위임을 받은 클라이언트가 접근 토큰으로 보호 API를 호출하는 인가 프레임워크다.",
   "background": "범위와 PKCE 값 제출",
@@ -92,6 +92,16 @@
       "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!394",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!366",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -101,5 +111,7 @@
     "링크한 공식 자료와 문서 판본을 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!394\n\n```text\n웹, 모바일, 어플리케이션에서 제3의 앱이 자원의 소유자인 서비스 이용자를 대신하여 서비스를 요청할 수 있도록 자원 접근 권한을 위임하는 프로토콜\n\n[특징] SSL/TS 필수 사용, 접근권한 제한, 비밀번호 불필요, 제한된권한, 클라이언트별 관리, 표준(RFC6749, 6750)\n[OAuth1.0 vs OAuth2.0 구성]\nUser -> 자원 소유자(Resource Owner) / Consumer -> 클라이언트(Client) / Service Provider -> 자원 서버(Resource Server) \n/ Service Provider -> 인가 서버(Authorization Server)\n[OAuth2.0 구성]\n1) 참여 주체 : 자원 소유자(Resource Owner), 클라이언트(Client), 자원 서버(Resource Server), 인가 서버(Authorization Server)\n2) 토큰 : 인가 코드, 접근토큰(Access Token), 리프레시 토큰\n[절차] 1) 권한 요청 -> 2) 권한 승인 -> 3) Access token요청 -> 4) Access token발급 -> 5) 보호된 자원요청 \n        -> 6) 요청에 대한 서비스 제공\n[취약점] 권한 코드 유출, 서비스 거부(DoS), 불법 권한 획득, 신분/세션 도용\n[대응]\n1) 권한 코드 유출: 인증 절차 준수, 권한 코드 유효기간 짧게 설정, Redirect-URL 도메인 풀검증, HTTPS 적용\n2) 서비스 거부(DoS): 접근 토큰 개수 제한, 비정상 권한 코드 차단 횟수 설정\n3) 불법 권한 획득: 권한 코드에 메세지 서명 적용, 권한 코드에 1 회성 임의 값을 추가하여 서비스 접근 권한 부여\n4) 신분/세션 도용: CAPTCHA 사용, 이중 인증 수행\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!366\n\n[특징] SSL/TS 필수 사용, 접근권한 제한, 비밀번호 불필요, 제한된권한, 클라이언트별 관리, 표준(RFC6749, 6750)\n[OAuth1.0 vs OAuth2.0 구성]\nUser -> 자원 소유자(Resource Owner) / Consumer -> 클라이언트(Client) / Service Provider -> 자원 서버(Resource Server) \n/ Service Provider -> 인가 서버(Authorization Server)\n[OAuth2.0 구성] [소클자인]\n1) 참여 주체 : 자원 소유자(Resource Owner), 클라이언트(Client), 자원 서버(Resource Server), 인가 서버(Authorization Server)\n2) 토큰 : 인가 코드, 접근토큰(Access Token), 리프레시 토큰\n[절차] 1) 권한 요청 -> 2) 권한 승인 -> 3) Access token요청 -> 4) Access token발급 -> 5) 보호된 자원요청 \n        -> 6) 요청에 대한 서비스 제공\n[유형] [권자클암]\n1) Refresh Token 발급: 권한 부여 승인 코드 (Authorization Code), 자원 소유자 자격 증명 (Resource Owner Password Credentials)\n2) Refresh Token 미 발급: 클라이언트 자격증명(Client Credentials), 암묵적 승인 방식(Implicit Grant)\n[취약점]\n1) 클라이언트: CSRF, Convert Redirect, 암시적 부여 방식 \n2) 토큰 유출: Access Token 유출, Refresh Token 유출 \n3) 미흡한 권한범위 유효성 검사: 승인코드 부여 방식, 암시적 부여 방식 \n4) 사용자 등록: 확인되지 않은 사용자 등록\n[대응방안]\n1) 클라이언트: state 검증 , 토큰 유효기간 짧게 설정, redirect_uri 파라미터에 대해 full path 검증, \n                    승인코드 부여 방식으로 OAuth 2.0 구현\n2) 토큰 유출: 매번 요청 시마다 리프레시 토큰 통한 재발급, Refresh Token 과 Access Token 1:1 매핑 저장, 토큰 충돌시 두 토큰 모두 만료 처리\n3) 미흡한 권한범위 유효성 검사: 인증서버 주기적인 검사 및 보안 패치 진행, 사용자와 권한범위에 대한 검증 수행\n4) 사용자 등록: 기존 계정에서 본인인증 수행",
+  "importance": "중"
 }

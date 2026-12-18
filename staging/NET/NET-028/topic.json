@@ -5,7 +5,7 @@
   "title": "네트워크 슬라이싱",
   "english": "Network Slicing",
   "keyPhrase": "용도별 논리 네트워크",
-  "definition": "하나의 물리 네트워크를 여러 논리 네트워크로 나누고, 각 서비스에 필요한 속도·지연·보안 조건에 맞게 자원과 기능을 배정하는 방식",
+  "definition": "물리적으로 하나의 네트워크를 논리적으로 분리된 환경으로 만들어 다양한 서비스에 특화된 전용 NW로 제공기술",
   "studyExplanation": "공장 제어와 일반 모바일 데이터에 서로 다른 지연과 가용성 목표를 설정하고 공유 병목을 감시한다. 핵심 차이에 초점을 맞추면, QoS에서 확인할 점은 ‘트래픽의 차등 전달’이고 슬라이싱에서 확인할 점은 ‘기능·자원·운영을 논리 분할’입니다.",
   "sourceDefinition": "물리 인프라 위에 용도별 논리 네트워크를 구성하여 서비스별 기능·자원·격리 요구를 관리한다.",
   "background": "서비스 SLA·격리 정의",
@@ -68,13 +68,7 @@
   "limitations": [
     "논리적 분리가 물리 자원 전용이나 장애의 완전 분리를 자동 보장하지 않는다."
   ],
-  "mnemonic": "의구선보",
-  "mnemonicDetail": [
-    "의도",
-    "구성",
-    "선택",
-    "보증"
-  ],
+  "mnemonic": "네트워크가상화 / SDN, NFV",
   "drawingSteps": [
     "의도 ? 구성",
     "구성 ? 선택",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "네트워크 슬라이싱",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!472",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!467",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 28
+  "requestOrder": 28,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!472\n\n```text\n[네트워크슬라이싱 정의] 하나의 물리망을 산업분야별로 논리적으로 가상화하여 제공하는 5G의 네트워크 서비스\n[특징]\n맞춤형, 독립관리, 경제성\nbroadband(UHD, 통신)\nMassive IoT(센서 네트워크)\nMission-critical IoT(공장 자동화, 스마트그리드)\n[기술요소]\n-SDN: DataPalne(데이터), Network OS(Openflow), Application\n-NFV: NFV, NFVI, VNF, MAMO(Management and Orchestration)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!467\n\n[특징] 자원분리 / 맞춤형 / 독립적 관리 / 경제성\n[기술이슈] 네트워크 슬라이스 인스턴스 선택 및 연결, 네트워크 슬라이스 분리 , 네트워크 슬라이싱 구조 , 네트워크 슬라이싱 로밍 지원, 네트워크 슬라이싱 용어 및 정의\n[기술] SDN, NFV\n[구성 프로세스] 1) 현재망, 2) 가상망 생성 3) 네트워크 슬라이싱",
+  "importance": "상"
 }

@@ -5,7 +5,7 @@
   "title": "편향(Bias)",
   "english": "AI Bias",
   "keyPhrase": "집단별 불균형한 판단",
-  "definition": "데이터·모델·운영 환경 및 사람의 판단에 의해 AI의 결과가 특정 방향이나 집단에 체계적으로 치우치는 현상",
+  "definition": "[발생원인] 편향된 데이터 학습, 최초 데이터 디지털 가공과정, 알고리즘 모델 자체\n[유형]\n1) Data 관점: 인간의 편향(Human Bias), 숨겨진 편향(Hidden Bias), 데이터 표본 편향(Data Sampling Bias)\n2) Process 관점: 롱테일 편향(Long-tail Bias), 고의적 편향(Intentional Bias)\n[이유] ① 편향된 데이터 학습 ② 최초 데이터의 디지털 가공 과정 ③ 알고리즘 모델 자체\n[대응]\n1) 정부측면 : 설명을 요구할 권리 규정, 자동화된 의사 결정을 제한할 권리\n2) 기업측면 : 기업 AI윤리 수립, 정보 품질 진다과 감리, XAI 개발 및 설계, biased 인식 알고리즘 개발",
   "studyExplanation": "목소리 인식 모델을 특정 말투의 자료로 대부분 학습시키면 다른 지역 말투는 자주 틀릴 수 있습니다. 이런 반복적인 차이가 어디서 생겼는지 알려면 결과를 집단별로 나눠 봐야 합니다.",
   "sourceDefinition": "개인이나 집단의 사전적인 관점·선입견 또는 데이터·모델의 구조적 영향으로 판단이 특정 방향으로 치우치는 경향.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "NIST SP 1270 — Identifying and Managing Bias in AI",
       "url": "https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence",
       "type": "external-reference"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "9주차_AI!109",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!72",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -101,5 +111,7 @@
   ],
   "verificationNotes": [
     "핵심 개념을 참고 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 9주차_AI!109\n\n```text\n인공지능이 잘못된 학습으로 인해 한방향으로 편중된 결과를 도출하는 상태\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!72\n\n",
+  "importance": "중"
 }

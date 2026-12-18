@@ -5,7 +5,7 @@
   "title": "사이버 보안 성숙도 모델 인증(CMMC)",
   "english": "Cybersecurity Maturity Model Certification",
   "keyPhrase": "방산 공급망 보안 성숙도",
-  "definition": "미국 국방부 계약 정보의 보호 수준을 계약과 정보 유형에 따라 평가하는 프로그램",
+  "definition": "국방 계약자가 민감한 국방 정보를 보호하기 위한 현재 보안 요구사항을 준수하는지 확인하기 위해 고안된 평가 표준으로, 미국 국방 계약자를 위한 사이버보안 프레임워크",
   "studyExplanation": "CUI를 처리하는 협력사는 계약이 지정한 평가 경로를 확인하고 범위 내 시스템의 보호 조치 증거를 정리한다. 핵심 차이에 초점을 맞추면, 레벨 1에서 확인할 점은 ‘FCI 기본 보호’이고 레벨 2·3에서 확인할 점은 ‘CUI 보호 및 추가 요구’입니다.",
   "sourceDefinition": "미국 국방부 계약 정보의 보호 수준을 계약과 정보 유형에 따라 평가하는 프로그램이다.",
   "background": "FCI·CUI 처리 자산 식별",
@@ -92,6 +92,11 @@
       "url": "https://dodcio.defense.gov/CMMC/",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!403",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -101,5 +106,7 @@
     "링크한 공식 자료와 문서 판본을 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!403\n\n[프레임워크 레벨] [기고전]\n1) 레벨 1(기본, foundational): 연방 계약 정보(FCI) 보호에 중점을 둔 회사만 적용\n2) 레벨 2(고급, advanced): CUI와 협력하는 회사에 관련된 사항을 정의\n3) 레벨 3(전문가, expert): DoD의 최우선 순위 프로그램에서 CUI와 협력하는 회사를 위해 설계"
 }

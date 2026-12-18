@@ -5,7 +5,7 @@
   "title": "간편인증 인터페이스 가이드라인",
   "english": "Simple Authentication Interface Guidance",
   "keyPhrase": "간편인증 시스템 간 연동",
-  "definition": "이용기관이 다양한 간편 전자서명 서비스를 일관된 절차로 연계하도록 돕는 KISA 안내 자료",
+  "definition": "[간편인증 처리 절차]\n1) 간편인증정보 입력 -> 2) 간편인증 요청 -> 3) 서명자 확인 -> 4) 전자서명 요청 -> 5) 전자서명 \n-> 6) 전자서명문 전송 -> 7) 서명문 회신 -> 8) 서명 검증 -> 9) 사용자 연계 정보 -> 10) 서비스 제공\n[간편인증 인터페이스 가이드라인 주요내용]\n1) 구현: 전자서명 필수 기능 정의, 전자서명 서비스 관계자 식별체계 정의, 암호화된 연계정보 처리 방법, \n           온·오프라인 전자서명 활용 기능\n2) 보안: 보안성 강화",
   "studyExplanation": "KISA가 공개한 v1.1 개정본의 요청·결과 연결 취지를 바탕으로 응답이 최초 거래에 해당하는지 검증한다. 핵심 차이에 초점을 맞추면, 인터페이스 가이드에서 확인할 점은 ‘연계 기능과 통신 계약’이고 인증 수단에서 확인할 점은 ‘이용자가 자신을 증명하는 방법’입니다.",
   "sourceDefinition": "이용기관이 다양한 간편 전자서명 서비스를 일관된 절차로 연계하도록 돕는 KISA 안내 자료.",
   "background": "인증·서명 요청",
@@ -92,6 +92,11 @@
       "url": "https://www.kisa.or.kr/401/form?lang_type=KO&page=&postSeq=3240",
       "type": "external-reference",
       "scope": "공식 자료를 대조한 범위에 한함"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!359",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -101,5 +106,7 @@
     "관련 공식 자료를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!359\n\n"
 }

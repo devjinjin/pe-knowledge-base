@@ -5,7 +5,7 @@
   "title": "번다운차트 (Burn Down Chart)",
   "english": "Burndown Chart",
   "keyPhrase": "시간에 따른 남은 일",
-  "definition": "시간에 따른 남은 작업량을 시각화해 목표 마감 가능성과 범위 변화의 영향을 확인하는 그래프",
+  "definition": "요구사항의 중요도, 난이도를 바탕으로 점수를 부여하고, 그 점수를 스프린트 기간내에 추이를 분석하는 작업 진척률 차트",
   "studyExplanation": "10일짜리 작업에서 첫날 해야 할 일이 20개였고 5일째 12개가 남았다면, 그래프에 그 점들을 연결해 감소 속도를 볼 수 있습니다. 후반까지 남은 일이 줄지 않으면 일정에 문제가 있는지 확인할 계기가 됩니다.",
   "sourceDefinition": "시간에 따른 남은 작업량을 시각화해 목표 마감 가능성과 범위 변화의 영향을 확인한다.",
   "background": "기간과 남은 작업량 정의",
@@ -68,13 +68,7 @@
   "limitations": [
     "잔량은 추가 범위와 완료 처리가 함께 영향을 주므로 곡선만으로 지연 원인을 단정하기 어렵다."
   ],
-  "mnemonic": "초기관판",
-  "mnemonicDetail": [
-    "초기",
-    "기준",
-    "관측",
-    "판단"
-  ],
+  "mnemonic": "스스가기",
   "drawingSteps": [
     "초기 ? 기준",
     "초기 ? 관측",
@@ -88,6 +82,16 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "번다운차트 (Burn Down Chart)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!147",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!533",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -98,5 +102,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 29
+  "requestOrder": 29,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!147\n\n```text\n[번다운차트 정의] 스토리포인트 산정하여 Sprint 계획대비 현재진행을 파악할 수 있는 차트\n[특징]\n스토리포인트(Story Point) 산정, Sprint 진척률 가시화\n[개념도 및 상세설명] [스스가기]\n-X축 (Iteration Timeline) : 스프린트 반복 주기\n-Y축 (Sum of Task Estimates) : 스토리 포인트 합\n-반복주기 시작\n-반복주기 종료\n-계획라인(이상적잔여작업)\n-실제라인(실제적잔여작업)\n-기울기 : 작업수행 속도 판단\n* 번업차트 : 상승방향 그래프\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!533\n\n[구성요소] \n가로축 : 시간축으로 스프린트 반복주기 날짜수  /   세로축 : 완료된 작업의 추정 일수(스토리 포인트로 표현)\n계획그래프 : 처음계획을 세웠을때 날짜로 남은작업량 표현\n실제그래프 : 작업수행하면서 실제로 남은 작업량",
+  "importance": "하"
 }

@@ -5,7 +5,7 @@
   "title": "범용 인공지능 위험관리 프레임워크",
   "english": "General-Purpose AI Risk Management Framework",
   "keyPhrase": "범용 AI의 위험 관리",
-  "definition": "여러 용도로 쓰이는 범용 AI의 위험을 모델 제공부터 후속 시스템 통합과 실제 사용까지 식별·평가·대응하는 관리 체계",
+  "definition": "범용 인공지능(AGI: Artificial General Intelligence)의 개발과 활용 과정에서 발생할 수 있는 다양한 위험 요소(기술적, 윤리적, 사회적, 법적 등)를 사전에 식별하고, 이를 체계적으로 관리하기 위한 종합적이고 선제적인 지침 체계",
   "studyExplanation": "같은 범용 모델이 학교의 글쓰기 도움과 기업의 내부 문서 검색에 쓰이면 문제가 생길 수 있는 지점이 달라집니다. 모델 제작자와 실제 서비스 운영자가 각각 무엇을 알고 점검해야 하는지 정합니다.",
   "sourceDefinition": "범용 AI의 개발 및 활용 과정에서 발생하는 다양한 위험요소를 사전에 식별·제거·관리하기 위한 관리체계.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "TTA — 범용 인공지능(GPAI) 위험 관리 프레임워크 연구 서지·목차",
       "url": "https://k-knowledge.kr/srch/read.jsp?id=287658151",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!79",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!79\n\n[구성] [식분평대]\n1) 위험 식별 (Risk Identification): Known risks 인식, Unknown risks 발굴, 위험 프로필 작성\n2) 위험 분석 (Risk Analysis): 위험 원천 분석, 위험 지속성, 의도성, 영향 범위 평가, 위험 분석 체계 적용\n3) 위험 평가 (Risk Evaluation): 위험 점수 부여 (Risk Scoring), 3D 위험 매트릭스 적용, 위험 등급화 및 우선순위 설정\n4) 위험 대응 (Risk Treatment): 제거(Elimination), 완화(Mitigation), 모니터링(Monitoring), 수용(Acceptance)"
 }

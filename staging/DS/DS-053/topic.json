@@ -5,7 +5,7 @@
   "title": "앰비언트 인비저블 인텔리전스",
   "english": "Ambient Invisible Intelligence",
   "keyPhrase": "눈에 띄지 않는 주변 지능",
-  "definition": "환경에 내장된 센서와 태그가 제한된 사용자 개입으로 주변 자산 상태와 맥락을 관측하는 기술 동향",
+  "definition": "사용자 주변의 Iot 디바이스를 통해 대상의 상태를 추적 및 감지하여 상황을 이해하고 필요한 정보 및 요구를 예측하고 지원하여 적시적으로 제공하는 지능형 기술",
   "studyExplanation": "유통 상품의 상태 변화를 수집해 공급망 담당자에게 조건 위반 시점만 알려준다. 핵심 차이에 초점을 맞추면, Ambient IoT에서 확인할 점은 ‘저전력 연결 기술의 관점’이고 Invisible Intelligence에서 확인할 점은 ‘관측 맥락과 업무 활용 관점’입니다.",
   "sourceDefinition": "환경에 내장된 센서와 태그가 제한된 사용자 개입으로 주변 자산 상태와 맥락을 관측하는 기술 동향이다.",
   "background": "자산과 상태 관측",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "앰비언트 인비저블 인텔리전스",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!169",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 53
+  "requestOrder": 53,
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!169\n\n[특징] 상황 인식, 보이지 않는 지능형 시스템\n[기술] [수에처네피]\n1) 데이터 수집: 센서 및 태그\n2) 에너지 관리: 에너지 수확 기술\n3) 데이터 처리: 클라우드 분석\n4) 네트워크: 게이트웨이와 수신기\n5) 피드백 제공: 통합 소프트웨어"
 }

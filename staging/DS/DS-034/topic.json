@@ -5,7 +5,7 @@
   "title": "디지털포용법",
   "english": "Digital Inclusion Act",
   "keyPhrase": "디지털 접근·이용 격차 해소",
-  "definition": "디지털포용 증진과 관련 산업 육성을 규정하고 접근성·역량·서비스 참여의 격차 해소를 지원하는 국내법",
+  "definition": "인공지능/디지털 기술의 발전으로 발생하는 사회/경제적 차별을 예방/해소하고 모든 국민이 디지털 기술의 혜택을 누릴 수 있는 기반을 조성하기 위한 법률",
   "studyExplanation": "기관은 무인서비스 도입 시 정보 접근성과 디지털 이용이 어려운 사람을 위한 지원을 함께 검토한다. 핵심 차이에 초점을 맞추면, 디지털 접근에서 확인할 점은 ‘이용 가능한 환경’이고 디지털 역량에서 확인할 점은 ‘실제 활용과 참여 역량’입니다.",
   "sourceDefinition": "디지털포용 증진과 관련 산업 육성을 규정하고 접근성·역량·서비스 참여의 격차 해소를 지원하는 국내법이다.",
   "background": "정책·기본계획과 책임",
@@ -93,6 +93,11 @@
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?chrClsCd=010202&efYd=20260122&lsiSeq=268533&urlMode=lsInfoP",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!150",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +109,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 1,
-  "requestOrder": 34
+  "requestOrder": 34,
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!150\n\n[주요 내용] [총추역환활]\n제1장 총칭: 제1조 목적, 제2조 정의\n제2장 디지털포용 정책의 추진체계: 제8조, 디지털포용 기본계획, 제9조 디지털포용 시행계획, 제12조 디지털포용 영향평가 \n제3장 디지털역량의 함양: 제14조 디지털역량 함양 활동\n제4장 지능정보서비스 등의 이용환경 보장 등: 제19조 지능정보서비스 등에 대한 접근성 보장, 제21조 접근성 품질인증\n제5장 지능정보기술 등의 포용적 활용 촉진: 제26조 디지털포용기술 및 서비스의 표준화, 제 27조 유망 디지털포용기술 및 서비스의 지정"
 }

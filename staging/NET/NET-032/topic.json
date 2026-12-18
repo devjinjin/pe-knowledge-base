@@ -5,7 +5,7 @@
   "title": "CDN(Contents Delivery Network)",
   "english": "Content Delivery Network",
   "keyPhrase": "가까운 곳에서 콘텐츠 제공",
-  "definition": "사용자 가까이의 엣지 노드에서 콘텐츠를 응답하고 캐시에 자료가 없으면 상위 캐시나 원본을 조회하는 콘텐츠 전달망",
+  "definition": "대용량의 컨텐츠를 인터넷 사용자 근처에 미리 옮겨놓고, 캐싱 및 가속 기술을 사용하여 컨텐츠를 빠르게 사용자에게 전달하는 기술",
   "studyExplanation": "한국에서 영상을 요청할 때 매번 먼 해외 원본 서버에서 받는 대신 가까운 곳에 저장한 복사본을 받을 수 있습니다. 가까운 서버에 자료가 아직 없다면 원본이나 다른 캐시에서 가져옵니다.",
   "sourceDefinition": "사용자 가까이의 엣지 노드에서 콘텐츠를 응답하고 캐시 미스 시 상위 캐시나 원본을 조회한다.",
   "background": "DNS·애니캐스트 등으로 유도",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "CDN(Contents Delivery Network)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!249",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!471",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +106,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 32
+  "requestOrder": 32,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!249\n\n```text\n콘텐츠를 효율적으로 전달하기 위해 여러 노드(웹캐시)를 가진 네트워크에 데이터를 저장하여 제공하는 기술\n\n[특징] 전송속도 향상, Traffic Overflow 방지, 경제성, 트래픽 부담완화\n[기술] [LG CS 분동] Load Balancing, GSLB, Caching, Streaming, 분산, 동기화 기술, 컨텐츠 배포, Grid Delivery, Request Routing\n[전송] [스푸캐] 스플리팅, 푸싱, 캐싱\n[GSLB 방식] DNS Redirection, HTTP Redirection, 메타파일 Redirection, L4 Switch Redirection\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!471\n\n[특징] 전송속도 향상, Traffic Overflow 방지, 경제성, 트래픽 부담완화\n[작동원리] [업사캐제] 컨텐츠 업로드 -> 사용자 요청 -> 컨텐츠 캐싱 -> 컨텐츠 제공\n[기술] [LG CS 분동] Load Balancing, GSLB, Caching, Streaming, 분산, 동기화 기술, 컨텐츠 배포, Grid Delivery, Request Routing\n[전송] [스푸캐] 스플리팅, 푸싱, 캐싱\n[캐싱 방식] [기시갱콘특] [단-T-무재퍼-오프-동분]\n1) 기본 캐싱: 단순 캐싱(Basic Caching)\n2) 시간기반: TTL 기반 캐싱 (Time-to-Live Caching)\n3) 갱신방식: [무재퍼] 캐시 무효화(Cache Invalidation), 재검증 캐싱 (Revalidation Caching), 퍼지 캐싱 (Purge Caching)\n4) 콘텐츠 로딩 방식: [오프] 오리진 풀링 (Origin Pull Caching), 프리페칭 (Prefetch Caching)\n5) 특수 캐싱: [동분] 동적 캐싱(Dynamic Content Caching), 분할 캐싱(Segmented Caching)\n[GSLB 방식] [DHL메] DNS Redirection, HTTP Redirection, L4 Switch Redirection, 메타파일 Redirection\n[트래픽 최적화] [콘라프]\n1) 콘텐츠 관리: Edge 캐싱, Pre-Fetching, Brotli/Gzip 압축\n2) 라우팅 최적화: Geo DNS(Domain Name Service), Anycast BGP(Border Gateway Protocol), Latency-Based Routing\n3) 프로토콜 최적화: TCP 튜닝, HTTP/2, QUIC, QoS(Quality of Service) 스케줄링",
+  "importance": "상"
 }

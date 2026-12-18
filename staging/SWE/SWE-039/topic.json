@@ -6,10 +6,10 @@
   "title": "무중단 배포(Zero-Downtime Deployment)",
   "english": "Zero-Downtime Deployment",
   "keyPhrase": "서비스를 유지한 배포",
-  "definition": "구 버전이 요청을 처리하는 상태에서 신 버전을 배치·검증하고 트래픽을 전환하여 서비스 가용성을 유지하는 배포 방식",
+  "definition": "시스템에 의해 제공하는 비즈니스의 연속성과 안정성을 보장하기 위해 운영 환경에 소스 배포 시 서비스가 중단되지 않도록 코드를 Deploy 할 수 있는 기술",
   "studyExplanation": "서버 세 대가 서비스 중이라면 한 대를 잠시 빼서 새 버전을 설치하고, 정상인지 확인한 뒤 다음 서버도 교체할 수 있습니다. 이용자의 요청은 작업 중이 아닌 서버가 받습니다.",
   "sourceDefinition": "비즈니스 연속성과 안정성을 보장하기 위해 운영환경에 소프트웨어 서비스가 중단되지 않도록 코드를 배포하는 기술이며, 롤링·블루그린·카나리 등의 방식을 사용한다.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "개발·운영 자동화",
     "블루·그린",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-039 / Scan_20261121_225734.pdf 8페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!241",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!573",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -90,11 +100,7 @@
     "블루·그린 -> 검증 후 전환; 검증 후 전환 -> 이상 시 복귀; 카나리 -> 지표 관찰; 지표 관찰 -> 단계 결정",
     "블루·그린은 대상 환경 전환으로, 카나리는 트래픽 비율 조절로 신규 버전의 위험을 관리한다."
   ],
-  "mnemonic": "호전복",
-  "mnemonicDetail": [
-    "호환성",
-    "전환",
-    "복구"
-  ],
-  "diagramType": "process"
+  "mnemonic": "롤블까",
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!241\n\n```text\n[무중단배포 정의] 비즈니스 연속성 위해 서비스가 중단되지 않도록 Deploy 할 수 있는 기술\n[기법] [롤블까]\n1)Rolling Update\n -사용 중인 인스턴스 내에서 새 버전을 점진적으로 교체 \n -LB에서 인스턴스 라우팅을 임시로 끓고 서비스 인입을 제어 순차적 교체\n -롤백용이, 관리용이, 라우팅이 끊어지면서 서비스 트래픽이슈, 균등한 서비스 받지 못함.\n2)Blue/Green Deployment\n -신버전의 인스턴스를 새롭게 구성\n -LB에서 한번에 트래픽 전환\n -구버전이 남아있어서 롤백용이, 자원사용량 많이 듬\n3)Canary Release\n -트래픽을 한번에 확 바꾸는 것이 아니라 단계적으로 전환\n -소수의 유저그룹만 배포하고 문제유무 확인\n -카나리아라는 새를 동굴에 집어넣어서 가스유출 감지 유래\n -안전함/네트워크트래픽높음\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!573\n\n[기법] [롤블카] Rolling Update, Blue/Green Deployment, Canary Release\n[실행중 테스트 전략] [CAS] Canary Test Pattern, A/B Test Pattern, Shaow Test Pattern\n\n[리버스 프록시] 클라이언트가 특정 서버에 데이터 요청 시, 해당 서버에 대한 요청이 반드시 경유하도록 설치된 프록시 서버\n[특징] 보안강화, 부하분산\n[설정방법] 정상매핑, 역방향 매핑\n\n[로드밸런싱] Inbound Traffic의 Destination Port 중심으로 사설망 내 특정 서버로의 부하를 방지하는 기술\n[종류] L4 Load Balancing, L7 Load Balancing\n[기능] NAT, Tunneling, Dynamic Source Routing protocol(DSR)\n[알고리즘] 라운드로빈, 최소연결 방식"
 }

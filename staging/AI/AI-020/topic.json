@@ -4,7 +4,7 @@
   "title": "손실 함수",
   "english": "Loss Function",
   "keyPhrase": "예측 오차의 점수화",
-  "definition": "모델의 예측과 목표 간 불일치 등을 정량화하여 매개변수 학습을 위한 최적화 기준을 제공하는 함수",
+  "definition": "딥러닝 신경망의 최적 가중치를 찾기 위해 실제값과 신경망의 예측값의 차이를 수치화 해주는 함수",
   "studyExplanation": "정답이 10인데 모델이 8을 예측했다면 제곱 오차는 (10−8)²=4입니다. 예측이 9에 가까워지면 값이 1로 줄어 어느 쪽 예측이 정답에 가까운지 숫자로 알 수 있습니다. 학습은 일반적으로 이 값을 줄이는 방향으로 진행한다.",
   "background": "손실은 학습에서 최소화할 값을 정의한다. 카테고리 정답의 예측 확률이 낮을수록 교차 엔트로피 손실이 커진다.",
   "purpose": "모델 최적화 기준 제공",
@@ -83,11 +83,21 @@
       "url": "https://developers.google.com/machine-learning/crash-course",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!721",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!17",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-020",
   "category": "AI · 기계학습 기본 개념",
-  "importance": "상",
+  "importance": "중",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -106,12 +116,7 @@
     "손실은 학습에서 최소화할 값을 정의한다. 카테고리 정답의 예측 확률이 낮을수록 교차 엔트로피 손실이 커진다."
   ],
   "drawingTimeSeconds": 40,
-  "mnemonic": "예정손최",
-  "mnemonicDetail": [
-    "예측",
-    "정답",
-    "손실",
-    "최적화"
-  ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "mnemonic": "MRA BCS",
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!721\n\n```text\n[손실함수 정의] 신경망 최적 가중치 찾기위해 실제값과 예측값이 차이제공 함수\n[유형] [MRA BCS]\n1)MSE : 데이터 평균 차이, 1/N∑(y-y')^2\n2)RMSE : 제곱근 적용 왜곡감소, √MSE\n3)MAE : 절대값 평균계산, 1/2∑|y-y'|\n4)BCE(바이너리) : 크로스엔트로피 이진분류기\n5)CCE(카테고리) : 클래스 소속확률, 라벨 one-hot encoding\n6)SCCE(Sparse 카테고리) : CCE와 동일, 라벨 정수\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!17\n\n[종류] [평근교민바스] 평균제곱오차(Means Squared Error(MSE)), 평균제곱근오차(Root Means Squared Error(RMSE)), \n         교차엔트로피오차(Categorical Cross Entropy), Mean Absolute Error(MAE), Binary Cross Entropy, \n         Sparse Categorical Cross Entropy"
 }

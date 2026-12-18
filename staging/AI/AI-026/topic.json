@@ -4,7 +4,7 @@
   "title": "배치 정규화(Batch Normalization)",
   "english": "Batch Normalization",
   "keyPhrase": "묶음별 값의 분포 조정",
-  "definition": "학습 시 미니배치의 평균과 분산으로 신경망 활성값을 표준화한 뒤 학습 가능한 척도·이동 계수를 적용하여 학습 안정성을 높이는 기법",
+  "definition": "학습 시의 배치를 한 단위로 정규화를 하는 것으로 분포의 평균이 0, 분산이 1이 되도록 정규화하는 작업",
   "studyExplanation": "모델이 사진 세 장을 한 묶음으로 학습하고, 같은 뉴런의 출력이 사진마다 10, 20, 30이라고 해 보겠습니다. 세 값의 평균 20을 각각 빼면 −10, 0, 10이 됩니다. 이 값들을 표준편차로 나눠 퍼진 정도도 맞추면, 다음 층이 지나치게 큰 값 때문에 흔들리는 일을 줄일 수 있습니다. 이렇게 여러 사진에서 나온 같은 위치의 값을 모아 계산하는 것이 배치 정규화입니다. 층 정규화는 사진 한 장 안의 여러 출력값을 모아 계산합니다.",
   "background": "학습에서는 미니배치 통계를 사용하고 일반 추론에서는 학습 중 저장한 이동 통계를 활용한다.",
   "purpose": "학습 안정성 개선",
@@ -84,11 +84,21 @@
       "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.modules.batchnorm.BatchNorm2d.html",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!53",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!23",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-026",
   "category": "AI · 신경망 학습과 데이터 처리",
-  "importance": "상",
+  "importance": "중",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -116,5 +126,6 @@
     "스케일",
     "출력"
   ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!53\n\n```text\n학습 시의 배치를 한 단위로 정규화를 하는 것으로 분포의 평균이 0, 분산이 1이 되도록 정규화하는 작업\n\n[절차]\n1) Input 미니배치 평균/분산 계산 : feature 분류, 배치단위 분리\n2) BN층 활성화값/출력값 정규화 : Modify, 활성함수\n3) 활성함수 은닉층 적용 : 변환 Scale/Shift, 입력분포 확인\n4) Output 확인 : 재수행 여부, 개선판단\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!23\n\n[절차] [평정활출]\n1) Input 미니배치 평균/분산 계산 : feature 분류, 배치단위 분리\n2) BN층 활성화값/출력값 정규화 : Modify, 활성함수\n3) 활성함수 은닉층 적용 : 변환 Scale/Shift, 입력분포 확인\n4) Output 확인 : 재수행 여부, 개선판단"
 }

@@ -6,10 +6,10 @@
   "title": "ISO/IEC 25010:2023",
   "english": "",
   "keyPhrase": "제품 품질의 분류 기준",
-  "definition": "ICT 및 소프트웨어 제품의 품질을 9개 특성과 하위 특성으로 설명하는 제품 품질 모델 국제표준",
+  "definition": "소프트웨어 품질의 특성을 정의하고 품질 평가의 Metrics를 정의한 국제 표준",
   "studyExplanation": "제품 품질의 속성과 구조는 ISO/IEC 25010:2023을 기준으로 정한다. 핵심 차이에 초점을 맞추면, 품질 모델에서 확인할 점은 ‘특성 분류’이고 품질 측정에서 확인할 점은 ‘실측값 산출’입니다.",
   "sourceDefinition": "소프트웨어 품질의 특성을 정의하고 품질 평가의 메트릭을 정의한 국제표준.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "SW 품질·표준",
     "품질 모델",
@@ -80,6 +80,11 @@
       "title": "ISO/IEC 25010:2023 - Product quality model",
       "url": "https://www.iso.org/standard/78176.html",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!546",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -107,5 +112,6 @@
     "측정 지표",
     "수용 기준"
   ],
-  "diagramType": "branching"
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!546\n\n[ISO/IEC 25010:2023] [기신상효유연보호안]\n1) 기능적합성(Functional Suitability): 기능완전성, 기능정확성, 기능적합성\n2) 신뢰성(Reliability): 무결함성, 가용성, 고장 허용, 복구성\n3) 상호작용 능력(Interaction Capability): 적합성 인식, 학습 용이성, 운용 가능성, 사용자 오류 보호, 사용자 참여, 포용성, \n                                              사용자 지원, 자체 설명성\n4) 성능 효율성(Performance Efficiency): 시간 행동, 자원 효율성, 용량성\n5) 유지 보수성(Maintainability): 모듈성, 재사용성, 분석 가능성, 수정가능성, 테스트 가능성\n6) 유연성(Flexibility): 적응 가능성, 확장성, 설치 용이성, 대체 가능성\n7) 보안성(Security): 기밀성, 무결성, 부인방지, 책임추적성, 인증성, 저항성\n8) 호환성(Compatibility): 공존성, 상호운용성\n9) 안전성(Safety): 운영 제약, 위험 식별, 실패 안전(Fail Safe), 위험 경고, 안전 통합\n\n[(예전)내외부품질] [기신사효유이+보호] : 기능적합성, 신뢰성, 사용성, 실행효율성, 유지보수성, 이식성, 보안성, 호환성, 보안성\n[25019 이관 사용품질] [효생안만] 효과성, 생산성, 안정성, 만족도"
 }

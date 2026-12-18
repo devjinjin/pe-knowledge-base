@@ -5,7 +5,7 @@
   "title": "NewSQL",
   "english": "NewSQL",
   "keyPhrase": "SQL·트랜잭션과 분산 확장",
-  "definition": "관계형 SQL·트랜잭션을 유지하면서 분산 환경에서 수평 확장을 지향하는 DB 계열",
+  "definition": "RDBMS의 트랜잭션 ACID 특성 및 SQL 지원하고 NoSQL의 고가용성 및 수직 확장 특성을 지원하는 새로운 형태의 DBMS",
   "studyExplanation": "기존 관계형 데이터베이스처럼 SQL을 쓰고 거래를 확정·취소할 수 있으면서, 서버 수를 늘려 처리량을 높이고 싶은 경우입니다. 분산된 서버 간 거래와 저장을 내부에서 조정합니다.",
   "sourceDefinition": "관계형 SQL·트랜잭션을 유지하면서 분산 환경에서 수평 확장을 지향하는 DB 계열.",
   "background": "관계·거래 유지",
@@ -68,13 +68,7 @@
   "limitations": [
     "광역 네트워크 합의와 교차 샤드 쓰기에 지연 비용이 따른다."
   ],
-  "mnemonic": "S분복응",
-  "mnemonicDetail": [
-    "SQL 요청",
-    "분산 계획",
-    "복제·합의",
-    "응답"
-  ],
+  "mnemonic": "트아 SA비 노고병 / 알노 인M샤 스인케",
   "drawingSteps": [
     "SQL 요청 ? 분산 계획",
     "분산 계획 ? 복제·합의",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 데이터베이스 토픽 목록",
       "locator": "NewSQL",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!610",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!269",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +98,7 @@
     "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!610\n\n```text\n[NewSQL정의] RDBMS의 ACID 특성을 유지하면서 NoSQL의 성능과 확장성을 제공하는 데이터베이스 관리시스템\n[기능] [트아 SA비 노고병]\n트랜잭션 : SQL 기반 상호작용, ACID 지원, 비잠금 동시성제어\n아키텍처 : 노드단위 고성능, 병렬처리\n[기술요소] [알노 인M샤 스인케]\nRDBMS : 인덱싱, MVCC, 샤딩\nNOSQL : 스키마리스, 인메모리, Scale-out\n[NEWSQL, RDBMS, NOSQL 비교]\nACID 특성 : 제공 / 제공 / 미제공\nBASE 특성 : 제공 / 미제공 / 제공\n스키마 : Schema-less / Schema-full / Schema-less\n확장성 : Scale-out / Scale-up / Scale-out\n솔루션 : Volt DB, Spanner / Oracle, MSSQL / MongoDB, Redis\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!269\n\n[특징] 투명한 샤딩, 분산 아키텍처 시스템, DB as a Service(DaaS)\n[기능] [데인]\n1) 데이터/트랜잭션 : [상A비] SQL기반 상호작용, ACID지원, 비 잠금 동시성 제어\n2) 인프라 아키텍처 : [노병] 노드 단위 고성능, 병렬/비 공유 아키텍처\n[기술]\n1) 스토리지 : In Memory DB, Shard/Scale-out\n2) 트랜잭션 : MVCC, Secondary Index, Replication\n3) RDBMS측면 : 인덱싱, MVCC, 샤딩\n4) NoSQL 측면 : 스키마리스, 인메모리, DB 스케일링",
+  "importance": "하"
 }

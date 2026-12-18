@@ -5,7 +5,7 @@
   "title": "ISO/IEC 27017:2026",
   "english": "Cloud Services Information Security Controls",
   "keyPhrase": "클라우드 보안 통제 지침",
-  "definition": "클라우드 서비스 제공자와 고객의 역할을 기준으로 클라우드 정보보호 통제 적용을 안내하는 국제표준",
+  "definition": "안전한 클라우드 환경과 보안 위협의 최소화를 위해 ISO/IEC 27002 표준에 기반한 클라우드 서비스 제공자와 사용자에게 적용 가능한 클라우드 서비스 정보보호 통제 국제 표준",
   "studyExplanation": "가상 환경에서 제공자의 격리 책임과 고객의 권한 관리 책임을 문서로 명시한다. 핵심 차이에 초점을 맞추면, 27017에서 확인할 점은 ‘클라우드 정보보호 통제’이고 27018에서 확인할 점은 ‘공용 클라우드 PII 처리 보호’입니다.",
   "sourceDefinition": "클라우드 서비스 제공자와 고객의 역할을 기준으로 클라우드 정보보호 통제 적용을 안내하는 국제표준이다.",
   "background": "고객·제공자 책임 확인",
@@ -93,6 +93,11 @@
       "url": "https://www.iso.org/standard/27017",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!384",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -102,5 +107,7 @@
     "링크한 공식 자료와 문서 판본을 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!384\n\n[통제항목] [범표정클 정조인자 접암물운 통개공사연준]\n범위, 표준 참조, 정의 및 약어, 클라우드 부문별 개념, \n정보보호정책, 정보보호조직, 인적자원보안, 자산관리 \n접근통제, 암호화, 물리적보안, 서비스운영보안\n통신보안, 시스템 개발 및 유지보수, 공급 업체 관계, 정보보안사고관리, BCM의 정보보안측면(연속성 관리), 법률 및 규정(법률준거성)"
 }

@@ -70,6 +70,11 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-045 / Scan_20261121_225734.pdf 9페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "2-3주차_소프트웨어공학!236",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -96,5 +101,6 @@
     "검토",
     "후속"
   ],
-  "diagramType": "cycle"
+  "diagramType": "cycle",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 2-3주차_소프트웨어공학!236\n\n```text\n작업자의 동료들이 결함을 발견하고 개선하기 위한 목적으로 사전에 정의된 \n절차에 따라 수행하는 소프트웨어\n(Work product)에 대해 수행하는 검토\n[동료 검토 역할] 관작검중발기품\n프로젝트관리자, 작성자, 검토자, 중재자, 발표자, 기록자, 품질보증 담당자\n[유형] 매테인월감\nReview(Management, Technical), Inspection, Walkthrough, 품질 Audit -> QA, QC \n[절차] 계사개검 재후\n계획 > 사전설명 > 개별검토 >검토회의 > 재작업>후속조치\n3단락. 동료 검토를 위한 유의사항 및 성공 요건\n역할구성 : 중재자, 작성자, 검토자, 중재자, 발표자, 기록자, 품질보증담당자\n```"
 }

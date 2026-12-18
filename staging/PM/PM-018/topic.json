@@ -5,7 +5,7 @@
   "title": "터크만 팀 개발 5단계",
   "english": "Tuckman Stages of Group Development",
   "keyPhrase": "팀 형성부터 해산까지",
-  "definition": "팀 형성·갈등·규범·성과·해산의 변화를 설명하고 단계별 리더십 개입을 선택하는 모델",
+  "definition": "프로젝트 수행 시 팀 개발 과정을 설명하기 위해 형성, 스토밍, 표준화, 수행, 해산 5단계로 표현한 모델",
   "studyExplanation": "팀원이 늘어 일하는 방식의 충돌이 재발하면 운영 규칙을 다시 합의한다. 핵심 차이에 초점을 맞추면, 갈등에서 확인할 점은 ‘기준과 역할을 두고 대립’이고 규범에서 확인할 점은 ‘합의된 방식으로 협업’입니다.",
   "sourceDefinition": "팀 형성·갈등·규범·성과·해산의 변화를 설명하고 단계별 리더십 개입을 선택하는 모델이다.",
   "background": "역할 탐색과 의견 충돌",
@@ -85,6 +85,16 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "터크만 팀 개발 5단계",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "프관!111",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!522",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -95,5 +105,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 18
+  "requestOrder": 18,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 프관!111\n\n```text\n프로젝트 수행 시 팀 개발 과정을 설명하기 위해 형성, 스토밍, 표준화, 수행, 해산 5단계로 표현한 모델\n\n[5단계] [형스표수해]\n형성(Forming) / 스토밍(Storming) / 표준화(Norming) / 수행(Performing) / 해산(Adjourning)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!522\n\n[5단계] [형스표수해]\n형성(Forming) / 스토밍(Storming) / 표준화(Norming) / 수행(Performing) / 해산(Adjourning)\n[리더십] [지도참위지] 지시형, 지도형, 참여형, 위임형, 지시형",
+  "importance": "중"
 }

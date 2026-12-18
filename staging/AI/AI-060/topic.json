@@ -5,7 +5,7 @@
   "title": "PEFT(매개변수 효율적 미세조정)",
   "english": "Parameter-Efficient Fine-Tuning",
   "keyPhrase": "적은 매개변수만 학습",
-  "definition": "사전학습 모델의 전체 가중치를 갱신하는 대신 일부 매개변수나 소규모 추가 매개변수만 학습하는 미세조정 기법군",
+  "definition": "대부분의 파라미터는 고정, 일부 파라미터만 Fine-tuning 하여 학습에 필요한 계산량, 모델 크기를 줄이는 기법",
   "studyExplanation": "크고 비싼 모델을 업무마다 전부 다시 학습하기는 부담스럽습니다. 학습시킬 작은 부품만 추가하거나 일부만 바꿔, 필요한 업무에 맞게 조정하는 방법들을 묶어 부르는 이름입니다.",
   "sourceDefinition": "사전학습된 모델의 전체 매개변수를 업데이트하지 않고 일부만 조정하여 적은 자원으로 파인튜닝하는 기법.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "Lester et al. — Parameter-Efficient Prompt Tuning",
       "url": "https://aclanthology.org/2021.emnlp-main.243/",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!57",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "핵심 개념을 논문과 대조한 학습 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!57\n\n[목적]\n1) 자원 효율성 목적: 경제적 효율성, 인프라 비용 절약, 계산 비용 절감\n2) 모델 성능 목적: 모델 성능 유지, 맞춤형 조정, 빠른 학습\n[특징] 필요 계산량 감소, 추론 속도 향상, 제한된 리소스의, 장치 사용 가능, 비용 절감, 성능 유지/향상\n[절차] [준설학]\n1) 튜닝 환경 준비: 사전 준비, PEFT 기법 선택, 데이터 전처리\n2) 모델 설정: 모델 초기화, 학습 환경 설정\n3) 학습 및 평가: Fine-tuning 수행, 평가 및 검증\n[종류] [추입파]\n1) 추가 레이어 기반: [어하로Q] Adapter Layers, Hypernetwork, Low-Rank Adaptation (LoRA), QLoRA\n2) 입력 조정 기반: Prefix-Tuning, Prompt Tuning\n3) 파라미터 선택 기반: BitFit, Diff Pruning"
 }

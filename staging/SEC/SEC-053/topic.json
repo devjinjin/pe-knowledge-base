@@ -5,7 +5,7 @@
   "title": "핑거프린팅",
   "english": "Digital Fingerprinting",
   "keyPhrase": "배포본별 고유 표시",
-  "definition": "콘텐츠의 특징이나 배포본별 식별값으로 대상을 인식·비교하거나 출처 추적을 돕는 기술",
+  "definition": "디지털 콘텐츠에 저작권 정보와 구매한 사용자의 정보를 삽입하여 컨텐츠 불법 배포자 추적을 위한 기술",
   "studyExplanation": "콘텐츠 지문은 기존 영상과 유사한 자료를 찾는 데 쓰인다. 핵심 차이에 초점을 맞추면, 콘텐츠 지문에서 확인할 점은 ‘자료 특징에서 식별값 계산’이고 배포본 지문에서 확인할 점은 ‘복사본을 서로 다르게 식별’입니다.",
   "sourceDefinition": "콘텐츠의 특징이나 배포본별 식별값으로 대상을 인식·비교하거나 출처 추적을 돕는 기술.",
   "background": "콘텐츠 또는 배포본",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "핑거프린팅",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!565",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!363",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!565\n\n```text\n디지털 콘텐츠에 저작권 정보와 구매한 사용자의 정보를 삽입하여 컨텐츠 불법 배포자 추적을 위한 기술\n\n[필수 요구사항] 불법유통방지, 품질 보장성, 비가시성, 견고성, 유일성, 공모허용, 비대칭성, 익명성, 조건부 추적성\n[검증] 1) 콘텐츠 구매자 Key 삽입 2) 불법콘텐츠 3) Key 추출 4) 구매자 확인\n[공모공격 유형] 평균화 공격(Averaging Attack), 최대최소 공격 (Max-Min Attack), \n                    상관계수 음수화 공격(Negative-Correlation Attack), 상관계수 제로화 공격(Zero-Correlation Attack), \n                    모자이크 공격(Mosaic Attack)\n[핑거프린트 강화 기술] [대비듀공] 대칭형 워터마킹, 비대칭형 워터마킹, 듀얼 워터마킹, 공모보안코드 개발기법\n1) 암호화적 기법 : 대칭형 핑거프린팅, 비대칭형 핑거프린팅\n2) 듀얼워터마킹 핑거프린팅\n3) 공모보안코드 개발 : c-secure 코드, d-detecting 코드, 3-secure\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!363\n\n[필수 요구사항] 불법유통방지, 품질 보장성, 비가시성, 견고성, 유일성, 공모허용, 비대칭성, 익명성, 조건부 추적성\n[검증] 1) 콘텐츠 구매자 Key 삽입 2) 불법콘텐츠 3) Key 추출 4) 구매자 확인\n[공모공격 유형] 평균화 공격(Averaging Attack), 최대최소 공격 (Max-Min Attack), \n                    상관계수 음수화 공격(Negative-Correlation Attack), 상관계수 제로화 공격(Zero-Correlation Attack), \n                    모자이크 공격(Mosaic Attack)\n[핑거프린트 강화 기술] [대비듀공] 대칭형 워터마킹, 비대칭형 워터마킹, 듀얼 워터마킹, 공모보안코드 개발기법\n1) 암호화적 기법 : 대칭형 핑거프린팅, 비대칭형 핑거프린팅\n2) 듀얼워터마킹 핑거프린팅\n3) 공모보안코드 개발 : c-secure 코드, d-detecting 코드, 3-secure",
+  "importance": "하"
 }

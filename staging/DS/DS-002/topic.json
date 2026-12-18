@@ -5,7 +5,7 @@
   "title": "리눅스 컨테이너(LXC)",
   "english": "Linux Containers",
   "keyPhrase": "커널을 공유하는 실행 격리",
-  "definition": "여러 프로그램이 같은 리눅스 커널을 쓰면서도 서로의 실행 공간과 자원 사용을 나눌 수 있게 하는 기술",
+  "definition": "하나의 리눅스 호스트상에서 namespace와 cgroups를 활용하여 여러 개의 독립된 리눅스 컨테이너를 제공하는 운영체제 수준의 경량 프로세스 가상화 기술",
   "studyExplanation": "한 컴퓨터에서 여러 서비스가 각각의 폴더와 실행 공간을 가진 것처럼 작동하게 할 수 있습니다. 서비스가 서로의 파일이나 프로세스를 함부로 보지 못하게 나누되, 운영체제의 핵심 부분은 함께 사용합니다.",
   "sourceDefinition": "Linux 커널의 네임스페이스와 cgroups로 격리된 사용자 공간 및 자원 제어를 제공하는 시스템 컨테이너 기술이다.",
   "background": "모든 컨테이너가 공유",
@@ -68,13 +68,7 @@
   "limitations": [
     "이미지나 권한 경계만으로 공유 커널 위험을 제거할 수 없다."
   ],
-  "mnemonic": "커네C컨",
-  "mnemonicDetail": [
-    "커널",
-    "네임스페이스",
-    "Cgroups",
-    "컨테이너"
-  ],
+  "mnemonic": "KCNC",
   "drawingSteps": [
     "커널 ? 네임스페이스",
     "커널 ? Cgroups",
@@ -93,6 +87,16 @@
       "url": "https://linuxcontainers.org/lxc/introduction/",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!233",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!118",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 2
+  "requestOrder": 2,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!233\n\n```text\n하나의 리눅스 호스트상에서 namespace와 cgroups를 활용하여 여러 개의 독립된 리눅스 컨테이너를 제공하는 운영체제 수준의 경량 프로세스 가상화 기술\n\n[구성] [KCNC] Linux Kernel, Cgroups, Namespaces, Container\n[기술]\n1) Kernel Space : kernel code, systemcall I/F\n2) User Space : GLIBC, Pseudo FS, Tools & Libs, Container Tool, Commoditization, Orchestration\n3) 공통기술 : cgroup, namespace, chroots, LSM\n\n[cgroups] 프로세스들의 자원 사용을 제한하고 격리시키는 리눅스 커널 모듈\n[기능] Resource limits, Prioritization, Accounting, Control\n\n[Namespace] 프로세스를 실행시, 시스템의 리소스를 분리해서 실행할 수 있도록 도와주는 리눅스 커널의 기능\n[기능] PID namespace, NW namespace, UTS namespace, Mount namespace\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!118\n\n[구성] [커씨네컨] Linux Kernel, Cgroups, Namespaces, Container\n[기술]\n1) Kernel Space : kernel code, systemcall I/F\n2) User Space : GLIBC, Pseudo FS, Tools & Libs, Container Tool, Commoditization, Orchestration\n3) 공통기술 : cgroup, namespace, chroots, LSM\n\n[cgroups] 프로세스들의 자원 사용을 제한하고 격리시키는 리눅스 커널 모듈\n[기능] Resource limits, Prioritization, Accounting, Control\n\n[Namespace] 프로세스를 실행시, 시스템의 리소스를 분리해서 실행할 수 있도록 도와주는 리눅스 커널의 기능\n[기능] PID namespace, NW namespace, UTS namespace, Mount namespace",
+  "importance": "중"
 }

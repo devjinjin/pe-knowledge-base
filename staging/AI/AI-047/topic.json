@@ -5,7 +5,7 @@
   "title": "초거대 언어 모델(LLM)",
   "english": "Large Language Model",
   "keyPhrase": "대규모 언어 학습",
-  "definition": "대규모 언어 데이터에서 언어 패턴을 학습해 문맥에 따라 자연어 처리와 생성을 수행하는 언어 모델",
+  "definition": "자연어 이해와 생성을 위해 대규모 학습 데이터와 방대한 파라미터를 활용해 학습된 딥러닝 기반 초대규모 인공지능 언어 모델",
   "studyExplanation": "‘오늘 날씨가 좋아서 산책을’까지 주면 언어 모델은 이어질 ‘했다’나 ‘나갔다’ 같은 표현의 가능성을 계산합니다. 고른 글 조각을 뒤에 붙이고 같은 작업을 반복해 긴 답변을 만들 수 있습니다.",
   "sourceDefinition": "대규모 언어 데이터를 학습하여 자연어를 이해하고 생성하는 인공지능 모델.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "Brown et al. — Language Models are Few-Shot Learners",
       "url": "https://arxiv.org/abs/2005.14165",
       "type": "external-reference"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!166",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!44",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -101,5 +111,7 @@
   ],
   "verificationNotes": [
     "관련 1차 자료에서 핵심 개념을 대조한 학습용 초안. 답안 전체 공식 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!166\n\n```text\nGPT, BERT, T5 와 같이 대량의 텍스트 데이터를 학습하여 인간과 유사한 언어 이해 및 생성 능력을 갖춘 초거대 언어 AI 모델\n\n[특징]\n1) LLM 모델 백본 역할: 대규모 인프라 필요, 공개 알고리즘/AI 모델, 기술 종속 우려\n2) 응용 서비스 플랫폼: 추론시 대량 연산 요구, 학습/추론 비용 증가, AI 모델 플랫폼화\n3) 범용 AI, 전이학습: 파인튜닝, 퓨샷러닝\n\n[주요모델] GPT (Generative pre-trained Transformer), BERT(Bidirectional Encoder Representations from Transformers), T5(Text-to-Text Transfer Transformer)\n\n[LLMOps(Large Language Model Operations)] 대규모 모델과 데이터를 사용하는 Generative AI 및 LLM 을 위한 MLOps\n[기술]\n1) 플랫폼 : OpenAI, Google Coud, Hugging Face, Valohai\n2) 프레임워크: DUST, LangChain\n3) 보조도구: DeepSpeed MII\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!44\n\n[PLM (Pre-trained Language Model)] 방대한 양의 텍스트 데이터로 사전 학습된 자연어 처리 모델\n[특징] 방대한 데이터 학습, 다양한 작업, 빠른 학습 속도, 향상된 성능\n\n[LLM 특징]\n1) LLM 모델 백본 역할: 대규모 인프라 필요, 공개 알고리즘/AI 모델, 기술 종속 우려\n2) 응용 서비스 플랫폼: 추론시 대량 연산 요구, 학습/추론 비용 증가, AI 모델 플랫폼화\n3) 범용 AI, 전이학습: 파인튜닝, 퓨샷러닝\n[구성요소]\n1) 알고리즘: 손실함수, 최적화 알고리즘\n2) 컴퓨팅 파워: GPU/TPU\n3) 데이터: 사전학습, 지도 학습 및 미세 조정\n4) 트랜스포머 아키텍처: 어텐션 메커니즘, 인코더-디코더, 병렬처리\n5) 매개변수: 대규모 매개변수\n[주요모델] GPT (Generative pre-trained Transformer), BERT(Bidirectional Encoder Representations from Transformers), \n               T5(Text-to-Text Transfer Transformer)\n[생성과정]\n1) 사전 훈련: 고품질 데이터 수집, 데이터 전처리, 아키텍처 설계 후 사전 훈련 작업, 최적화 설정, 확장 가능한 훈련 \n2) 적응 튜닝: 인스트럭션 튜닝, 정렬 튜닝\n3) 활용: 프롬프트 전략 설계\n4) 평가: 기본 평가, 고급 평가\n[문제점] 환각(hallucination), 편향(Bias), 저작권 및 개인정보 침해, 악의적 사용\n[해결방안]\n1) 데이터 품질 개선: 정확하고 검증된 데이터 사용, 다양한 도메인데이터 학습, 데이터 증강\n2) 강화 학습 기반 개선: RLHF(Reinforcement Learning withHuman Feedback), 정확성 보상 시스템\n3) 결과의 근거 제공: 출처 제공\n4) 데이터 정제: 필터링, 데이터 샘플링 균형화\n5) 저작권 문제 관리: 중복 및 재생산 방지\n6) 법적 규제 및 가이드라인: 저작권법 준수, 책임성 부여\n7) 데이터 비식별화 및 필터링: 데이터 비식별화, 필터링\n8) 악의적 패턴 탐지 및 차단: 차단, 허위 정보 필터링",
+  "importance": "하"
 }

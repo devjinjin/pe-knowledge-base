@@ -5,7 +5,7 @@
   "title": "위험 대응",
   "english": "Risk Response Planning",
   "keyPhrase": "위험별 처리 전략",
-  "definition": "위협은 회피·완화·이전·수용, 기회는 활용·증대·공유·수용 등을 적용하고 실행 조건을 관리하는 관리 과정",
+  "definition": "프로젝트에서 식별된 위험요소에 대해 상세한 대응방안을 계획하는 프로세스",
   "studyExplanation": "연동 실패를 줄이려면 조기 검증으로 완화하고, 반복 재사용 기회는 표준화를 통해 확대한다. 핵심 차이에 초점을 맞추면, 완화에서 확인할 점은 ‘위협의 가능성·영향 감소’이고 이전에서 확인할 점은 ‘책임이나 재무 영향의 일부 이전’입니다.",
   "sourceDefinition": "위협은 회피·완화·이전·수용, 기회는 활용·증대·공유·수용 등을 적용하고 실행 조건을 관리한다.",
   "background": "위협·기회 구분",
@@ -87,6 +87,11 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "위험 대응",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!529",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +102,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 25
+  "requestOrder": 25,
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!529\n\n[위험 대응] [6판 에스컬레이션 추가]  [에-회전완수, 에-활공증수]\n1) 부정적 위험 대응(EATMA) : 에스컬레이션(Escalation) - 회피(Avoid) - 전가(Transfer) - 완화(Mitigate) - 수용(Accept)\n2) 긍정적 위험 대응(EESEA)   : 에스컬레이션(Escalation) - 활용 (Exploit) - 공유 (Share) - 증대 (Enhance) - 수용 (Accept)\n3.알려진/알려지지않은 위험\n- Know Risk - 우발사태예비비(2차발생시 : 대체계획(Fallback Plan) \n- UnKnow Risk : 관리예비비( 임기응변대응(Workaround))"
 }

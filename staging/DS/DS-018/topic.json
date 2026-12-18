@@ -5,7 +5,7 @@
   "title": "소버린 클라우드(Sovereign Cloud)",
   "english": "Sovereign Cloud",
   "keyPhrase": "데이터·운영의 관할 통제",
-  "definition": "누가 데이터를 보관하고 암호 키나 운영 권한을 관리할지, 어느 나라의 법이 적용될지 같은 통제 요구를 클라우드 설계와 계약에 반영하는 방식",
+  "definition": "특정 국가, 지역 또는 특정 지역에 서비스를 제공하는 클라우드 제공업체가 소유, 제어, 운영하는 준공공 클라우드 서비스",
   "studyExplanation": "국내 리전에 저장하더라도 해외 운영자 접근과 하위처리자, 고객 키 통제를 별도로 평가한다. 핵심 차이에 초점을 맞추면, 데이터 레지던시에서 확인할 점은 ‘물리적 보관 위치’이고 주권 통제에서 확인할 점은 ‘접근·법적 권한·운영 통제 포함’입니다.",
   "sourceDefinition": "데이터·키·운영 권한 및 관할권에 대한 통제 요구를 클라우드 설계와 계약에 반영하는 접근이다.",
   "background": "관할권·처리지역 확정",
@@ -87,6 +87,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "소버린 클라우드(Sovereign Cloud)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!189",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!134",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 18
+  "requestOrder": 18,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!189\n\n```text\n현지 국가의 데이터 주권을 보장하기 위해 현지 법률과 규정을 준수하여 현지에 데이터 센터를 두고, 데이터 접근이 이루어지도록 설계하고 구축된 클라우드 컴퓨팅 아키텍처\n\n[장점] 데이터 제어, 소유권 강화, 보안 강화, 높은 서비스 가용성, 안정성, 특수 요구 사항 충족, 독립성 강화\n[단점] 낮은 호환성, 프라이버시 권리 침해 가능, 혁신과 경쟁력 유지 한계, 낮은 유연성\n[구성요소]\n1) Data Residency: Localized Data Center, laaS / PaaS / SaaS\n2) Sovereign Control: 암호화, 오케스트레이션, 기밀 컴퓨팅\n3) Governance & Transparency: Governance, Transparency\n4) Expertise: Codified Architecture, Local Support, Training\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!134\n\n[특징] 국가별 법·규제 준수, 데이터 주권 확보, 퍼블릭 클라우드 한계 보완, 법적 안정성 확보, 고보안·고규제 산업 중심 도입, 핵심 가치\n[장점] 데이터 제어, 소유권 강화, 보안 강화, 높은 서비스 가용성, 안정성, 특수 요구 사항 충족, 독립성 강화\n[단점] 낮은 호환성, 프라이버시 권리 침해 가능, 혁신과 경쟁력 유지 한계, 낮은 유연성\n[요구사항] [지법거접규] 지역적 통제, 법률적 통제, 거주 통제, 신분 및 접근 제어, 규제 준수\n[원칙 및 기법] [관무준이]\n1) 데이터 주권 및 관할권: [의개] 의무적 기업 규칙(BCR), 개인정보보호강화기술 (PET)\n2) 데이터 액세스 및 무결성: [접서암] 접근 통제 / 서명, 암호화\n3) 데이터 보안 및 규정 준수: [모이엑] 보안 모니터링, EDR/XDR\n4) 데이터 독립성 및 이동성: [마제] Micro Segmentation, 제로 트러스트\n[구성] [운데소]\n1) 운영주권: 데이터를 생성한 기관의 법률과 규정에 따라 관리, 데이터 지역화, 비인가자 액세스 금지, 운영의 투명성\n2) 데이터 주권: 자신의 데이터 권리 소유\n3) 소프트웨어 주권: 소프트웨어 독립성\n[구성요소]\n1) Data Residency: Localized Data Center, laaS / PaaS / SaaS\n2) Sovereign Control: 암호화, 오케스트레이션, 기밀 컴퓨팅\n3) Governance & Transparency: Governance, Transparency\n4) Expertise: Codified Architecture, Local Support, Training\n[기술] [관무준이 암접격컴운]\n1) 데이터 주권 및 관할권: [의개] 의무적 기업 규칙(BCR), 개인정보보호강화기술 (PET)\n2) 데이터 액세스 및 무결성: [접서암] 접근 통제 / 서명, 암호화\n3) 데이터 보안 및 규정 준수: [모이엑] 보안 모니터링, EDR/XDR\n4) 데이터 독립성 및 이동성: [마제] Micro Segmentation, 제로 트러스트\n5) 데이터 보안 및 암호화: [표고기주제] 고급 암호화 표준, 고객 키 관리(BYOK/HYOK), 기밀 컴퓨팅, 데이터 주권, 데이터 사용 제어\n6) 접근제어 및 ID 관리: [다R접제인] 다단계 인증(MFA), RBAC(역할 기반 접근), 지리·국적 기반 접근제어, 제로트러스트(Zero Trust) 적용, ID 연계·국가 인증체계 연동\n7) 물리적 격리: [던에지물] 단일 테넌트(Single Tenant), 에어갭(Air-Gapped), 국가 지정 영역 내 위치(Locality Zone), 보안운영물리센터\n8) 컴플라이언스: [모감엔불] 규제준수 모니터링, 투명 로깅·감사, 디지털 주권 규제 준수 엔진, 데이터 검증 불변성(Immutable Audit)\n9) 운영 및 인력 통제: [현위운보] 현지 인력 운영, 국가 내 데이터센터 위치, 운영행위 통제, 보안 운영 자동화",
+  "importance": "상"
 }

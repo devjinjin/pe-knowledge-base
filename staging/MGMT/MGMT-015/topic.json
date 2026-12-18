@@ -5,7 +5,7 @@
   "title": "IT-Compliance",
   "english": "IT Compliance",
   "keyPhrase": "IT 관련 의무 준수",
-  "definition": "IT 운영과 변경이 적용되는 법령·계약·내부 정책에 부합하도록 요구사항, 통제와 증빙을 관리하는 준수 관리 활동",
+  "definition": "기업의 투명성 강화, 리스크 관리 등을 위해 정부와 관련기관의 제시안이나 각종 규제 법안을 만족할  수 있도록 IT관점에서 시스템을 정비하는 프로세스(의무적 활동)",
   "studyExplanation": "개인정보 보존 의무를 데이터 목록과 파기 작업에 연결하고 계정 권한과 처리 이력을 감사한다. 핵심 차이에 초점을 맞추면, 준수에서 확인할 점은 ‘적용 요구사항 충족 여부’이고 위험관리에서 확인할 점은 ‘불확실성이 목표에 주는 영향 관리’입니다.",
   "sourceDefinition": "IT 운영과 변경이 적용되는 법령·계약·내부 정책에 부합하도록 요구사항, 통제와 증빙을 관리한다.",
   "background": "적용 범위와 근거",
@@ -68,13 +68,7 @@
   "limitations": [
     "조문과 계약이 바뀌면 영향 범위 및 담당자와 통제를 갱신한다."
   ],
-  "mnemonic": "의매점시",
-  "mnemonicDetail": [
-    "의무 파악",
-    "매핑",
-    "점검",
-    "시정"
-  ],
+  "mnemonic": "관보개 공보존통책",
   "drawingSteps": [
     "의무와 운영 증거의 추적 고리",
     "적용 의무 — 법령·계약·정책과 범위 → 통제 매핑 — 의무마다 담당·검증법 지정 → 이행 증거 — 로그·설정·승인 이력 대조 → 예외·시정 — 영향 평가 후 조치·재확인",
@@ -98,6 +92,16 @@
       "url": "https://committee.iso.org/sites/jtc1sc40/home/projects/wg-1/published-wg1/content-left-area/isoiec-sc-40-wg-1-develops-the-s/white-paper-on-the-differences-b.html",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!46",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!220",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -114,5 +118,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 15
+  "requestOrder": 15,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!46\n\n```text\n[IT컴플라이언스 정의] 기업리스크 관리 위해 정부규제을 만족하도록 IT시스템 정비하는 활동\n[규제종류] [관보개]\n-정보관리, 정보보안, 개인정보보호\n[요구사항] [공보존통책]\n-데이터 공개, 데이터 보존, 데이터 보호, 내부통제, 책임성\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!220\n\n[규제종류] [개관보] 개인정보보호, 정보관리, 정보보안\n[요구사항] [공보보통책] 데이터 공개, 데이터 보존, 데이터 보호, 내부통제, 책임성",
+  "importance": "하"
 }

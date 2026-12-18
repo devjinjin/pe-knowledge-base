@@ -5,7 +5,7 @@
   "title": "AMI(Advanced Metering Infrastructure) 2.0",
   "english": "Next-Generation Advanced Metering Infrastructure",
   "keyPhrase": "양방향 스마트 계량 인프라",
-  "definition": "스마트 계량기와 양방향 통신·데이터 관리에 세밀한 전력망 상태 관측과 운영 기능을 더한 차세대 계량 인프라",
+  "definition": "수용가에서 소비되는 전력량 측정, 과거 소비량 기반 분석 통한 향후 소비량 예측등을 위해 개발된 AMI에 IoT 환경 통신 기술과 보안 성능을 강화한 차세대 AMI 기술",
   "studyExplanation": "계량 이벤트를 활용해 정전 범위를 추정하고 확인된 상태를 계통 운영 시스템에 전달한다. 핵심 차이에 초점을 맞추면, 기본 AMI에서 확인할 점은 ‘원격검침과 데이터 처리’이고 AMI 2.0에서 확인할 점은 ‘세밀한 현장 센싱·양방향 운영 확대’입니다.",
   "sourceDefinition": "스마트 계량기, 양방향 통신, 데이터 관리에 더 세밀한 계통 관측과 운영 지원을 결합하는 차세대 계량 인프라를 가리킨다.",
   "background": "사용량·상태·품질 계측",
@@ -68,13 +68,7 @@
   "limitations": [
     "2.0의 기능 범위는 사업자마다 다르고 개인정보와 제어 보안이 필요하다."
   ],
-  "mnemonic": "계통데계",
-  "mnemonicDetail": [
-    "계량기",
-    "통신",
-    "데이터",
-    "계통"
-  ],
+  "mnemonic": "스인미에 엘에디아 / 스마트 미터, IHD, MDMS, ESS / LWM2M, SNMP v3, Secure DCU, IoT-PLC",
   "drawingSteps": [
     "계량기 ? 통신",
     "통신 ? 데이터",
@@ -92,6 +86,16 @@
       "url": "https://www.energy.gov/sites/default/files/2024-01/20-06-2022_doe-voe-a-system-in-transition-report.pdf#page=39",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!385",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!182",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 1,
-  "requestOrder": 66
+  "requestOrder": 66,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!385\n\n```text\n[AMI2.0 정의] 전력소비량 분석하여 향후 소비량 예측하는 IoT기반 전력 측정인프라 기술\n[구성도]\n수용가(빌딩)   -    배전전주 -    전력회사    \n스마트미터           Secure         MDMS(미터데이터관리)\nESS                      DCU            OMS(정전관리시스템)  \nIHD                                         CIS(과금)  \n\n[AMI2.0 기술] [스인미에 엘에디아]\n1)기초 기술 : 스마트미터(사용량분석, 전력수요예측), IHD(In Home Display 상호작용 인터페이스), MDMS(미터데이터 관리시스템), ESS(에너지 저장)\n2)신규 기술 : LWM2M(경량화통신플랫폼), SNMP v3(보안프로토콜), Secure DCU(Data Concentration Unit 분산데이터수집전송), IoT-PLC(전력선통신기술)\n*데이터집중장치(DCU): 변압기 상태정보 수집/전송, 서버~단말 통신 게이트웨이\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!182\n\n[특징] 실시간 정보 확인, 전력절감 컨설팅 정보 제공, 자동화된 원격기기 제어, 양방향 원격검침 인프라\n[구성] [검데단정부]\n1) 검침 서버시스템: 미터 데이터 관리시스템(MDMS), 소비자자원관리 시스템(CRMS), 요금계산 시스템(BUS)\n2) 데이터집중장치(DCU): 변압기 상태정보 수집/전송, 서버~단말 통신 게이트웨이\n3) 단말장치(모뎀): PLC 모뎀(내장형/외장형), 무선 모뎀(내장형/외장형)\n4) 전자식전력량계: 표준형 전력량계, 확장형 전력량계(E-Type, G-Type, AE-Type, S-Type)\n5) 부가서비스용 장치: 전력사용량 표시(IHD, In-Home Display), 통합 검침기(전기 + 수도 + 가스), 전력소비자 스마트폰 앱\n[네트워크 구성] [HNW]\n1) HAN: PLC, Zigbee, Wi-Fi\n2) NAN: PLC, IEEE 802.11s (Wi-Fi Mesh), IEEE 802.15.4g (Wi-SUN), LTE/5G\n3) WAN: 유선 네트워크, CDMA, LTE/5G, Wibro\n\n[구성요소] [MCOWAS] MDMS, CIS, OMS, WMS, EAM, ESB\n1) 상위시스템 : MDMS, CIS, EAM\n2) 통신시스템 : WAN(Wide Area Network), NAN(Neighborhood Area Network), Concentrator\n3) 스마트미터\n4) HAN(Home Area Network) : PLC, ZigBee\n5) 가정용기기 : 사용자 인터페이스 기기, HEMS(Home Energy Management System), 지능형 가전기기\n\n[AMI2.0 기술]\n1) 기존 기술 : 스마트 미터, IHD, MDMS, ESS\n2) 신규 기술 : IoT-PLC, LWM2M, SNMP v3, Secure DCU",
+  "importance": "하"
 }

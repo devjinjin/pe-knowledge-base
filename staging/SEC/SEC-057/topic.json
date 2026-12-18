@@ -5,7 +5,7 @@
   "title": "패스키",
   "english": "Passkey",
   "keyPhrase": "공개키 기반 비밀번호 없는 로그인",
-  "definition": "WebAuthn 기반 공개키 자격 증명에서 개인키가 챌린지에 서명해 웹 서비스에 사용자를 인증하는 인증 수단",
+  "definition": "비밀번호 없이 서비스 제공자의 서버에 있는 공개 키와 지문, 얼굴인식 등의 생체정보로 개인 기기에 저장돼 있는 개인 키를 연결하는 새로운 개념의 로그인 기술",
   "studyExplanation": "웹사이트에서 로그인하라는 확인이 오면 사용자 기기가 화면 잠금이나 지문으로 본인을 확인하고, 기기에 있는 키로 응답합니다. 사이트에는 비밀번호 대신 그 응답이 등록한 키에서 온 것인지 확인할 정보가 있습니다.",
   "sourceDefinition": "WebAuthn 기반 공개키 자격 증명에서 개인키가 챌린지에 서명해 웹 서비스에 사용자를 인증한다.",
   "background": "서비스별 공개키 저장",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "패스키",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!749",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!367",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!749\n\n```text\n비밀번호 방식 등 기존 인증 방식의 보안 취약점 해소를 위해 WebAuthn 기술 표준의 공개키 방식을 적용 한 FIDO 기반 디지털 사용자 인증 정보\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!367\n\n[특징] 직관적, 서비스별 고유성, 침해 방지, 피싱 방지\n[기술]\n1) 인증기술: WebAuthn API, FIDO 2.0 적용, 공개키 개인키 인증\n2) 구성: Authenticator, Client application, Relying party\n3) Relaying Party: Application layer, Identity provider, Credential repository, Metadata repository",
+  "importance": "상"
 }

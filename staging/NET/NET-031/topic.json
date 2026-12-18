@@ -5,7 +5,7 @@
   "title": "SD-WAN(Software Defined-Wide Area Network)",
   "english": "Software-Defined Wide Area Network",
   "keyPhrase": "정책에 따라 WAN 경로 선택",
-  "definition": "다수의 광역 회선에 정책 기반 논리망을 구성하고 애플리케이션 요구와 회선 상태에 따라 전송 경로를 선택하는 네트워크 아키텍처",
+  "definition": "초고속 인터넷 회선을 이용하여, 사설 오버레이 네트워크를 생성할 수 있게 해주는 네트워크",
   "studyExplanation": "지점의 음성 통화가 목표 지연을 넘으면 정책이 적합한 보조 회선으로 통화를 보내도록 적용된다. 핵심 차이에 초점을 맞추면, 언더레이에서 확인할 점은 ‘인터넷·MPLS 등 실제 연결’이고 오버레이에서 확인할 점은 ‘터널과 중앙 관리 정책’입니다.",
   "sourceDefinition": "여러 WAN 회선 위에 정책 기반 오버레이를 구축하고 애플리케이션과 링크 상태에 따라 경로를 선택한다.",
   "background": "앱·보안·SLA 정의",
@@ -68,13 +68,7 @@
   "limitations": [
     "다른 전송망이 상위 회선을 공유하면 장애가 함께 발생할 수 있다."
   ],
-  "mnemonic": "정측선전",
-  "mnemonicDetail": [
-    "정책",
-    "측정",
-    "선택",
-    "전환"
-  ],
+  "mnemonic": "컨씨 / 네다패링",
   "drawingSteps": [
     "정책 ? 측정",
     "측정 ? 선택",
@@ -87,6 +81,16 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "SD-WAN(Software Defined-Wide Area Network)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!483",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!470",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 31
+  "requestOrder": 31,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!483\n\n```text\n[SD-WAN정의] WAN에서 Data Plane과 Control Plane 분리하여 가상화된 오버레이N/W 구성하는 기술\n[SD-WAN 기술요소] [컨씨 네다패링]\n1) 장비측면\n- SD-WAN Controller : 네트워크 토폴로지 관리, 정책 설정\n- SD-CPE(Edge) : 가상 오버레이 네트워크 생성 엔진\n2) 기술측면\n- Network Segmentation : VLAN할용 망논리적 분리\n- Dynamic Path Switching : 한 경로 성능 저하시 다른 경로로 동적 스위칭 처리\n- Packet Duplication : 중복 패킷 전송 통해 중간 유실 발생해도 통신 가능\n- Link Aggregation : 논리적 하나의 회선으로 만들어 대역폭 확장\n*Trafic Load Balancing, Tunnel Bonding\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!470\n\n[특징] 중앙집중형제어, 네트워크 가상화, 보안성 향상, 속도향상, 회선절감 비용절감\n[구성 및 기술] [컨C - 왜멀리네다패]\n1) 장비측면 : SD-WAN Controller, SD-WAN CPE (SD-WAN Edge)\n2) 기술측면 : WAN Optimization, Multiple Connect Type, Link Aggregation, Network Segmentation, \n               Dynamic Path Switching, Packet Duplication\n[기능] [오트보]\n1) SD-WAN Orchestration : 클라우드 기반 중앙 집중형 관리, 정책 기반 SD-WAN 오버레이 운영, \n                            Network Overlay 설정, 백홀(Backhaul) 트래픽 감소, 가시성\n2) 트래픽(Traffic) Control : 트래픽 스티어링(Traffic Steering), Dynamic Path Control(Switching), \n                               Tunnel Bonding (Packet Duplication)\n3) 보안 : Zone Based Firewall, 클라우드 보안 솔루션과의 통합",
+  "importance": "중"
 }

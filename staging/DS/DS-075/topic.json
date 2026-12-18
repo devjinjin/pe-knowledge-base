@@ -5,7 +5,7 @@
   "title": "디지털 휴먼(Digital Human)",
   "english": "Digital Human",
   "keyPhrase": "사람처럼 보이고 반응하는 디지털 존재",
-  "definition": "인간과 유사한 외형·음성·행동 또는 대화를 제공하는 디지털 캐릭터나 인터페이스",
+  "definition": "가상공간에서 마치 실제로 존재하는 사람처럼 움직임을 재현하는 사람과 동일한 외형을 갖추고 있는 가상 인간",
   "studyExplanation": "안내 캐릭터는 합성임을 고지하고 확신이 낮은 질문을 사람 상담원에게 연결한다. 핵심 차이에 초점을 맞추면, 아바타에서 확인할 점은 ‘사용자를 표현·대리’이고 디지털 휴먼에서 확인할 점은 ‘독립 대화·행동 기능 포함 가능’입니다.",
   "sourceDefinition": "인간과 유사한 외형·음성·행동 또는 대화를 제공하는 디지털 캐릭터나 인터페이스다.",
   "background": "대화·콘텐츠·상황 정보",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "디지털 휴먼(Digital Human)",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "4주차_디지털서비스(2)!169",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!191",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +106,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 75
+  "requestOrder": 75,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 4주차_디지털서비스(2)!169\n\n```text\nLG전자 '래아', AMD 헤어 시뮬레이터, \"에스파\" \n\n[기반기술]VR, AR, 미디어콘텐츠\n\n[필요기술] 캘트레인3D\n교정calibration(카메라좌표)\nTracking(광학추적,생체움직임,회전정보)\nRegistration(마커,가상 영상)\nInteraction(2차원,3차원시각I/F,HMD)\n3D Processing(VRML,3D물리엔진)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!191\n\n[제작기술]\n1) CG : 리얼타임 렌더링 엔진, 3D 스캔\n2) 모션캡쳐: 마커 방식, 마커리스(markerless) 방식, 이미지 기반(또는 비전 기반) 방식\n3) AI : 리깅(Rigging)/페이스 리깅(Face Rigging), GAN(Generatvie Adversarial Network)\n4) 디지털 휴먼 제작 플랫폼 : Unreal Engine, Soul Machines, 딥브레인AI\n\n[세부기술]\n1. 언어생성 기술\n1) Transformer: self-attention, positional encoding, 스택 구조, 멀티-헤드 어텐션\n2) RLHF\n2. 영상생성기술\n1) GAN: ACGAN, Progressive GAN- BigGAN, StyleGAN, StyleGAN2, differentiable augmentation\n2) diffusion: Latent Diffusion, Stable Diffusion, ControlNet\n3. 영상 인식 모델\n1) 영역 분리 등: SAM(Segment Anything model), HQ-SAM, TAM(Track Anything Model), StableSAM\n4. 모션 생성 기술\n1) 모션정보 생성: MotionGPT, Text-to-Motion, Motion-to-Text, Text-to-Text, Motion Complete\n\n[윤리적 디지털 휴먼 디자인을 위한 5가지 법칙] 정직함과 투명성, 삶의 개선, 개인정보, 존중, 공동설계",
+  "importance": "중"
 }

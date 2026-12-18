@@ -5,7 +5,7 @@
   "title": "CPM (Critical Path Method)",
   "english": "Critical Path Method",
   "keyPhrase": "전체 일정을 결정하는 경로",
-  "definition": "활동의 선후 관계와 기간으로 구성한 일정 네트워크에서 최장 경로와 활동 여유시간을 분석하는 일정 산정 기법",
+  "definition": "프로젝트의 일정 개발을 위해 활동의 시간, 비용, 의존관계를 파악하여, 일정을 산정하는 프로젝트 일정개발기법",
   "studyExplanation": "두 작업 중 하나는 2일, 다른 하나는 5일이 걸리고 둘 다 끝나야 배포할 수 있다고 합시다. 5일이 걸리는 쪽이 일정을 결정하므로 2일 작업을 더 빨리 끝내도 그 자체로 배포일이 빨라지지는 않습니다.",
   "sourceDefinition": "활동 네트워크의 최장 소요 경로와 여유시간을 계산해 완료일에 직접 영향을 주는 작업을 식별한다.",
   "background": "기간과 선후 관계 구성",
@@ -68,13 +68,7 @@
   "limitations": [
     "동일한 임계경로가 여러 개 있을 수 있고 자원 제약과 변경은 별도로 반영한다."
   ],
-  "mnemonic": "활전후판",
-  "mnemonicDetail": [
-    "활동",
-    "전진",
-    "후진",
-    "판정"
-  ],
+  "mnemonic": "정순기포백여주개",
   "drawingSteps": [
     "활동 ? 전진",
     "전진 ? 후진",
@@ -93,6 +87,16 @@
       "url": "https://www.gao.gov/products/gao-16-89g",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!100",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!513",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 9
+  "requestOrder": 9,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!100\n\n```text\n[CPM 정의] 프로젝트 활동간 상호의존관계 분석하여 일정을 산정하는 프로젝트 일정 개발 기법\n[절차] [정순기 포백여주개]\n▶ 순서 설정 : 활동정의 → 활동순서배열\n▶ 기간 산정 : 활동기간산정 → Forward/Backward 계산\n▶ 일정 분석 : 여유 (Float) 계산 → 주경로 분석 → 일정 개발\n[전진계산(Forward pass)] 프로젝트 시작일 기준으로 예상 종료일을 계산\n EF = ES + 기간 - 1 / ES' = EF + 1\n[후행계산(Backward pass)] 프로젝트 종료일을 기준으로 시작일을 도출\n LS = LF – 기간 + 1 / LF' = LS - 1 \n[여유시간 계산(Float)]\nTF(Total Float) = LF - EF = LS - ES\nFF(Free Float)) = ES' - EF - 1\n[CCM과 CPM 비교]\n착수일 : Late Start / Early Start\n관리 관점 : 전체 버퍼의 소진율 / 진척율, EVM\n여유시간/버퍼 : 버퍼 통합 관리 / 각 활동에 여유 시간 반영\n자원 제약 : 자원제약 반영 / 의존 관계 고려\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!513\n\n[절차] [정순포백여주개] \n활동정의 -> 활동순서배열 -> Forward/Backward 계산 -> Float 계산 -> 주경로 분석 -> 일정 개발\n1) 전진계산(Forward pass) \n:  ES(빠른 개시일) :  선행활동의 빠른 종료일(EF) + 1  /  EF(빠른 종료일) : 빠른 개시일(ES) + 기간 - 1\n2) 후행계산(Backward pass) \n:  LF(늦은 종료일) : 후행활동의 늦은 개시일(LS) - 1 /   LS(늦은 종료일) : 늦은 종료일(LF) – 기간 + 1\n3) 여유시간 계산(Float) : \n TF(Total Float) - 프로젝트 종료일 기준 :  늦은 종료일(LF) – 빠른 종료일(EF),  늦은 개시일(LS) – 빠른 개시일(ES)\n FF(Free Float)) - 후행활동 기준  : 후행 활동의 빠른 개시일(ES) - 빠른 종료일(EF) – 1",
+  "importance": "중"
 }

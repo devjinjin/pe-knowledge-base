@@ -5,7 +5,7 @@
   "title": "재현율(Recall)",
   "english": "Recall",
   "keyPhrase": "실제 양성 중 찾아낸 비율",
-  "definition": "실제 양성 표본 중 모델이 양성으로 판별한 표본의 비율",
+  "definition": "실제 정답(True)에서 내가 맞춘(True) 확률",
   "studyExplanation": "실제 스팸 20개 중 모델이 15개를 발견했다면 재현율은 75%입니다. 발견하지 못한 다섯 개까지 분모에 포함하므로 얼마나 놓쳤는지 알 수 있습니다.",
   "sourceDefinition": "실제 정답 전체 중 모델이 올바르게 찾아낸 비율.",
   "keywords": [
@@ -75,6 +75,11 @@
       "title": "Google ML Crash Course — Classification metrics",
       "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
       "type": "external-reference"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "9주차_AI!66",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -99,5 +104,6 @@
   ],
   "verificationNotes": [
     "핵심 개념을 참고 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 9주차_AI!66\n\n```text\n정밀도 - 정예실 : True로 예측 한것 중에서 실제 정답(True)인 확률\n재현율 - 재정맞: 실제 정답(True)에서 내가 맞춘(True) 확률\n           ( 전체 100개 중에서 90개 맞춤(Hit) = 90% 48:58 )\n```"
 }

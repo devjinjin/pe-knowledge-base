@@ -5,7 +5,7 @@
   "title": "부채널 공격",
   "english": "Side-Channel Attack",
   "keyPhrase": "시간·전력에서 새는 정보",
-  "definition": "알고리즘의 논리 결과와 함께 발생하는 시간·전력·캐시 등의 물리·구현 신호에서 비밀 정보를 추정하는 위협",
+  "definition": "디바이스 내의 보안 모듈이 구동되면서 발생하는 전력소모, 발열 등 다양한 누수 정보를 획득, 분석하여 암호 키를 크랙킹(cracking)하는 공격 기법",
   "studyExplanation": "비밀값에 따라 처리가 달라지는 암호 구현은 완료 시간에 정보가 섞일 수 있다. 핵심 차이에 초점을 맞추면, 암호 분석에서 확인할 점은 ‘수학적 구조와 공격 모델’이고 부채널 평가에서 확인할 점은 ‘특정 구현에서 발생하는 부수 정보’입니다.",
   "sourceDefinition": "알고리즘의 논리 결과와 함께 발생하는 시간·전력·캐시 등의 물리·구현 신호에서 비밀 정보를 추정하는 위협.",
   "background": "민감 연산",
@@ -68,13 +68,7 @@
   "limitations": [
     "한 신호의 누출을 막아도 다른 신호까지 차단된다고 볼 수 없다."
   ],
-  "mnemonic": "구부위완",
-  "mnemonicDetail": [
-    "구현 실행",
-    "부수 신호",
-    "위험 평가",
-    "완화"
-  ],
+  "mnemonic": "소모표 수능 침준 단차 / 단무블마하",
   "drawingSteps": [
     "구현 실행 ? 부수 신호",
     "부수 신호 ? 위험 평가",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "부채널 공격",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!608",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!331",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +98,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!608\n\n```text\n[부채널 공격정의] 디바이스 내의 보안 모듈이 구동되면서 발생하는 전력소모, 발열 등 다양한 누수 정보를 획득 분석하여 암호키를 크랙킹하는 공격기법\n[공격기법] [소모표 수능 침준 단차]\n1) SW연산과정 : 수동적공격(시차, 전력, EM), 능동적 공격(오류주입, 코드부트)\n2) 모듈접근방법 : 침입공격(패키지공격, 마이크로 프로빙), 준 침입공격(레이저, 전자기 공격)\n3) 표본자료 분석방법 : 단순 부채널 공격(단일정보 추적), 차분 부채널 공격(복수정보 추적)\n[대응기법] [단무블마하]\n1) 단계별 대응 : 불법수집 차단, 분석차단, 관리강화(CC인증)\n2) 무작위성 기법 : 포인트 랜덤화, 스칼라 랜덤화\n3) 블라인딩 기법 : 스칼라 블라인딩, 메시지 블라인딩\n4) 마스킹 기법 : 고차 부울린 마스킹\n5) 하이딩 기법 : 랜덤 더미 연산 삽입, 셔플링 기법\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!331\n\n[부채널 정보 정보] [전소(미)실열 오메주소빛] \n앨: [전소실열] 전자복사, 소비전력, 실행시간, 열\n밥: [오메주소빛] 오류출력, 오류메시지, 주파수, 소리, 빛\n[공격] [메시전력오류] 오류메시지공격, 시차공격, 전자기파공격, 전력분석, 오류공격\n[공격유형]\n1. SW연산과정 : \n1) 수동적 공격(Passive Attack) : 시차공격(Timing attack), 전력분석(Power Analysis), EM(Electro-Magnetic)공격\n2) 능동적 공격(Active Attack) : 오류주입(fault induction), 콜드부트(cold boot)공격\n2. 모듈접근방법 :\n1) 침입 공격(Invasive attack) : 패키지 공격(De-packaging), 마이크로프로빙(Micro-probing)공격\n2) 준 침입 공격(Semi-invasive attack) : 레이저, 전자기공격\n3) 비 침입 공격(Non-invasive attack) : TEMPEST(과도 전자기 펄스), 오류 메시지 공격, 잔존 데이터 분석\n3. 표본자료 분석방법 : \n1) 단순 부채널 공격(Simple Side Channel Attack) : 단일정보 추적 공격\n2) 차분 부채널 공격(Differential Side Channel Attack) : 복수정보 추적 공격\n\n[표본자료 기반한, 알려진 부채널 공격 유형]\n1) 단순 부채널 공격(SSCA, Simple Side Channel Attacks):\n시간 공격(Timing attack), 전자기파 공격(Electro-Magnetic), 전력 분석 공격(Power Analysis)\n2) 차분 부채널 공격(DSCA, Differential Side Channel Analysis Attacks) : 전력 충돌 분석(Power Collision Analysis), \n 차분 공격(Differential Cryptanalysis), 차분 오류 분석(Differential fault analysis), 오류 메시지 공격(Error Message Attack)\n\n[공격] 1) 침해 공격 : Tampering Attack\n2) 비 침해 공격 : Timing Analysis Attack, DFA, Glitch Attack, TEMPEST, EM 공격법, 전력분석(SPA, CPA, DPA, HO-DPA)\n[대응] [마블무하] 마스킹, 블라인딩, 무작위성 기법, 하이딩 기법\n[부 채널 분석 기술] DPA(Differential Power Analysis), CPA(Correlation Power Analysis), \n                        SPA(Simple Power Analysis), HODPA, 오류주입",
+  "importance": "하"
 }

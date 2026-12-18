@@ -6,10 +6,10 @@
   "title": "키워드 드리븐 테스팅(Keyword Driven Testing)",
   "english": "Keyword Driven Testing",
   "keyPhrase": "키워드로 시험 절차 표현",
-  "definition": "키워드 테스트 케이스를 조합하여 해석기·사전식 이용한 ISO/IEC/IEEE 29119 Part 5에 명시된 소프트웨어 국제표준 테스트 기법으로, 재사용 가능한 키워드·데이터로 분리하여 실행하는 자동화 기법",
+  "definition": "테스트 데이터와 예상 결과뿐만 아니라, 테스트 대상 어플리케이션과 관련된 키워드를 포함한, 데이터 파일을 사용하는 테스팅 기법",
   "studyExplanation": "예를 들어 로그인 키워드를 입력·클릭·결과 검사 함수로 매핑한다. 테스트 사례는 키워드와 인수에 집중한다.",
   "sourceDefinition": "키워드 테스트 케이스를 조합하여 해석기·사전식 이용한 ISO/IEC/IEEE 29119 Part 5에 명시된 소프트웨어 국제표준 테스트 기법으로, 재사용 가능한 키워드·데이터로 분리하여 실행하는 자동화 기법.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "SW 테스트",
     "키워드 주도",
@@ -75,6 +75,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-056 / Scan_20261121_225734.pdf 11페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "소공!351",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!590",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -102,5 +112,6 @@
     "데이터",
     "매핑"
   ],
-  "diagramType": "branching"
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 소공!351\n\n```text\n테스트 데이터와 예상 결과뿐만 아니라, 테스트 대상 어플리케이션과 관련된 키워드를 포함한, 데이터 파일을 사용하는 테스팅 기법\n\n[구성] \n1) TestCase생성: 키워드 편집기, TC 해석기, 테스트 라이브러리\n2) Test실행: 테스트 실행엔진, 테스트 대상\n3) Test결과: 테스트 데이터 저장소\n[절차] 키워드 정의 -> 키워드 테스트 케이스 작성 -> 키워드 테스트 케이스 실행 -> 키워드 리팩토링\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!590\n\n[구성] \n1) TestCase생성: 키워드 편집기, TC 해석기, 테스트 라이브러리\n2) Test실행: 테스트 실행엔진, 테스트 대상\n3) Test결과: 테스트 데이터 저장소\n[절차] [정작실리] 키워드 정의 -> 키워드 테스트 케이스 작성 -> 키워드 테스트 케이스 실행 -> 키워드 리팩토링"
 }

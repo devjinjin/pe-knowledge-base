@@ -5,7 +5,7 @@
   "title": "SLAM",
   "english": "Simultaneous Localization and Mapping",
   "keyPhrase": "지도 작성과 위치 추정 동시 수행",
-  "definition": "이동체의 센서 관측을 이용해 미지 환경의 지도 작성과 지도 내 자기 위치 추정을 동시에 수행하는 기술",
+  "definition": "자율주행 이동체에 사용되어 주변환경지도를 작성하는 동시에 이동체의 위치를 작성된 지도 안에서 인식하는 기법",
   "studyExplanation": "처음 들어간 집에서 로봇청소기는 벽과 문을 센서로 보며 지도를 그리고, 자신이 지도 속 어디에 있는지도 함께 맞춥니다. 지도를 만드는 일과 그 지도에서 위치를 찾는 일이 동시에 진행됩니다.",
   "sourceDefinition": "이동체가 센서 관측으로 자기 위치를 추정하면서 미지 환경 지도를 동시에 추정한다.",
   "background": "영상·라이다·관성 입력",
@@ -68,13 +68,7 @@
   "limitations": [
     "동적 물체·특징 부족·잘못된 루프 폐쇄에 대비해 신뢰도를 확인한다."
   ],
-  "mnemonic": "관추지보",
-  "mnemonicDetail": [
-    "관측",
-    "추정",
-    "지도",
-    "보정"
-  ],
+  "mnemonic": "센프백맵 / 센비백루맵 / 비라 스덴 ICP NDT",
   "drawingSteps": [
     "관측 ? 추정",
     "추정 ? 지도",
@@ -87,6 +81,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "SLAM",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!371",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!170",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 54
+  "requestOrder": 54,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!371\n\n```text\n[SLAM 정의] 자율주행이동체 사용 주변환경지도 작성 후 그 위치를 작성된 지도 안에서 인식하는 기법\n[구성요소] [센프백맵]\n-센서데이터: 센서(Camera, Lidar 등)\n-Front-End: Feature Extraction(특징추출), Data Association(데이터추적)\n-Back-End: MAP Estimation(가장 높은 확률의 Position 찾기)\n-Mapping: SLAM Estimate(추정된 값으로 맵 생성)\n[프로세스] [센비백루맵]\n-Sensor Input>Visual Odometry>Backend Optimization>Loop Closing Mapping\n[유형 및 기술] [비라 스덴 ICP NDT]\n-Visual SLAM: 카메라 및 센서, Sparse 알고리즘, Dense 알고리즘\n-LiDAR SLAM: 레이저 및 센서, ICP 알고리즘, NDT 알고리즘\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!170\n\n[구성요소] [센프백맵]\n1) 센서데이터 : 센서(Camera, Lidar 등)\n2) Front-End : Feature Extraction, Data Association\n3) Back-End : MAP Estimation\n4) Mapping : SLAM Estimate\n[프로세스] 1) Sensor Input 2) Visual Odometry 3) Backend Optimization 4) Loop Closing 5) Mapping\n[유형 및 기술] [비라]\n1) Visual SLAM : 카메라 및 센서, Sparse 알고리즘, Dense 알고리즘\n2) LiDAR SLAM : 레이저 및 센서, ICP 알고리즘, NDT 알고리즘\n\n[중앙집중 방식의 협력형 SLAM] 각 무인 이동체가 생성한 지역 지도와 위치 추정 정보가 서버로 전송되고, 이 서버가 무인 이동체들이 이동하는 환경의 전역 지도와 그들의 이동 궤적을 생성하는 방식\n[지도 생성 방식] 조우 기반 방법, COVINS, RAMA-SLAM, SwarmMap\n\n[분산방식의 협력형 SLAM] 각 무인 이동체가 자체적으로 생성한 지역 지도와 위치 추정 정보를 상호 교환함으로써, 모든 무인 이동체가 일관된 전역 지도와 이동 궤적을 생성하여 공유하는 방식\n[지도 생성 방식] Mahdoui 방법, Cieslewski 방법, Kimera-Multi",
+  "importance": "중"
 }

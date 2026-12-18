@@ -5,7 +5,7 @@
   "title": "DMA (Direct Memory Access)",
   "english": "",
   "keyPhrase": "CPU 대신 데이터 옮기기",
-  "definition": "CPU의 전송 설정 이후 전용 제어기가 주변장치와 주기억장치 간 블록 전송을 수행하고 결과를 통지하는 입출력 방식",
+  "definition": "[DMA] CPU를 통하지 않고 주변장치(I/O 장치)와 주기억장치 사이의 데이터 전송을 담당하는 장치\n[DMA Driven I/O] DMA제어기가 중앙처리장치의 개입없이 주기억장치에 직접 접근하여 입출력을 수행하는 방식",
   "studyExplanation": "큰 파일을 장치에서 메모리로 옮길 때 CPU가 매번 값을 하나씩 읽고 쓸 필요는 없습니다. CPU가 출발지와 목적지를 정해 주면 별도 장치가 데이터를 옮기고, 끝나면 알려 주는 동안 CPU는 다른 일을 할 수 있습니다.",
   "sourceDefinition": "CPU를 통하지 않고 주변장치와 주기억장치 사이의 데이터 전송을 담당하는 장치 또는 기술.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "Linux kernel — Dynamic DMA mapping",
       "url": "https://docs.kernel.org/6.16/core-api/dma-api.html",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!747",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!628",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -89,17 +99,14 @@
   "limitations": [
     "장치와 CPU가 버퍼를 공유할 때 일관성과 주소 매핑을 확인한다."
   ],
-  "mnemonic": "설전통",
-  "mnemonicDetail": [
-    "설정: CPU가 주소·길이·방향 준비",
-    "전송: DMA 엔진이 버퍼 사이 이동",
-    "통지: 완료 또는 오류 전달"
-  ],
+  "mnemonic": "연정 분통입 버사드",
   "drawingSteps": [
     "CPU 제어 경로를 표시하고, 주변장치에서 DMA를 거쳐 메모리로 쓰는 예시를 그린 뒤 완료 통지를 표시"
   ],
   "verificationNotes": [
     "원문 정의 기반 학습용 초안.",
     "스트리밍 DMA 버퍼에서 CPU와 장치 사이의 동기화 필요성을 확인했다."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!747\n\n```text\n[DMA정의] CPU를 통하지 않고 주변장치(I/O 장치)와 주기억장치 사이의 데이터 전송을 담당하는 장치\n[동작모드] [연정 분통입 버사드]\n1)연결 \n-단일버스분리식: 중앙처리장치, 입출력 모듈과 함께 시스템 버스가 직접 연결\n-단일버스통합형: 입출력 모둘을 DMA 제어기 하위로 두는 구조(버스1번이용)\n-입출력버스: 입출력버스가 하나 더 있는 형태\n2)전송 \n-Burst Mode:  전체 데이터 블록을 하나의 연속된 시퀀스로 전송\n-Cycle Stealing: DMA 컨트롤러가 버스 타이밍을 활용해서, Stealing(훔침) 전송\n-Demand Transfer Mode: DRQ (DMA Request)가 선언 해제 될 때까지 바이트 단위전송\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!628\n\n[DMA 특징] CPU Utilization 향상, Multi Process 환경에서 유리, Process 응답시간 향상\n[DMA 동작] 1) DMA 제어기 초기화(CPU -> DMA) / 2) DMA 요청(IO -> DMA) / 3) BUS Request(DMA -> CPU) / \n       4) BUS Grant(CPU -> DMA) / 5) DMA ACK(DMA -> I/O ) / 6) DMA 명령 수행(DMA -> IO -> Memory) / \n       7) 완료 Interrupt(DMA -> CPU)\n[DMA Controller 구성] \n1) 명령어 : DMA Select(DS)/ Register Select(RS), Bus Request(BR), Bus Grant(BG)\n2) 레지스터 : Address resister, Word count register, Control register\n[DMA Controller 연결방식] [분통버스] 단일버스분리식, 단일버스통합형, 입출력버스 DMA방식\n\n[DMA Driven I/O 동작모드] [BCI] Burst Transfer, Cycle Stealing, Interleaved DMA, Demand Transfer Mode\n\n[SG-DMA(Scatter-Gather DMA)] 메모리 내에 흩어져 있는 여러 개의 작은 데이터 블록(Scatter)들을 모아서(Gather) 한 번에 효율적으로 전송할 수 있는 기술\n[기술요소] Descriptor 기반 전송, 체인 전송, Zero-Copy I/O\n[유형] Scatter DMA, Gather DMA",
+  "importance": "상"
 }

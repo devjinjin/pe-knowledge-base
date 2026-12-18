@@ -5,7 +5,7 @@
   "title": "지능형 IoT와 자율형 IoT",
   "english": "Intelligent and Autonomous IoT",
   "keyPhrase": "연결 기기의 판단과 자율 동작",
-  "definition": "센서 데이터로 상태를 판단하는 지능형 IoT와 정해진 범위에서 조치까지 실행하는 자율형 IoT의 구분",
+  "definition": "지능형 IoT\n[지능형 IoT] AI(Artificial)과 IoT(Internet of Things)의 합성어로 AI의 지능성과 IoT의 연결성을 융합하여 IoT의 기능을 확장하여 AI에는 다양한 데이터를 IoT에는 지능화를 제공하는 사물지능융합 기술.\n[지능형 IoT서비스 로봇] 머신러닝, 센서, 데이터연결성 등의 SW기술과 융합 사용자 편의성 및 효율성을 개선한 로봇\n\n자율형 사물인터넷(Autonomy IoT)\n사물과 사물이 분산 협업 지능을 기반으로 상호 소통하여 인간의 최소 개입만으로 임무를 수행할 수 있으며, 공간, 상황, 사물 데이터의 복합처리를 통해 스스로 의사결정을 하고 물리세계를 자율적으로 제어하는 기술",
   "studyExplanation": "냉동창고 시스템은 이상을 경보하거나 허용 범위 내에서 설정을 조정한 뒤 조치 결과를 확인할 수 있다. 핵심 차이에 초점을 맞추면, 지능형에서 확인할 점은 ‘해석·권고 중심’이고 자율형에서 확인할 점은 ‘결정과 실행의 닫힌 루프’입니다.",
   "sourceDefinition": "지능형 IoT는 센서 데이터에서 상태를 추론하고, 자율형 IoT는 한정된 권한에서 결정과 조치까지 수행한다.",
   "background": "센서 입력과 이상 확인",
@@ -68,13 +68,7 @@
   "limitations": [
     "자율 수준은 일률적이지 않으며 제어권, 중단 조건과 실패 복구를 명시한다."
   ],
-  "mnemonic": "감지자감",
-  "mnemonicDetail": [
-    "감지",
-    "지능형",
-    "자율형",
-    "감독"
-  ],
+  "mnemonic": "지저MT연클 / 상추예최강",
   "drawingSteps": [
     "감지 ? 지능형",
     "감지 ? 자율형",
@@ -87,6 +81,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "지능형 IoT와 자율형 IoT",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!434",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!167",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 51
+  "requestOrder": 51,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!434\n\n```text\n[지능형 IoT] [지저MT연클]\n센서 자체적으로 데이터 분석, 판단하고 액션 가능한 IoT기술\n지능형센서, 저전력, MEC, TinyML, 연합학습, 클라우드\n[자율형 IoT] [상추예최강]\n지능화 사물들간 상호 협업하여 인간개입 최소화하는 IoT기술\n상황인지, 추론, 예측, 최적화, 지능강화\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!167\n\n지능형 IoT\n[특징] 초연결성, 초지능성, 초융합성\n[아키텍처]\n1) Middleware : Gateway, BigData\n2) AI : Deep Learning, Serving Process\n3) IoT : Fixed Networks, The Internet\n[기술] [지컴네인]\n1) 지능형 센서 기술: 지능형 센서 소자, 지능형 센서 알고리즘, 저전력 기술\n2) Computing: 클라우드, MEC/Fog\n3) 네트워크 : 5G, 센서 네트워크\n4) 인공지능: TinyML, 연합학습, HCI\n[지능형 IoT 서비스 로봇 기술] \n1) 인식/센싱 : 3차원 카메라, 고정밀 라이다, 초음파, 레이더, 자이로스코프, GPS, 자기장 등\n2) 판단/표현 : 멀티모달, 인공지능, 딥러닝, 자연어처리, 영상인식/감지, 영상통화, 관제 등\n3) 제어/행동 : 자율주행, 모션, 장치/모터제어, 장애물회피, 이동, 체취 등\n[유형] 방역로봇, 안내로봇, 돌봄로봇, 배달로봇\n\n자율형 사물인터넷(Autonomy IoT)\n[자율형 IoT 기술]\n1) 저비용, 광대역, 초고속 : On-Device AI, Massive IoT, Matter, 에지 컴퓨팅\n2) 사물지능 : 분산지능 기술, 상황인지 기술, 상황추론, 예측 기술, 최적화 기술, 지능 강화 기술\n[IoT 기술]\n1) 서비스: 하이엔드 메시업 서비스, 인간·환경 중심의 서비스, 비대면 서비스\n2) 플랫폼: 사물인터넷 통합관리 기술, 데이터 분석·처리 기술, 연결성 관리 기술, 단말 관리 기술\n3) 플랫폼 세부 기술: 식별체계 기술, 검색 기술, 장치 관리 기술, 사물 가상화 기술, 서비스 컴포지션 기술, 시맨틱 기술\n4) 네트워크: 저전력 블루투스 (BLE), 초근거리 통신 (Near Field Communication, NFC), Wi-Fi 해일로 (Wi-Fi HaLow), mMTC, LoRa (Long Range), SigFox, 정보중심 네트워킹(ICN, Information-Centric Networking)\n5) 디바이스: 아두이노, 라즈베리파이, 인텔-갈릴레오/에디슨/큐리, 비글본 블랙, 링크잇원",
+  "importance": "하"
 }

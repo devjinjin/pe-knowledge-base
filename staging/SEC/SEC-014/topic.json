@@ -5,7 +5,7 @@
   "title": "OWASP Top 10 for LLM Applications 2026",
   "english": "OWASP Top 10 for LLM Applications 2026",
   "keyPhrase": "언어 모델 보안 위험 목록",
-  "definition": "언어 모델을 활용한 애플리케이션의 주요 보안 위험 열 가지를 정리한 OWASP 목록",
+  "definition": "대규모 언어 모델(LLM) 기반 어플리케이션에서 발생할 수 있는 상위 10개의 보안 취약점 기술한 가이드라인",
   "studyExplanation": "LLM 앱이 만든 도구 호출 제안을 그대로 실행하지 않고 애플리케이션에서 대상·권한·인자를 확인한다. 핵심 차이에 초점을 맞추면, 일반 웹 Top 10에서 확인할 점은 ‘웹 애플리케이션 위험’이고 LLM Top 10에서 확인할 점은 ‘생성형 AI 애플리케이션 위험’입니다.",
   "sourceDefinition": "OWASP GenAI Security Project의 2026판은 LLM 애플리케이션 위험 10가지를 정리한다. 과도한 실행 권한이 3위로 올라갔고, 숨겨진 맥락 노출은 시스템 프롬프트 외의 내부 맥락까지 다룬다.",
   "background": "인젝션·오염·공급망",
@@ -152,6 +152,11 @@
       "url": "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/README.md",
       "type": "external-reference",
       "scope": "2026판 공식 목록의 10개 번호 및 항목 순서를 확인했다. 2025판의 시스템 프롬프트 노출은 2026판에서 숨겨진 맥락 노출로 범위가 확장됐다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!326",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -161,5 +166,7 @@
     "2026판 공식 목록의 10개 번호 및 항목 순서를 확인했다. 2025판의 시스템 프롬프트 노출은 2026판에서 숨겨진 맥락 노출로 범위가 확장됐다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!326\n\n[특징] LLM 보안 위협 특화 지침, 개발·운영자가 적용 가능한 기준 제시, 2023년 이후 신기술·공격. 트렌드 반영, 설계·개발·운영 전 단계 고려, Top 10 위협 유형 체계화, 다양한 LLM 응용 시스템에 적용 가능\n[Top 10:2025] [프민공 데부과시 벡잘무]\nLLM01. 프롬프트 인젝션(Prompt Injections)\nLLM02. 민감한 정보 공개(Sensitive Information Disclosure)\nLLM03. 공급망 취약점(Supply Chain Vulnerabilities)\nLLM04. 데이터 및 모델 중독(Data and Model Poisoning)\nLLM05. 부적절한 출력 처리(Improper Output Handling)\nLLM06. 과도한 대행(Excessive Agency)\nLLM07. 시스템 프롬프트 노출(System Prompt Leakage)\nLLM08. 벡터와 임베딩 취약점(Vector and Embedding Weaknesses)\nLLM09. 잘못된 정보(Misinformation)\nLLM10. 무제한 소비(Unbounded Consumption)\n[대응]\nLLM01. 프롬프트 인젝션: 입력 데이터 정제, 엄격한 입력 검증, 출력 모니터링, 문맥 격리\nLLM02. 민감한 정보 공개: 데이터 정제 기법 적용, 엄격한 입력 검증, 접근 제어 강화, 차등 프라이버시 기법\nLLM03. 공급망 취약점: 공급업체 철저 검증, SBOM(Software Bill of Materials) 관리, 레드 팀 평가 및 모델 검증, \n                    코드 서명 및 무결성 체크, 지속적인 모니터링\nLLM04. 데이터 및 모델 중독: 데이터 무결성 검사, 이상 징후 탐지, 안전한 학습 파이프라인, 주기적 모델 재평가, \n                   레드 팀 및 침투 테스트\nLLM05. 부적절한 출력 처리: 출력 데이터 샌드박싱, 정교한 출력 검증, 안전한 실행 환경 구축, \n                 오류 처리 및 경고 시스템, 사용자 피드백 및 수동 검토\nLLM06. 과도한 대행: 인간-개입(Human-in-the-loop), 명시적 권한 제한, 행동 로깅 및 모니터링, 능력 제한, 정기 감사\nLLM07. 시스템 프롬프트 노출: 시스템 프롬프트 은닉, 내부 구성 접근 제한, 안전한 로그 관리, \n                  정기 감사 및 모니터링, 내부/외부 프롬프트 분리\nLLM08. 벡터와 임베딩 취약점: 벡터 데이터 정제, 안전한 임베딩 기법 채택, 적대적 테스트 수행, \n                  이상 징후 탐지, 암호화 적용\nLLM09. 잘못된 정보: RAG, 모델 파인튜닝, 인간 검증 및 감독, 자동 검증 메커니즘, 사용자 교육\nLLM10. 무제한 소비: 입력 검증 및 속도 제한, 자원 할당 관리, 타임아웃 및 스로틀링, 샌드박스 기술, \n                  포괄적 로깅 및 이상 탐지"
 }

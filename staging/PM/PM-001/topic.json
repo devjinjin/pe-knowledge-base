@@ -5,7 +5,7 @@
   "title": "경제성 분석 기법",
   "english": "Economic Analysis",
   "keyPhrase": "사업 비용과 편익 비교",
-  "definition": "사업마다 드는 비용과 얻는 편익을 같은 시점과 기간 기준으로 계산해, 어느 대안에 투자할 가치가 있는지 비교하는 방법",
+  "definition": "사업의 타당성 분석을 위하여 비용과 편익을 측정하고 수익율을 계산하는 경제성 분석 기법",
   "studyExplanation": "오늘 100만 원을 쓰고 1년 뒤 121만 원을 얻는다고 해 보세요. 할인율을 10%로 잡으면 미래 121만 원은 지금의 110만 원과 같으므로, 현재 기준으로 남는 금액은 10만 원입니다.",
   "sourceDefinition": "사업 대안의 비용과 편익을 동일 기간·시점으로 환산하고 투자 타당성을 비교한다.",
   "background": "초기비용과 연간 편익 추정",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "경제성 분석 기법",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "프관!25",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!505",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +106,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 1
+  "requestOrder": 1,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 프관!25\n\n```text\n사업의 타당성 분석을 위하여 비용과 편익을 측정하고 수익율을 계산하는 경제성 분석 기법\n\n[타효수] PRINT (PP, ROI, IRR, NPV, TCO\n1) 타당성 분석 : \n- BCR(Benefit Cost Ratio, 비용수익비율, 매출액 / 비용  / PP(Payback Period,  자본회수기간)\n- IRR(Internal Rate of Return,  내부수익률) /  NPV(Net Present Value, 순현재가치)  / KPI(목표달성성과지표)\n2) 효과성 분석 : \n- EVM / TCO(Total Cost of Ownership, 전체 비용)  / CAPEX(설비투자비용) / OPEX(운영비용)\n3) 수익성 분석 : \n- ROI(Return On Investment, 투자수익률, 순이익/총투자액(총자본)) / ROE(Return of Equity, 순이익/자기자본\n- BSC(재고내학, 재무적, 고객, 내부프로세스, 학습과정) / IT-BSC(기사운미, 기업공헌도, 사용자, 운영프로세스, 미래지향)\n- EVA(경제적 부가가치)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!505\n\n[타효수] PRINT (PP, ROI, IRR, NPV, TCO\n1) 타당성 분석 : \n- BCR(Benefit Cost Ratio, 비용수익비율, 매출액 / 비용  / PP(Payback Period,  자본회수기간)\n- IRR(Internal Rate of Return,  내부수익률) /  NPV(Net Present Value, 순현재가치)  / KPI(목표달성성과지표)\n2) 효과성 분석 : \n- EVM / TCO(Total Cost of Ownership, 전체 비용)  / CAPEX(설비투자비용) / OPEX(운영비용)\n3) 수익성 분석 : \n- ROI(Return On Investment, 투자수익률, 순이익/총투자액(총자본)) / ROE(Return of Equity, 순이익/자기자본\n- BSC(재고내학, 재무적, 고객, 내부프로세스, 학습과정) / IT-BSC(기사운미, 기업공헌도, 사용자, 운영프로세스, 미래지향)\n- EVA(경제적 부가가치)",
+  "importance": "하"
 }

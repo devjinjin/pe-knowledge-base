@@ -5,7 +5,7 @@
   "title": "AI TRiSM",
   "english": "AI Trust, Risk and Security Management",
   "keyPhrase": "AI 신뢰·위험·보안 관리",
-  "definition": "AI의 신뢰성·위험·보안 요구를 조직의 거버넌스 정책과 기술 통제로 연결하여 개발·배포·운영에 적용하는 접근",
+  "definition": "AI 의 부적절한 사용을 방지하기 위해 가트너에서 제시한 AI 신뢰성(Trust), 위험(Risk), 보안 관리(Security Management)에 관한 프레임워크",
   "studyExplanation": "회사에서 AI 상담을 운영한다면 누가 답변 품질을 확인하고, 개인정보가 나오면 어떻게 차단하며, 신고가 들어오면 누가 대응할지 정합니다. 이런 책임과 기술적 보호를 함께 관리하는 접근입니다.",
   "sourceDefinition": "AI 모델의 신뢰성·위험·보안·개인정보보호 등을 개발부터 운영까지 관리하는 거버넌스 접근 방식.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "Gartner — AI Governance Needs More Than Policies",
       "url": "https://www.gartner.com/en/articles/ai-governance-trism",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!730",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!78",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -89,18 +99,14 @@
   "limitations": [
     "조직·사용 사례별로 위험과 평가 기준을 구체화해야 함"
   ],
-  "mnemonic": "신위보운",
-  "mnemonicDetail": [
-    "신뢰성 검증",
-    "위험 관리",
-    "보안·데이터 보호",
-    "운영 집행"
-  ],
+  "mnemonic": "설모보프 / EMAP",
   "drawingSteps": [
     "AI 거버넌스 / 신뢰성 / 위험 / 보안 / 운영 집행",
     "정책을 검증, 관측, 접근 통제 같은 실제 운영 활동으로 연결한다."
   ],
   "verificationNotes": [
     "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!730\n\n```text\n[AITRiSM 정의] AI 부적절 사용방지 위한 신뢰성, 위험, 보안관리 관한 프레임워크(Trust, Risk, Security)\n[구성요소] [설모보프]\n1)Explainability/Model Monitoring : AI 설명가능성/모니터링 / SHAP, MS Fairlearn \n2)ModelOps : AI거버넌스, 라이프상클 관리 / 지식그래프, 규칙최적화\n3)AI앱보안 : 적대적AI 대응 / 견고성테스트, 모델검증 및 개선\n4)Privacy : 합성데이터 사용 / AI Reverie\n[고려사항]\n조직 : AI TRiSM 전담 테스크 포스, 비즈니스 성과 관리\n기술 : 오픈소스 및 솔루션(XAI구현, 합성데이터 생성, 적대적 AI대응)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!78\n\n[목표] AI Trust, AI Risk, AI Security Management\n[구성] [설모-보개]\n1) 모델운영: Explainability/Model Monitoring, ModelOps\n2) 정보보호: AI Application Security, Privacy",
+  "importance": "상"
 }

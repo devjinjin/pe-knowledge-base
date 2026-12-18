@@ -6,10 +6,10 @@
   "title": "CMMI 3.0",
   "english": "",
   "keyPhrase": "조직 역량과 성숙도 개선",
-  "definition": "조직의 프로세스 개선을 통한 소프트웨어 개발 과정의 비용·품질·일정을 충족시키며 특정 성숙도레벨로 진입하기 위해 수행해야 할 활동을 제시한 모델",
+  "definition": "조직의 프로세스 개선을 통한 소프트웨어 개발 과정에서의 비용, 품질, 일정 등 모든 것을 충족시키며 특정 성숙도 레벨로 진입하기 위해 수행해야 할 활동들을 제시한 모델",
   "studyExplanation": "CMMI는 조직의 역량과 성과를 개선하기 위한 실무 모델이며, 심사는 특정 범위에서 실천을 평가한다. 핵심 차이에 초점을 맞추면, 개선 활동에서 확인할 점은 ‘업무 습관 개선’이고 심사에서 확인할 점은 ‘증거 평가’입니다.",
   "sourceDefinition": "조직의 프로세스 개선을 통한 소프트웨어 개발 과정의 비용·품질·일정을 충족시키며 특정 성숙도레벨로 진입하기 위해 수행해야 할 활동을 제시한 모델.",
-  "importance": "상",
+  "importance": "하",
   "keywords": [
     "SW 유지보수·프로세스",
     "개선 활동",
@@ -76,6 +76,11 @@
       "url": "https://prod.cmmiinstitute.com/learning/appraisals/method",
       "type": "external-reference",
       "scope": "ISACA의 심사 방법 공개 개요에서 조직 프로세스의 역량과 성과를 평가한다는 범위를 확인했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!597",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -104,5 +109,6 @@
     "현황",
     "개선"
   ],
-  "diagramType": "branching"
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!597\n\n[구성] \n1) Category Area: [MEDI] Managing, Enabling, Doing, Improving\n2) Capability Area: Category 하위 Practices 그룹 영역(12개)\n3) Practices: 공통 Practices 영역(17개), 도메인별 특정 Practices 영역(14개)\n4) Domain: [개서협 보안사데가] Development(DEV), Services(SVC), Suppliers(SPM) Security(SEC), Safety(SAF), People(PPL), Data, Virtual(VRT)\n[Domain 및 Practice Area]\n1. Primary\n1) Development: TS(Technical Solution), PI(Product Integration)\n2) Services: CONT(Continuity), IRP(Incident Resolution & Prevention), SDM(Service Delivery Management), STSM(Strategic Service Management)\n2. Extension\n3) Suppliers: SAM(Supplier Agreement Management)\n4) Safety: SAF(Safety Assurance)\n5) Security: THM(Threat Management)\n6) Virtual: RWI(Remote Work Infrastructure)\n7) Data: DQM(Data Quality Management)\n8) People: WFP(Workforce Planning)"
 }

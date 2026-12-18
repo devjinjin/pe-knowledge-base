@@ -5,7 +5,7 @@
   "title": "첨도",
   "english": "Kurtosis",
   "keyPhrase": "분포 꼬리의 극단값 성향",
-  "definition": "표준화된 4차 중심모멘트를 이용해 평균에서 멀리 떨어진 값의 영향을 측정하는 분포 지표",
+  "definition": "[왜도]실수 값 확률 변수의 확률 분포 비대칭성 또는 데이터 분포의 결핍성을 표현하기 위한 지표\n[첨도] 확률 분포의 꼬리가 두꺼운 정도를 나타내는 척도로 극단적인 편차 또는 이상치(outlier)의 추이를 확인하기 위해 활용 되는 지표",
   "studyExplanation": "두 자료의 퍼진 폭이 비슷해도 하나에는 평균과 아주 멀리 떨어진 값이 더 두드러질 수 있습니다. 첨도는 그런 값이 계산에 큰 영향을 주도록 거리를 네제곱해 반영합니다.",
   "sourceDefinition": "평균에서 멀리 떨어진 값을 강하게 반영하는 표준화 4차 중심모멘트.",
   "background": "분포 / 4차 모멘트 / 표준화 / 초과 첨도",
@@ -90,6 +90,11 @@
       "title": "NIST/SEMATECH — Measures of Skewness and Kurtosis",
       "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda35b.htm",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!492",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -98,5 +103,7 @@
     "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!492\n\n"
 }

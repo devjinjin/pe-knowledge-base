@@ -5,7 +5,7 @@
   "title": "RISC (Reduced Instruction Set Computer)",
   "english": "",
   "keyPhrase": "단순한 명령어 중심",
-  "definition": "규칙적인 명령 형식과 단순한 기본 연산을 중심으로 구성한 명령어 집합 설계",
+  "definition": "CISC의 복잡하지만 사용 빈도가 낮은 명령어를 제거하고, 제거된 명령어는 S/W로 처리하도록 명령세트를 축소 설계한 프로세서",
   "studyExplanation": "메모리에서 숫자를 읽고 두 숫자를 더해야 할 때, 읽기와 더하기를 각각의 단순한 명령으로 처리하는 방식을 생각하면 됩니다. 형태가 일정한 명령을 처리할 수 있도록 CPU를 설계합니다.",
   "sourceDefinition": "명령어의 종류를 적게 하고 내부 회로를 단순하게 만들어 각각의 명령어를 고속으로 실행할 수 있도록 하는 구조.",
   "keywords": [
@@ -77,6 +77,11 @@
       "title": "RISC-V International - RV32I Base Integer Instruction Set",
       "url": "https://docs.riscv.org/reference/isa/unpriv/rv32",
       "type": "external-reference"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "CA!191",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -101,5 +106,6 @@
   ],
   "verificationNotes": [
     "원문 정의 기반 학습용 초안."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · CA!191\n\n```text\n[RISC] CISC의 복잡하지만 사용 빈도가 낮은 명령어를 제거하고, 제거된 명령어는 S/W로 처리하도록 명령세트를 축소 설계한 프로세서\n[RISC-V] 2010년에 UC 버클리에서 연구된 32비트, 64비트, 128비트 주소변형이 가능하며, 저전력, 코드크기 및 메모리 감소가 가능한 RISC 및 오픈소스 기반의 개방형 명령어 집합 구조\n\n[특징] 고정길이 명령어 사용, 하나의 명령어가 단순한 기능 수행, 유사한 명령어 통합\n[구조] 32bit 고정 길이(OPCode, Operand1, Operand 2)\n\n[RISC-V 특징] 가변길이 명령어, 조건부 점프, 시스템 특권 모드\n[RISC-V 명령어 형식]\nR-Type(Register): ADD / I-Type(Immediate): LOAD / S-Type(Store): STORE / U-Type(Upper I): LUI(Load Upper Immediate)\n```"
 }

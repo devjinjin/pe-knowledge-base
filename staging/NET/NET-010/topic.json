@@ -5,7 +5,7 @@
   "title": "IPv6",
   "english": "Internet Protocol Version 6",
   "keyPhrase": "128비트 인터넷 주소",
-  "definition": "IPv6는 128비트 주소와 고정 기본 헤더, 확장 헤더를 사용하고 링크에서 이웃 탐색을 지원하는 인터넷 프로토콜",
+  "definition": "128bit체계, Header단순화, 효율적 라우팅, 애니캐스트 및 플러그&플레이 지원하는 차세대 IP 주소체계",
   "studyExplanation": "노드는 링크 로컬 주소로 라우터 광고를 받아 프리픽스를 확인하고 주소와 기본 경로를 설정할 수 있다. 핵심 차이에 초점을 맞추면, IPv4에서 확인할 점은 ‘32비트 주소와 ARP 사용’이고 IPv6에서 확인할 점은 ‘128비트 주소와 Neighbor Discovery’입니다.",
   "sourceDefinition": "IPv6는 128비트 주소와 고정 기본 헤더, 확장 헤더를 사용하고 링크에서 이웃 탐색을 지원한다.",
   "background": "128비트와 프리픽스",
@@ -68,13 +68,7 @@
   "limitations": [
     "IPv6 경로의 라우터는 패킷을 단편화하지 않으므로 ICMPv6와 MTU 처리가 중요하다."
   ],
-  "mnemonic": "주헤이전",
-  "mnemonicDetail": [
-    "주소",
-    "헤더",
-    "이웃 탐색",
-    "전송"
-  ],
+  "mnemonic": "버터플파네호 / 듀터주 헤전응",
   "drawingSteps": [
     "주소 ? 헤더",
     "주소 ? 이웃 탐색",
@@ -93,6 +87,16 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8200.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!458",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!449",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 10
+  "requestOrder": 10,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!458\n\n```text\n[IPv6정의] 주소고갈을 방지하기 위한 128비트 주소체계\n 예) 2001:0DB8:0000:0000:0000:0000:1428:57ab\n 16진수 8자리\n[특징] 2-128개주소, 클래스구분필요없음, 품질보장용이, 자체IPSec\n[구조] [버터플파네호]\n-Version: 4비트\n-Traffic Class: ToS, 8\n-Flow Label: 우선권 라벨링, 20\n-Payload Length, 16\n-Next Header: 다음위치 확장헤더, 8\n-Hop Limit: TTL, 8\n64bit=8byte\n송수신주소 : 각128bit\n기본헤더 40바이트, Payload(확장헤더, 상위계층 데이터) 2^16\n[주소변환해결] [듀터주 헤전응]\n-Dual Stack: 라우팅, IP계층에 두 프로토콜 모두 설치(개념도 ㄴㄱ)\n-터널링: 네트워크, IPv4 망으로 IPv6전송\n-주소변환: 헤더변환(IPv6->IPv4), 전송계층 릴레이(TCP->TCP), 응용계층 게이트웨이(HTTP->HTTP)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!449\n\n[특징] [주이보Q플애단실] 주소확장, 이동성, 보안 및 인증, QoS, 플로그앤플레이, Ad-hoc 지원, 단순헤더, 실시간성 제공\n[스택] [버터플파네흐] Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop Limit\n[주소변환] [듀터주] 듀얼스택, 터널링, 주소변환방식(G/W)",
+  "importance": "중"
 }

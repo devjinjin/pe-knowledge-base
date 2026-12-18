@@ -5,7 +5,7 @@
   "title": "BGP(Border Gateway Protocol)",
   "english": "Border Gateway Protocol",
   "keyPhrase": "자율 시스템 간 경로 교환",
-  "definition": "통신사 등 독립적인 네트워크 사이에서 어느 주소 범위에 도달할 수 있는지 알리고, 경로 정보와 각 조직의 정책에 따라 전송 경로를 고르는 규약",
+  "definition": "AS(Autonomous System) Number 가 서로 다른 네트워크간에 라우팅 정보를 주고 받을 때 이용될 수 있는 Exterior Gateway Protocol",
   "studyExplanation": "사업자는 고객·피어·상위 사업자 경로의 정책을 구분하고 AS_PATH를 경로 판단에 활용한다. 핵심 차이에 초점을 맞추면, IGP에서 확인할 점은 ‘AS 내부 도달성 관리’이고 BGP에서 확인할 점은 ‘AS 간 도달성과 정책 관리’입니다.",
   "sourceDefinition": "자율시스템 사이의 접두어 도달성을 교환하고 경로 속성과 사업자 정책으로 경로를 선택하는 경로 벡터 프로토콜이다.",
   "background": "세션과 정책 적용",
@@ -68,13 +68,7 @@
   "limitations": [
     "경로 유출·오광고에 대비해 필터, RPKI 기반 원점 검증과 감시를 적용한다."
   ],
-  "mnemonic": "피수선광",
-  "mnemonicDetail": [
-    "피어",
-    "수신",
-    "선택",
-    "광고"
-  ],
+  "mnemonic": "오업킵노R / 네로AM",
   "drawingSteps": [
     "피어 ? 수신",
     "수신 ? 선택",
@@ -92,6 +86,16 @@
       "url": "https://www.rfc-editor.org/rfc/rfc4271.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!509",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!454",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 1,
-  "requestOrder": 15
+  "requestOrder": 15,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!509\n\n```text\n[BGP정의] AS(Autonomous System)간 라우팅정보교환위한 Path Vector 라우팅 프로토콜 \n[특징] Path Vector, 신뢰성연결, 표준 프로토콜 TCP PORT 179\n내부 iBGP 외부 eBGP\n[BGP의 프로토콜 메시지] [오업킵노R]\n1) Open : 회선연결 오픈 메시지\n2) Update : 라우팅 정보 업데이트\n3) Keepalive : 라우터 Health Check메시지\n4) Notification : 연결 문제시 오류 상태 통보\n5) Route-Refresh : 라우터 정보 재확인\n[경로메시지] [네로AM]\nNexthop : 필수 경로 라우터\nLocal참조 : 외부 경로 우선순위\nAS-Path : AS 연결 정보\nMED : Multi-Exit-Discriminator (다중인입경로 중 우선순위)\nProactive Reactive Hybrid\n[BGP와 OSPF비교]\n알고리즘 : Path-Vector / Link State \n네트워크단위 :  AS(Autonomous) / Area \n정보기록 :  Prefix / LSA(Link State Advertisement)\n적용 : eBGP, iBGP / 기업내부망\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!454\n\n[특징] AS간 라우팅, Mesh Type 구성, 거리 벡터 발전 형태, Looping-free, 신뢰성 보장, 정책 기반 프로토콜\n[구성, 메시지]\n1) 구성요소: eBGP, iBGP, AS, Protocol Message\n2) 프로토콜 메시지: Open, Update, KeepAlive, Notification, Route-Refresh \n3) 경로 속성: Next-Hop, Local Preference, AS-Path, MED\n\n[BGP의 원론적인 취약점]\n1) 보안: 무결성, 상호인증 불가\n2) 권한: 권한 증명 메커니즘 미비\n3) 속성: 경로 속성의 신뢰성 결여\n[보안위협]\n1) 보안: 무결성 위반\n2) 메시지: 메시지 삽입, 메시지 재전송, 메시지 삭제, 메시지 변경\n3) 공격: MITM, DoS\n4) 오류: 운영자의 설정 실수\n[보안목표]\n1) 인증: AS 번호 인증, BGP 스피커 인증\n2) 보안: 데이터 무결성\n3) 속성: Prefix Origination 확인, AS 경로 확인\n[대응]\n1) 인증: 메시지 인증\n2) 보안: Secure BGP, Secure Origin BGP (So-BGP)\n3) 속성: Pretty Good BGP (PG-BGP), A Prefix Hijack Alert System (PHAS)",
+  "importance": "하"
 }

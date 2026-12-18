@@ -5,7 +5,7 @@
   "title": "암호 분석 공격 기법",
   "english": "Cryptanalysis Attack Models",
   "keyPhrase": "암호의 안전성 분석",
-  "definition": "공격자가 관측·질의할 수 있는 정보와 목표에 따라 암호의 안전성을 평가하는 모델",
+  "definition": "암호키 없이 암호화된 정보를 해독하거나 인증에 필요한 패스워드를 알아내기 위한 적극적인 공격 행위",
   "studyExplanation": "기지 평문 모델은 알려진 평문과 대응 암호문을 가정하고, 선택 평문 모델은 공격자가 질의할 평문을 선택할 수 있다고 가정한다. 핵심 차이에 초점을 맞추면, 기지 평문에서 확인할 점은 ‘이미 주어진 쌍을 관측’이고 선택 평문에서 확인할 점은 ‘암호화할 입력을 선택할 수 있다고 가정’입니다.",
   "sourceDefinition": "공격자가 관측·질의할 수 있는 정보와 목표에 따라 암호의 안전성을 평가하는 모델.",
   "background": "암호문·평문 접근 범위",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "암호 분석 공격 기법",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "6주차_디지털 시큐리티!344",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!322",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 6주차_디지털 시큐리티!344\n\n```text\n키의 비밀성을 유지하기 위한, 커크호프(Kerchhoff)의 원리\n: 암호 해독자는 현재 사용되는 암호 방식을 알고 있다는 것을 전제로 \n암호 해독을 시도\n단기 - CO P\n\n평암 - PC\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!322\n\n[커크호프 원칙(Kerchoffs Principles)] 암호체계 시스템은 키를 제외한 시스템의 모든 내용이 유출되더라도 암호체계가 안전해야 한다는 원칙\n\n[암호공격기법] [수능정] [단평 암평]\n1. 수동적 암호문 공격기법: 암호문 단독 공격(COA: Ciphertext Only Attack), 알려진 평문 공격(KPA, Known-Plaintext Attack)\n2. 능동적 암호문 공격기법: 선택 암호문 공격(CCA: Chosen Ciphertext Attack), 선택 평문 공격(CPA: Chosen Plaintext Attack)\n3. 정보단위 기반 암호공격 기법 [블스]\n1) 블록 암호 알고리즘 공격 기법 : [차선연] 차분 공격법, 선형 공격법, 연관 키 공격법\n2) 스트림 암호 알고리즘 공격 기법 : [구예키대] 구별 공격(Distinguishing attack), 예측 공격(Prediction attack), \n                                         키 복구 공격(Key recovery attack), 대수적 공격(Algebraic attack)\n[암호 공격 결과 Level] [키알평정패]\n1) Total Break : 암호 키 발견(CCA)\n2) Global Deduction : 복호화 할 수 있는 알고리즘 발견(CPA, CCA)\n3) Instance Deduction : 암호문으로 평문 발견(CPA, KPA)\n4) Information Deduction : 암호문으로 평문의 일부나 키의 일부 정보 추출(KPA)\n5) Distinguishing Algorithm: 알고리즘 패턴 구분(COA)\n\n[암호 공격 대응] [예탐대개]\n1) 예방: 보안정책 수립, 기술적 예방, 교육훈련\n2) 탐지: 로그,모니터링 체계, 무결성 검증, 경보 시스템\n3) 대응: 즉각적 조치, 사고 분석, 복구 활동, 보고 체계\n4) 개선: 사후 분석(Postmortem), 대응 절차 업데이트, 지속적 훈련",
+  "importance": "중"
 }

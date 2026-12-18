@@ -4,7 +4,7 @@
   "title": "연합학습",
   "english": "Federated Learning",
   "keyPhrase": "데이터를 둔 채 공동 학습",
-  "definition": "원본 데이터를 각 참여 기관이나 단말에 유지하고 로컬 모델의 갱신 정보를 집계하여 공동 모델을 학습하는 분산 학습 방식",
+  "definition": "데이터를 중앙에 모아서 학습하는 기존의 통합학습과 달리 각 기관(기기)에서 학습한 모델의 가중치만 취합하는 방식",
   "studyExplanation": "여러 병원이 환자 기록을 한곳에 모으기 어려울 때 각자 자료로 같은 모델을 학습하고 모델의 업데이트만 합칠 수 있습니다. 공유되는 업데이트도 관리해야 하지만 원본 기록은 각 기관에 남습니다.",
   "background": "원시 데이터를 중앙 서버에 모으지 않아도 모델 갱신에 정보가 포함될 수 있다. 보호 요구에 따라 별도의 집계·개인정보 보호를 적용한다.",
   "purpose": "분산 데이터 활용",
@@ -94,11 +94,21 @@
       "url": "https://proceedings.mlr.press/v54/mcmahan17a.html",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!703",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!5",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-008",
   "category": "AI · 기계학습 기본 개념",
-  "importance": "상",
+  "importance": "중",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -117,11 +127,7 @@
     "원시 데이터를 중앙 서버에 모으지 않아도 모델 갱신에 정보가 포함될 수 있다. 보호 요구에 따라 별도의 집계·개인정보 보호를 적용한다."
   ],
   "drawingTimeSeconds": 40,
-  "mnemonic": "배학집",
-  "mnemonicDetail": [
-    "배포",
-    "학습",
-    "집계"
-  ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "mnemonic": "BLAG, 블라그, 전지지전 / FED스그디 에버징 차동다 / 환데조구가",
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!703\n\n```text\n[연합학습 정의] 다수의 로컬 기기와 하나의 중앙 서버가 연합하여 AI 모델 학습하는 분산형 ML\n[특징] 개인정보보호, 부하감소, 표본데이터 정확성\n[연합학습 학습과정] [BLAG, 블라그, 전지지전]\n① 전역(Global) 모델 분배(Broadcast)\n② 지역 모델 갱신(Local Update)\n③ 지역 모델 취합(Aggregate) : 로컬 AI 모델의 결과값 압축・암호화 전달\n④ 전역 모델 갱신(Global Update)\n[연합 학습 구성 기술] [FED스그디 에버징 차동다]\n1) 연합학습 알고리즘\n- FedSGD(Federated Stochastic Gradient Descent)\n: 각 단말 1회 학습 후 전역모델 적용 -> 갱신된 글로벌 파라미터가 수렴 조건 만족 시까지 과정 반복\n- FedAVG(Federated Averaging) : 각 단말 K반복 수행-> minibatch 효과를 주어 글로별 파라미터 수렴 시간 단축\n2) 연합학습 보안 및 프라이버시 보장형기술 [차동다]\n- 차등정보보호(수학적 노이즈 추가) : 로컬, 글로벌 개인정보보호 방식\n- 동형암호(gen09, rad78, 암호화된 데이터 복화 연산 불필요)\n- 다자간 계산(서버 전달 시 원래 값 노출 x)\n- 엣지컴퓨팅, 영지식증명\n[3단락. 분산학습과 연합학습 비교] [환데조구가]\n환경 : 컴퓨터 노드/ 크로스 디바이스\n데이터 분포 : 데이터 중앙 위치, 클라이언트 조회 가능 / 데이터 로컬 생성\n통합조정 : 중앙 통합관리 / 전체 학습 조정관리\n통신구조 : 모든 클라이언트 연결 / hub-and-spoke 형태\n가용율 : 모든 클라이언트 항상 가동 / 일부 클라이언트 특정시점 운영\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!5\n\n[학습과정] ① 중앙 Global 모델 전송 / ② 로컬 Data 기반 학습 후 로컬 Gradients를 암호화 전송\n    ③ 보안 Aggregation 및 학습 / ④ 전역 모델 업데이트 결과를 로컬로 전송 / ⑤ 로컬 모델 업데이트 및 ②~⑤과정 반복\n[절차] [로업집갱] 1. 로컬데이터 이용 모델 학습, 2. 모델학습 “결과” 업로드, 3. 결과값 집계, 4. 글로벌모델 갱신\n[유형]\n1) 데이터 분산 형태 : [평수연] 수평적 연합학습, 수직적 연합학습, 연합전이학습\n2) 학습 환경 측면 : [크사디] Cross-Silo, Cross-Device\n[알고리즘] FedSGD(Federated Stochastic Gradient Descent), FedAVG(Federated Averaging)\n[프라이버시보호기술] 차등정보보호(Differential Privacy), 동형암호, 다자간 계산 (Secure Multi Party Computation)\n\n[프라이버시 보존 머신러닝] 모델 학습 과정에서 입력 데이터에 포함된 민감한 개인정보를 보호하는 것\n[프라이버시 보존 머신러닝 기법] 차등정보보호기법, 데이터나 모델 파라미터의 암호화 기법"
 }

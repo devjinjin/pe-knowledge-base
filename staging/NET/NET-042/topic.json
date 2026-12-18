@@ -5,7 +5,7 @@
   "title": "Wi-Fi 7 (IEEE 802.11be)",
   "english": "Wi-Fi 7 / IEEE 802.11be",
   "keyPhrase": "넓은 채널과 다중 링크",
-  "definition": "여러 무선 링크와 최대 320 MHz의 넓은 채널 등을 지원하는 IEEE 802.11be 기반 무선 LAN 규격",
+  "definition": "30Gbps의 최대 전송률과 2.4GHz, 5GHz, 6GHz 무선 주파수에서의 디바이스 호환이 가능한 차세대 무선 통신 기술 표준",
   "studyExplanation": "혼잡한 링크에서 연결된 다른 링크를 활용하도록 구성하고 단말과 AP의 MLO 호환성을 확인한다. 핵심 차이에 초점을 맞추면, MLO에서 확인할 점은 ‘여러 링크를 함께 활용’이고 320 MHz에서 확인할 점은 ‘허용 대역에서 넓은 채널 사용’입니다.",
   "sourceDefinition": "확정된 IEEE 802.11be-2024는 EHT 개정으로 다중 링크 동작, 최대 320 MHz 채널, 4096-QAM 등을 지원한다.",
   "background": "지원 링크·대역 확인",
@@ -68,13 +68,7 @@
   "limitations": [
     "가용 대역, 단말 능력, 신호 품질에 따라 기능과 실효 속도가 달라진다."
   ],
-  "mnemonic": "단MP성",
-  "mnemonicDetail": [
-    "단말",
-    "MLO",
-    "PHY",
-    "성능"
-  ],
+  "mnemonic": "속대주호기",
   "drawingSteps": [
     "단말 ? MLO",
     "단말 ? PHY",
@@ -93,6 +87,16 @@
       "url": "https://ieee802.org/11/overview.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!275",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!481",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 42
+  "requestOrder": 42,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!275\n\n```text\n30Gbps의 최대 전송률과 2.4GHz, 5GHz, 6GHz 무선 주파수에서의 디바이스 호환이 가능한 차세대 무선 통신 기술 표준\n\n[특징] 5G 음영 지역 해소, 초 고속 / 초 지연, 비 면허 주파수 대역 확대\n[성능목표] \n1) 최대 속도 : 30Gbps 이상  /  2) 최대 대역폭 : 320Mhz 이상 / 3) 지원 주파수 : 2.4Ghz, 5Ghz, 6Ghz\n4) 하위 호환성 : 기존 IEEE 802.11 장비 지원 / 5) 기술명 : IEEE 802.11 be\n6) 멀티플렉싱 : In-Band Full-Duplex Multiplexing / 7) 지연시간 : 5ms 이하 \n[주요개선사항] 다중 링크 작동(MLO), 4K직교진폭변조(4K-QAM), 자동 주파수 조정(AFC)\n[기술]\n1) MAC : Mult-AP Coordination, 채널당 최대 320Mhz 대역폭, 16x16 MIMO, HARQ(Hybrid ARQ) \n2) PHY : 혼합 빔포밍, 4096 QAM\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!481\n\n[특징] 3대역 운영, 변조 속도 증가, 확장된 대역폭\n[성능목표] \n1) 최대 속도 : 30Gbps 이상  /  2) 최대 대역폭 : 320Mhz 이상 / 3) 지원 주파수 : 2.4Ghz, 5Ghz, 6Ghz\n4) 하위 호환성 : 기존 IEEE 802.11 장비 지원 / 5) 기술명 : IEEE 802.11 be\n6) 멀티플렉싱 : In-Band Full-Duplex Multiplexing / 7) 지연시간 : 5ms 이하 \n[주요개선사항] 다중 링크 작동(MLO), 4K직교진폭변조(4K-QAM), 자동 주파수 조정(AFC)\n[기술]\n1) MAC : 멀티 링크 동작, 다중  AP협력 통신기술, 채널당 최대 320Mhz 대역폭, 16x16 MIMO, HARQ(Hybrid ARQ) \n2) PHY : 혼합 빔포밍, 4096 QAM",
+  "importance": "중"
 }

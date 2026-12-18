@@ -5,7 +5,7 @@
   "title": "Secure Software Development Framework(SSDF)",
   "english": "NIST SSDF",
   "keyPhrase": "안전한 소프트웨어 개발 실천",
-  "definition": "소프트웨어 생명주기에 적용할 보안 개발 실천 항목을 정리한 NIST 프레임워크",
+  "definition": "조직이 보안 중심의 소프트웨어 개발을 채택하고, 지속적으로 소프트웨어 보안을 향상시킬 수 있는 실질적인 가이드",
   "studyExplanation": "공식 목록에서 SSDF 1.1은 최종본이고 1.2는 초안으로 확인된다. 핵심 차이에 초점을 맞추면, SSDF에서 확인할 점은 ‘안전한 개발 실천 지침’이고 DevSecOps에서 확인할 점은 ‘개발·운영에 통제를 연결하는 운영 접근’입니다.",
   "sourceDefinition": "소프트웨어 생명주기에 적용할 보안 개발 실천 항목을 정리한 NIST 프레임워크.",
   "background": "조직 준비",
@@ -92,6 +92,11 @@
       "url": "https://csrc.nist.gov/Projects/ssdf/publications",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!348",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -101,5 +106,7 @@
     "링크한 공식 자료와 문서 판본을 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!348\n\n[기능]\n- 인력, 프로세스, 기술이 안전한 SW 개발을 수행할 수 있도록 준비되어 있는지 확인\n- SW의 모든 구성요소가 변조되거나 비인가 접근되지 않도록 보호\n- 출시할 때 보안취약점을 최소화한 보안이 잘 갖춰진 SW를 제작\n- 출시된 SW에 남아있는 보안취약점을 파악하고 해당 보안취약점을 해결하기 위해 적절히 대응하고 향후 유사한 보안취약점이 발생하지 않도록 예방\n[활동] 활동 조직 준비(Prepare the Organization, PO), SW 보호(Protect the Software, PS), \n    보안성 높은 SW 제작(Produce Well-Secured Software, PW), 보안취약점 대응(Respond to Vulnerabilities, RV)"
 }

@@ -5,7 +5,7 @@
   "title": "엠비언트 IoT(Ambient IoT)",
   "english": "Ambient Internet of Things",
   "keyPhrase": "주변 사물에 스며든 연결",
-  "definition": "주변 에너지 활용과 초저전력 통신으로 배터리 유지 부담을 줄이는 IoT",
+  "definition": "사람이 직접 기기를 제어하거나 관리하지 않아도, 주변 환경 속에 녹아 있는 사물과 센서들이 자동으로 연결·인식·데이터 교환을 하며 동작하는 사물인터넷",
   "studyExplanation": "3GPP Rel-19는 NR에서의 Ambient IoT 솔루션을 다룬다. 핵심 차이에 초점을 맞추면, 일반 센서 IoT에서 확인할 점은 ‘지속 전원·주기 보고 가능’이고 Ambient IoT에서 확인할 점은 ‘에너지 한도 중심의 동작’입니다.",
   "sourceDefinition": "주변 에너지 활용과 초저전력 통신으로 배터리 유지 부담을 줄이는 IoT다. 3GPP Rel-19는 NR에서의 Ambient IoT 솔루션을 다룬다.",
   "background": "주변 에너지 또는 제한 저장",
@@ -92,6 +92,11 @@
       "url": "https://portal.3gpp.org/desktopmodules/WorkItem/WorkItemDetails.aspx?workitemId=1060084",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!168",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 52
+  "requestOrder": 52,
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!168\n\n[특징] [하백] 에너지 하베스팅, Backscattering\n[토폴로지] 토폴로지 1, 토폴로지 2, 토폴로지 3a, 토폴로지 3b, 토폴로지 4\n[프로시저] Step A(페이징 메시지 전송), Step B(데이터 전송), Step C(추가 데이터 전송)\n[기술] [단무측외통디분]\n1) 단말관리: 그룹 통신, 신호 전송 기술, 디바이스 관리, 인증 및 보안\n2) 무선신호: 무선신호 간섭제어, 주파수 효율성\n3) 측위: 위치 서비스 제공, 이동성 지원 기술\n4) 외부 연동: 제3자 연동\n5) 통신: 초저전력 통신\n6) 디바이스: 에너지 하베스트, 센서/태그\n7) 분석: 클라우드/엣지 분석\n[전송기술] R2D(Reader-to-Device), D2R(Device-to-Reader)"
 }

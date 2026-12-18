@@ -5,7 +5,7 @@
   "title": "IEC 61508",
   "english": "Functional Safety of E/E/PE Safety-Related Systems",
   "keyPhrase": "전기·전자 시스템 기능 안전",
-  "definition": "전기·전자·프로그램 기반 시스템에서 정해진 안전 기능이 필요할 때 올바로 작동하도록, 설계부터 운영까지 어떤 요구를 지켜야 하는지 다루는 기본 표준군",
+  "definition": "전기/전자/프로그램 가능한 전자시스템(E/E/PE)의 기능안전(functional safety) 표준으로 안전생명주기로 하드웨어, 소프트웨어 안전성 구현방법 및 검증방법 제시",
   "studyExplanation": "제어기가 고장나도 위험 설비가 안전 상태로 전환하도록 안전 기능과 요구 무결성을 정한다. 핵심 차이에 초점을 맞추면, SIL에서 확인할 점은 ‘안전 기능의 무결성 수준’이고 검증에서 확인할 점은 ‘정의한 설계 요구 충족 확인’입니다.",
   "sourceDefinition": "전기·전자·프로그램 가능 전자 안전 관련 시스템의 기능안전 요구와 수명주기를 다루는 기본 표준군이다.",
   "background": "위험원·허용 수준 분석",
@@ -68,13 +68,7 @@
   "limitations": [
     "SIL은 안전 기능에 배정하며 산업별 파생 표준의 범위도 대조한다."
   ],
-  "mnemonic": "위안실운",
-  "mnemonicDetail": [
-    "위험",
-    "안전기능",
-    "실현",
-    "운영"
-  ],
+  "mnemonic": "일시소용안지기",
   "drawingSteps": [
     "위험 ? 안전기능",
     "안전기능 ? 실현",
@@ -92,6 +86,16 @@
       "url": "https://www.iec.ch/functional-safety",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!361",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!142",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 26
+  "requestOrder": 26,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!361\n\n```text\n[IEC61508 정의] 전기,전자,프로그램 가능한 시스템의 기능안전 표준으로 안전생명주기, HW, SW 안전성 구현 및 검증 방법 제시 표준\n[구성] [일시소용 안지기]\n-Part1: 일반적요구사항, \n-Part2: 전기전자 안전관련 시스템 요구사항(다양한 기법, SIL 등급화)\n-Part3: 소프트웨어 요구사항(안전기능 SIL 명시)\n-Part4: 용어의 정의 및 약어\n-Part5: 안전도 수준 결정방법의 사례(방법론, 사례)\n-Part6: P2 P3 적용 지침(평가기법, 계산)\n-Part7: P2 P3 기술 및 방법의 개요(안전기법 설명)\n[무결성레벨]\n-SIL(Safety Integrity Level), 1234\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!142\n\n[구성] [기일시소정안가기] \nPart 0 : 기능안전성과 IEC61508\nPart 1 : 일반요구사항\nPart 2 : 전기/전자/프로그래머블 시스템요구사항  / Part 3 : 소프트웨어 요구사항\nPart 4 : 용어 정의/약어\nPart 5 : 안전 무결성 레벨 결정 방법  /  Part 6 : Part 2,3 지침서  /  Part 7 : 기술방법 개요\n[요구사항 도출과정] [시위안기]\n1) 시스템 고유 기능 정의 : 개념, 범위정의\n2) 위험분석 : 위험원 및 위험분석\n3) 안전요구사항 도출 : 안전 요구사항 명세, 안전 요구사항 할당\n4) 안전기능 요구사항 도출 : 안전기능 요구사항 명세",
+  "importance": "상"
 }

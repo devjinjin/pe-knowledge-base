@@ -5,7 +5,7 @@
   "title": "EMV(Expected Monetary Value)",
   "english": "Expected Monetary Value",
   "keyPhrase": "확률을 곱한 기대금액",
-  "definition": "위험 시나리오별 발생 확률과 금전적 효과의 곱을 합산하여 산출하는 기대 금전 가치",
+  "definition": "불확실성을 고려한 사건의 가치와 발생 확률로 금전적 기대 값을 계산하는 의사결정 기법",
   "studyExplanation": "발생 가능성이 20%인 위험의 피해가 100만 원이라면, 그 위험의 평균적인 금액 효과는 20만 원입니다. 피해가 생겼을 때 20만 원만 잃는다는 뜻은 아니며, 여러 대안을 비교할 때 쓰는 값입니다.",
   "sourceDefinition": "상호 배타적으로 발생하는 결과의 확률에 금전 효과를 곱해 합산한 기대금액이다.",
   "background": "결과와 부호 구분",
@@ -68,13 +68,7 @@
   "limitations": [
     "기대금액이 같아도 손실 분포와 꼬리 위험이 다를 수 있다."
   ],
-  "mnemonic": "시수기비",
-  "mnemonicDetail": [
-    "시나리오",
-    "수치",
-    "기대값",
-    "비교"
-  ],
+  "mnemonic": "기는가확 정결기가",
   "drawingSteps": [
     "시나리오 ? 수치",
     "수치 ? 기대값",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "EMV(Expected Monetary Value)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!125",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!527",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 23
+  "requestOrder": 23,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!125\n\n```text\n[EMV 정의] 불확실성 고려한 사건가치와 발생 확률로 금전적 기대 값 계산하는 기법\n[수식] [기는가확]\n-기대값(EMV) = Value(가치) * Probability(확률) \n-EMV > 0 기회,  EMV < 0 위협\n[구성] [정결기가]\n-의사결정 정의 - 의사결정노드 - 기회노드 - 가치(Net Path Value)\n >의사결정정의: 집구매에 대한 의사결정\n >정의(확장판단)>결정(확장함/안함)>기회(경기호황/불황)>가치(각노드별금액)\n[ex]\n프로젝트 예상 성과\n(1) 이익 = 20 억원, 확률 = 0.6\n(2) 손해 = 10 억원, 확률 = 0.4\nEMV=0.6 × 20억원 - 0.4 ×10억원 = 12억원 - 4억원 = 8억원\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!527\n\n[수식] 기대값(EMV) = Value(가치) * Probability(확률)   *EMV > 0 기회,  EMV < 0 위협\n[구성] 의사결정 정의 - 의사결정노드 - 기회노드 - 가치(Net Path Value)",
+  "importance": "하"
 }

@@ -5,7 +5,7 @@
   "title": "도커(Docker)",
   "english": "Docker",
   "keyPhrase": "이미지 기반 컨테이너 실행",
-  "definition": "애플리케이션과 의존성을 재현 가능한 이미지로 패키징하여 격리된 컨테이너로 배포·실행하는 도구",
+  "definition": "하이퍼바이저없이 리눅스 컨테이너(Linux Container, LXC) 기술을 바탕으로 어플리케이션을 격리된 상태에서 실행하는 가상화 솔루션",
   "studyExplanation": "개발 환경에서 잘 돌던 앱이 다른 서버의 라이브러리 차이로 실패할 수 있습니다. 도커 이미지에 앱과 필요한 파일을 함께 묶어 두면 지원되는 환경에서 같은 구성으로 실행할 수 있습니다.",
   "sourceDefinition": "애플리케이션과 의존성을 이미지로 패키징하고 런타임에서 컨테이너로 실행하는 도구 체계다.",
   "background": "Dockerfile과 빌드 입력",
@@ -68,13 +68,7 @@
   "limitations": [
     "영속 데이터는 볼륨으로 분리하고 이미지 출처와 최소권한을 검토한다."
   ],
-  "mnemonic": "정이레런",
-  "mnemonicDetail": [
-    "정의",
-    "이미지",
-    "레지스트리",
-    "런타임"
-  ],
+  "mnemonic": "LXC,이미지,컨테이너, LXC C그룹 네임 리버트 컨",
   "drawingSteps": [
     "정의 ? 이미지",
     "이미지 ? 레지스트리",
@@ -92,6 +86,16 @@
       "url": "https://docs.docker.com/get-started/docker-overview/",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!324",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!119",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 3
+  "requestOrder": 3,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!324\n\n```text\n[도커 정의] 하이퍼바이저 없이 리눅스 컨테이너(LXC) 기술 바탕으로 애플리케이션을 격리된 상태에서 실행하는 가상화 솔루션\n[특징] \n호스트OS공유, 빠르고 가벼운 가상화, 자유로운 개발환경(개발언어, 툴 무관), 이식성, 개발/운영 호환성(copy>run과정만)\n공유, 격리, 경량화, Agile Trend, DevOps,무중단 배포\n[구성요소] [LXC C그룹 네임 리버트 컨]\n1)LXC(별도 FS,프로세스,네트워크 공간) \n- 하드웨어-리눅스커널-Libvirt-Containers\n- Container(독립공간,container가 내부 공유 안됨)\n- Livert(Lib+virtualization, container에게 API제공)\n- Namespace(운영 환경 고립)\n- Cgroups(프로세스 그룹 리소스 제한,격리,모니터링),\n- SELinux\n- Drivers\n2)이미지: lib + app 독립 실행 환경(컨테이너)\n3)컨테이너: 이미지 실행 상태\nDocker Hub : 도커 이미지 등록 관리\n[도커 vs Hypervisor]\n추상화 : OS커널 / 전체 HW Device추상화\nOS : 단일OS상의 다양한 에디션 / 여러 OS를 동시 사용\n호환성 : Linux유리 / 여러 플랫폼 지원\n성능 : 직접 OS를 Access하여 우수 / Guest, Host OS Layer로 인해 저하\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!119\n\n[특징] 호스트 운영체제 공유 방식, 빠르고 가벼운 가상화 솔루션, 자유로운 개발환경, 이식성, 개발과 운영 호환성 증가\n[기반기술] [씨네라컨] cgroups, namespaces, libvirt, container\n[구성] [클이컨데레네]\n1) Client: CLI, Remote API\n2) Images: aufs, btrfs, devicemapper\n3) Container: LXC(namespace, cgroups, SELinux)\n4) daemon: service\n5) 레지스트리: docker hub, docker registry\n6) 네트워크: network overlay\n[3rd party]\n1) 오케스트레이션: kubernates, docker swarm, mesos\n2) 모니터링: cAdvisor, Sensu, Prometheus\n\n[예전 구성]  [CCNAL 도도호이] \n1) HW,자원, 실행환경 : Container, cgroups, namespaces, AUFS, Libvirt\n2) 제어, 설정, 이미지  : 도커파일, 도커엔진, Host OS, 이미지 레파지토리\n[예전 구성]\n1) Client : CLI, Remote API\n2) Host : Containers, images, daemon\n3) Registry : Docker HUB",
+  "importance": "중"
 }

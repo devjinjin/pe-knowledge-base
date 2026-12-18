@@ -5,7 +5,7 @@
   "title": "DRM",
   "english": "Digital Rights Management",
   "keyPhrase": "디지털 콘텐츠 이용권 관리",
-  "definition": "디지털 콘텐츠의 접근·열람·복사 등 이용 조건을 기술적으로 관리하는 체계",
+  "definition": "디지털 컨텐츠의 불법사용 및 복제 방지, 과금 서비스를 통한 정상 사용자의 검증 가능한 저작권 기술",
   "studyExplanation": "문서의 열람 권한에 만료 시간을 두고, 승인 사용자의 프로그램에서만 정책에 따라 복호할 수 있게 구성한다. 핵심 차이에 초점을 맞추면, DRM에서 확인할 점은 ‘사용 범위를 제어’이고 워터마킹에서 확인할 점은 ‘표시·출처 추적을 돕는 신호’입니다.",
   "sourceDefinition": "디지털 콘텐츠의 접근·열람·복사 등 이용 조건을 기술적으로 관리하는 체계.",
   "background": "암호화와 라이선스 정보",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "DRM",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!571",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!361",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!571\n\n```text\n디지털 컨텐츠의 불법사용 및 복제 방지, 과금 서비스를 통한 정상 사용자의 검증 가능한 저작권 기술\n\n[특징] 거래 투명성, 사용규칙 제공, 자유로운 유통\n[구성]\n1) DRM 서버 : DRM 컨텐츠, Packager\n2) 클리어링 하우스 : 컨텐츠 Policy, 컨텐츠 라이센스, 컨텐츠 관리정보, 컨텐츠 usage\n3) DRM 클라이언트 : 단말기 또는 셋톱 박스, Secure Container\n[기술]\n1) 컨텐츠 식별체계 : DOI, URI\n2) 메타 데이터 : INDECS, MPEG-7\n3) 저작권 표현 : XrML, ODRL, XMCL\n4) 불법유통 적발 : Watermark, Fingerprint\n[유형] m-DRM(Mobile DRM), e-DRM(Enterprise Digital Right Management), c-DRM(Commerce DRM)\n[디지털 컨텐츠 연동 구성] 1) 저작권추적 : Water Marking, DOI, INDECS  / 2) 저작권관리 : DRM\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!361\n\n[특징] 거래 투명성, 사용규칙 제공, 자유로운 유통\n[구성]\n1) DRM 서버 : DRM 컨텐츠, Packager\n2) 클리어링 하우스 : 컨텐츠 Policy, 컨텐츠 라이센스, 컨텐츠 관리정보, 컨텐츠 usage\n3) DRM 클라이언트 : 단말기 또는 셋톱 박스, Secure Container\n[기술]\n1) 컨텐츠 식별체계 : DOI, URI\n2) 메타 데이터 : INDECS, MPEG-7\n3) 저작권 표현 : XrML, ODRL, XMCL\n4) 불법유통 적발 : Watermark, Fingerprint\n[유형] m-DRM(Mobile DRM), e-DRM(Enterprise Digital Right Management), c-DRM(Commerce DRM)\n[디지털 컨텐츠 연동 구성] 1) 저작권추적 : Water Marking, DOI, INDECS  / 2) 저작권관리 : DRM",
+  "importance": "하"
 }

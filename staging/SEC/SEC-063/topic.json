@@ -5,7 +5,7 @@
   "title": "WAAP",
   "english": "Web Application and API Protection",
   "keyPhrase": "웹과 API 통합 보호",
-  "definition": "웹·API 트래픽에서 취약점 공격, 비정상 봇, 애플리케이션 계층 부하를 탐지하거나 완화하는 보안 기능군",
+  "definition": "웹방화벽(WAF, Web Application Firewall) 기능에 추가로 API 보안, 봇 공격 방어 등 웹 환경에서 발생 가능한 각종 공격에 대한 보안책을 종합 적용한 웹 애플리케이션 및 API 보호 솔루션",
   "studyExplanation": "가격 조회 요청이 명세와 일치해도 동일 주체의 호출이 한도를 넘으면 제한한다. 핵심 차이에 초점을 맞추면, WAF에서 확인할 점은 ‘웹 요청 규칙 중심’이고 WAAP에서 확인할 점은 ‘API·봇·부하 방어도 통합’입니다.",
   "sourceDefinition": "웹·API 트래픽에서 취약점 공격, 비정상 봇, 애플리케이션 계층 부하를 탐지하거나 완화한다.",
   "background": "웹·API 요청 유입",
@@ -87,6 +87,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "WAAP",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!481",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!373",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -95,5 +105,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!481\n\n```text\n웹방화벽(WAF, Web Application Firewall) 기능에 추가로 API 보안, 봇 공격 방어 등 웹 환경에서 발생 가능한 각종 공격에 대한 보안책을 종합 적용한 웹 애플리케이션 및 API 보호 솔루션\n\n[기능 및 방어공격]\n1) 웹 애플리케이션 방화벽(WAF, Web Application Firewall): 웹 공격, 정보 유출, 부정 접근, 웹 위변조 \n2) DDoS(분산 서비스 거부) 보호: DDoS(분산 서비스 거부) \n3) API 보호: API 통신\n3) Bot 보호: 무차별 대입공격, 핑거프린팅, 크리덴셜 스터핑, 런타임 애플리케이션 자가방어(RASP)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!373\n\n[기능 및 방어공격]\n1) 웹 애플리케이션 방화벽(WAF, Web Application Firewall): 웹 공격, 정보 유출, 부정 접근, 웹 위변조 \n2) DDoS(분산 서비스 거부) 보호: DDoS(분산 서비스 거부) \n3) API 보호: API 통신\n3) Bot 보호: 무차별 대입공격, 핑거프린팅, 크리덴셜 스터핑, 런타임 애플리케이션 자가방어(RASP)",
+  "importance": "중"
 }

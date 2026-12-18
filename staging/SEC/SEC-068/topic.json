@@ -5,7 +5,7 @@
   "title": "사이버 디셉션",
   "english": "Cyber Deception",
   "keyPhrase": "미끼를 이용한 침해 탐지",
-  "definition": "미끼 시스템이나 토큰을 배치해 정상 사용에서 드문 상호작용을 경보로 수집하고 분석하는 탐지 기법",
+  "definition": "NW, 엔드포인트 등에서 위협이 주변으로 확산되기 전에 미끼(Decoy)와 함정(Traps)을 이용해 실시간으로 유인, 탐지, 예방 하는 보안 기술",
   "studyExplanation": "실제 비밀이 없는 미끼 파일에 대한 접근 이벤트를 계정 활동과 함께 분석한다. 핵심 차이에 초점을 맞추면, 허니팟에서 확인할 점은 ‘위장 서비스나 시스템’이고 허니토큰에서 확인할 점은 ‘인증정보처럼 보이는 식별 가능한 미끼’입니다.",
   "sourceDefinition": "미끼 시스템이나 토큰을 배치해 정상 사용에서 드문 상호작용을 경보로 수집하고 분석한다.",
   "background": "정상 경로와 미끼 분리",
@@ -68,13 +68,7 @@
   "limitations": [
     "미끼가 운영 시스템에 영향을 주지 않도록 격리와 담당자 경로가 필요하다."
   ],
-  "mnemonic": "설배탐조",
-  "mnemonicDetail": [
-    "설계",
-    "배치",
-    "탐지",
-    "조사"
-  ],
+  "mnemonic": "디트시 / 오탐확대라",
   "drawingSteps": [
     "설계 ? 배치",
     "배치 ? 탐지",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "사이버 디셉션",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!603",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!378",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +98,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!603\n\n```text\n[사이버디셉션 정의] 미끼(Decoy)와 함정(Traps)을 이용해 실시간으로 유인, 탐지, 예방 하는 보안 기술\n※ 기존 허니팟 기술에서 사이버 디셉션 기술로의 변화\n허니팟 → 허니넷 → 허니토큰 → 허니팟2.0 → 디셉션 플랫폼\n[사이버 디셉션의 특징] 허니팟, 오탐지율 최소화, 실시간성\n[사이버 디셉션 구성요소] [디트시]\n- Decoy(미끼) : 쿠키, 서버접근정보, 로그인정보, 자동생성기술\n- Trap(함정) : EndPoint, Network, OS / Security Rule Engine\n- Deception System : NW탐지 / 포렌식 / User Interface / Cyber Kill Chain / EDR\n[사이버디셉션과 허니팟 비교] [오탐확대라]\n오탐율 : 오탐율 최소화 제로화 / 오탐지 높음\n탐지방식 : 포괄적 탐지 자동화 구현 확장 / 로그분석 기반\n확장 : 포괄적 배치 / 제한적 배치\n대응범위 : 내외부 접근 / 외부접근\n라이선스 : 라이선스 최소화 / 가상화 등 많은 라이선스 필요\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!378\n\n[특징] 허니팟, 오탐지율 최소화, 실시간성\n[구성]\n1) Decoy(미끼) : 쿠키, 서버접근정보, 로그인정보, 자동생성기술\n2) Trap(함정) : EndPoint, Network, OS\n3) Deception System : NW탐지, 포렌식, User Interface",
+  "importance": "중"
 }

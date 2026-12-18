@@ -4,7 +4,7 @@
   "title": "전이학습",
   "english": "Transfer Learning",
   "keyPhrase": "배운 모델 재사용",
-  "definition": "사전학습 모델의 가중치나 특징 표현을 목표 과업에 재사용하여 추가 학습 비용을 줄이거나 목표 과업의 성능을 개선하는 학습 기법",
+  "definition": "기존의 학습된 모델과 비슷한 유형의 다른 모델로 학습된 결과를 옮겨서 부족한 데이터를 통한 학습이나 훈련시간을 단축시키는 머신러닝 기법",
   "studyExplanation": "사진을 잘 구분하도록 배운 모델은 이미 모서리나 무늬를 인식할 수 있습니다. 이 능력을 재사용해 소량의 새 사진으로 꽃 종류를 구분하도록 조정할 수 있습니다.",
   "background": "보완 학습: 특징 추출과 미세조정은 선택 가능한 전략;기존 완성 답안 우선",
   "purpose": "학습 데이터·비용 절감",
@@ -100,6 +100,16 @@
       "url": "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!719",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!3",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-006",
@@ -125,11 +135,7 @@
     "기학습 모델→특징 추출·미세조정 (지식 전이)"
   ],
   "drawingTimeSeconds": 40,
-  "mnemonic": "사특미",
-  "mnemonicDetail": [
-    "사전학습",
-    "특징 추출",
-    "미세조정"
-  ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "mnemonic": "적과도 레귀변자 / 파프도레 튜트어리",
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!719\n\n```text\n[전이학습 정의] 기존 학습된 모델을 활용하여 빠르게 학습 모델을 생성하는 방법\n지식 이전을 통한 확장, 개념도에 재사용 표현\n[전이학습 유형] [적과도 레귀변자]\n■적용범위\n1)과업 전이 : 응용분야 변경, 동결(Freeze), 미세조정(Fine Tuning)\n2)도메인 전이 : 데이터 확률분포가 다른 경우\nDaume2009(특징 공간 3배 확장 > 두 도메인 확률분포 맞춤)\nSun2016(화아트닝 변환과 컬러링 변환 > 확률분포 맞춤)\n■데이터셋 label 여부\n1)귀납(inductive) : multi-task(label유유), self-taught(label무유)\n2)변형(Transductive) : label->Unlabel\n3)자율(Unsupervied) : Unlabeled data간 학습 진행\n[주요학습 기법] [파프도레 튜트어리]\n1)Find-tuned CNN : 미리 학습된 CNN의 Fully Connected Layer만 변경해 분류 실행\n2)Pre-trained Model : 미리 학습된 모델의 가중치를 새로운 모델에 적용\n3)Domain Adaptation : 풍부한 데이터를 바탕으로 훈련 시 도메인 구분 능력은 약하게 학습 Target-data를 분류가능하도록 모델 구축\n4)Layer Re-use : 기존 모델의 일부 Layer를 재사용하여 부족 분 해결\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!3\n\n[종류] [도멀특파] Domain Adaptation, Multi-task learning, Feature extraction, Fine tuning\n[구성] [추전학]\n1) Knowledge추출: Feature Transfer, Model Transfer\n2) Knowledge전이: Instance Transfer, Relation Transfer\n3) Knowledge학습: Fine Tuning, Classifier\n[유형] [과도 귀변자] 과업전이, 도메인 전위, 귀납, 변형, 자율\n1) 적용범위 : 과업전이, 도메인 전위\n2) 데이터셋 label 여부 : 귀납(Inductive), 변형(Transductive), 자율(Unsupervised)\n[학습기법] [파프도리] Fine-tuned CNN, Pre-trained Model, Domain Adaptation, Layer Re-use\n[학습절차] 1. 사전학습모델 선택 -> 2. Classifier 교체 -> 3. Fine Tune 반복\n[최적화방안]\n1) 데이터셋: 데이터 증강(Data augmentation), 소규모 데이터셋 학습(Transfer learning for small dataset), \n                 도메인 적응(Domain adaptation)\n2) 모델 구조 및 하이퍼파라미터: 모델 아키텍처 변경(Model architecture modification), 미세 조정(Fine-tuning), \n                          하이퍼파라미터 튜닝(Hyper-parameter tuning)\n3) 학습 방법: 온라인 학습(Online learning), 앙상블 학습(Ensemble), 적대적 학습(Adversariallearning)"
 }

@@ -5,7 +5,7 @@
   "title": "디지털 면역 시스템",
   "english": "Digital Immune System",
   "keyPhrase": "복원력 중심의 서비스 보호",
-  "definition": "관측·지속 검증·복구 자동화로 소프트웨어 장애와 보안 이상을 줄이고 운영 피드백을 설계에 반영하는 운영 접근법",
+  "definition": "컴퓨터 시스템, 네트워크 및 장치를 사이버 위협 및 공격으로부터 보호하도록 설계된 SW 또는 시스템 유형",
   "studyExplanation": "변경 직후 오류율이 임계값을 넘으면 승인된 정책에 따라 롤백하고 테스트 시나리오를 보강한다. 핵심 차이에 초점을 맞추면, 관측성에서 확인할 점은 ‘시스템 상태 이해’이고 복구 자동화에서 확인할 점은 ‘정해진 조건에서 상태 회복’입니다.",
   "sourceDefinition": "관측·지속 검증·복구 자동화로 소프트웨어 장애와 보안 이상을 줄이고 운영 피드백을 설계에 반영한다.",
   "background": "상태·경보 기준 설정",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "디지털 면역 시스템",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!379",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!379\n\n[특징] 시스템 모니터링, 시스템 보호\n[6가지 전제조건] [사공자강 카관] \n사이트 안전성 엔지니어링 (SRE), SW 공급망 보안(Software supply chain security), 자동교정(Autoremediation), \n관측 가능성(Observability), 카오스 엔지니어링(Chaos engineering), AI 강화 테스팅(AI-augmented testing)\n[보안조치] [침암보접] 침입탐지 시스템 구축, 암호화, 보안 소프트웨어, 접근절차"
 }

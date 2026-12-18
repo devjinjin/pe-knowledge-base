@@ -4,7 +4,7 @@
   "title": "드롭아웃(Dropout)",
   "english": "Dropout",
   "keyPhrase": "일부 뉴런을 쉬게 하는 학습",
-  "definition": "신경망 학습 시 일부 뉴런의 출력을 확률적으로 비활성화해 뉴런 간 과도한 의존과 과적합을 완화하는 규제 기법",
+  "definition": "심층신경망 학습을 위해 오류역전파(Back Propagation) 수행 시, 과적합(Overfitting)문제를 해결하기 위해 은닉층의 일부 노드를 무작위로 비활성화 하는 기법",
   "studyExplanation": "특정 뉴런이 계속 쉬는 것이 아니라 학습할 때마다 쉴 뉴런이 바뀝니다. 그래서 모델은 언제나 같은 신호 하나에만 기대기보다 여러 신호를 함께 쓰도록 학습할 수 있습니다.",
   "background": "p는 비활성화 확률이다. 학습 중 유지된 활성값에 1/(1−p)를 곱하고 평가 모드에서는 입력을 그대로 전달한다.",
   "purpose": "일반화 개선",
@@ -83,11 +83,21 @@
       "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Dropout",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!684",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!21",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-024",
   "category": "AI · 신경망 학습과 데이터 처리",
-  "importance": "상",
+  "importance": "중",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -107,12 +117,7 @@
     "p는 비활성화 확률이다. 학습 중 유지된 활성값에 1/(1−p)를 곱하고 평가 모드에서는 입력을 그대로 전달한다."
   ],
   "drawingTimeSeconds": 40,
-  "mnemonic": "입마유추",
-  "mnemonicDetail": [
-    "입력",
-    "마스크",
-    "유지 활성값",
-    "추론"
-  ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "mnemonic": "렛노신오테 / 학과 동낮앙 과배보 / FAD",
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!684\n\n```text\n[드랍아웃 정의] 과적합 문제 해결 위해 은닉층 노드를 무작위로 비활성화 시키는 기법\n[드랍아웃 동작원리] [렛노신오테]\n1) Drop Rate 입력 2) 노드 비활성화 3) 신경망 학습 4) 오류 역전파 5)테스트\n[효과] [학과 동낮앙 과배보]\n학습 : 동조현상 회피(중복회피), 낮은 모델 복잡도, 앙상블효과\n과적합 : 과적합 해결, Vanishing Gradient 문제 해결, Voting 효과\n[드랍아웃 유형] [FAD]\nFast Dropout : 무작위 드랍아웃, 가우시안 분포 활용\nAd-hoc Dropout : 균일 분포 추출\nDropConnect : 가중치 비활성화, 노드 그대로 둠\n[고려사항]\n-속도지연: 무작위 제거발생, Batch Nomalization을 통한 드랍아웃 대체\n-가중치활용: 레이어전달 데이터 미흡, 가중치값을 드랍되지 않는 노드에 추가적용\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!21\n\n[동작원리] [입비학역테]\n1) 학습 : Drop Rate 입력 -> 노드 비활성화 -> 신경망 학습 -> 오류 역전파\n2) 테스트 : 테스트 수행\n[유형] [피백시패애] Feed Forward 드랍아웃, Back Propagation 드랍아웃, 시간/공간 드랍아웃, Fast Dropout, Ad-hoc Dropout, DropConnect"
 }

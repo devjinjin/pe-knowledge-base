@@ -5,7 +5,7 @@
   "title": "로우 코드(Low Code)",
   "english": "Low-Code Development",
   "keyPhrase": "시각 도구로 적게 코딩",
-  "definition": "시각 모델, 재사용 컴포넌트와 자동화로 개발량을 줄이고 필요한 곳에 코드를 확장하는 방식",
+  "definition": "[로우코드] Drag&Drop UI 와 Workflow 모델링을 활용하여 복잡한 코딩 과정을 단순화해 소프트웨어를 빠르게 개발하고 배포할 수 있게 지원하는 SW 개발 기술\n[노코드] 코딩이나 프로그래밍 언어에 대한 지식과 직접 코딩 없이 수일, 수주 이내 프로토타입을 구성하고 지속적으로 보완하여 애플리케이션을 설계하고 직접 개발하여 사용하는 기법",
   "studyExplanation": "승인 업무를 시각 흐름으로 만들고 복잡한 요율 계산만 별도 모듈로 관리한다. 핵심 차이에 초점을 맞추면, 노코드에서 확인할 점은 ‘미리 제공된 구성 중심’이고 로우코드에서 확인할 점은 ‘코드 기반 확장 가능’입니다.",
   "sourceDefinition": "시각 모델, 재사용 컴포넌트와 자동화로 개발량을 줄이고 필요한 곳에 코드를 확장하는 방식이다.",
   "background": "데이터·흐름 모델 구성",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "로우 코드(Low Code)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!617",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!201",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +106,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 85
+  "requestOrder": 85,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!617\n\n```text\nDrag&Drop UI와 Workflow모델링을 활용하여 복잡한 코딩 과정을 단순화해 소프트웨어를 빠르게 개발하고 배포할 수 있게 지원하는 SW개발 기술\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!201\n\n[특징] 핸드코딩 최소화, 저비용 개발, 협업용이, 클라우드 기반 확장\n[기술]\n1) 환경 : IDE, Drag & Drop UI, 템플릿 모델링, WYSWYG Editor\n2) 개발 : RestAPI, Angular.js, 3rd Party API, 데이터모델링\n[장/단점]\n1) 장점: 개발속도 향상, 생산성 향상, 저비용 관리가능, 라이프사이클 관리\n2) 단점: 제한된 커스터마이징, 기업용 시스템 통합 어려움, 국내 레퍼런스 부족, 해외 솔루션 기술지원 한계, 보안 이슈 존재, 벤더 의존성 높음",
+  "importance": "상"
 }

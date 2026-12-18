@@ -5,7 +5,7 @@
   "title": "AI RMF(AI Risk Management Framework)",
   "english": "NIST AI Risk Management Framework",
   "keyPhrase": "AI 위험의 식별·측정·관리",
-  "definition": "AI 시스템의 개발·배포·사용에서 위험을 관리하고 신뢰성을 높이기 위한 NIST의 자발적 프레임워크",
+  "definition": "NIST가 제시한 위험 기반 프레임워크로, AI 전 생애주기에서 발생하는 다양한 위험을 체계적으로 관리하여 신뢰 가능한 AI 구현을 지원하는 관리 기능",
   "studyExplanation": "AI로 문서를 분류하기 전에 책임자를 정하고, 어디에 쓰이며 누가 영향을 받는지 살펴봅니다. 실제 오류를 재고 확인된 문제를 줄이는 작업까지 이어 가는 관리 틀입니다.",
   "sourceDefinition": "AI 시스템의 신뢰성과 안전성을 확보하기 위해 전 생명주기의 위험을 식별·측정·관리하는 NIST의 위험관리 프레임워크.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "NIST — AI RMF 1.0",
       "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!81",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!81\n\n[4가지 핵심구조] [지식측관] Govern(지배), Map(식별·분석), Measure(측정·평가), Manage(관리·대응)\n[7가지 핵심 특성] [유안보책설프공]\n유효성·신뢰성, 안전성, 보안성·복원력, 책임성·투명성, 설명 가능성·해석 가능성, 프라이버시 보호, 공정성·편향 관리"
 }

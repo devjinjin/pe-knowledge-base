@@ -6,10 +6,10 @@
   "title": "SRE(Site Reliability Engineering)",
   "english": "Site Reliability Engineering",
   "keyPhrase": "신뢰성 목표 중심 운영",
-  "definition": "소프트웨어 엔지니어링을 운영에 적용하여 서비스 신뢰성을 측정하고, 목표 수준과 변경 속도의 균형을 관리하는 접근",
+  "definition": "조직이 해당 시스템, 서비스 및 제품에서 적절한 수준의 안정성을 달성할 수 있도록 지원하는 엔지니어링 분야",
   "studyExplanation": "월간 요청의 99.9%는 정상 처리하기로 목표를 정할 수 있습니다. 실패가 이 기준에 가까워지면 새 기능 출시의 속도보다 오류를 줄이는 작업에 집중할 근거가 생깁니다.",
   "sourceDefinition": "대규모 시스템의 안정성 확보를 위해 인프라의 자동화와 자가치유 기능을 제공하는 소프트웨어 엔지니어링 기술.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "개발·운영 자동화",
     "SLI",
@@ -73,6 +73,16 @@
       "title": "Google SRE — Service Best Practices",
       "url": "https://sre.google/sre-book/service-best-practices/",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!243",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!572",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -93,11 +103,7 @@
     "SLI 관측 -> SLO 비교; SLO 비교 -> 오류 예산; 오류 예산 -> 예산 범위 내 (예산 남음); 오류 예산 -> 예산 초과 (초과)",
     "관측 기간을 정하고 실패에 허용한 0.1%와 실제 소비한 비율을 비교한다."
   ],
-  "mnemonic": "SS오",
-  "mnemonicDetail": [
-    "SLI",
-    "SLO",
-    "오류 예산"
-  ],
-  "diagramType": "branching"
+  "mnemonic": "MC변장문 / MCCEC / S실점자모",
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!243\n\n```text\n[SRE정의] 대규모시스템 안정성 확보 위해 자동화와 자가치유기능을 제공하는 SW엔지니어링 기술\n[구성] [MC변장문 MCCEC]\n-Metric & Monitoring: 모니터링 지표정의 / SLI, SLO\n-Capacity Planning: 리소스 요청에 대한 유영한 대응 / 수요기반예측\n-Change Management: 장애원인 70% 시스템변경 / 카나리배포, 롤링 업데이트\n-Emergency Response:  Play book기반 장애대응자동화 / MTTR, Toil관리, 모의훈련\n-Culture: 책임 공유문화, 데이터기반 의사결정 / Error Budget\n[수행 방법] [S실점자모]\nSilo 조직의 통합, 실패에 대한 수용, 점진적 구현과 개선\n자동화 시스템 사용, 모든 것에 대한 측정\n[지표]\n-SLI(Service Level Indecator): 서비스에 대한 수준을 측정하고, 정량적으로 정의한 지표 >성능지표(처시사 대충)\n-SLO(Service Level Objectives): 정량적으로 정의한 지표인 SLI의 목표 값\n >고려사항: 가치관점, 단순성, 간소화, 지속/점진성\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!572\n\n[특징] 안정성, 적절한 수준, DevOps의 실적용, 유연한 App 개발, 스케일이 증가에 새로운 방법론 적용, 시스템 관리자 입장에서 접근방식 반영\n[지표] [IO] SLI(Service Level Indecator), SLO(Service Level Objectives)\n[구성] [메카이체컬] Metric & Monitoring, Capacity Planning, Emergency Response, Change Management,Culture, SLI, SLO\n[수행 방법] [사실점자모] Silo 조직의 통합, 실패에 대한 수용, 점진적 구현과 개선, 자동화 시스템 사용, 모든 것에 대한 측정\n\n[SLI(Service-level indicators)] 시스템이 얼마나 잘 동작하는지를 정량적으로 평가할 수 있게 해주는 서비스의 성능이나 품질을 측정하는 지표\n[지표] [응가성처장] 응답시간, 가용성, 성공률, 처리량, 장애복구시간\n\n[SLO(Service-level objectives)] 서비스 수준 목표로 시스템이나 서비스가 충족해야 할 특정 성능 목표 값\n[설정 원칙] [단완적지] 단순, 완벽한 값 사용 금지, 적은 수의 SLO 정의, SLO 지속 발전\n[지표] [응가성처장] 응답시간, 가용성, 성공률, 처리량, 장애복구시간\n\n[에러 버짓(Error Budget)] SLO를 기준으로 허용 가능한 실패율을 수치화한 지표\n[계산식] Error Budget = 100% - SLO의 허용 실패량\n[운용원칙] [가데근지] 가용성 우선 원칙, 데이터 기반 의사결정 원칙, 근본 원인 해결 원칙, 지속적 최적화 원칙\n[운용절차] [에베원오모슬] 에러 버짓 소신 속도 모니터링 -> 신규 배포 중단 및 안정성 개선 모드 전환 -> Root Cause Analysis(RCA) 및 장애 재발 방지 -> Auto Healing 및 장애 복구 시스템 강화 -> 모니터링 및 Alerting 시스템 최적화 -> SLO 재평가 및 정책 최적화"
 }

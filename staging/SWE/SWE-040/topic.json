@@ -6,10 +6,10 @@
   "title": "카오스 엔지니어링(Chaos Engineering)",
   "english": "Chaos Engineering",
   "keyPhrase": "통제된 장애로 복원력 점검",
-  "definition": "통제된 장애 실험으로 시스템의 복원력과 장애 대응 가정을 검증하는 방법으로, 복잡한 분산 환경 시스템의 신뢰성을 확인하기 위해 인위적인 장애를 가해 시스템 취약점을 찾고 보강하는 엔지니어링 기법",
+  "definition": "복잡한 분산 시스템 환경에서 시스템의 신뢰성을 확인하기 위해, 인위적인 혼돈(Chaos)을 가하여 시스템의 취약한 부분을 찾고 보강하는 방식의 엔지니어링 기법",
   "studyExplanation": "핵심 차이에 초점을 맞추면, 카오스 실험에서 확인할 점은 ‘장애 조건’이고 부하 시험에서 확인할 점은 ‘요청량 변화’입니다.",
   "sourceDefinition": "통제된 장애 실험으로 시스템의 복원력과 장애 대응 가정을 검증하는 방법으로, 복잡한 분산 환경 시스템의 신뢰성을 확인하기 위해 인위적인 장애를 가해 시스템 취약점을 찾고 보강하는 엔지니어링 기법.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "개발·운영 자동화",
     "카오스 실험",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-040 / Scan_20261121_225734.pdf 8페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "소공!282",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!574",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -96,5 +106,6 @@
     "실험",
     "관측"
   ],
-  "diagramType": "branching"
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 소공!282\n\n```text\n복잡한 분산 시스템 환경에서 시스템의 신뢰성을 확인하기 위해, 인위적인 혼돈(Chaos)을 가하여 시스템의 취약한 부분을 찾고 보강하는 방식의 엔지니어링 기법\n\n[절차] 1) Creating a Hypothesis, 2) Fault Injection, 3) Measuring the Impact, 4) Verify Your Hypothesis\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!574\n\n[절차] 1) Creating a Hypothesis, 2) Fault Injection, 3) Measuring the Impact, 4) Verify Your Hypothesis"
 }

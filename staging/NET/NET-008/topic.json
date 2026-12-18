@@ -68,13 +68,7 @@
   "limitations": [
     "지연 ACK와 함께 쓰면 응답 지연이 생길 수 있어 저지연 요구에서는 측정이 필요하다."
   ],
-  "mnemonic": "송윈집송",
-  "mnemonicDetail": [
-    "송신 버퍼",
-    "윈도",
-    "집계",
-    "송신"
-  ],
+  "mnemonic": "슬윈크A / 열닫축 / 네부여전 / 데축전",
   "drawingSteps": [
     "송신 버퍼 ? 윈도",
     "송신 버퍼 ? 집계",
@@ -87,6 +81,11 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "Sliding Window & 네이글(Nagle's) 알고리즘",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!505",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +96,6 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 8
+  "requestOrder": 8,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!505\n\n```text\n[슬라이딩 윈도우] 합의된 윈도우 크기 만큼 ACK없이 전송할수 있는 알고리즘\n윈도우 크기 : min(rwnd, cwnd) [슬윈크A]\n[동작] [열닫축]\n열림(전송량증가), 닫힘(전송완료), 축소(윈도우 크기변경)\n[네이글 알고리즘] 네트워크 부하감소위해 여러 패킷을 모아 전송하는 알고리즘 [네부여전]\n[기능] [데축전]\n수신 Windows size만큼 전송, 송신 데이터 종료시 즉시전송, 데이터 축적후 전송(buffer)\n```"
 }

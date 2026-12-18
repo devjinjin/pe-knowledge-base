@@ -5,7 +5,7 @@
   "title": "드라이브 바이 다운로드",
   "english": "Drive-by Download",
   "keyPhrase": "웹 방문 중 의도치 않은 내려받기",
-  "definition": "웹 콘텐츠를 열람하는 과정에서 의도하지 않은 파일 다운로드나 악성 코드 감염으로 이어지는 위협",
+  "definition": "웹 페이지에 악성 스크립트를 설치하고, 사용자 접속 시 사용자 동의 없이 실행되어 의도된 서버로 연결하여 시스템을 공격하는 기법",
   "studyExplanation": "사용자가 평소와 같은 사이트를 방문했더라도 삽입된 외부 콘텐츠에 의해 위험이 생길 수 있다. 핵심 차이에 초점을 맞추면, 드라이브 바이에서 확인할 점은 ‘일반 열람 과정에서 노출’이고 첨부물 피싱에서 확인할 점은 ‘받은 파일 열기 등 업무 동작을 노림’입니다.",
   "sourceDefinition": "웹 콘텐츠를 열람하는 과정에서 의도하지 않은 파일 다운로드나 악성 코드 감염으로 이어지는 위협.",
   "background": "콘텐츠 로딩",
@@ -68,13 +68,7 @@
   "limitations": [
     "다운로드 차단 기록과 실제 실행 증거는 따로 확인한다."
   ],
-  "mnemonic": "웹노차대",
-  "mnemonicDetail": [
-    "웹 접근",
-    "노출 지점",
-    "차단",
-    "대응"
-  ],
+  "mnemonic": "취방자실 / 분기 패메돔스브 시보A샌 업필노관",
   "drawingSteps": [
     "웹 접근 ? 노출 지점",
     "노출 지점 ? 차단",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "드라이브 바이 다운로드",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!592",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!332",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +98,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!592\n\n```text\n[드라이브바이다운로드 공격정의] 불특정 다수가 웹사이트 접속하는 순간 동의없이 악성코드에 감염되는 공격\n[공격절차] [취방자실]\n1) 취약점 공격(Exploit Kit, Injection, 악성코드 서버링크 삽입)\n2) 사용자 방문(javascript, 쿠키/세션악용)\n3) 자동연결(악성코드 서버 Redirect, 동의없이 다운로드)\n4) 실행/은닉(자동실행과 은닉, 좀비PC화)\n[대응방안] [분기 패메돔스브 시보A샌 업필노관]\n분석기법(정적, 동적)\n패턴매칭, 메타정보분석\nDOM파싱, 스크립트 애뮬레이션, VM기반 검증\n기술적 대응방안\n서버보안 : Secure Coding, 보안 모니터링 정책, API취약점 제거, 샌드박스 활용 탐지\n클라이언트 보안 : SW최신업데이트, 웹필터링, No Script, 관리자 권한 접속금지\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!332\n\n[대상] 보안 취약점 가진 웹서버, Adobe Reader/Flash, JAVA, ActiveX등\n[방법] Iframe, frame, javascript, redirection 이용 배포(멀웨어) 서버 자동 접근, object, embed통해 유포\n[도구] Exploit kit, Wireshark, Netcat, tcpdump, Keylogger, Trojan Tool\n[기술] C/javascript/python 언어, 유무선 네트워킹 구조, 서버 운영 기술, www/html 작성 기술\n[대응]\n1) 사전 예방 : \n- 분석 : 정적(패턴 매칭, 메타정보 분석), 동적(DOM파싱, 스크립트 에뮬레이션, VM기반 검증)\n- 구축 : 서버 망분리(논리적/물리적), 브라우저/OS 업데이트, L7방화벽, 보안 교육/모의훈련\n2) 사후 대응\n- 대응 : 백업, 내/외부 네트워크 분리, 안전모드 실행, 안티 바이러스 실행\n- 협업 : 사이버 수사대와 정보 공유, 보안/통신/민간기업간의 협업 통해 대응\n[대응]\n1) 서버측면 : Secure Coding, API 취약점 솔루션\n2) 클라이언트 측면 : Client Honey Pot, 웹 필터링 SW 설치\n3) 형상관리 : 정적 및 동적 페이지 검사 수행",
+  "importance": "중"
 }

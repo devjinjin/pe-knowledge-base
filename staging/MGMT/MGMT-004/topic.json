@@ -5,7 +5,7 @@
   "title": "SLM",
   "english": "Service Level Management",
   "keyPhrase": "합의한 서비스 수준 관리",
-  "definition": "서비스 제공자와 이용자가 목표·측정 방법을 합의하고 서비스 실적과 개선을 관리하는 서비스 관리 활동",
+  "definition": "IT 서비스 조직의 서비스 수준 측정 및 개선 위한 관리 프레임워크",
   "studyExplanation": "서비스 제공자와 이용자가 ‘월간 가동률 99.9%’처럼 기대 수준과 측정 방법을 함께 정합니다. 이후 실제 가동률이 목표에 미치지 못하면 이유와 개선 내용을 확인합니다.",
   "sourceDefinition": "서비스 제공자와 이용자가 목표·측정 방법을 합의하고 서비스 실적과 개선을 관리한다.",
   "background": "이용자 기대와 중요도",
@@ -68,13 +68,7 @@
   "limitations": [
     "평균값이 꼬리 지연과 장애 집중을 숨길 수 있어 지표 정의와 자원 경계를 확인한다."
   ],
-  "mnemonic": "요합측검",
-  "mnemonicDetail": [
-    "요구",
-    "합의",
-    "측정",
-    "검토"
-  ],
+  "mnemonic": "카SO 품리엔 / 하소네 서동 장S 가장",
   "drawingSteps": [
     "서비스 목표와 실적을 반복해서 조정",
     "고객 요구 — 가용성·응답·경험 기준 → 서비스 수준 합의 — SLA·목표·측정 창 설정 → 측정과 보고 — 실적·위반·제외 사유 → 검토 및 개선 — 차이 원인과 개선 책임",
@@ -98,6 +92,11 @@
       "url": "https://www.peoplecert.org/itil-version-5-explained",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!5",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -114,5 +113,6 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 4
+  "requestOrder": 4,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!5\n\n```text\n[SLM정의] IT 서비스 조직의 서비스 수준 측정 및 개선 위한 관리 프레임워크\nITSM(ITIL, eSCM)\n고객-관리조직-운영조직\n(간선)SLA요구/대응, OLA요구/대응\n[구성요소] [카SO 품리엔 하소네 서동 장S 가장]\n서비스 카탈로그(목록), SLA(서비스수준계약), OLA(운영계약), 서비스 품질계획, 서비스리포트, SLM엔진\nH/W : 서비스가동률, 동일장애발생률\nS/W : 장애 및 오류건수 10건이하, SR적기 처리율\nN/W : 네트워크 가동률(%), 네트워크 장애건수 3건이하\n```"
 }

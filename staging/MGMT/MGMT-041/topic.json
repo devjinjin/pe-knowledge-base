@@ -5,7 +5,7 @@
   "title": "그로스 해킹",
   "english": "Growth Hacking",
   "keyPhrase": "빠른 실험으로 성장 개선",
-  "definition": "제품 이용 데이터로 성장에 장애가 되는 부분을 찾고 작은 실험을 반복해 효과를 확인하는 방법",
+  "definition": "창의성, 분석적 사고, 소셜 매트릭스 기술을 기초로 가설과 측정, 검증의 시행착오를 통해 기업의 서비스를 급성장시키는 방안을 찾아내는 마케팅 기술",
   "studyExplanation": "첫 사용 완료율이 낮으면 안내 단계를 줄이는 가설을 A/B로 비교하고 문의와 이탈의 부작용을 함께 측정한다. 핵심 차이에 초점을 맞추면, 획득에서 확인할 점은 ‘신규 고객이 유입되는 단계’이고 유지에서 확인할 점은 ‘유입 후 반복 사용·복귀’입니다.",
   "sourceDefinition": "제품 사용 데이터를 바탕으로 성장 병목을 찾고 작은 실험으로 획득·활성·유지 등의 개선을 검증한다.",
   "background": "제품 퍼널의 병목 측정",
@@ -94,6 +94,16 @@
       "url": "https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-pre-experiment-stage/",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "경영전탹!389",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!244",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +114,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 41
+  "requestOrder": 41,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 경영전탹!389\n\n```text\n사업 전반에 데이터 기반하에 검증, 추적, 확장 가능한 방법으로 사업 성장을 이루는 마케팅 전략\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!244\n\n[그로스해킹 분석단계] [인촉유추매] 데이브 맥클루어(AARRR): 인지 → 촉진 → 유지 → 추천 → 매출\n[그로스해킹 기법] [A사코퍼(시럽)] A/B 테스트, 웹사이트 분석, 코허트(Cohort) 분석, 퍼널(Funnel) 분석\n[AARRR 프레임워크] [고활리수천]\n1) 고객유치(Acquisition): 고객 획득 비용(Customer Acquisition Cost, CAC)\n2) 활성화(Activation): 퍼널(Funnel) 분석\n3) 리텐션(Retension): 유지율 계산, 범위 리텐션, 롤링 리텐션\n4) 수익화(Revenue): ARPU(인당 평균 매출), 고객 생애 가치(Lifetime Value, LTV), 고객 생애 매출(Lifetime Revenue, LTR)\n5) 추천(Referral): 친구 초대 플로 설계, 바이럴 계수",
+  "importance": "하"
 }

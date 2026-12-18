@@ -5,7 +5,7 @@
   "title": "CWPP",
   "english": "Cloud Workload Protection Platform",
   "keyPhrase": "클라우드 작업 부하 보호",
-  "definition": "서버·컨테이너·서버리스 등 클라우드 워크로드의 실행 환경과 보안 상태를 보호하는 기능군",
+  "definition": "하이브리드 및 멀티 클라우드 환경에서 서버 워크로드를 보호하기 위한 보안(가트너)",
   "studyExplanation": "컨테이너 이미지의 취약한 패키지를 배포 전에 확인하고 운영 중 승인되지 않은 프로세스 실행을 감지한다. 핵심 차이에 초점을 맞추면, CWPP에서 확인할 점은 ‘워크로드 내부·런타임’이고 CSPM에서 확인할 점은 ‘클라우드 설정과 자세’입니다.",
   "sourceDefinition": "서버·컨테이너·서버리스 등 클라우드 워크로드의 실행 환경과 보안 상태를 보호하는 기능군.",
   "background": "VM·컨테이너",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "CWPP",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "6주차_디지털 시큐리티!349",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,6 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 6주차_디지털 시큐리티!349\n\n```text\n하이브리드 및 멀티 클라우드 환경에서 서버 워크로드를 보호하기 \n위한 보안(가트너)\n[CWPP 8가지 주요기능] Iaas Stack(설가무 애익워침멀)\n▲보안 강화 및 설정/취약점 관리(Hardening, Configuration and Vulnerability Management) \n▲네트워크 방화벽, 가시성 확보 및 마이크로세그멘테이션(Network Firewalling, Visibility and Microsegmentation) \n▲시스템 무결성 보장(System Integrity Assurance)\n\n▲애플리케이션 제어(Application Control/Whitelisting) \n▲익스플로잇 예방 및 메모리 보호\n  (Exploit Prevention/Memory Protection) \n▲서버 워크로드 EDR, 행위 모니터링 및 위협 탐지·대응\n  (Server Workload EDR, \n  Behavioral Monitoring and Threat Detection/Response) \n▲호스트 기반 침입 탐지 시스템\n  (Host-Based IPS With Vulnerability Shielding) \n▲안티 멀웨어(Anti-malware Scanning)\n* 클라우드 책임공유모델(IaaS)의 일환으로 도입\n```"
 }

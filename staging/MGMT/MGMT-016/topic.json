@@ -5,7 +5,7 @@
   "title": "환경분석",
   "english": "Strategic Environmental Analysis",
   "keyPhrase": "내외부 사업 조건 분석",
-  "definition": "거시·산업 환경과 내부 역량을 함께 평가하여 전략 선택에 영향을 주는 기회·위협·강점·약점을 도출하는 분석 방법",
+  "definition": "내, 외부의 경영 환경 분석을 통하여 주요 성공 요인을 도출하는 등 전략적 의사 결정에 유용한 정보를 제공하기 위한 기법 및 도구",
   "studyExplanation": "규제 변경과 신규 경쟁자는 외부에서, 자체 데이터 품질과 개발 역량은 내부에서 평가한다. 핵심 차이에 초점을 맞추면, PESTEL에서 확인할 점은 ‘거시 환경 변화 분석’이고 5 Forces에서 확인할 점은 ‘산업의 경쟁 압력 분석’입니다.",
   "sourceDefinition": "거시·산업 환경과 내부 역량을 함께 평가해 전략 선택에 영향을 주는 기회·위협·강점·약점을 도출한다.",
   "background": "사업 단위·기간 정의",
@@ -103,6 +103,16 @@
       "url": "https://prod.cipd.org/en/knowledge/factsheets/pestle-analysis-factsheet/",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "경영전탹!386",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!221",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -121,5 +131,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 16
+  "requestOrder": 16,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 경영전탹!386\n\n```text\n기업경영에 영향을 주는 기업환경들로 부터 나타나는 그 어떤 징후나 신호 같은 것들을 가능한 한 포착하여 이들 자료 나 정보를 이용하여 장래 기업 경영에 영향을 미칠 수 있는 요인들을 분석하는 것\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!221\n\n[경영전략 단계] [현전경실] [사외내 전비 사실]\n1) 현황분석: [사외내] 사업구조파악, 외부환경분석, 내부역량분석\n2) 전략방향수립: [전비] 전략적 과제도출, 비전 및 경영목표수립\n3) 경영전략수립: 사업별/기능별 전략수립\n4) 실행계획: 실행 및 피드백\n[절차] [외내전]\n1) 외부환경분석 : 거시환경분석 -> 산업구조분석 -> 경쟁환경분석 -> 산업진화분석 -> 시사점 도출\n2) 내부환경분석 : 사업성과 및 재무성과 분석 -> 경영 현황 진단 -> 내부 역량 분석 -> 시사점 도출\n3) 전략방향설정 : 내/외부 환경분석 -> 자료 분석 -> 정보분석 -> 시사점 도출 -> 전략방향설정\n[기법] [외내경]\n1) 외부환경분석 : [거산시53] 거시환경분석(PEST), 산업환경 분석, 시나리오기법, 5Forces 분석, 3C 분석, STEEP\n2) 내부환경분석 : [VB7] Value Chain,  BSC, 7S Model,가능역량자원분석, 재무제표분석, VRIO Framework\n3) 경쟁전략수립 : [S4] SWOT분석, 4C\n[전사전략 수립도구] [BGA] BCG Matrix, GE Matrix, 앤소프(Ansoff) Matrix(제품-시장 성장 Matrix)",
+  "importance": "상"
 }

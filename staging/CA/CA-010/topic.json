@@ -5,7 +5,7 @@
   "title": "캐시 메모리의 쓰기 정책",
   "english": "",
   "keyPhrase": "캐시와 메모리 쓰기 시점",
-  "definition": "캐시 쓰기 정책은 쓰기 적중 시 하위 메모리 계층을 곧바로 갱신할지, 수정 상태로 두었다가 나중에 반영할지 정하는 방식",
+  "definition": "CPU가 프로그램 수행 중 캐시 데이터를 갱신하는 경우 주기억장치 데이터와 내용을 일치시키는 방법",
   "studyExplanation": "쓰기 지연과 하위 계층 트래픽 사이의 균형을 선택한다. 하위 갱신에 초점을 맞추면, Write Through에서 확인할 점은 ‘쓰기 적중 시 하위 계층으로 전달’이고 Write Back에서 확인할 점은 ‘더티 라인을 퇴출하거나 명시적으로 클린할 때 반영’입니다.",
   "sourceDefinition": "캐시 데이터 변경 시 주기억장치에 즉시 반영하는 Write Through 방식과 캐시에 먼저 반영하고 이후 주기억장치에 기록하는 Write Back 방식.",
   "keywords": [
@@ -71,6 +71,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "CA-010",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "CA!159",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!624",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -94,5 +104,7 @@
   ],
   "verificationNotes": [
     "원문 정의 기반 학습용 초안."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · CA!159\n\n```text\nCPU가 프로그램 수행 중 캐시 데이터를 갱신하는 경우 주기억장치 데이터와 내용을 일치시키는 방법\n\n[정책] [쓰동백캐] Wirte Through는 동시, Write Back은 캐시\n[캐시 일관성 유지 기법]\n1) Write-Through: VI Protocol(유효(V: Valid) 상태, 무효(I: Invalid) 상태)\n2) Write-Back : MESI Protocol\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!624\n\n[정책] [쓰동백캐] Wirte Through는 동시, Write Back은 캐시\n\n[Write-Through] 캐시와 메인 메모리의 데이터가 항상 일치하도록 유지되도록 캐시에 데이터가 기록될 때, 즉시 메인 메모리에도 같은 데이터가 동시 반영되는 정책\n[동작] CPU 캐시기록 -> 메인 메모리 동시기록 -> 양쪽 쓰기 작업 완료\n[캐시 일관성 유지 기법] VI Protocol(유효(V: Valid) 상태, 무효(I: Invalid) 상태)\n\n[Write-Back] 변경 데이터의 캐시 블록은 Dirty로 표시하여 우선 캐시에만 기록하고, 메인 메모리에는 나중에 한 번에 반영하는 정책\n[동작] CPU 캐시기록 -> 캐시 블록 Dirty 상태 -> 메인 메모리 저장\n[캐시 일관성 유지 기법] MESI Protocol\n\n[Write-Around] 쓰기 연산 시 캐시는 건너뛰고 메모리에만 기록",
+  "importance": "하"
 }

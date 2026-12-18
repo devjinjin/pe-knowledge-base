@@ -5,7 +5,7 @@
   "title": "CSMA/CA",
   "english": "Carrier Sense Multiple Access with Collision Avoidance",
   "keyPhrase": "전송 전에 충돌 피하기",
-  "definition": "무선 LAN에서 송신 전 채널 감지와 랜덤 백오프로 충돌 가능성을 줄이고 ACK로 전달 여부를 확인하는 매체 접근 방식",
+  "definition": "무선 LAN의 반이중 방식(Half Duplex)의 에서, 사전에 가능한 충돌을 회피(Collision Avoidance)하는 무선전송 다원접속 방식",
   "studyExplanation": "채널이 다시 사용 중이면 백오프 계수를 멈췄다가 유휴 조건을 만족한 뒤 이어서 감소시킨다. 핵심 차이에 초점을 맞추면, CA에서 확인할 점은 ‘송신 전에 충돌 가능성 완화’이고 CD에서 확인할 점은 ‘송신 중 발생한 충돌을 감지’입니다.",
   "sourceDefinition": "무선 LAN에서 송신 전 채널 감지와 랜덤 백오프로 충돌 가능성을 줄이고 ACK로 전달 여부를 확인한다.",
   "background": "물리·가상 채널 확인",
@@ -68,13 +68,7 @@
   "limitations": [
     "숨은 단말, 간섭 및 ACK 손실은 여전히 발생할 수 있다."
   ],
-  "mnemonic": "감경전판",
-  "mnemonicDetail": [
-    "감지",
-    "경쟁",
-    "전송",
-    "판단"
-  ],
+  "mnemonic": "RC나브",
   "drawingSteps": [
     "감지 ? 경쟁",
     "경쟁 ? 전송",
@@ -87,6 +81,16 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "CSMA/CA",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!76",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!458",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 19
+  "requestOrder": 19,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!76\n\n```text\n무선 LAN의 반이중 방식(Half Duplex)의 에서, 사전에 가능한 충돌을 회피(Collision Avoidance)하는 무선전송 다원접속 방식\n\n[특징] 회피(Avoidance) 기법 사용, 무선환경\n[동작] 1) 채널 사용 여부 검사, 2) IFS 주기 동안 대기, 3) Backoff time 동안 대기, 4) 프레임 전송, 5) ACK 메시지 수신\n[구성] [RC나브] RTS(Request To Send), CTS(Clear To Send), NAV, Back-off, DIFS, SIFS\n[충돌회피] [ICA] IFS, Contention Window, ACK\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!458\n\n[특징] 회피(Avoidance) 기법 사용, 무선환경\n[동작] 1) 채널 사용 여부 검사, 2) IFS 주기 동안 대기, 3) Backoff time 동안 대기, 4) 프레임 전송, 5) ACK 메시지 수신\n[구성] [RC나브] RTS(Request To Send), CTS(Clear To Send), NAV, Back-off, DIFS, SIFS\n[충돌회피] [ICA] IFS, Contention Window, ACK",
+  "importance": "중"
 }

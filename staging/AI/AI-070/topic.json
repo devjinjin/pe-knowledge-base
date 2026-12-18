@@ -5,7 +5,7 @@
   "title": "VLM(Vision Language Model)",
   "english": "Vision-Language Model",
   "keyPhrase": "영상과 언어의 연결",
-  "definition": "이미지나 영상의 시각 표현을 텍스트 표현과 연결하여 시각·언어 과업을 수행하는 모델",
+  "definition": "이미지인 컴퓨터 비전과 자연어 처리 기능을 결합하여 함께 처리할 수 있도록 설계된 인공 지능 모델",
   "studyExplanation": "사진을 보여 주면서 ‘빨간 물체가 몇 개야?’라고 물을 수 있는 모델입니다. 사진 속 물체를 찾는 능력과 질문의 뜻을 이해하고 답하는 능력을 연결합니다.",
   "sourceDefinition": "이미지와 자연어를 함께 처리하여 장면을 설명하거나 시각적 질의응답을 수행하는 멀티모달 모델.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "Radford et al. — CLIP",
       "url": "https://arxiv.org/abs/2103.00020",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!67",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "핵심 개념을 원 논문 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!67\n\n[특징] 이미지 설명 생성, 이미지 질의 응답, 멀티모달 추론\n[기술] \n1) 모델요소: 언어 인코더, 비전 인코더, 멀티모달 융합, 출력 레이어\n2) 학습방법: 대조적 학습, 마스킹, 생성형 모델 학습, 사전 학습 모델"
 }

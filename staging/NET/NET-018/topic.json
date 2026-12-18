@@ -5,7 +5,7 @@
   "title": "CSMA/CD",
   "english": "Carrier Sense Multiple Access with Collision Detection",
   "keyPhrase": "충돌 감지 후 재전송",
-  "definition": "공유 반이중 이더넷에서 매체를 감지하고 전송 중 충돌을 발견하면 전송을 중단하고 임의 지연 후 재시도하는 매체 접근 방식",
+  "definition": "각각의 호스트가 링크를 사용하기 전에 링크의 사용 상태를 감지하여 전송 충돌을 최소화하기 위한 프로토콜",
   "studyExplanation": "두 반이중 단말이 거의 함께 보내면 충돌 후 서로 다른 백오프를 선택하여 재시도를 분산한다. 핵심 차이에 초점을 맞추면, 공유 반이중에서 확인할 점은 ‘충돌 검출 사용’이고 스위치 전이중에서 확인할 점은 ‘일반적으로 충돌 없음’입니다.",
   "sourceDefinition": "공유 반이중 이더넷에서 매체를 감지하고 전송 중 충돌을 발견하면 전송을 중단하고 임의 지연 후 재시도한다.",
   "background": "매체 유휴 여부 검사",
@@ -87,6 +87,16 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "CSMA/CD",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!74",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!457",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 18
+  "requestOrder": 18,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!74\n\n```text\n각각의 호스트가 링크를 사용하기 전에 링크의 사용 상태를 감지하여 전송 충돌을 최소화하기 위한 프로토콜\n\n[특징] 충돌감지(Detection), 유선 환경\n[동작원리] 1) 송신준비 2) 채널감시(채널 Free, 충돌발생(Jamming Signal, Back-off), 채널 Busy\n[CSMA 지속방식] : [1NP] 1-Persistent, Non-Persistent, P-Persistent\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!457\n\n[특징] 충돌감지(Detection), 유선 환경\n[동작원리] 1) 송신준비 2) 채널감시(채널 Free, 충돌발생(Jamming Signal, Back-off), 채널 Busy\n[CSMA 지속방식] : [1NP] 1-Persistent, Non-Persistent, P-Persistent",
+  "importance": "중"
 }

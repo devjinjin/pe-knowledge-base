@@ -5,7 +5,7 @@
   "title": "GovTech",
   "english": "GovTech",
   "keyPhrase": "디지털 기술로 공공서비스 개선",
-  "definition": "디지털 기술과 데이터를 활용하여 정부의 업무 과정과 시민 중심 공공서비스를 개선하는 접근",
+  "definition": "공공 서비스 개선과 사회 문제 해결을 위해 공공데이터와 민간의 ICT 기술을 활용하여 혁신적 제품과 서비스를 제공하는 기술적 접근 방식",
   "studyExplanation": "기관 간 자료 재사용으로 시민의 반복 제출을 줄이면서 정당한 접근 권한과 기록을 확인한다. 핵심 차이에 초점을 맞추면, 디지털화에서 확인할 점은 ‘기존 절차의 전자화’이고 GovTech에서 확인할 점은 ‘조직·데이터·서비스 방식 개선’입니다.",
   "sourceDefinition": "디지털 기술과 데이터를 활용해 정부의 업무 과정과 시민 중심 공공서비스를 개선하는 접근이다.",
   "background": "이용자와 공공 목적 정의",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "GovTech",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!155",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 39
+  "requestOrder": 39,
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!155\n\n[유형]\n1) 층위 높음: 플랫폼 활용형, 문제해결-기업성장형\n2) 층위 중간: 거버넌스 수립형\n3) 층위 낮음: 아이디어 공모형, 혁신 연구형\n[기술]\n1) 데이터 활용: 인공지능(AI), 빅데이터\n2) 인프라 기술: 블록체인, 클라우드 컴퓨팅\n3) 스마트 기반: 사물인터넷(IoT)\n4) 시민 접근성: 로보틱 프로세스 자동화(RPA), 모바일 플랫폼\n[활용기술]\n1) 적응형 보안: Threat Intelligence, IPS/IDS, 행동기반 분석(UEBA), SIEM, SOAR, Zero Trust, ZTNA\n2) 디지털 신원 생태계: 분산원장, DID, 블록체인 영지식 증명, 프라이버시 보호기술(PET), IAM, FIDO 2.0\n3) 행정 의사결정: LLM/sLLM, 머신러닝, NLP(NLU,NLG), 데이터 마이닝, 컴퓨터/ 머신 비전\n4) 디지털 플랫폼: 로우코드/노코드, CI/CD 자동화, 클라우드 네이티브, DevOps, MSA\n5) 데이터 관리: 데이터 거버넌스, DataOps, Data Lake, Rest API, 데이터 암호화"
 }

@@ -5,7 +5,7 @@
   "title": "위치 측위(Positioning)",
   "english": "Positioning",
   "keyPhrase": "신호나 센서로 위치 계산",
-  "definition": "신호의 시간·각도·강도 또는 이동 센서를 이용하여 객체의 위치와 오차를 추정하는 측정 기술",
+  "definition": "GPS를 사용하거나 무선 네트워크의 기지국 위치를 활용하여 서비스 요청 단말기의 정확한 위치를 파악하는 기술",
   "studyExplanation": "실내에서는 UWB 거리 측정과 관성 추정을 결합하고 가림 구간에서 위치 신뢰도를 낮춘다. 핵심 차이에 초점을 맞추면, 삼변측량에서 확인할 점은 ‘기준점까지 거리 사용’이고 삼각측량에서 확인할 점은 ‘방향·각도 사용’입니다.",
   "sourceDefinition": "신호의 시간·각도·강도 또는 이동 센서를 이용해 객체의 위치와 오차를 추정한다.",
   "background": "위성·UWB·Wi-Fi·관성",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "위치 측위(Positioning)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!451",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!171",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +106,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 55
+  "requestOrder": 55,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!451\n\n```text\nGPS를 사용하거나 무선 네트워크의 기지국 위치를 활용하여 서비스 요청 단말기의 정확한 위치를 파악하는 기술\n\n[분류] [네단하] 네트워크, 단말기, 하이브리드\n1) 네트워크 : [CATT] Cell ID, AOA, TOA, TDOA\n2) 단말기 : [AD] A-GPS, D-GPS\n3) 하이브리드 : [EO] E-OTD\n[위치측위 방법]\n1) 통신망 이용 : Cell ID\n2) 거리 기반 : ToA, TDoA, AoA\n3) 패턴 기반 : Fingerprint\n[센서 및 주파수 기반의 실내 위치 추적 기술]\n1) 센서 기반 : 자기장센서, 관성센서\n2) 주파수 기반 : RFID, 적외선, 초음파\n[Network 기반의 실내 위치 추척 기술]\n1) WLAN 기반 : WPS, RSSI\n2) WPAN 기반 : UWB, Zigbee, Bluetooth\n[실외 위치 추적 기술]\n1) GPS 기반 : DGPS, SBAS, GBAS   /   2) 이동통신\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!171\n\n[분류] [네단하] 네트워크, 단말기, 하이브리드\n1) 네트워크 : [셀삼] Cell ID, AOA, TOA, TDOA\n2) 단말기 : [AD] A-GPS, D-GPS\n3) 하이브리드 : [EO] E-OTD\n[위치측위 방법] [셀삼핑]\n1) 통신망 이용 : Cell ID\n2) 거리 기반 : ToA, TDoA, AoA\n3) 패턴 기반 : Fingerprint\n\n[센서 및 주파수 기반의 실내 위치 추적 기술]\n1) 센서 기반 : 자기장센서, 관성센서\n2) 주파수 기반 : RFID, 적외선, 초음파\n[Network 기반의 실내 위치 추척 기술]\n1) WLAN 기반 : WPS, RSSI\n2) WPAN 기반 : UWB, Zigbee, Bluetooth\n[실외 위치 추적 기술]\n1) GPS 기반 : DGPS, SBAS, GBAS   /   2) 이동통신",
+  "importance": "상"
 }

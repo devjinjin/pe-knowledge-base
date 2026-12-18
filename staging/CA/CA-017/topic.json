@@ -5,7 +5,7 @@
   "title": "워치독 타이머 (Watchdog Timer)",
   "english": "",
   "keyPhrase": "응답이 멈추면 재시작",
-  "definition": "시스템이 정해진 시간 안에 정상 신호를 보내지 않으면 재시작 등 복구 동작을 일으키는 타이머",
+  "definition": "프로세서의 동작을 감시하여, 외부잡음이나 비정상적인 동작으로 오작동에 빠졌을 경우, 시스템을 리셋하여 복구하기 위해 사용되는 디바이스",
   "studyExplanation": "장비가 켜져 있는 동안 프로그램이 주기적으로 ‘정상 작동 중’이라는 신호를 보낸다고 해 보세요. 신호가 일정 시간 오지 않으면 프로그램이 멈춘 것으로 보고 장비를 다시 시작할 수 있습니다.",
   "sourceDefinition": "프로세스의 동작을 감시하여 비정상 동작이 발견되면 시스템을 리셋하고 복구하기 위해 사용하는 장치.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "Linux kernel — Watchdog driver API",
       "url": "https://docs.kernel.org/watchdog/watchdog-api.html",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!631",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   "verificationNotes": [
     "원문 정의 기반 학습용 초안.",
     "정기적인 갱신이 멈추면 시간 초과로 시스템 복구가 시작되는 동작을 확인했다."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!631\n\n[역할] 시스템 복구, 안정성 보장, 사고 예방\n[구성] Kick, Timeout, Corrective Action, Enable, Reset, Clock, Fault Detection\n[동작] 1) 초기화 : Setup Value  /  2) 시작 : Timer Start  /  3) Kick : Watchdog Kick  /  4) 중단 : Task Runaway  /  \n         5) 만료 : Watchdog Timer Expire  /  6) 리셋 : Reset MCU\n[유형] [내외단다시] 내부, 외부, 단단계, 다단계 워치독, 시정조치로직"
 }

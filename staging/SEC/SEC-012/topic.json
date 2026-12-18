@@ -5,7 +5,7 @@
   "title": "포스트 양자 암호",
   "english": "Post-Quantum Cryptography",
   "keyPhrase": "양자 공격을 고려한 암호",
-  "definition": "양자 컴퓨터를 고려한 공격 모델에서도 안전하도록 설계된 고전적 암호 알고리즘",
+  "definition": "양자 컴퓨터의 보안 위협에 대응할 수 있는 암호 기술로, 양자 컴퓨터의 연산능력으로도 풀 수 없는 수학적 난제를 활용한 암호화 기술",
   "studyExplanation": "NIST 표준 가운데 ML-KEM은 키 캡슐화, ML-DSA와 SLH-DSA는 디지털 서명에 쓰인다. 핵심 차이에 초점을 맞추면, ML-KEM에서 확인할 점은 ‘공유 키 도출’이고 ML-DSA에서 확인할 점은 ‘메시지·데이터에 디지털 서명’입니다.",
   "sourceDefinition": "양자 컴퓨터를 고려한 공격 모델에서도 안전하도록 설계된 고전적 암호 알고리즘.",
   "background": "장기 비밀과 서명 식별",
@@ -68,13 +68,7 @@
   "limitations": [
     "레거시 호환성과 메시지 크기, 구현 검증을 함께 고려해 전환한다."
   ],
-  "mnemonic": "암표통이",
-  "mnemonicDetail": [
-    "암호 자산 조사",
-    "표준 선택",
-    "통합 시험",
-    "이행"
-  ],
+  "mnemonic": "다코격아해",
   "drawingSteps": [
     "암호 자산 조사 ? 표준 선택",
     "표준 선택 ? 통합 시험",
@@ -92,6 +86,16 @@
       "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!515",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!324",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -101,5 +105,7 @@
     "링크한 공식 자료와 문서 판본을 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!515\n\n```text\n[양자내성암호 정의] 양자 컴퓨터의 연산 능력으로도 풀 수 없도록 수학적 난제를 활용한 암호 기술\n[기술요소] [다코격아해]\n-다변수 기반(Multivariate-based): 다변함수 문제 어려움(HFE, ZHFE, UOV)\n-코드 기반(Code-based): 선형코드 디코딩 어려움(QC-MDPC, Wild McEliece)\n-격자 기반(Lattice-based): 격자위 계산 어려움(SS-NTRU, NTRU Prime)\n-아이소제니 기반(Isogeny-based): 타원곡선내 아이소제니 구하기(SIDH)\n-해시 기반(Hash-based): 해시함수 안정성(W-OTS, W-OTS+)\n[기존 암호 한계] [쇼공그대]\nShor알고리즘은 공개키에 영향, Grover알고리즘은 대칭키/해시에 영향\n[Shor 알고리즘]\n인수분해 문제에 양자 푸리에 변환을 사용하여 polynomial time을 단축 시킴\n[Grover 알고리즘]\n검색 속도를 향상 시키기 때문에 대칭키의 경우 키 길이 증가, 해시함수의 경우 출력 길이의 증가가 필요함\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!324\n\n[기존 암호 한계] [쇼공그대] Shor알고리즘은 공개키에 영향, Grover알고리즘은 대칭키/해시에 영향\n[암호화] [다코격아해부] 다변수기반 암호, 코드 기반 암호, 격자기반 암호, 아이소제니 기반암호, 해시기반 암호, 부호기반암호 \n[알고리즘]\n1) 다변수 기반: Rainbow, UOV\n2) 코드 기반: McEliece, BIKE\n3) 격자 기반: Kyber, Dilithium\n4) 아이소제니 기반: SIKE, CSIDH\n5) 해시 기반: SPHINCS+, LMS\n\n[Shor's Algorithm] 피터 쇼어가 제안한 다항 시간안에 소인수 분해를 할 수 있는 양자 알고리즘\n[구성] 양자 푸리에 변환(QFT), 모듈러 거듭제곱, 양자 중첩, 양자 간섭\n\n[Grover's Algorithm] 양자 검색 알고리즘으로, 주어진 데이터베이스에서 특정 항목을 빠르게 찾아내는 데 최적화된 알고리즘\n[구성] Hadamard 변환, 오라클 함수",
+  "importance": "상"
 }

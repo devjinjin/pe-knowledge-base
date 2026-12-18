@@ -4,7 +4,7 @@
   "title": "멀티모달",
   "english": "Multimodal AI",
   "keyPhrase": "여러 형태의 정보 결합",
-  "definition": "둘 이상의 데이터 양식을 결합하여 이해하거나 생성하는 AI",
+  "definition": "이미지, 텍스트, 음성, 비디오 등 다양한 모달리티(Modality)를 동시에 받아들이고 사고하는 AI 모델",
   "studyExplanation": "사진과 함께 ‘이 표지판은 무엇을 뜻해?’라고 질문하는 경우입니다. 모델이 글만 읽으면 어느 표지판인지 모르고, 사진만 보면 무엇을 묻는지 모르므로 두 종류의 정보를 함께 씁니다.",
   "background": "입력 모달을 각기 다른 방식으로 표현한 뒤 과업에 필요한 관계를 결합한다. 분리된 인코더는 가능한 구현의 한 예다.",
   "purpose": "상호보완적 정보 활용",
@@ -83,11 +83,21 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-016",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!222",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!13",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-016",
   "category": "AI · 기계학습 기본 개념",
-  "importance": "상",
+  "importance": "중",
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "verificationNotes": [
@@ -114,5 +124,6 @@
     "융합",
     "출력"
   ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!222\n\n```text\n이미지, 텍스트, 음성, 비디오 등 다양한 모달리티(Modality)를 동시에 받아들이고 사고하는 AI 모델\n\n[특징] 인간 삶에 융화, 유의미한 정보 산출, 다양한 감각기관과 상호작용\n[기술]\n1) 지식/언어지능: NLP, NLU, NLG, Word Embedding, Seq2Seq\n2) 음성/청각: STT(Speech-To-Text), Signal Processing\n3) 이미지/시각: Image Scaling, Filtering, Morphology\n4) 추론/기계학습: 회귀분석, 시계열분석, 클러스터링, 연관분석\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!13\n\n[특징] 인간 삶에 융화, 유의미한 정보 산출, 다양한 감각기관과 상호작용\n[기술]\n1) 지식/언어지능: NLP, NLU, NLG, Word Embedding, Seq2Seq\n2) 음성/청각: STT(Speech-To-Text), Signal Processing\n3) 이미지/시각: Image Scaling, Filtering, Morphology\n4) 추론/기계학습: 회귀분석, 시계열분석, 클러스터링, 연관분석\n[핵심기술]\n1) 데이터 통합(Data Integration): 데이터 정규화, 특성 추출, 데이터 전처리\n2) 특성 추출(Feature Extraction): 컨볼루션 신경망(CNN), 자연어 처리(NLP)\n3) 모델 융합(Model Fusion): 조인트 학습, 하이브리드 모델링, 앙상블 학습\n4) 멀티모달 표현 학습(Multimodal Representation Learning): 멀티모달 임베딩, 오토인코더, 트랜스포머\n5) 멀티모달 변환(Multimodal Translation): 이미지 캡션 생성, 텍스트에서 이미지 생성\n6) 크로스모달 검색(Cross-Modal Retrieval): 크로스모달 매칭, 쿼리 변환\n7) 주의 메커니즘(Attention Mechanism): 셀프 어텐션, 크로스 어텐션\n8) 멀티모달 감성 분석(Multimodal Sentiment Analysis): 텍스트 감성 분석, 음성 톤 분석, 얼굴 표정 분석\n9) 지식 그래프(Knowledge Graph): 엔티티 링크, 관계 추출, 그래프 신경망(GNN)\n10) 실시간 멀티모달 처리(Real-Time Multimodal Processing): 스트림 처리, 실시간 분석, 지연 최소화\n\n[대규모 멀티모달 모델(LMM: Large Multimodal Model)] 텍스트, 이미지, 오디오 등 다양한 형태의 데이터를 처리하고 생성하기 위해 훈련된 인공지능 모델\n[분류] 교차양식(Cross Modal), 단일모달에서 멀티모달(Unimodal to Mutimodal), 멀티모달에서 단일 모달(Multimodal to Unimodal), 멀티모달에서 멀티모달(Multimodal to Multimodal)"
 }

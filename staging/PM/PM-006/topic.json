@@ -5,7 +5,7 @@
   "title": "WBS (Work Breakdown Structure)",
   "english": "Work Breakdown Structure",
   "keyPhrase": "산출물을 작업 단위로 분해",
-  "definition": "프로젝트 범위를 산출물 중심으로 계층 분해하여 계획·배정·추적 가능한 작업 패키지를 정의하는 구조",
+  "definition": "요구사항에 맞는 인도물 산출을 위해 작업들을 인도물 중심의 관리가능한 단위로 분할한 작업분류체계",
   "studyExplanation": "홈페이지 구축이라면 결과물을 화면, 로그인, 운영 문서 등으로 나눈 뒤, 로그인 아래에 화면 구현과 인증 시험처럼 담당자를 지정할 수 있는 작업 묶음을 둡니다. 이렇게 하면 빠진 결과물과 작업 경계를 확인하기 쉽습니다.",
   "sourceDefinition": "프로젝트 범위를 산출물 중심 계층으로 분해하여 작업 패키지 단위의 관리 기반을 만든다.",
   "background": "승인 산출물 총합",
@@ -68,13 +68,7 @@
   "limitations": [
     "100% 규칙에 따라 하위 항목의 합이 상위 범위를 포괄하고 중복이 없도록 관리한다."
   ],
-  "mnemonic": "전제관패",
-  "mnemonicDetail": [
-    "전체 범위",
-    "제품",
-    "관리",
-    "패키지"
-  ],
+  "mnemonic": "의일문책일 100% / 방216장 / 워플디코컨램",
   "drawingSteps": [
     "전체 범위 → 제품 산출물 및 관리 산출물",
     "산출물마다 하위 산출물을 작업 패키지로 분해",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "WBS (Work Breakdown Structure)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!95",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!510",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 6
+  "requestOrder": 6,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!95\n\n```text\n[WBS정의] 프로젝트 전체 업무 범위를 작고 관리 가능한 최소 업무 단위로 분할한 계층도\n[특징] [의일문책일]\n의사소통, 일관성, 문서화, 책임, 일정수립근거\n[작성원칙] [방216장]\n-방법론이용원칙: WBS방법론이용, 단계, 작업\n-Two-Week 원칙: 작업을 2주단위로 세분화\n-One-Week 원칙: 1주 미만의 작업은 작업의 단위를 통합\n-Six-Month 원칙: 향후 6개월 이후 작업은 요약레벨에서 정의\n-장기계획원칙: 6개월 이후의 계획은 Phase 레벨에서 계획 \n[구성요소] [워플디코컨램]\nWork Package, Planning Package, WBS Dictionary, Code of Account\nControl Account(작업은 한계정에 묶여야함)\nRAM(Responsibility Assignment Matrix): 담당자 정의 및 역할 \n[100% Rule] \n-각레벨의 작업량, 예산의 합이 100%\n-계층내 모둔 수준에 적용(MECE)\n-자식 수준의 총합은 부모의 값(Top-Down),\n[WBS 활용]\n-범위기준선, 일정(활동순서), 원가(원가산정), 자원(인적자원배치)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!510\n\n[특징] 세분화, 진척관리, 선후관계 정의\n[장점]\n1) 프로젝트관리: 가시화, 정교화, 진척관리, 의사소통, 중복 방지, 업무 누수 방지, 자원 최적화\n2) 업무 프로세스 및 문화 개선: 커뮤니케이션, 위험관리 개선, 책임 명확화\n[작성원칙]\n1) Work Package: 관리 가능한 크기, 2 week 원칙, WP 비율 원칙\n2) Level: Level 원칙, 6 month 원칙, 100% 원칙\n3) 방법론: 방법론 이용 원칙\n4) 일정분석 기준: 작업 단위, 구체적 시작일, 명확한 기간, 장기 계획\n5) 책임 기준: 책임할당, 이해관계자 협의\n[작성절차] 상위 수준 구성 -> 하위 수준 구성 -> Work Package 정의 -> 검토 및 최적화\n[구성] [작계사분통R] \n작업 패키지, 계획 패키지, 작업분류체계 사전, 작업분류체계 코드,  통제 계정, RAM\n[고려사항]\n의사소통, 일관성, 문서화, 책임 명확화, 일정 수립 근거, 의견수렴, 방법론 기반, 고객 참여, 자동화 툴 사용",
+  "importance": "상"
 }

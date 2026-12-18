@@ -5,7 +5,7 @@
   "title": "DNSSEC",
   "english": "Domain Name System Security Extensions",
   "keyPhrase": "DNS 응답 출처와 무결성 검증",
-  "definition": "서명과 신뢰 체인으로 DNS 응답 데이터의 출처와 무결성을 검증하는 확장",
+  "definition": "DNS 데이터 위, 변조 차단을 위해 공개키 암호화 방식의 전자 서명 기술을 DNS 체계에 도입한 보안 기술",
   "studyExplanation": "주소를 찾아 주는 DNS의 응답이 올바른 출처에서 왔고 전달 중에 바뀌지 않았는지 확인하는 장치입니다. 응답의 진위를 확인하는 역할이며 응답 내용을 숨기는 암호화와는 역할이 다릅니다.",
   "sourceDefinition": "서명과 신뢰 체인으로 DNS 응답 데이터의 출처와 무결성을 검증하는 확장.",
   "background": "RRset과 서명",
@@ -68,13 +68,7 @@
   "limitations": [
     "DNSSEC 자체는 질의 내용의 기밀성을 제공하지 않는다."
   ],
-  "mnemonic": "서신검판",
-  "mnemonicDetail": [
-    "서명된 영역",
-    "신뢰 연결",
-    "검증",
-    "판정"
-  ],
+  "mnemonic": "RRSET RRSIG DNSKEY ZSK KSK DS NSEC CDS DNS Resolver",
   "drawingSteps": [
     "서명된 영역 ? 신뢰 연결",
     "신뢰 연결 ? 검증",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "DNSSEC",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!599",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!350",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +98,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!599\n\n```text\n[DNSSEC 정의] DNS 위, 변조 차단 위해 공개키 암호화 방식의 전자 서명을 DNS 체계에 도입한 보안 기술\n[구성요소] [RRSET RRSIG DNSKEY ZSK KSK SIG DS NSEC]\nRRSET : 동일 유형 자원 레코드 세트\nRRSIG : DNS 레코드 전자서명 저장\nDNSKEY : 도메인존 공개키 데이터 저장(RR), ZSK, KSK\nDS(Delegation Signer) : DNS보안 측면 위임체계\nNSEC / NSEC3(Next Secure) : DNS 부재 인증용\nCDS : DS레코드 수정 하위 구간\nDNS Resolver : RRset, RRSIG, DNSKEY 검증\n[작동방식]\n1) RRset 생성 : 동일한 유형 자원 세트 그룹\n2) 서명 : ZSK이용 RRset에 서명, KSK서명 RRSIG저장\n3) 검증 : RRset요청시 RRSIG 반환\n[고려사항/대응방안]\n유지보수 : 주기적 키 생성, 교체 / 키생성관리 룰 적용\nNW부하 : DNSSEC 처리 부하 / 부하테스트, 네트웍장비 증설\n업무영향 : 기존 업무 영향 / 사례분석 영향최소화\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!350\n\n[구성] DNSKEY, RRSIG, DS(Delegation Signer), NSEC / NSEC3(Next Secure)\n[메커니즘] 1) DNS 질의 2) IP정보응답 3) 무결성 검증 4) IP 정보 전달",
+  "importance": "중"
 }

@@ -5,7 +5,7 @@
   "title": "Isolation Level(격리레벨)",
   "english": "Isolation Level",
   "keyPhrase": "동시 작업 간 간섭 허용 범위",
-  "definition": "동시 실행 트랜잭션 간 변경의 가시성과 허용되는 읽기 이상 현상의 범위를 정하는 격리 수준",
+  "definition": "트랜잭션 실행 중 중간 연산 결과를 다른 트랜잭션이 접근 불가하도록 하는 격리성을 유지하기 위한 데이터를 허용하는 수준",
   "studyExplanation": "한 사람이 좌석을 예약하다 확정하지 않았을 때 다른 사람이 그 좌석을 이미 팔렸다고 볼 수 있는지는 격리 수준에 달려 있습니다. 더 엄격한 수준을 적용하면 중간 상태의 영향을 줄이지만 동시에 처리하는 작업이 기다릴 수 있습니다.",
   "sourceDefinition": "동시 트랜잭션 사이에 어떤 읽기·쓰기 이상 현상을 허용할지 정하는 수준.",
   "background": "T1과 T2",
@@ -92,6 +92,16 @@
       "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
       "type": "external-reference",
       "scope": "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "DB!8",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!247",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -101,5 +111,7 @@
     "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · DB!8\n\n```text\n트랜잭션 실행 중 중간 연산 결과를 다른 트랜잭션이 접근 불가하도록 하는 격리성을 유지하기 위한 데이터를 허용하는 수준\n\n[특징] ANSI/ISO SQL표준(SQL92, ISO/ICE 9075) / ACID 보장 / Locking 기반\n[문제] [더논팬] Dirty Read, Non-Repeatable Read, Phantom Read\n[등급] [언커리씨] [RU RC RR S]\nRead Uncommitted(중간 읽기 가능), \nRead Committed (종료전 읽기 불가), \nRepeatable Read(접근 데이터 갱신,삭제불가), \nSerializable (접근 데이터 갱신,삭제, 삽입 불가)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!247\n\n[특징] ANSI/ISO SQL표준(SQL92, ISO/ICE 9075) / ACID 보장 / Locking 기반\n[문제] [더논팬] Dirty Read, Non-Repeatable Read, Phantom Read\n[등급] [언커리씨] [RU RC RR S]\nRead Uncommitted(중간 읽기 가능), Read Committed (종료전 읽기 불가), \nRepeatable Read(접근 데이터 갱신,삭제불가), Serializable (접근 데이터 갱신,삭제, 삽입 불가)",
+  "importance": "중"
 }

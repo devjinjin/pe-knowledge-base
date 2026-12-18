@@ -5,7 +5,7 @@
   "title": "랭체인(LangChain)",
   "english": "LangChain",
   "keyPhrase": "언어 모델과 도구 연결",
-  "definition": "언어 모델, 프롬프트, 도구, 외부 데이터 연동을 구성 요소로 조합하여 LLM 애플리케이션과 에이전트를 만드는 프레임워크",
+  "definition": "언어모델을 활용한 서비스 개발 시 여러 언어모델과 통합을 간소화하도록 설계된 SDK(Software Development Kit)이자 다양한 언어모델을 기반으로 하는 애플리케이션 개발을 위한 프레임워크",
   "studyExplanation": "회사 규정 챗봇을 만들 때 문서 검색, 질문과 문서의 결합, 모델 답변 생성을 한 흐름으로 연결할 수 있습니다. 랭체인은 이런 부품을 붙여 쓰도록 돕는 도구입니다.",
   "sourceDefinition": "언어 모델과 외부 데이터 소스·도구를 연결하여 LLM 기반 서비스를 개발하기 위한 애플리케이션 프레임워크.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "LangChain overview",
       "url": "https://docs.langchain.com/oss/python/langchain/overview",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!52",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "핵심 개념을 논문 또는 공식 문서와 대조한 학습 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!52\n\n[구성]\n1) 메인 모듈: Model I/O, Data Connection (데이터 연결), Agent(에이전트)\n2) 추가 모듈: Chains, Memory(메모리), Callbacks"
 }

@@ -4,7 +4,7 @@
   "title": "피지컬 AI",
   "english": "Physical AI",
   "keyPhrase": "현실을 보고 움직이는 AI",
-  "definition": "센서로 물리 환경을 인식하고 목표에 따른 행동을 계획·제어하여 로봇이나 장치의 실제 동작으로 연결하는 인공지능",
+  "definition": "AI가 물리적 실체 안에 구현되어 센서와 액추에이터 등을 통해 현실 세계를 인식하고, 자율적으로 판단·행동함으로써 환경과 유기적으로 상호작용할 수 있는 시스템",
   "studyExplanation": "창고 로봇이 카메라로 통로를 보고, 사람이 지나가면 잠깐 멈춘 뒤 다시 출발하는 경우입니다. 화면 속 답변에서 끝나지 않고 관찰한 상황이 실제 기계의 움직임으로 이어집니다.",
   "background": "보완 학습: 물리적 실행에는 안전 제어와 검증 필요",
   "purpose": "물리 세계 작업 수행",
@@ -89,11 +89,16 @@
       "url": "https://www.nvidia.com/en-us/ai/cosmos/",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!9",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-012",
   "category": "AI · 기계학습 기본 개념",
-  "importance": "상",
+  "importance": "중",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -119,5 +124,6 @@
     "구동기",
     "환경"
   ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!9\n\n[특징] 대형언어모델 적용, 물리세계인식, 산업 현장 활용\n[유형] [휴자드GM] 휴머노이드형, 자율주행차형, 드론형, AGV, AMR\n[핵심구성] [지인작] 지각(Perception), 인지(Cognition), 작동(Actuation)\n[프로세스] [환센브액] ① 환경입력 (외부 자극 인식), ② 센서 (중앙처리), ③ 브레인 (출력 명령 전송), ④ 액추에이터(물리적 동작 실행), ⑤ 움직임 (최종 동작)\n[기술] [인제]\n1. 인식/추론 기술 [센인]\n1) 센서 및 인식: 컴퓨터 비전, 센서 퓨전, 시공간적 추론\n2) 인공지능 및 머신러닝: 월드 모델(World Model), 로봇 파운데이션 모델, 특화 AI 모델, LAM, LWM(Large World Model), sLLM, 온디바이스 AI, 강화학습, 진화 연산, Multi-modality(멀티모달 학습), 모델 경량화 기술, Synthetic Data(합성 데이터)\n2. 제어/운용 기술 [로에분운]\n1) 로보틱스: 모델 예측 제어(MPC), Whole Body Control, SLAM, Dexterity (정밀 조작)\n2) 에너지 자율성: 에너지 하베스팅, 저전력 AI 칩, 지능적 전원관리\n3) 분산처리: 클라우드 컴퓨팅, 엣지 컴퓨팅\n4) 운영 & 유지: RaaS(Robots as a Service), 자가유지보수(Upgrade-ability & Self-Maintenance)\n[9대 핵심요소]\nFoundational Models(기초 AI 모델), Multi-modality(멀티모달 학습), Dexterity(정밀 조작), New & Synthetic Data(신규/합성 데이터), Edge Computing(엣지 컴퓨팅), Small Language Models/SMLs (소형언어모델), Self-Charging(자율 충천), Robots as a Service/RaaS (서비스형 로봇), Upgrade-ability & Self-Maintenance(자가 유지보수)"
 }

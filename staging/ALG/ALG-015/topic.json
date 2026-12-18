@@ -5,7 +5,7 @@
   "title": "최소 신장트리",
   "english": "Minimum Spanning Tree",
   "keyPhrase": "가장 싼 비용으로 전체 연결",
-  "definition": "연결된 무방향 가중 그래프의 모든 정점을 사이클 없이 잇는 간선 집합 중 가중치 합이 최소인 트리",
+  "definition": "각 간선에 가중치가 있는 무방향그래프 G에서 모든 정점들을 연결하는 가중치의 합이 최소가 되는 신장 트리",
   "studyExplanation": "여러 마을을 도로로 모두 잇되 공사비 합계를 가장 작게 만들고 싶다고 해 보세요. 이미 서로 오갈 수 있는 경로에 도로를 더 보태면 연결에는 도움이 없으므로, 순환 없이 필요한 연결만 남깁니다.",
   "sourceDefinition": "연결된 무방향 가중 그래프의 모든 정점을 사이클 없이 잇는 간선 집합 중 가중치 합이 최소인 트리.",
   "background": "AB=1, BC=2, AC=3인 삼각형에서 크루스칼은 AB와 BC를 선택해 총비용 3을 얻는다. 간선 정렬 시간 O(E log E)가 일반적인 계산 비용을 지배한다. 비연결 입력에서는 최소 신장 숲을 만든다.",
@@ -74,14 +74,7 @@
   "limitations": [
     "동률이면 최소 신장트리가 여러 개일 수 있다. 출발점별 최단경로 트리와 목적이 다르다."
   ],
-  "mnemonic": "간성채제종",
-  "mnemonicDetail": [
-    "간선 정렬",
-    "성분 검사",
-    "채택",
-    "제외",
-    "종료"
-  ],
+  "mnemonic": "PK",
   "drawingSteps": [
     "간선 정렬 -> 성분 검사",
     "성분 검사 -> 채택 (다른 성분)",
@@ -100,6 +93,16 @@
       "title": "알고리즘 토픽 작성 요청",
       "locator": "최소 신장트리",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "알고리즘!58",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!437",
+      "type": "workbook"
     }
   ],
   "relatedSourceIds": [],
@@ -108,5 +111,7 @@
     "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 알고리즘!58\n\n```text\n[MST] 각 간선에 가중치가 있는 무방향그래프 G 에서 모든 정점들을 연결하는 가중치의 합이 최소가 되는 신장 트리\n[프림] 그래프 G에서 임의의 한 정점을 선택하여 시작하고 그 정점과 연결된 가장 적은 비용의 정점을 선택하는 알고리즘\n[크루스칼] 시작점을 정하지 않고, 최소 비용의 간선을 차례로 대입하면서 MST를 구성하는 알고리즘\n[솔린(Sollin)] 각 정점에 대해서, 정점에 연결된 가장 가중치 낮은 간선을 선택하여 단계별로 진행하여 만드는 알고리즘\n\n[특징] n-1 Edge, Non Cycle, Greedy 기반, 모든 정점 포함, 간선의 개수, 무방향/비순환 그래프, 가중치 최소화\n[유형] [PK] Prim, Kruskal  \n[오크] 오름차선 정렬은 크루스칼 \n[확림] 확장은 프림이다.\n1) 프림 알고리즘(Prim's algorithm) : O(n²) \n2) 크루스칼 알고리즘(Kruskal's algorithm) : 최선: O(mlogm), 최악: O(n2logn)\n3) 솔린(Sollin) 알고리즘 : 시간 복잡도(n: 간선의 개수) - O(nlogn)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!437\n\n[특징] n-1 Edge, Non Cycle, Greedy 기반, 모든 정점 포함, 간선의 개수, 무방향, 비순환 그래프, 가중치 최소화\n[최적화] Greedy, 최적 부분 구조\n[데이터] 가중치, 무방향성\n[알고리즘] [솔프크] 솔린, 프림, 크루스칼, 솔린\n[제약조건] 사이클 방지, 유일성 조건",
+  "importance": "상"
 }

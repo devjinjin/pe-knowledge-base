@@ -5,7 +5,7 @@
   "title": "클라우드 네이티브",
   "english": "Cloud Native",
   "keyPhrase": "클라우드에 맞춘 개발·운영",
-  "definition": "동적인 클라우드 환경에서 느슨하게 결합된 시스템을 자동 배포·관찰·복구할 수 있도록 설계하고 운영하는 접근",
+  "definition": "클라우드 환경에 최적화되도록 MSA, DevOps, CD, Container를 기반으로 설계/개발된 애플리케이션",
   "studyExplanation": "서비스별 배포를 분리하고 소규모 트래픽으로 변경을 검증한 뒤 지표에 따라 확대한다. 핵심 차이에 초점을 맞추면, 클라우드 호스팅에서 확인할 점은 ‘실행 위치 중심’이고 클라우드 네이티브에서 확인할 점은 ‘변경·운영 설계 포함’입니다.",
   "sourceDefinition": "동적인 클라우드 환경에서 느슨하게 결합된 시스템을 자동 배포·관찰·복구할 수 있도록 설계하고 운영하는 접근이다.",
   "background": "독립 배포와 상태 분리",
@@ -68,13 +68,7 @@
   "limitations": [
     "모든 서비스를 분할할 필요는 없으며 운영 복잡도와 변경 이점을 비교한다."
   ],
-  "mnemonic": "설실전운",
-  "mnemonicDetail": [
-    "설계",
-    "실행",
-    "전달",
-    "운영"
-  ],
+  "mnemonic": "마컨시데 조아인통 온인옵네 인프런컨애 / 코종설빌 백무포동 페환로관 / 정서조기",
   "drawingSteps": [
     "설계 ? 실행",
     "설계 ? 전달",
@@ -93,6 +87,16 @@
       "url": "https://github.com/cncf/toc/blob/main/DEFINITION.md",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!302",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!127",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 11
+  "requestOrder": 11,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!302\n\n```text\n[클라우드네이티브 정의] 클라우드 환경에서 지속적 배포, 확장가능한 개발, 테스트환경 제공하는 개발기법\n[특징]\n-운영측면: 상호운용성, 이식성, 확장성\n-개발측면: 협업, 도메인 드리븐 설계, 최소모듈화(최소기능, 조합)\n[구성요소] [조아인통 마컨시데]\n-조직: 데브옵스, 애자일\n-아키텍쳐: MSA, 모듈화, 12Factor\n-인프라: 컨테이너, 쿠버네티스, 도커, 멀티테넌시\n-통합/배포: CI/CD, 앤서블\n[클라우드 네이티브 성숙도 모델] [온인옵네]\n-CNMM 0(On-Premise): 별도의 데이터 센터 저장\n-CNMM 1(Cloud-Enabled): 클라우드 서비스 지원\n-CNMM 2(Cloud-Optimized): 클라우드 최적화, 네이티브 아님\n-CNMM 3(Cloud-Native): 클라우드 네이티브 기능 이용 최적화\n[클라우드 네이티브 참조 아키텍처] [인프런컨애]\n-애플리케이션: 애플리케이션 구현, 컨테이너배포(통합/관리), 런타임(네트워크/저장소)\n-환경구성: 프로비저닝, 인프라(Bare Metal, Cloud)\n[클라우드네이티브 개발방법론] [코종설빌 백무포동 페환로관]\n코드베이스, 종속성, 설정, 빌드, 백앤드, 무상태 프로세스, 포트바인딩, 동시성, 폐기, 개발/운영환경, 로그, 관리프로세스\n[15Factor] API, 관측, 인증과권한\n[클라우드 네이티브 도입을 위한 적합성 검토 항목] [정서조기]\n정책/업무 : 정책 업무 변화 대한 민첩한 대응, 디지털혁신 지능화지원\n서비스 : 서비스 개선 요구사항 적시 대응, 접속지연 서비스 장애 문제 신속 해결, 소규모 서비스 분리, 다양한 플랫폼 환경 이식성 보장\n조직 : 개발운영 협업 조직체계 구현, 전문인력 역량강화\n프로세스 : 코딩 빌드 테스트 배포 파이프라인 자동화\n기술 : 기술 반영 용이성 확보\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!127\n\n[필요성] 상호운용성 확보, 이식성 확보, 분산처리, 빠른 배포/운영, 자동화 프로세스, 대응력 강화, 확장성 증대, 자동 복원성 확보\n[특징]\n1) 운영측면 : 상호운용성, 이식성, 확장성 \n2) 개발측면 : 협업, 도메인 드리븐 설계, 최소 모듈화\n[구성] [MCDC] MSA, Container, DevOps, Continuous Delivery\n1) 조직 : [데애] DevOps, Agile\n2) 아키텍처 : [엠A12] MSA, API, 12-Factor App\n3) 인프라 : [컴쿠멀] 컨테이너, 쿠버네티스, Multitenancy\n4) 통합/배포 : CI/CD\n\n[성숙도 모델(클라우드 네이티브 구축·운영 가이드)] [기시활도최혁]\n0 - 기존 애플리케이션(Initial), 1 - 클라우드 시작 단계(Entry), 2 - 클라우드 활용 단계(Operate), \n3 - 클라우드 네이티브 도입 단계(Scale), 4 - 클라우드 네이티브 최적화 단계(Optimize), 5 - 클라우드 네이티브 혁신 단계(Innovate)\n\n[CNCF 클라우드 네이티브 성숙도 모델 3.0]\n1) 구성: [사프정기비] 사람(People), 프로세스(Process),정책 (Policy), 기술(Technology), 비즈니스 성과(Business Value)\n2) 성숙도 수준: [구운확개적] 구축(Build), 운영(Operate), 확장(Scale), 개선(Improve), 적응(Adapt)\n\n[아키텍처] [내외]\n1) 내부 아키텍처: [이비] 이벤트 스토밍, 비즈니스 기능 분해\n2) 외부 아키텍처: [게메런지텔씨] 외부 게이트웨이, 서비스 메시, 런타임 관리, 지원 서비스, 텔레메트리, CI/CD 자동화\n\n[참조아키텍처] [어백실개운인]\n1) 어플리케이션 실행영역: 클라우드 네이티브 어플리케이션, 컨테이너, 컨테이너 런타임\n2) 백앤드 서비스영역: DB, Cache, MoM, 외부 서비스, 내부 서비스\n3) 실행환경: API Gateway, 컨테이너 오케스트레이션, 서비스메시\n4) 개발환경: CI/CD\n5) 운영 지원서비스 영역: 인프라 모니터링, 애플리케이션 로그 모니터링\n6) 클라우드 인프라 영역: IaaS, PaaS\n\n[참조아키텍처]\n1) 애플리케이션 개발 및 실행 : Application Definition / Development, Orchestration & Management, Runtime\n2) 환경구성 : Provisioning, Infrastructure(Bare Metal / Cloud)\n\n[Cloud Native Landscape 참조 아키텍처]\n1) Application Definition and Development : Database, Streaming & Messaging, Application Definition & Image Build, Continuous Integration & Delivery\n2) Orchestration & Management : Scheduling & Orchestration, Coordination & Service Discovery, Service Proxy, API Gateway, Service Mesh, \n3) Runtime : Cloud Native Storage, Container Runtime, Cloud Native Network, \n4) Provisioning : Automation & Configuration, Container Registry, \n5) Observability and Analysis : Monitoring, Logging, Tracing\n[Cloud Well-Architectured Framework]\n1) 운영 우수성: DevOps, CI/CD\n2) 보안: IAM, IDS/IPS/FW\n3) 안정성: Load Balancing, Backup\n4) 성능 효율성: Caching, CDN\n5) 비용 최적화: Serverless, Reserved Instances\n6) 지속 가능성: 에너지 효율성 , 탄소 배출량 감소\n[개발 방법론 12 Factors] [코종설백 빌무포동 폐개로관]\n1) 코드 베이스(One Codebase, One Application) / 2) 종속성(Dependency Management)  / 3) 설정(Configuration, Credentials)\n4) Back-end 서비스(Backing Services)  / 5) 빌드, 릴리즈, 실행(Design, Build, Release, Run)\n6) 무상태 프로세스(Stateless Processes)  /  7) 포트 바인딩(Port Binding)  /  8) 동시성(Concurrency)  /  9) 폐기 가능(Disposability)\n10) 개발, 프로덕션 환경 일치(Environment Parity)  /  11) 로그(Logs)  /  12) 관리 프로세스(Administrative Processes)\n\n[클라우드 네이티브 적합성 검토 항목] [정서조프기]\n1) 정책/업무: 정책 및 업무 변화에 대한 민첩한 대응, 디지털 혁신 및 지능화 지원\n2) 서비스: 서비스 개선 요구사항 적시 대응, 접속지연, 서비스 장애문제 신속한 해결, 소규모 서비스 분리 및 독립적 운영, 다양한 플랫폼 환경에서의 이식성 보장\n3) 조직: 개발·운영 협업 조직체계구현, 전문인력 역량 강화\n4) 프로세스: 코딩-빌드-테스트-배포파이프라인 자동화\n5) 기술: 기술 반영 용이성 확보\n\n[클라우드 네이티브 보안의 4C] [코클러컨] 코드, 클라우드, 클러스터, 컨테이너",
+  "importance": "상"
 }

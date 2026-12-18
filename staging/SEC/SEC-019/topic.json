@@ -5,7 +5,7 @@
   "title": "BPF(Berkeley Packet Filter) Door",
   "english": "BPFDoor Defensive Analysis",
   "keyPhrase": "은밀한 백도어 위협",
-  "definition": "리눅스 패킷 필터 기능을 악용한 백도어 계열의 보안 위협",
+  "definition": "BPF를 활용해 네트워크 패킷을 감시하며 외부 명령을 은밀히 수신하고 실행하는 리눅스 기반 보안시스템 우회 공격기법",
   "studyExplanation": "서버에 낯선 패킷 필터가 보이면 프로세스 소유자, 등록 경로, 정상 관측 도구 목록과 기간별 이력을 비교한다. 핵심 차이에 초점을 맞추면, BPF에서 확인할 점은 ‘합법적 패킷 필터·관측 기반’이고 BPFDoor에서 확인할 점은 ‘이를 악용하는 위협 이름’입니다.",
   "sourceDefinition": "패킷 필터 기능을 악용한 리눅스 백도어 계열 위협으로, 일반적인 리스닝 포트 관측만으로 놓칠 수 있다.",
   "background": "승인 프로세스·필터 목록",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "BPF(Berkeley Packet Filter) Door",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!330",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!330\n\n[특징] 스텔스 백도어, 메모리 상주, 보안시스템 우회\n[위협요소] [회우은악A] 탐지 회피 능력, 방화벽 우회, 은닉성·지속성, 다양한 악성 기능, APT 연계 가능성\n[공격절차]\n1) 준비단계: 초기 침투 및 백도어설치, BPF 필터를 이용한 은밀한 대기\n2) 수행단계: 매직 패킷 + 비밀번호 인증 및 명령 전송, 리버스 쉘 또는 직접 쉘 연결 활성화\n[동작원리] [침패특셀]\n1) 침투: 취약서버에 BPFDoor, 정상 프로세스 위장\n2) 패킷 필터링 감시: BPF 감시, 리스닝 소켓 미사용\n3) 특정 패킷 인식: 비밀 트리거 패킷, 명령대기 상태\n4) 셀 접근제공: 리버스 셀, 시스템 내부 명령\n[대응방안]\n1) 기술적 대응: 침해 탐지·차단 강화, 침해지표 기반 탐지 및 차단, 로그·패킷 모니터링, 보안 패치·시스템 강화, 위협 인텔리전스 활용\n2) 관리적 대응: 접근통제 및 최소권한 원칙 적용, 보안 정책·절차 수립, 보안 교육·인식 제고, 위기 대응 체계 강화, 정기 점검·모의훈련"
 }

@@ -5,7 +5,7 @@
   "title": "O-RAN",
   "english": "Open Radio Access Network",
   "keyPhrase": "개방형 무선접속망",
-  "definition": "O-RAN Alliance의 개방형 RAN 구조는 표준 인터페이스와 RIC를 활용하여 분리된 기능의 상호운용과 제어를 지원하는 무선 접속망 구조",
+  "definition": "[RAN] 휴대폰이나 노트북과 같은 엔드 포인트에서 트래픽을 송수신하는 기지국을 연결하고, 통신사의 코어 네트워크로의 연결 기능을 제공\n[오픈랜(Open RAN)] 다양한 장비 업체간의 호환성 및 네트워크 설계의 유연성을 위해 무선 기지국 연결에 필요하는 인터페이스와 기지국 운영체제(OS)를 개방형 표준화하는 기술",
   "studyExplanation": "SMO의 Non-RT RIC가 A1 정책을 Near-RT RIC에 전달하고, Near-RT RIC가 E2를 통해 RAN 노드를 제어한다. 핵심 차이에 초점을 맞추면, Open Fronthaul에서 확인할 점은 ‘O-RU와 O-DU 연결’이고 E2에서 확인할 점은 ‘Near-RT RIC와 E2 노드 연결’입니다.",
   "sourceDefinition": "O-RAN Alliance의 개방형 RAN 구조는 표준 인터페이스와 RIC를 활용해 분리된 기능의 상호운용과 제어를 지원한다.",
   "background": "무선·저계층 처리",
@@ -68,13 +68,7 @@
   "limitations": [
     "개방 인터페이스 명세 외에 멀티벤더 조합 시험, 버전 호환, 보안과 지연을 검증한다."
   ],
-  "mnemonic": "OORS",
-  "mnemonicDetail": [
-    "O-RU",
-    "O-DU·O-CU",
-    "RIC",
-    "SMO"
-  ],
+  "mnemonic": "RIC / 알디씨 / 프미백 / RRC, SDAP, PDCP / RLC, MAC, High PHY / Low PHY, 빔포밍",
   "drawingSteps": [
     "O-RU → O-DU는 Open Fronthaul",
     "O-DU → O-CU는 F1",
@@ -93,6 +87,16 @@
       "url": "https://www.o-ran.org/specifications",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!477",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!464",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 25
+  "requestOrder": 25,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!477\n\n```text\n[O-RAN정의] RAN구간을 가상화하여 H/W와 S/W를 분리한 개방형 아키텍처\n[개념도]\nRIC(RAN Intelligent Controller) : RIC near RT, RIC none RT\nDevice-RU-DU-CU-5G [알디씨] \nFronthaul-Midhaul-Backhaul [프미백]\n-SW/HW분리, API제공\n[기술요소]\nCU : RRC(Radio Resource Control), SDAP(Service Data Adaption Protocol), PDCP(Packet Data Convergence Protocol)\nDU : RLC(Radio Link Control), MAC(Media Access Control), High PHY\nRU : Low PHY, 빔포밍\n+처리구간\n-프론트홀(Fronthaul): 무선신호>디지털 데이터이터 변환\n-미드홀(Midhaul): 다수의 소형셀과 매크로셀간의 연결\n-백홀(Backhaul): 핵심망(Core Network) 연결\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!464\n\n[특징] 호환성 문제 해결, 가격상승 억제, 네트워크 가상화\n[구성]\n1) Radio side : near-RT RIC, non-RT RIC, O-CU, O-CU-CP, O-CU-UP, O-DU, O-RU\n2) Management side : NMS, O1, O1*, xAPP, VIM\n[Open RAN의 아키텍처] [릭CDR]\n1) RIC(RAN Intelligent Controller): Non-Real Time RIC, Near-Real Time RIC\n2) O-CU (O-RAN Centralized Unit): RRC (Radio Resource Control), SDAP (Service Data Adaption Protocol), \n                                        PDCP (Packet Data Convergence Protocol)\n3) O-DU (O-RAN Distributed Unit): RLC (Radio Link Control), MAC (Media Access Control), High PHY\n4) O-RU (O-RAN Radio Unit): Digital Front End (DFE), RF Front End (RF FE), Low PHY, Beamforming",
+  "importance": "상"
 }

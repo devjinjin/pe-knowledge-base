@@ -5,7 +5,7 @@
   "title": "MCP 보안 취약점 및 대응 방안",
   "english": "MCP Security Controls",
   "keyPhrase": "도구 연결의 권한과 신뢰",
-  "definition": "AI와 외부 도구·데이터가 연결될 때 발생하는 권한·신뢰·정보 유출 위험과 이를 줄이기 위한 보호 조치",
+  "definition": "대규모 언어 모델(LLM)이 다양한 데이터 소스 및 도구와 안전하고 일관되게 상호작용할 수 있도록 지원하는 개방형 프로토콜",
   "studyExplanation": "AI 앱에 사내 문서 검색을 연결하더라도 그 기능이 모든 문서를 읽을 필요는 없습니다. 검색 범위를 권한에 맞게 제한하고, 도구가 내보낸 설명이나 문서 속 글과 실제 실행 권한을 구분합니다.",
   "sourceDefinition": "MCP를 통해 LLM과 외부 도구·서버가 연동되는 과정에서 발생하는 보안 위협을 식별하고 대응하는 체계.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "MCP — Security Best Practices (2025-11-25)",
       "url": "https://modelcontextprotocol.io/specification/2025-11-25/basic/security_best_practices",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!88",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "핵심 개념을 공개 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!88\n\n[보안위협]\n1) MCP Tool 측면: Tool Poisoning(툴 중독공격), Hidden Risks(숨겨진 명령어), Rug Pulls(가짜 업데이트)\n2) MCP 연동 구조 측면: Cross-Server Attacks(신뢰된 도구 하이재킹), 취약한 보호체계, 엔드포인트 보안\n3) MCP Server 측면: 프롬프트 인젝션, 민감 데이터 유출\n4) MCP Client 측면: 인증 미흡, 무분별한 설치\n5) Agent Interoperability Protocols 관련 취약점: 문맥 조작(Context Injection), 권한 위임 오용(Delegation Abuse), 모델 오작동 유도(Model Misbehavior via Exploitable Context), 감사 및 추적 불가(Non-auditable Context Flow), \nTool Poisoning Attack(TPA)\n6) 구조/운영 측면: 취약/부재한 인증/인가, 토큰오디언스, 불일치/패스스루, 세션 하이재킹 및 이벤트 주입, 프롬프트/Tool 설명 주입, 과권한 Tool, 커넥터 및 교차 피벗 공격\n[대응방안]\n1) MCP Tool 측면: Tool Pinning(도구 고정), Clear Warnings(명확한 경고 표시), 권한 제한\n2) MCP 연동 구조 측면: 신뢰되지 않은 서버 사용 금지, 보안 계층 적용, Wait for Maturity\n3) MCP Server 측면: 서버 간 격리, 실행 전 투명성 보장, 권한 최소화\n4) MCP Client 측면: 도구 업데이트 모니터링, 로그 기록 및 감사, 사용자 교육\n5) 인증/인가: 토큰 바인딩, 세션 바인딩, 로컬 소켓 활용\n6) 실행: 사용자 확인, 최소권한 승인, 시스템 로컬 실행\n7) 공급망 및 데이터 측면: 디렉토리 관리, 데이터 암호화\n8) 비용 및 인젝션 측면: 트래픽 모니터링, 외부자료 적용 정책 수립"
 }

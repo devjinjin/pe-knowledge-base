@@ -5,7 +5,7 @@
   "title": "서버리스 아키텍처",
   "english": "Serverless Architecture",
   "keyPhrase": "서버 관리 없이 코드 실행",
-  "definition": "이벤트나 요청을 기반으로 코드를 실행하고 실행 인프라의 프로비저닝과 확장을 제공자에게 위임하는 아키텍처",
+  "definition": "IT인프라를 데이터 센터 및 클라우드에 준비 없이, 필요한 기능을 함수 형태로 구현하고, 자동 스케일링 방식으로 자원 수요를 지원하며 서버리스 코드를 실행시키는 기술",
   "studyExplanation": "사진이 올라올 때만 크기를 줄이는 코드를 실행할 수 있습니다. 앱 개발자는 언제 실행할지와 무엇을 할지 정하고, 서버를 준비하고 관리하는 일은 클라우드 서비스에 맡깁니다.",
   "sourceDefinition": "관리형 실행·데이터 서비스를 조합하고 이벤트에 따라 실행 자원과 비용을 조절하는 구조다.",
   "background": "요청·파일·메시지 유입",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "서버리스 아키텍처",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!125",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 9
+  "requestOrder": 9,
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!125\n\n[특징] 서버관리 불필요, 유연한 규모조정, 자동화된 고가용성\n[장점] 서버 관리 감소, 운영비용 절감, 확장성, 향상된 보안, 패키징 및 배포 과정 용이, 모니터링 용이성\n[단점] 시작 시간 대기, 실행 시간제한, 비용 예측 어려움, 테스트 및 디버깅의 복잡성\n[동작원리] [프플] 서버리스 프레임워크(Serverless Framework), 서버리스 플랫폼(Serverless Platform)\n[기술] [A개서자]\n1) API 단위 응용 : [단미로라] 단위응용조합, 미터링 및 로깅, 로드 밸런싱, 라우팅\n2) 개발/운용 환경 : [포환 아바파] Admin/User Portal, 개발 환경, \n                       MSA(Micro Service Architecture), BaaS(Back as a Service), FaaS(Function as a Service)\n3) 서비스 바인딩 : [연추] 서비스 연결 및 연동, API 추상화\n4) 자원 자동 관리 : [할오실프] 자원 할당 및 관리, Auto-Scaling, 실시간 모니터링, 자원 프로비저닝\n[아키텍처 기술]\n1) Client: SPA, Web App\n2) Server: API Gateway, RESTful API\n3) FaaS: Container, AWS Lambda, GCP Functions, Azure Functions\n4) BaaS: OAuth, JWT, Push"
 }

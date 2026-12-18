@@ -5,7 +5,7 @@
   "title": "트랜스포머(Transformer)",
   "english": "Transformer",
   "keyPhrase": "어텐션 중심 모델",
-  "definition": "어텐션으로 토큰 간 관계를 계산하고 위치 정보를 반영하여 시퀀스 표현을 학습하는 신경망 구조",
+  "definition": "인코더-디코더 모델로 셀프 어텐션(Self-Attention) 구조만으로 구현한 문장 속 단어와 같은 순차 데이터 내의 관계를 추적해 맥락과 의미를 학습하는 신경망 구조",
   "studyExplanation": "‘영희가 우산을 가져왔다. 비가 올 것 같았기 때문이다’에서 앞 문장의 우산과 뒤 문장의 비가 서로 관련됩니다. 트랜스포머는 각 단어나 단어 조각이 문장 속 다른 부분을 얼마나 참고할지 계산해 이런 관계를 처리합니다.",
   "sourceDefinition": "어텐션 메커니즘을 활용하여 입력 요소 간 관계를 학습하고 병렬 처리를 지원하는 신경망 아키텍처.",
   "keywords": [
@@ -71,6 +71,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-044",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!709",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!41",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -84,13 +94,7 @@
   "limitations": [
     "표준 어텐션의 긴 입력 처리 비용"
   ],
-  "mnemonic": "입어변출",
-  "mnemonicDetail": [
-    "입력: 토큰 임베딩과 위치",
-    "어텐션: Q·K·V로 문맥 결합",
-    "변환: 잔차·정규화와 위치별 FFN",
-    "출력: 다음 블록 또는 과업 헤드"
-  ],
+  "mnemonic": "입인디출 포 인피 마인디피 리소",
   "drawingSteps": [
     "입력 토큰 -> 자기 어텐션; 자기 어텐션 -> 잔차·정규화; 잔차·정규화 -> 위치별 FFN; 위치별 FFN -> 잔차·정규화; 잔차·정규화 -> 과업 출력",
     "원래 논문의 후정규화 블록을 단순화한 예다. 각 하위 층은 잔차 연결을 가지며 디코더는 미래 토큰을 가리는 마스크를 적용한다."
@@ -98,5 +102,7 @@
   "verificationNotes": [
     "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
   ],
-  "diagramType": "process"
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!709\n\n```text\n[트랜스포머 정의] RNN 탈피, seq2seq의 인코더-디코더 모델과 셀프어텐션 구조로 구현한 자연어 처리 모델\n[트랜스포머 모델 구성요소] [입인디출 포 인피 마인디피 리소]\n임베딩 처음 시작\n■입력 [포]\n1)포지셔널 인코딩 (Positional Encoding):입력단어의 위치 값 추가 / 사인, 코사인 함수 이용(단어 위치 문제해결)\n■인코더 [인피]\n1)인코더 셀프어텐션 (Encoder Self-Attention):멀티 헤드 셀프 어텐션 : 입력 토큰 병렬처리 / Query=Key=Value / 6개의 인코더가 이전 인코더의 어텐션 참조\n2)피드 포워드 신경망 (Feed Forward NN):Position-Wise 완전 연결망 / 잔차(Residual) 연결이용 및 정규화 수행\n■디코더 [마인디피]\n1)마스크드 셀프어텐션 (Masked Self-Attention):멀티 헤드 셀프어텐션 : 셀프어텐션 특징동일, 현재 이후 단어 마스킹 처리\n2)인코더-디코더 어텐션:인코더 어텐션과 디코더 어텐션 결합 사용\n3)피드 포워드 신경망:인코더 구조와 동일\n■출력 [리소]\n1)Linear Layer (Fully Connected Layer):디코더 출력을 벡터화하여 신경망 연결\n2)Softmax:출력단어 예측 / 전체합 1\n[BERT, GPT]\n- BERT(인코더) →□←와 GPT(디코더) -→□모델\n* NLU의 한계 극복\n  -각 단어들의 query와 key vector 연산을 통해 관계를 유추하기에 단어의 거리는 무관\n  -행렬로 병렬연산하므로 속도 빠름\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!41\n\n[구성] [포멀피 마인피 리소]\n1) 입력 : 포지셔널 인코딩(Positional Encoding)\n2) 인코더 : 멀티-헤드 셀프 어텐션/인코더 셀프 어텐션(Encoder Self-Attention), 피드 포워드 신경망(Feed Forward NN)\n3) 디코더 : 마스크드 멀티-헤드 셀프 어텐션(Masked Multi-Head Self-Attention), 인코더-디코더 어텐션, 피드 포워드 신경망\n4) 출력 : Linear Layer(Fully Connected Layer), Softmax\n\n[차등 트랜스포머] 두 개의 어텐션 맵을 활용하여 불필요한 정보 제거하고, 중요정보에 집중하는 차등 어텐션 메커니즘\n[구성]\n1) Attention 단계: 이중 어텐션 맵, 선형 변환, 차등 Attention 계산, 다중 헤드\n2) 출력 단계: 그룹 정규화(Group Normalization), Concat과 최종 선형 변환\n\n[T5(Text-to-text Transfer Transformer)] 구글에서 제안된 모델로, 다양한 실험과 NLP Transfer Learning 을 위해 데이터셋인 C4(Colossal clean crawled corpus)를 제공 및 높은 성능을 보장하는 Transformer 기반 언어모델\n[구성] \n1) Model : Text to Text, Fine Tuning\n2) Learning : NLP Transfer learning, NLP Downstream Task, Modified MLM",
+  "importance": "상"
 }

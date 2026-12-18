@@ -5,7 +5,7 @@
   "title": "DoS",
   "english": "Denial of Service",
   "keyPhrase": "서비스 이용 방해",
-  "definition": "서비스 자원이나 기능을 고갈·방해해 정상 요청의 이용을 어렵게 만드는 위협",
+  "definition": "[DoS] 정상적인 서비스를 하는 자원을 무리하게 요청해서 원활한 서비스가 제공될 수 없도록 하는 공격\n[DDoS] 다수의 시스템에 분산/설치된 Agent(악성 프로그램)를 통해 동시에 서비스 거부 공격을 하는 방법",
   "studyExplanation": "요청량이나 동시성이 평소 범위를 넘고 백엔드의 큐와 오류율이 함께 증가하는지 확인한 후 한도와 우회 경로를 적용한다. 핵심 차이에 초점을 맞추면, DoS에서 확인할 점은 ‘서비스 가용성 저하가 목표’이고 DDoS에서 확인할 점은 ‘여러 발신 지점에서 분산된 요청’입니다.",
   "sourceDefinition": "서비스 자원이나 기능을 고갈·방해해 정상 요청의 이용을 어렵게 만드는 위협.",
   "background": "트래픽·자원량",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "DoS",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!334",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!334\n\n[DoS 유형] TCP SYN Flooding, Smurfing, Trino\n\n[DDoS 유형] [대세웹] 대역폭, 세션공격(자원소진), 웹서비스 공격\n대 : [UI] UDP Flooding, ICMP Flooding, DRDos 공격\n세 : [ST] Syn Flooding, SYN/ACK Flooding, TCP Connection Flooding, DNS Query Flooding\n웹 : [CH] CC Attack, HTTP Flooding, GET Flooding, Slowloris, RUDY, Slow read Attack\n\n[DDoS 대응] [UIP사] URL차단, IP차단, Port/Protocol 차단, 사이버대피소\nU : [DL] DNS 싱크홀, L7스위치 차단\nI :  [BC] Blackholing, CAR\nP :  [LA] L7스위치, ACL 처리\n[대응방안] [예탐대복]\n1) 예방: 타임아웃 설정, 커넥션 개수 제한, CDN 및 애플리케이션 프록시 사용, 백업\n2) 탐지: 사이버 대피소, DNS 싱크홀, 이상 트래픽 분석\n3) 대응: 웹 방화벽, IDS / IPS \n4) 복구: 원인 분석 및 리포트 작성\n\n[예방대책] [대백망] DDoS 대응 서비스 가입, 백업 서버 구축, 공격 대상의 최소화(망분리)\n[방어대책]\n1) 자체 방어 준비: TCP 기반 DDoS 방어준비, 이상 트래픽 모니터링, Whitelist 방식의 방화벽 설정, \n                      서버 분산을 통한 가용성 확보\n2) DDoS 대응 서비스를 통한 방어 준비\n0단계 - 사전준비 / 1단계 - 공격인지 / 2단계 - 공격 정보 파악  /  3단계 - 방어서비스 적용\n4단계 - 서비스 모니터링 / 5단계 - 사후조치\n\n[DDoS의 공격 대응 절차]\n1) 공격 인지 : 유입 트래픽 크기, 웹서버 접속 로그, 동시접속 정보, 유인 트래픽 샘플링\n2) 공격 유형 파악 : 패킷 덤프를 이용한 유입 트래픽 확보, 트래픽 분석, 시나리오 기반의 공격 유형 파악, 웹서버 로그 분석\n3) 유형별 차단 대응 : UDP/ICMP Flood, TCP Flood, Syn(Ack/Fin) Flood, Slow Header Flood, HTTP Get Flood\n4) 사후조치 : 공격 시점의 BPS, PPS, CPS 변화 추이 확인 / 공격 유형 확인, HTTP 요청 패킷 형태 확인, 좀비 PC IP 확보"
 }

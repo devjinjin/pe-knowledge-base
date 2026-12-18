@@ -5,7 +5,7 @@
   "title": "RWA 토큰화 프로토콜",
   "english": "Real-World Asset Tokenization Protocol",
   "keyPhrase": "실물자산 권리의 토큰 표현",
-  "definition": "외부 자산 또는 이에 관한 권리를 디지털 토큰과 연결하고 발행·이전·상환과 규제 준수를 관리하는 규약",
+  "definition": "오프체인(off-chain)에 존재하는 모든 자산을 토큰화(tokenized)하여 온체인(on-chain)으로 가져와 디파이(DeFi) 내에서 거래할 수 있는 블록체인 기반 디지털 자산",
   "studyExplanation": "채권 권리를 토큰화할 때 계약의 청구권자, 실물 보관 및 상환 기록을 장부와 대조한다. 핵심 차이에 초점을 맞추면, 온체인 기록에서 확인할 점은 ‘토큰의 이전·상태’이고 외부 권리에서 확인할 점은 ‘계약·법·실물 보관에 근거’입니다.",
   "sourceDefinition": "외부 자산 또는 이에 관한 권리를 디지털 토큰과 연결하고 발행·이전·상환과 규제 준수를 관리한다.",
   "background": "외부 자산·보관 관계",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "RWA 토큰화 프로토콜",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!161",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 45
+  "requestOrder": 45,
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!161\n\n[필요성] ① 비용 절감 효과, ② 운영효율성 및 유동성 증기\n[기술]\n1) 토큰화(tokenized): ERC-20, ERC-721 등 기반 토근 표준\n2) 스마트 컨트랙트: 이더리움 기반 플랫폼\n3) 분산 원장 기술(DLT): 블록체인, DAG\n4) 합의 알고리즘: PoS(지분 증명), PoA(권한 증명)\n5) 오라클 (Oracle): 블록체인 오라클 서비스\n6) 법적 프레임워크 및 규제 준수: KYC, AML 프로토콜, 법적 스마트 컨트랙 구현\n7) 자산 관리 플랫폼 및 인터페이스: DeFi 플랫폼, 디지털 자산 거래소"
 }

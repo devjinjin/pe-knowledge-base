@@ -5,7 +5,7 @@
   "title": "IPSec",
   "english": "Internet Protocol Security",
   "keyPhrase": "IP 계층의 통신 보호",
-  "definition": "IP 계층에서 통신을 인증하거나 암호화하는 프로토콜 모음",
+  "definition": "TCP/IP 프로토콜의 IP계층에서 무결성과 인증을 보장하는 인증헤더(AH)와 기밀성을 보장하는 ESP를 이용한 IP보안 프로토콜(3계층)",
   "studyExplanation": "지점 간 VPN에서는 게이트웨이끼리 터널 모드를 구성해 원래 IP 패킷을 새 외부 IP 헤더 안에 전달할 수 있다. 핵심 차이에 초점을 맞추면, 전송 모드에서 확인할 점은 ‘주로 IP 페이로드 보호’이고 터널 모드에서 확인할 점은 ‘내부 IP 패킷을 캡슐화’입니다.",
   "sourceDefinition": "IP 계층에서 통신을 인증하거나 암호화하는 프로토콜 모음.",
   "background": "보호할 패킷 범위",
@@ -68,13 +68,7 @@
   "limitations": [
     "인증·암호 설정과 네트워크 경로가 맞아야 하며 터널 바깥의 접근 권한도 통제한다."
   ],
-  "mnemonic": "정IE수",
-  "mnemonicDetail": [
-    "정책",
-    "IKE",
-    "ESP·AH",
-    "수신"
-  ],
+  "mnemonic": "접데비재기제 / AH, ESP, 전터 / SPD / SAD / IKE, ISAKMP",
   "drawingSteps": [
     "정책 ? IKE",
     "IKE ? ESP·AH",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "IPSec",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!598",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!351",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +98,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!598\n\n```text\n[IPSec 정의] NW계층에서 인증헤더(AH)와 암호화 캡슐화(ESP)를 통해 무결성, 인증, 기밀성 보장하는 IP 보안 프로토콜 \n[IPSec에서 지원하는 기능] [접데비재기제]\n접근제어(허용, 폐기, 보호), 데이터 근원지 인증(MAC)\n비연결형 무결성(MAC), 재전송 공격 방지​(Sequence  Number)\n기밀성(ESP), 제한된 트래픽 흐름의 기밀성(ESP터널링, New IP헤더)\n[표준] RFC4301(표준), RFC4302(AH), RFC4303(ESP), RFC5996(IKE), RFC2408(ISAKMP)\n[구성요소]\n프로토콜 : AH 인증, ESP 기밀성\n정책 : SP(보안정책), SPD(보안정책DB), SA(보안연관), SAD(보안연관DB), PAD(Peer 보안연관DB)\n키관리 : IKE(키교환), ISAKMP(키교환/인증 프로토콜)\n[프로토콜 스택/동작모드]\n1)전송모드\nAH : IP Header + AH Header + IP Payload\n인증 전체 / 암호화 없음\nESP : IP Header + ESP Header + IP Payload + ESP Trailer + ESP Auth\n인증 ESP Header~Trailer / 암호화 IP Payload~Trailer\n2)터널모드\nAH : NEW IP Header + IP Header + AH Header + IP Payload\n인증 전체 / 암호화 없음\nESP : NEW IP Header + ESP Header +IP Header + IP Payload + ESP Trailer + ESP Auth \n인증 ESP Header~Trailer / 암호화 IP Payload~ESP Trailer\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!351\n\n[동작모드] [EA] ESP, AH\n[구성요소] [프정키]\n1) 프로토콜 : AH(전송, 터널모드), ESP(전송, 터널모드)\n2) 정책: SP, SPD, SA, SAD, PAD\n3) 키관리: IKE, ISAKMP \n[IPSec의 SA(Security Association)과정]\n1. IKE Phase 1(IKE SA설정) : 1) IKE 보안 파라미터 협상과정, 2) IKE SA용 마스터키가 설정, 3) 상호 인증과정\n2. IKE Phase 2(IP Sec SA 설정) : 4) IPSec SA 보안 파라미터 협상 과정, 5) 세션키 생성, 6) 상호인증\n[패킷송신 절차] 1) SPD검색 2) 정책결정 3) SAD검색\n[패킷수신 절차] 1) 패킷유형 선택 2) SPD, SAD 검색",
+  "importance": "중"
 }

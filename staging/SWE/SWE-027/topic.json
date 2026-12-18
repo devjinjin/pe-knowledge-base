@@ -6,10 +6,10 @@
   "title": "SAGA 패턴",
   "english": "",
   "keyPhrase": "분산 작업과 보상 처리",
-  "definition": "분산 업무를 일련의 로컬 트랜잭션으로 수행하고 실패 시 완료 단계에 보상 트랜잭션을 적용하는 패턴",
+  "definition": "마이크로서비스들끼리 이벤트를 주고 받아 특정 마이크로서비스에서의 작업이 실패하면 이전까지의 작업이 완료된 마이크서비스들에게 보상(complemetary)이벤트를 소싱함으로써 분산 환경에서 원자성(atomicity)을 보장하는 패턴",
   "studyExplanation": "여행 예약에서 항공권만 확보되고 숙소 예약에 실패할 수 있습니다. 이때 이미 완료된 항공권 예약을 취소하는 별도 작업을 실행해 최종 결과를 정리할 수 있습니다.",
   "sourceDefinition": "서비스별 로컬 트랜잭션을 연계하고 실패 시 보상 트랜잭션으로 정합성을 회복하는 패턴.",
-  "importance": "상",
+  "importance": "하",
   "keywords": [
     "SW 아키텍처",
     "조정자 방식",
@@ -75,6 +75,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-027 / Scan_20261121_225734.pdf 6페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!180",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!561",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -95,11 +105,7 @@
     "지역 거래 → 후속 단계 → 보상",
     "보상 실패와 재처리에 대비해 멱등성을 설계한다."
   ],
-  "mnemonic": "지후보",
-  "mnemonicDetail": [
-    "지역 거래",
-    "후속 단계",
-    "보상"
-  ],
-  "diagramType": "process"
+  "mnemonic": "보비원 코리오케",
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!180\n\n```text\n[SAGA패턴 정의] MSA 간 작업 실패시 보상이벤트 이용 트랜잭션의 원자성을 보장하는 패턴\n[특징] [보비원]\n-보상 트랜잭션:이전트랜잭션으로 되돌릴수 있는 트랜잭션\n-비동기 메시징 처리\n-원자성보장\n[유형] [코리오케]\n-Choreography 방식: 이벤트 방식(MOM) 메시지 전달, 순차적 수행, 메시지큐 이용 비동기 방식, 구성용이 카프카 사용\n-Orchestration방식: SAGA Master 인스턴스가 트랜잭션 관리, Manager별도 존재, 보상 트랜잭션 발동, 롤백용이\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!561\n\n[특징] 보상 트랜잭션, 비동기 메시징 처리\n[유형] [오코] Orchestration SAGA(Command 기반), Choreography SAGA(Event 기반)"
 }

@@ -5,7 +5,7 @@
   "title": "디지털 치료제(Digital Therapeutics)",
   "english": "Digital Therapeutics",
   "keyPhrase": "치료에 쓰는 검증된 소프트웨어",
-  "definition": "질환을 예방하거나 악화를 관리하거나 치료하기 위해 사용하고, 그 효과를 임상 근거로 확인하는 소프트웨어",
+  "definition": "질병, 장애를 예방, 관리, 치료하기 위해 환자에게 근거 기반의 치료적 중재를 제공하는 고도화된 모바일 애플리케이션, 게임, 가상현실, 챗봇 인공지능등의 형태의 소프트웨어 의료기기",
   "studyExplanation": "처방 대상 소프트웨어의 개입 효과는 정의한 임상 지표와 비교하고 사용 중 안전성을 관찰한다. 핵심 차이에 초점을 맞추면, 웰니스 앱에서 확인할 점은 ‘일반 건강 습관 지원’이고 디지털 치료제에서 확인할 점은 ‘특정 적응증의 검증된 중재’입니다.",
   "sourceDefinition": "임상 근거를 바탕으로 질환의 예방·관리·치료에 개입하는 소프트웨어 기반 중재다.",
   "background": "적응증·이용 조건 확인",
@@ -68,13 +68,7 @@
   "limitations": [
     "의료기기 허가, 근거 및 처방 조건은 제품과 관할권별로 확인한다."
   ],
-  "mnemonic": "대개관검",
-  "mnemonicDetail": [
-    "대상",
-    "개입",
-    "관측",
-    "검증"
-  ],
+  "mnemonic": "독증보 ai CP / 만행처데",
   "drawingSteps": [
     "대상 ? 개입",
     "개입 ? 관측",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "디지털 치료제(Digital Therapeutics)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!383",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!146",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 30
+  "requestOrder": 30,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!383\n\n```text\n[디지털치료제 정의] 기존 치료제를 보안 향상시키거나 대체하여 치료하는 소프트웨어 의료기기\n[제품유형] [독증보]\n-독립형(Standalone): 치료제 대체 단독사용\n-증강형(Augment): 치료효과 향상\n-보완형(Complementary): 관리 개선 목적\n[소프트웨어 유형] [ai]\n-SaMD (Software as a Medical Device): 독립 의료기기로서 치료제\n-SiMD (Software in a Medical Device): 하드웨어 탑재, 단독수행불가\n[기술유형] [CP]\n-CDSS (Clinic Decision Support System): 의료진단보조, 영상기기등\n-PDSS (Patient Decision Support System): 의료진단 예측, Patient(환자)\n[활용] [만행처데]\n-만성질환 관리(당뇨), 행동교정 관리, 처방 준수 지원, 데이터수집 관리\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!146\n\n[제품유형] [보증독] 보완형(Complementary), 증강형(Augment), 독립형(Standalone)\n[소프트웨어 유형] [Sa Si] SaMD (Software as a Medical Device), SiMD (Software in a Medical Device)\n[기술] CDSS (Clinic Decision Support System), PDSS (Patient Decision Support System)\n[활용] 만성질환 관리, 행동교정 관리, 처방 준수 지원, 데이터수집 관리",
+  "importance": "하"
 }

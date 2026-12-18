@@ -5,7 +5,7 @@
   "title": "OKR",
   "english": "Objectives and Key Results",
   "keyPhrase": "목표와 측정 가능한 핵심 결과",
-  "definition": "정성적 목표와 측정 가능한 핵심 결과를 연결하고 주기적으로 진척을 검토하는 목표 관리 체계",
+  "definition": "조직적 차원에서 목표를 설정하고, 그 결과를 추적할 수 있도록 도와주는 성과 중심조직을 위한 목표설정 관리방법",
   "studyExplanation": "‘고객 지원을 더 빠르게 한다’가 목표라면 ‘첫 답변 시간을 24시간에서 8시간으로 줄인다’처럼 결과를 확인할 기준을 붙입니다. 상담 양식을 도입하는 것은 그 결과를 위해 선택할 수 있는 작업입니다.",
   "sourceDefinition": "달성하려는 정성 목표를 측정 가능한 핵심 결과와 연결하고 주기적으로 진척과 학습을 검토한다.",
   "background": "기대 변화 설명",
@@ -68,13 +68,7 @@
   "limitations": [
     "측정값만 좋아지고 고객 결과가 악화되지 않도록 보완 지표를 둔다."
   ],
-  "mnemonic": "OK실검",
-  "mnemonicDetail": [
-    "Objective",
-    "Key Results",
-    "실행",
-    "검토"
-  ],
+  "mnemonic": "집정추도 OK / 54 60 합금",
   "drawingSteps": [
     "정성 목표를 실측 가능한 핵심 결과로 연결",
     "목표: 초기 사용 경험 개선 — 달성하려는 변화 한 문장",
@@ -94,6 +88,16 @@
       "url": "https://balancedscorecard.org/okr-basics/",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!65",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!237",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -110,5 +114,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 33
+  "requestOrder": 33,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!65\n\n```text\n[OKR정의] 조직목표를 설정, 추적하는 성과 중심의 목표설정 관리방법\n목표와 핵심성과수립 및 성과 추적, 관리하는 성과평가기법\n[개념도] 임원(Vision, Goal), 관리자(COK년), 팀리더(TOK월), 직원(PT)\n[4가지 원칙] [집정추도]\n-집중(Focus), 정렬(Alignment), 추적(Tracking), 도전(Stretching)\n[구성] [OK]\n-Objectives(목표), Key Result(핵심지표)\n[프로세스] [DMW] Define(공감), Measure(측정), Warp-up(개선방안)\n[주요미팅] [컴스원]\nCompany Meeting, STAFF Meeting, One-on-One Meeting\n[작성방법] [54 60 합목금]\n최대 5개 목표와 4개 성과지표, Bottom-up 60%, 상호합의, 60%~70% 달성목표, 평가 연동 금지\n[OKR vs MBO]\n시기 : 1970년대 / 1950년대\n주요지표 : KR / KPIs\n목표 : Moon-Shot / Roof-Shot\n적용 : Bottom-up / Top-down\n성과 : 간접적(정성적) / 직접적(정량적)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!237\n\n[4가지 원칙] [도정추집] 도전(Stretching), 정렬(Alignment), 추적(Tracking), 집중(Focus)\n[가치] 우선순위, 얼라인먼트(조정), 도전/혁신\n[구성] [목결업] 목적(Objectives), 핵심 결과(Key Result), 핵심 업무(Initiatives)\n[주요미팅] [컴스원] Company Meeting, STAFF Meeting, One-on-One Meeting\n[작성방법] 최대 5개 목표와 4개 성과지표, Bottom-up 60%, 상호합의, 60%~70% 달성목표, 평가 연동 금지\n[프로세스] [범미마모핵] 팀 범위 설정-> 팀 미션 설정-> 마일스톤 결정-> 모델 작성-> 핵심 지표 결정\n[상세 프로세스] [도수정실]\n1) 도출 : 중요문제 도출   2) 수립 : 목표 수립, 핵심결과 수립    3) 정렬 : 팀 OKR 정렬   4) 실행 : 개인 단위 OKR",
+  "importance": "하"
 }

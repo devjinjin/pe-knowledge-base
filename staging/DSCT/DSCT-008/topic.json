@@ -5,7 +5,7 @@
   "title": "힙(HEAP)",
   "english": "Binary Heap",
   "keyPhrase": "우선순위가 가장 높은 값부터",
-  "definition": "완전 이진 트리의 모양과 부모·자식 간 우선순위 조건을 유지하는 자료구조",
+  "definition": "여러 노드 가운데 가장 큰 키 값을 가지는 노드나 가장 작은 키 값을 가지는 노드를 빠른 시간 내에 찾기 위한 자료 구조",
   "studyExplanation": "응급실에서 가장 위급한 환자를 빠르게 찾는 상황에 비유할 수 있습니다. 전체를 완전히 정렬할 필요는 없지만, 맨 위에는 지금 우선순위가 가장 높은 항목이 오도록 관리합니다.",
   "sourceDefinition": "완전 이진 트리의 모양과 부모·자식 간 우선순위 조건을 유지하는 자료구조.",
   "background": "최소 힙 2 / 왼쪽 5 / 오른쪽 7 / 갱신",
@@ -68,13 +68,7 @@
   "limitations": [
     "힙 조건은 형제나 같은 깊이 사이의 정렬을 보장하지 않는다."
   ],
-  "mnemonic": "최왼오갱",
-  "mnemonicDetail": [
-    "최소 힙 2",
-    "왼쪽 5",
-    "오른쪽 7",
-    "갱신"
-  ],
+  "mnemonic": "민맥",
   "drawingSteps": [
     "최소 힙 2 ? 왼쪽 5",
     "최소 힙 2 ? 오른쪽 7",
@@ -85,6 +79,16 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "힙(HEAP)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "자료구조!33",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!419",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -93,5 +97,7 @@
     "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 자료구조!33\n\n```text\n여러 노드 가운데 가장 큰 키 값을 가지는 노드나 가장 작은 키 값을 가지는 노드를 빠른 시간 내에 찾기 위한 자료 구조\n\n[특징] 1) 완전이진트리 2)노드별 유일한 키값\n[유형] [민맥] min-heap, max-heap\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!419\n\n[특징] 1) 완전이진트리 2)노드별 유일한 키값\n[유형] [민맥] min-heap, max-heap",
+  "importance": "중"
 }

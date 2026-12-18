@@ -5,7 +5,7 @@
   "title": "딥페이크(Deepfake)",
   "english": "Deepfake",
   "keyPhrase": "그럴듯한 합성 영상·음성",
-  "definition": "딥러닝을 이용하여 사람의 얼굴·음성·행동 등을 실제처럼 합성하거나 변조한 미디어 또는 그 기술",
+  "definition": "딥러닝(Deep Learning)을 이용해 원본 이미지나 동영상 위에 다른 영상을 중첩하거나 결합하여 원본과는 다른 가공 콘텐츠를 생성하는 합성기술",
   "studyExplanation": "동영상 속 사람이 실제로 하지 않은 말을 한 것처럼 보이거나, 실제 지인의 목소리처럼 들려도 합성됐을 수 있습니다. 사람의 모습과 소리가 익숙하다는 이유만으로 믿기보다 출처나 별도 확인 결과를 함께 봅니다.",
   "sourceDefinition": "딥러닝을 활용하여 사람의 얼굴·음성·행동 등을 실제처럼 변조하거나 합성하는 미디어 생성 기술.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "NIST AI 100-4 — Synthetic Content Transparency",
       "url": "https://www.nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content",
       "type": "external-reference"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!248",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!77",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +112,7 @@
   ],
   "verificationNotes": [
     "원문 정의와 공개 근거를 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!248\n\n```text\n딥러닝(Deep Learning)을 이용해 원본 이미지나 동영상 위에 다른 영상을 중첩하거나 결합하여 원본과는 다른 가공 콘텐츠를 생성하는 합성기술\n\n[특징] GAN기술, 판별성, 접근성\n[생성절차]\n1) 이미지･영상 학습 : ①이미지･영상 수집 ②이미지･영상 Training\n2) 이미지･영상 합성 : ③Target영상에 프레임 적용 ④이미지･영상 합성\n[핵심기술]\n1) GAN : Generator, Discriminator, 내쉬균형, Fine Tune Training\n2) LSTM : Input gate, Forget gate, Output gate, Cell State\n[탐지] 립싱크 확인, 이미지 블러\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!77\n\n[특징] GAN기술, 판별성, 접근성\n[생성절차]\n1) 이미지･영상 학습 : ①이미지･영상 수집 ②이미지･영상 Training\n2) 이미지･영상 합성 : ③Target영상에 프레임 적용 ④이미지･영상 합성\n[GAN 딥페이크 생성과정]\n1) 수집: 이미지, 영상 수집\n2) 생성(GAN활용): 생성 모델 훈련, 생성 모델 가짜표본 생성\n3) 식별 및 학습 반복: Real/Fake 구분\n4) 딥페이크 생성: 딥페이크 결과 생성\n[핵심기술]\n1) 데이터 수집 측면: 이미지 및 영상, 참고 데이터\n2) 데이터 학습 측면: Autoencoder, GANs, LSTM\n3) 데이터 생성 측면: Fake 데이터, Real 데이터\n[탐지기술]\n1) 인공지능 기반 탐지: 얼굴 특징 분석, 영상 품질 분석, 생체 신호 기반 탐지\n2) 포렌식 분석: 픽셀 레벨 분석, 메타데이터 분석[탐지] 립싱크 확인, 이미지 블러\n[좋은 사례]\n1) 엔터테인먼트: 영화 및 영상 제작, 게임 및 가상 캐릭터\n2) 교육: 역사적 인물 복원, 의료 교육\n3) 휴머니즘: 피해자 신원보호, 고인 추모\n[문제점]\n1) 범죄: 프라이버시 침해, 금융사기\n2) 사회 혼란: 정치적 혼란 야기, 신뢰도 파괴\n3) 명예 훼손: 사이버 괴롭힘\n4) 신뢰: 사회적 신뢰 붕괴, 허위 정보 및 가짜뉴스 확산\n5) 개인정보보호: 사생활 침해, 개인정보 보호\n6) 기술: 악용 가능성, 탐지 가능성\n[대응방안]\n1) 법/제도: 딥페이크 관련 법제화, 처벌규제 강화, 플랫폼 규제, 국제 공조\n2) 사회적: 교육과 인식제고, 전문가 양성\n3) 기술적: AI 탐지 시스템, 딥페이크 라벨링, 콘텐츠 보호 기술, 보안 기술 강화\n4) 서비스적: 예방 시스템, 딥페이크 탐지 서비스",
+  "importance": "상"
 }

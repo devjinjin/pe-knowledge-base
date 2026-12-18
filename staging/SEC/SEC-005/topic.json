@@ -5,7 +5,7 @@
   "title": "키 스트레칭",
   "english": "Key Stretching",
   "keyPhrase": "비밀번호 검증 계산 비용 높이기",
-  "definition": "비밀번호 기반 키 유도에 시간·메모리 비용을 부과해 대량 추측을 어렵게 하는 방법",
+  "definition": "[Rainbow table] 해시함수를 사용해 변환 가능한 모든 해시 값을 미리 계산해서 저장해 놓은 표\n[해시 솔트(Hash Salt)] 단방향 해시 함수에서 다이제스트를 생성할 때 임의 문자열을 추가하여 암호화해 해시 값을 달라지도록 보안성을 강화한 기법\n[키 스트레칭(Key Stretching)] 해시 솔트가 적용된 최초 Message Digest를 생성하고 그 값을 입력 값으로 N번 반복하여 최종 Message Digest를 생성하는 해시 함수 안전성 강화 기법",
   "studyExplanation": "비밀번호를 일반 해시 한 번으로 저장하는 경우보다 비용 조절이 가능한 비밀번호 KDF는 공격자와 검증 서버의 계산 비용을 높인다. 핵심 차이에 초점을 맞추면, Argon2id에서 확인할 점은 ‘시간과 메모리 비용 구성’이고 PBKDF2에서 확인할 점은 ‘반복 횟수 중심의 비용 설정’입니다.",
   "sourceDefinition": "비밀번호 기반 키 유도에 시간·메모리 비용을 부과해 대량 추측을 어렵게 하는 방법.",
   "background": "입력",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "키 스트레칭",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!317",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!317\n\n[해시 솔트(Hash Salt)]\n1) 해시 생성 : ① 평문 -> ② 임의의 Unique 한 Salt 값 생성 및 평문과 결합 -> ③ 해시 암호화 \n2) 해시 검증 : ① 평문 -> ② 저장된 Salt 값을 평문과 결합 -> ③ 해시 암호화 -> ④ 해시 값 비교\n\n[키 스트레칭 동작]\n1) 사용자 Data 입력 -> 2) 임의의 Salt 값 생성 -> 3) Hash N번 반복\n\n[해시 페퍼(Hash Pepper)] 단방향 해시 함수에서 다이제스트를 생성할 때 임의 문자열을 추가하여 암호화하고 DB에 저장하지 않고 별도 보관해 보안성을 강화한 기법\n\n[적응형 키 유도 함수] 비밀번호로부터 무차별 공격이나 사전 공격을 수행하기 어렵게 고의적으로 연산 비용이나 메모리 비용을 높여 암호학적으로 안전한 키를 유도하기 위해 설계된 함수\n[함수유형] PBKDF2(Password-Based Key Derivation Function 2), bcrypt, scrypt, Argon2"
 }

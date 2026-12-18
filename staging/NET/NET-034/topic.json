@@ -68,13 +68,7 @@
   "limitations": [
     "궤도·주파수에 따라 지연과 링크 가용성이 다르며 핸드오버·빔 관리가 필요하다."
   ],
-  "mnemonic": "단플게코",
-  "mnemonicDetail": [
-    "단말",
-    "플랫폼",
-    "게이트웨이",
-    "코어"
-  ],
+  "mnemonic": "기링위",
   "drawingSteps": [
     "단말 ? 플랫폼",
     "플랫폼 ? 게이트웨이",
@@ -92,6 +86,11 @@
       "url": "https://www.3gpp.org/technologies/ntn-overview",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!508",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +102,6 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 34
+  "requestOrder": 34,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!508\n\n```text\n[비지상네트워크] 지상통신 한계로 저궤도 위성과 결합 확장한 혁신 통신기술\n[배경]\n지상통신의 한계와 저궤도 위성통신 부상 : 고도 120m이하 UAM, 드론 등 3차원 공간통신에서 한계\n위성발사체 재사용, 대량생산, 저궤도 위성통신 경쟁 본격화\n지상망과 위성망의 통합 : 지상통신과 위성통신이 결합한 비지상 통신으로의 확장 본격화\n[NTN 시나리오] [기링위]\n1) 기반(GEO/LEO고정/LEO이동)\n2) 링크(서비스링크/피더 링크/위성간 링크)\n3) 위성(Transparent/Regenerative)\n```"
 }

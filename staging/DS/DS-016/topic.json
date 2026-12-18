@@ -5,7 +5,7 @@
   "title": "깃옵스(GitOps)",
   "english": "GitOps",
   "keyPhrase": "Git으로 운영 상태 관리",
-  "definition": "버전 관리 저장소를 선언적 목표 상태의 기준으로 삼아 실행 환경과의 차이를 지속 확인하고 자동 조정하는 운영 방식",
+  "definition": "클라우드 네이티브 환경의 개발/운영 효율화를 위해서 애플리케이션 코드와 인프라 설정을 깃(Git)을 통해 자동화 하여 운영/관리(Operations)하는 프레임워크",
   "studyExplanation": "운영 환경에 앱을 두 개 띄우던 것을 세 개로 바꾸려면 원하는 상태를 Git 기록에서 수정합니다. 운영 도구가 변경을 읽고 실행 환경을 맞추며, 누가 무엇을 바꿨는지도 기록으로 추적할 수 있습니다.",
   "sourceDefinition": "버전 관리되는 선언적 상태를 실행 환경이 자동으로 가져와 실제 상태와 지속적으로 조정하는 운영 방식이다.",
   "background": "변경 이력과 승인",
@@ -93,6 +93,11 @@
       "url": "https://opengitops.dev/",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!132",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +109,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 16
+  "requestOrder": 16,
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!132\n\n[특징] Git 중심, 선언적 설명, 무상태 인프라\n[원칙] [선버자조] 선언적, 버전과 불변성, 자동 적용, 지속적인 조정/관리\n[이점]\n1) 애플리케이션 개발 관점: 개발 생산성 증대, 개발 안전성 확보\n2) 인프라 운영 관점: 서비스 신뢰성 확보, 서비스 보안성 증대\n[구성]\n1) 깃옵스 운영 측면: [레선] Git 레포지토리, 선언적 인프라(Declarative Infrastructure)\n2) 깃옵스 프로세스 측면: [C인모] CI/CD, IaC(Infrastructure as Code), 모니터링 및 알림\n[배포] Push Pipeline 배포전략, Pull Pipeline 배포전략"
 }

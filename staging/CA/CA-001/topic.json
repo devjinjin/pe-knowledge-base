@@ -5,7 +5,7 @@
   "title": "CPU 처리 과정",
   "english": "",
   "keyPhrase": "명령 읽기부터 결과 반영까지",
-  "definition": "프로그램 카운터에 따른 명령어 인출·해독·실행과 결과 및 다음 명령 주소의 갱신을 반복하는 명령어 처리 과정",
+  "definition": "중앙처리 장치 구성(요소)\n컴퓨터 명령해독, 논리연산으로 데이터처리 실행하는 계산속도와 한번에 처리가능한 데이터량이 중요한 두뇌형 장치\n\nCPU Major 상태\n현재 CPU가 무엇을 하고 있는가를 나타내는 Fetch, Indirect, Execute, Interrupt 4개의 상태",
   "studyExplanation": "두 숫자를 더하는 명령이라면 CPU는 먼저 명령을 읽고 더하기라는 뜻과 대상 값을 해석한 뒤 계산 결과를 저장합니다. 분기 명령이 있으면 조건에 따라 바로 다음 명령 대신 다른 위치의 명령을 읽습니다.",
   "sourceDefinition": "CPU가 하나의 명령어를 실행하는 데 필요한 과정으로, 명령어 실행부터 종료까지 반복되는 처리 과정.",
   "keywords": [
@@ -77,6 +77,11 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "CA-001",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!616",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -103,5 +108,7 @@
   ],
   "verificationNotes": [
     "원문 정의 기반 학습용 초안."
-  ]
+  ],
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!616\n\n중앙처리 장치 구성(요소)\n[동작원리]\n1) 공통수행 : 명령어인출(수행할 명령어 읽어옴) / 명령어해독(수행 동작 결정위해 명령어해독)\n2) 필요시 수행 : 데이터인출 / 데이터 처리 / 데이터 쓰기\n[구성] ALU, Register, Control Unit, CPU 내부버스\n\n[명령 사이클 (Instruction Cycle)] CPU가 하나의 명령을 주기억장치로부터 읽어 들여 해석하고 실행할 때까지 걸리는 시간 또는 일련의 순서\n[4단계] [인간실인] 인출사이클(Fetch), 간접사이클(Indirect), 실행사이클(Execute), 인터럽트(Interrupt)\n[인출(Fetch) 사이클 동작의 마이크로 연산] \n1) C0 t0 : MAR <- PC\n2) C0 t1 : MBR <- M[MAR], PC <- PC +1\n3) C0 t2 : IR <- MBR[OP], I <- MBR[I]   \n4) C0 t3\tF <- 1 or R <- 1\n(I, F, R : 플립플롭)\n[간접(Indirect) 사이클 동작의 마이크로 연산]\n1) C1 t0 : MAR <- MBR[AD]\n2) C1 t1 : MBR <- M[MAR]\n3) C1 t2 : No Operation\n4) C1 t3 : F <- 1, R <- 0\n[실행사이클(Execute)  동작의 마이크로 연산]\n1) C2 t0 : MAR <- MBR[AD]\n2) C2 t1 ; MBR <- M[MAR], AC <- 0\n3) C2 t2 : AC <- AC + MBR\n4) C2 t3 : F <- 0 or R <- 1\n[인터럽트(Interrupt) 사이클 동작의 마이크로 연산]\n1) C3 t0 : MBR[AD] <- PC, PC <- 0\n2) C3 t1 : MAR <- PC, PC <- PC +1\n3) C3 t2 : M[MAR] <- MBR, IEN <- 0  (IEN, Interrupt enable flip-flop)\n4) C3 t3 : F <- 0, R <- 0\n\nCPU Major 상태\n[동작원리] 데이터 인출(Data Fetch), 데이터 처리(Data Process), 데이터 쓰기(Data Store)\n[4단계] [인간실인] 인출사이클(Fetch), 간접사이클(Indirect), 실행사이클(Execute), 인터럽트(Interrupt)\n[인출(Fetch) 사이클 동작의 마이크로 연산] \n1) C0 t0 : MAR <- PC\n2) C0 t1 : MBR <- M[MAR], PC <- PC +1\n3) C0 t2 : IR <- MBR[OP], I <- MBR[I]   \n4) C0 t3 : F <- 1 or R <- 1\n(I, F, R : 플립플롭)\n[간접(Indirect) 사이클 동작의 마이크로 연산]\n1) C1 t0 : MAR <- MBR[AD]\n2) C1 t1 : MBR <- M[MAR]\n3) C1 t2 : No Operation\n4) C1 t3 : F <- 1, R <- 0\n[실행사이클(Execute)  동작의 마이크로 연산]\n1) C2 t0 : MAR <- MBR[AD]\n2) C2 t1 : MBR <- M[MAR], AC <- 0\n3) C2 t2 : AC <- AC + MBR\n4) C2 t3 : F <- 0 or R <- 1\n[인터럽트(Interrupt) 사이클 동작의 마이크로 연산]\n1) C3 t0 : MBR[AD] <- PC, PC <- 0\n2) C3 t1 : MAR <- PC, PC <- PC +1\n3) C3 t2 : M[MAR] <- MBR, IEN <- 0  (IEN, Interrupt enable flip-flop)\n4) C3 t3 : F <- 0, R <- 0"
 }

@@ -6,7 +6,7 @@
   "title": "소프트웨어 리팩토링(Refactoring)",
   "english": "Refactoring",
   "keyPhrase": "동작을 보존한 구조 개선",
-  "definition": "소프트웨어 모듈의 외부적 기능을 수정하지 않고 내부적인 구조·관계 등을 단순화하여 소프트웨어 유지보수성을 향상시키는 기법",
+  "definition": "SW의 외부적 기능은 수정하지 않고 내부 구조만을 변경함으로써 재사용, 유지보수, 생산성을 향상 시키는 기법",
   "studyExplanation": "함수 하나에 길게 적힌 계산을 이름을 붙인 작은 함수들로 나눠 읽기 쉽게 만들 수 있습니다. 계산 결과와 화면 동작은 그대로여야 하므로 기존 시험으로 확인합니다.",
   "sourceDefinition": "소프트웨어 모듈의 외부적 기능을 수정하지 않고 내부적인 구조·관계 등을 단순화하여 소프트웨어 유지보수성을 향상시키는 기법.",
   "importance": "상",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-061 / Scan_20261121_225734.pdf 12페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!224",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!595",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -90,11 +100,7 @@
     "행동 기준선 -> 구조 변경; 구조 변경 -> 회귀 시험; 회귀 시험 -> 반영 (통과); 회귀 시험 -> 구조 변경 (불일치 원인 수정)",
     "외부 동작을 확인하는 테스트를 먼저 확보하면 구조 변경과 기능 변경을 구분할 수 있다."
   ],
-  "mnemonic": "보구회",
-  "mnemonicDetail": [
-    "보호 테스트",
-    "구조 개선",
-    "회귀 확인"
-  ],
-  "diagramType": "cycle"
+  "mnemonic": "중긴큰긴발분 / 결이분 응올내통 가리",
+  "diagramType": "cycle",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!224\n\n```text\n[소프트웨어 리펙토링정의] 소프트웨어유지보수 향상 위해 동작의 결과에 변경없이 내부구조를 변경하는 방법 \n소스코드 정제를 통한 생산성향상 리펙토링\n[코드악취가 나는 리펙토링 대상] [중긴큰긴발분]\n중복된 코드, 긴 메소드, 큰 클래스, 긴 파라미터,\n변경의 발산(사양변경), 변경의 분산(수정시 산탄총 수술)\n[기법] [결이분 응올내통 가리]\n+결합도 측면 :\n  -이동: Move Class / Move Method / Move Field \n  -분리: Extract Class / Extract Method / Extract Interface\n+응집도 측면 :\n  -슈퍼로 올림: Pull Up Method / Pull Up Field\n  -서브로 내림: Push Down Method / Push Down Field \n  -통합: Inline Class / Inline Method\n+가독성 측면: Rename Method\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!595\n\n[목적] 유지보수성 향상, 유연한 시스템, 생산성향상, 품질향상, 소프트웨어 디자인 개선, 소프트웨어 이해도 향상, \n         오류발견 용이성 확보, 전체 개발 생산성 유지\n[좋은 SW 조건] 단순성(Simplicity), 명확성(Clarity), 일반성(Generality), 자동화(Automation)\n[적용시점] 삼진규칙, 기능추가시, 버그수정시, 코드리뷰중\n[대상 및 기법] [중긴큰긴산] 중복된 코드(Extract), 긴 메소드(Rename), 큰 클래스(Extract Class), 긴 파라미터(Rename Field), \n                     산탄총 수술(Move Function/Field, Inline Function/Class), 추측성일반화(Move Method), \n                     임시필드(Extract Class), 주석(Rename), Switch Statement(Extract Method)\n[기법] [이분(에) 일통] [MEPPI] : 이동(Move), 분리(Extract), 일반화, 통합\n1) 결합도 측면 :\n- 이동: Move Class / Move Method / Move Field \n- 분리 : Extract Class / Extract Method / Extract Interface\n2) 응집도 측면 :\n- 슈퍼로 올림 : Pull Up Method / Pull Up Field\n- 서브로 내림 : Push Down Method / Push Down Field\n- 통합 : Inline Class / Inline Method\n3) 가독성 측면 : 이름이 이상한 경우 : Rename Method"
 }

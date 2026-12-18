@@ -5,7 +5,7 @@
   "title": "그리디 알고리즘",
   "english": "Greedy Algorithm",
   "keyPhrase": "매 단계 최선 선택",
-  "definition": "각 단계에서 당장 가장 유리한 선택을 확정하면서 전체 문제의 답을 만드는 방법",
+  "definition": "문제를 해결하는 과정에서 매 단계에서 가장 최적이라고 생각되는 선택을 하여 문제를 해결하는 알고리즘",
   "studyExplanation": "액면가 10원, 5원, 1원으로 16원을 만들 때 매번 지금 쓸 수 있는 가장 큰 동전을 고르면 10+5+1입니다. 동전이 4원, 3원, 1원이라면 6원에서 4+1+1을 고르지만 3+3이 더 적으므로, 당장 좋은 선택이 항상 최선은 아닙니다.",
   "sourceDefinition": "현재 기준에서 가장 유리한 선택을 확정해 해를 구성하는 기법으로, 최적해 보장에는 선택의 정당화가 필요하다.",
   "background": "겹치지 않는 활동의 최대 개수는 가장 빨리 끝나는 활동을 고른 뒤 양립 가능한 활동을 반복 선택한다. 교환 논증으로 선택을 정당화할 수 있으며, 활동별 가중치가 있으면 같은 규칙이 실패할 수 있다.",
@@ -108,6 +108,16 @@
       "title": "알고리즘 토픽 작성 요청",
       "locator": "그리디 알고리즘",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "9주차_AIgorithm!35",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!431",
+      "type": "workbook"
     }
   ],
   "relatedSourceIds": [],
@@ -116,5 +126,7 @@
     "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 9주차_AIgorithm!35\n\n```text\n각각의 선택 시 마다 가장 최적의 선택(최적해)을 선택하여 최종적인 해 도출하는 알고리즘\n주소: 근사적인 방법, 탐욕스런 선택 조건(greedy choice property)과 \n최적 부분 구조 조건(optimal substructure)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!431\n\n[특징] 최적성의 원리 / 최적해 미보장 / 효율성 개선\n[절차] [문해적검출] 문제정의, 해선택, 적합성 검증, 해검증, 해도출",
+  "importance": "하"
 }

@@ -5,7 +5,7 @@
   "title": "바이브 코딩(Vibe Coding)",
   "english": "Vibe Coding",
   "keyPhrase": "대화로 코드 만들기",
-  "definition": "자연어로 동작을 요청하고 AI가 생성한 코드를 실행하여 결과를 확인하면서 후속 지시로 수정하는 개발 방식",
+  "definition": "사용자가 컴퓨터에 명령하기 위해 특정 프로그래밍 언어나 지식을 학습할 필요 없이 자연어로 의도를 전달하면 AI가 해당 기능을 코드로 변환하는 프로그래밍 방식",
   "studyExplanation": "‘지출을 한눈에 보는 표를 만들어 줘’라고 AI에 요청하고 실행해 본 뒤, ‘날짜순으로 보여 줘’처럼 결과를 보고 수정 요청을 이어가는 방식입니다. 반복이 빠르므로 실제 동작을 확인하며 요구를 구체화할 수 있습니다.",
   "sourceDefinition": "LLM을 활용해 사용자의 자연어 지시를 기반으로 코드를 생성하고 개발 작업을 수행하는 코딩 기법.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "Andrej Karpathy — Software Is Changing (Again)",
       "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ&t=1746s",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!89",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!89\n\n[특징] 자연어 인터페이스, AI-인간 협업모델, 의도·결과 중심 개발, 접근성·대중화, 신속 프로토타이핑\n[장점] 개발 생산성 향상, 고차원 문제 해결 집중, 개발 진입 장벽 완화, 창의성 극대화, 개발비 절감, 협업 강화\n[단점] 보안 취약점 및 책임소재 문제, 비용 효율성 저하 및 토큰 소모 문제, 저작권 및 개인정보 등 윤리 문제\n[5대 역량] [씽프체디컨] Thinking(전략적 문제정의), Framework(아키텍처 인식), Checkpoint(버전관리), Debugging(협업 오류해결), Context(정보제공)\n[기술] [A개협데운]\n1) AI 기반 개발지원: [의자대체코프] 명령 의도 파악(Intent Understanding), 자연어 처리(NLP), 대규모 언어모델(LLM), 체인 오브 소트(CoT), 코드 특화 LLM(Code LLM), 프롬프트 엔지니어링\n2) 개발 자동화·지능화: [코리테씨] AI Code Review, 자동 리팩토링, 테스트 자동 생성, CI/CD 연계 자동화\n3) 협업·인터페이스 기술: [멀대문멀] 멀티모달 처리, 대화형 개발 IDE, 문맥 기반 인터랙션, 멀티턴 대화 관리\n4) 데이터·지식 관리: [임레온] 코드 임베딩·벡터 검색, RAG 기반 문서 활용, 온프레미스 모델 운영\n5) 운영·품질 관리: [디모거] AI 기반 디버깅·로그 분석, 모델 모니터링(Observability), AI 거버넌스·보안\n[도구] Cursor, Replit Ghostwriter, GitHub Copilot, Framer AI, FlutterFlow\n[문제점]\n1) SW품질: 품질 일관성 저하, 테스트 불충분, 책임 소재 불명확\n2) 보안: 학습DATA 취약점 전이, 비인가 코드 재사용, 코드 주입 공격\n3) 윤리적: 데이터 편향, 창작물 소유권, 인간 고용 구조의 변화\n[대응방안]\n1) SW품질: 스펙 주도 개발(SSD) , AI생성 코드 검증 의무화, 자동화된 테스트 강화\n2) 보안: 시큐어 코딩 가이드라인, 프라이빗 LMM/On-Premise배포, 라이선스 자동 검증\n3) 윤리적: 책임 주체 명시 및 보험, 데이터 거버넌스 및 감사, AI활용 능력 교육"
 }

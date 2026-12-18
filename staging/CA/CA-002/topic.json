@@ -5,7 +5,7 @@
   "title": "CISC (Complex Instruction Set Computer)",
   "english": "",
   "keyPhrase": "복잡한 명령어 중심",
-  "definition": "CISC는 다양한 명령 형식과 주소 지정 방식을 제공하고, 하나의 명령으로 여러 저수준 동작을 표현할 수 있는 명령어 집합 설계",
+  "definition": "CISC\n단순한 명령어 처리에서 복합적인 명령 수행까지 하나의 명령 집합으로 실행할 수 있도록 여러 개 명령어를 가진 프로세서 구조\n\nRISC\n고정길이의 명령어 형식으로 CPU의 명령어 개수를 줄여 하드웨어 구조를 간단하게 구성할 수 있는 아키텍처",
   "studyExplanation": "어떤 CPU는 여러 작은 일을 한 명령으로 요청할 수 있게 설계합니다. 예를 들어 메모리에서 값을 읽고 계산까지 하는 명령을 쓰면 프로그램은 짧아질 수 있지만, CPU가 명령의 뜻을 풀어내는 일은 복잡해질 수 있습니다.",
   "sourceDefinition": "단순한 명령 처리부터 복잡한 명령 수행까지 다양한 명령어를 하나의 명령어 집합으로 실행할 수 있도록 하는 복합 명령어 구조.",
   "keywords": [
@@ -77,6 +77,16 @@
       "title": "RISC-V International - RV32I Base Integer Instruction Set",
       "url": "https://docs.riscv.org/reference/isa/unpriv/rv32",
       "type": "external-reference"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "CA!189",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!617",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -101,5 +111,7 @@
   ],
   "verificationNotes": [
     "원문 정의 기반 학습용 초안."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · CA!189\n\n```text\n단순한 명령어 처리에서 복합적인 명령 수행까지 하나의 명령 집합으로 실행할 수 있도록 여러 개 명령어를 가진 프로세서 구조\n\n[특징] 가변길이 명령어 사용, 하나의 명령어가 복잡한 기능 수행, 별도의 명령어 구현이 가능, 단일 캐시, Microprogram 제어장치 , 프로그래밍 간단 / 개인용 PC에서 주로 사용 / 수행시간 길어져 처리속도 느림\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!617\n\nCISC\n[특징] 가변길이 명령어 사용, 하나의 명령어가 복잡한 기능 수행, 별도의 명령어 구현이 가능, 단일 캐시, Microprogram 제어장치 , 프로그래밍 간단 / 개인용 PC에서 주로 사용 / 수행시간 길어져 처리속도 느림\n\nRISC\n[특징] 고정길이 명령어 사용, 하나의 명령어가 단순한 기능 수행, 유사한 명령어 통합\n[구조] 32bit 고정 길이(OPCode, Operand1, Operand 2)\n[구성]\n1) 명령어 인출부: PC (Program Counter), Program Memory\n2) 명령어 해독부: IR (Instruction Register), Decode (명령어 해독 단계)\n3) 명령어 실행부: CW (Control Word), Data Path, Data Memory\n\n\n[RISC-V] 2010년에 UC 버클리에서 연구된 32비트, 64비트, 128비트 주소변형이 가능하며, 저전력, 코드크기 및 메모리 감소가 가능한 RISC 및 오픈소스 기반의 개방형 명령어 집합 구조\n[RISC-V 특징] 가변길이 명령어, 조건부 점프, 시스템 특권 모드\n[RISC-V 명령어 형식]\nR-Type(Register): ADD / I-Type(Immediate): LOAD / S-Type(Store): STORE /  B-Type(Branch): BRANCH\nU-Type(Upper I): LUI(Load Upper Immediate)  /  J-Type(Jump, Link): JAL(Jump and Link)",
+  "importance": "하"
 }

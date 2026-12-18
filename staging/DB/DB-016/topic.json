@@ -5,7 +5,7 @@
   "title": "DB 회복기법",
   "english": "Database Recovery",
   "keyPhrase": "장애 후 DB 상태 복원",
-  "definition": "장애 후 로그·체크포인트·백업을 사용하여 데이터베이스를 일관된 상태로 복구하는 방법",
+  "definition": "데이터베이스 운영 중 예기치 못한 장애(Failure)가 발생한 경우, 데이터베이스를 장애 발생 이전의 일관된 상태(Consistent State)로 복원시키는 기법",
   "studyExplanation": "정전 전에 저장을 마친 거래는 살리고, 처리 중이던 거래의 일부만 기록된 상태라면 되돌려야 합니다. 데이터베이스는 변경 기록과 저장 지점을 이용해 정상 상태를 복원합니다.",
   "sourceDefinition": "장애 후 로그·체크포인트·백업을 사용해 데이터베이스를 일관된 상태로 복구하는 방법.",
   "background": "장애 범위 구분",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 데이터베이스 토픽 목록",
       "locator": "DB 회복기법",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!260",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,7 @@
     "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!260\n\n[장애유형]\n1) H/W : Media 장애, H/W 성능 저하\n2) S/W : Syntax 장애, Instance 장애\n3)사용자 : Fat-finger Error, Parameter Error\n[기법] [회로체크] 로그기반 기법(즉시갱신, 지연갱신), Check Point, 그림자페이지 기법, ARIES\n\n[Database 버퍼관리 정책] 메인 메모리에 유지하는 페이지들을 관리하는 페이지 버퍼 관리자(Page Buffer)가 메모리 버퍼에 저장된 페이지를 언제 디스크에 기록할지 결정하는 정책\n[Steal 버퍼관리 정책] 트랜잭션이 Commit 되지 않은 상황에서, 데이터를 디스크에 저장하는 것에 대한 정책\n[정책] Steal, No-Steal\n\n[Force 버퍼관리 정책] 트랜잭션이 commit 된 상황에서, 데이터를 디스크에 저장하는 것에 대한 정책\n[정책] Force, No-Force"
 }

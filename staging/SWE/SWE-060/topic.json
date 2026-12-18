@@ -6,7 +6,7 @@
   "title": "3R(역공학·재공학·재사용)",
   "english": "",
   "keyPhrase": "역공학·재공학·재사용",
-  "definition": "소프트웨어 생산성 극대화를 위해 레퍼지토리 기반으로 역공학·재공학·재사용 기법을 사용하는 공학적 접근법",
+  "definition": "SW 위기를 극복하고 소프트웨어 생산성을 극대화하기위해 레포지토리(Repository)를 기반으로 역공학 (Reverse Engineering), 재공학(Reengineering), 재사용(Reuse) 기법을 사용하는 공학적 접근법",
   "studyExplanation": "핵심 차이에 초점을 맞추면, 역공학에서 확인할 점은 ‘구조 이해’이고 재공학에서 확인할 점은 ‘구조 개선’입니다.",
   "sourceDefinition": "소프트웨어 생산성 극대화를 위해 레퍼지토리 기반으로 역공학·재공학·재사용 기법을 사용하는 공학적 접근법.",
   "importance": "상",
@@ -68,6 +68,11 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-060 / Scan_20261121_225734.pdf 11페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!594",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -94,5 +99,6 @@
     "재공학",
     "재사용"
   ],
-  "diagramType": "branching"
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!594\n\n[유형] [역재사] 1) 역공학(Reverse Engineering)  2) 재공학(Re-engineering  3) 재사용(Reuse)"
 }

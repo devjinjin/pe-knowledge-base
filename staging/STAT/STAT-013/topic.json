@@ -5,7 +5,7 @@
   "title": "추론통계",
   "english": "Inferential Statistics",
   "keyPhrase": "표본으로 전체를 추론",
-  "definition": "표본의 정보를 이용하여 전체 집단이나 자료 생성 과정의 모수를 추정하고 불확실성을 평가하는 방법",
+  "definition": "표본에서 나온 통계치로부터 모수(parameter)를 추정하거나 가설을 검증하는데 사용하는 통계적 방법",
   "studyExplanation": "매장의 모든 고객에게 묻기 어려울 때 일부에게 설문해 전체 고객의 만족도를 추정합니다. 누구를 어떻게 뽑았는지와 표본 수에 따라 결과의 믿을 만한 범위가 달라집니다.",
   "sourceDefinition": "표본의 정보를 이용해 모집단이나 자료 생성 과정의 모수를 추정하고 불확실성을 평가하는 방법.",
   "background": "모집단 / 표본 / 추정·검정 / 해석",
@@ -85,6 +85,16 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "추론통계",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "10주차. 통계!27",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!498",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -93,5 +103,7 @@
     "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 10주차. 통계!27\n\n```text\n통계량(Statistic)을 토대로 모집단의 모수(parameter)를 추정하는 기법\n통계적 추정 : 표본의 성격을 나타내는 통계량을 기초로 하여 모수를 추정하는 분석방법\n ex) 대한민국 가구 평균 부채는 얼마인가?, 청소년들 중 얼마나 흡연/음주 경험이 있는가?\n가설 검정 : 모수에 대하여 특정한 가설을 세워놓고, 표본을 선택하여 통계량을 계산 후,\n이를 기초로 하여 모수에 대한 가설의 진위를 판단하는 방법\n ex) 도시가구와 농촌가구의 가구 부채는 차이가 있는가?\n\n추정량(estimator) : 추정치를 구하기 위해 사용되는 추정방법이나 도구\n ex) 평균, 표준편차 등\n추정치(estimate) : 모수를 추정한 값\n ex) 키 평균 174cm, 표준평차 7.4cm 등\n추정량의 조건\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!498\n\n[추론통계][구점가차관] 구간추정, 점추정, 가설검정, 차이검정, 관계검정",
+  "importance": "중"
 }

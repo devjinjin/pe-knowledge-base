@@ -5,7 +5,7 @@
   "title": "ASIL(Automotive Safety Integrity Level)",
   "english": "Automotive Safety Integrity Level",
   "keyPhrase": "차량 안전 요구의 위험 등급",
-  "definition": "차량 기능에 문제가 생겼을 때 사고의 심각도, 상황에 노출될 가능성, 운전자가 제어할 수 있는 정도를 보고 안전 요구에 필요한 엄격함을 정하는 등급",
+  "definition": "전기전자 장치 안전 표준(IEC 61508)의 안전성 보전 등급(SIL) 개념을 자동차 제품 특성에 맞게 개선한 차량 안전성 보전 등급",
   "studyExplanation": "특정 주행 상황의 제동 기능 상실을 평가하고 그 결과에 따라 안전목표와 검증 수준을 정한다. 핵심 차이에 초점을 맞추면, QM에서 확인할 점은 ‘일반 품질관리 적용 범주’이고 ASIL D에서 확인할 점은 ‘분류상 가장 높은 수준’입니다.",
   "sourceDefinition": "ISO 26262의 자동차 안전 무결성 수준으로 위험의 심각도·노출도·제어가능성을 평가하여 QM 또는 ASIL A~D를 결정한다.",
   "background": "운행 상황과 고장 정의",
@@ -68,13 +68,7 @@
   "limitations": [
     "ASIL은 Automotive Safety Integrity Level이며 소프트웨어에만 적용되는 개념이 아니다."
   ],
-  "mnemonic": "위S분조",
-  "mnemonicDetail": [
-    "위험원",
-    "S·E·C",
-    "분류",
-    "조치"
-  ],
+  "mnemonic": "SEC 343",
   "drawingSteps": [
     "위험원 ? S·E·C",
     "S·E·C ? 분류",
@@ -92,6 +86,16 @@
       "url": "https://www.iso.org/standard/68385.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!365",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!143",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 27
+  "requestOrder": 27,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!365\n\n```text\n[ASIL 정의] SIL레벨을 자동차환경에 맞춰 적용, 심각도(S),노출가능성(E),제어가능성©\n[기능안전등급] [SEC 343]\n-ASIL 차량안전등급, A-D\n-QM 품질보증\n-심각도(Severity0-3): 노심각, 가벼운, 위협(생존), 위협(생존불가)\n-노출도(Exposure0-4): 매낮, 낮, 중간, 높은\n-통제가능성(Controllability0-3): 간단, 정상, 어려운통제\n[검증기법]\n-A,B등급일 경우 Work-Through통해 비공식 검증방법 수행\n-C등급은 semi-formal 검증방법 권고\n-D등급은 정형검증방법 권고(Work-Through제외)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!143\n\n[차량안전성 보전등급 결정 요소, SEC] [SEC] [심노통][454] 심각도(4), 노출가능성(5), 통제가능성(4)\n1) Severity : 위험의 잠재적 심각도(Potential severity), S0 ~ S3(심각하지 않음, 가벼운, 위협적(생존가능), 위협적(생존불확실)\n2) Exposure : 재난상황에 노출 가능성(Probability of exposure), E0 ~ E4(거의없음, 매우낮은확률, 낮은확률, 중간확률, 높은확률)\n3) Controllability : 통제 가능성(Controllability), C0 ~ C3(일반적, 간단한, 정상적, 어려운)\n* 등급이 높을수록 안좋음",
+  "importance": "상"
 }

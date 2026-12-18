@@ -4,7 +4,7 @@
   "title": "SVD(특이값 분해)",
   "english": "Singular Value Decomposition",
   "keyPhrase": "행렬을 세 행렬로 분해",
-  "definition": "행렬을 좌·우 특이벡터 행렬과 특이값 대각행렬의 곱으로 표현하여 저랭크 근사 등에 활용하는 행렬 분해 기법",
+  "definition": "행렬을 고유한 기하학적 성질을 가진 세 행렬로 분해하여 원본 행렬의 중요한 정보만 유지하면서, 고차원 행렬을 저차원 행렬로 분리하는 기법",
   "studyExplanation": "흑백 사진을 숫자 표로 보면 SVD로 여러 층의 무늬처럼 나눌 수 있습니다. 중요한 층만 남기면 세부가 조금 흐려져도 사진 전체의 모양은 적은 숫자로 표현할 수 있습니다.",
   "background": "특이값은 각 성분의 크기를 나타낸다. 큰 특이값과 대응 벡터를 남기면 원 행렬을 더 적은 성분으로 근사할 수 있다.",
   "purpose": "행렬의 주요 구조를 적은 성분으로 근사",
@@ -88,6 +88,11 @@
       "url": "https://numpy.org/doc/stable/reference/generated/numpy.linalg.svd.html",
       "type": "external-reference",
       "scope": "A를 UΣVᵀ로 분해하고 상위 k개의 특이값과 대응 좌우 벡터를 함께 잘라 저랭크 근사를 만든다."
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!37",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-040",
@@ -110,5 +115,7 @@
     "분해: UΣVᵀ로 표현",
     "절단: 상위 k개 대응 성분 유지",
     "근사: UₖΣₖVₖᵀ로 재구성"
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!37\n\n[절차] [행분선재] ① 데이터 행렬 준비, ② 특이값 분해(SVD 수행), ③ 특이값 선택, ④ 근사 행렬 재구성"
 }

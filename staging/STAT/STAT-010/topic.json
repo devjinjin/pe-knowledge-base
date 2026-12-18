@@ -5,7 +5,7 @@
   "title": "결측치",
   "english": "Missing Data",
   "keyPhrase": "기록되지 않은 값",
-  "definition": "측정하거나 기록해야 할 데이터 값이 누락된 상태",
+  "definition": "실험이나 조사시, 설문문항 이해의 부족, 부정적 태도, 무관심, 부주의등 이유로 입력이 누락된 값으로 적절한 값으로 처리가 필요한 데이터",
   "studyExplanation": "설문에서 월 소득 항목을 비워 둔 사람은 소득이 0인 사람과 다릅니다. 왜 비었는지에 따라 빼고 계산할지 다른 정보로 보완할지 판단합니다.",
   "sourceDefinition": "관측해야 할 변수 값이 기록되지 않은 상태로, 누락 원인에 따라 분석과 보완 방법을 정한다.",
   "background": "결측 확인 / 원인 검토 / 처리 선택 / 검증",
@@ -85,6 +85,11 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "결측치",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!494",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -93,5 +98,7 @@
     "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!494\n\n[결측값의 발생원인 및 매커니즘]\n1) 발생원인 : [참설상] 참여자 요인, 설계 요인, 참여자와 설계의 상호작용 요인\n2) 결측값 유형 : [임비완] 임의결측(MAR), 비임의결측(NMAR), 완전임의결측(MCAR)\n[결측값의 처리방법] [완쌍 평귀확보평행]\n1) 제거법 : 완전 제거법, 한쌍 제거법\n2) 대체법 : 평균 대체법, 회귀 대체법, 확률적 회귀대체법, 보삽법, 평가치 추정법, 행렬기반 대체법"
 }

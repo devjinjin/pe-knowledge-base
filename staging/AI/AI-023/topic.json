@@ -4,7 +4,7 @@
   "title": "역전파(Backpropagation)",
   "english": "Backpropagation",
   "keyPhrase": "오차 신호의 역방향 계산",
-  "definition": "연쇄법칙에 따라 출력층에서 입력층 방향으로 오차 정보를 전달하여 각 매개변수에 대한 손실 함수의 기울기를 계산하는 기법",
+  "definition": "역방향으로 오차를 전파시키면서 각층의 가중치를 업데이트하고 최적의 학습 결과를 찾아가는 방법",
   "studyExplanation": "밑단의 부품이 최종 제품에 미친 영향을 알고 싶다면 완성품부터 공정 순서를 거꾸로 짚어 볼 수 있습니다. 역전파도 마지막 출력의 오차에서 출발해 각 층과 값이 오차에 미친 영향을 계산합니다.",
   "background": "순전파는 활성값과 손실을 계산하고 역전파는 연쇄법칙으로 기울기를 계산한다. 가중치를 바꾸는 작업은 최적화기가 맡는다.",
   "purpose": "효율적 기울기 계산",
@@ -89,11 +89,21 @@
       "url": "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!725",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!20",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-023",
   "category": "AI · 신경망 학습과 데이터 처리",
-  "importance": "상",
+  "importance": "중",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -113,11 +123,7 @@
     "순전파는 활성값과 손실을 계산하고 역전파는 연쇄법칙으로 기울기를 계산한다. 가중치를 바꾸는 작업은 최적화기가 맡는다."
   ],
   "drawingTimeSeconds": 40,
-  "mnemonic": "순손역",
-  "mnemonicDetail": [
-    "순전파",
-    "손실",
-    "역전파"
-  ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "mnemonic": "출은체델가",
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!725\n\n```text\n[역전파 정의] 예측치 실제값 차이 오류를 신경망 노드에 역전파하여 가중치 최적화하는 기법\n[개념도]\nFeed Forwarding-Backpropagation\n[동작원리] [출은체델가 정역미오경]\n1)출력층오차(정답과의 차이)\n2)은닉층오차(가중치고려 역방향 전파)\n3)ChainRule(합성함수 미분의곱)\n4)DeltaRule(오차 비례)\n5)가중치업데이트(경사하강법)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!20\n\n[역전파(Backpropagation) 절차][오경가반]\n1) 오차 계산 및 역전파: 출력값과 실제값 간 오차 계산 -> 경사하강법 이용\n2) 최적화: 가중치 조정 -> 반복\n[단계] 1) 순전파 2) 역전파 3) 가중치 수정\n[한계] 경사하강법 한계, 레이어 개수와 노드 개수 모델 부재\n\n[연쇄법칙] 역전파 과정에서 출력 값인 손실함수(MSE : Mean Squared Error)를 편미분하여, 각 가중치(Weight)의 기여도를 도출하여 최적의 기울기를 얻기 위한 수학적 원리\n[학습]\n1) 순전파 : 출력값 계산\n2) 역전파 : [손편파] 1) 손실함수(MSE) 계산 2) 편미분(연쇄법칙 적용) 3) 파라미터(가중치, 편차) 조정"
 }

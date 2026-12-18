@@ -5,7 +5,7 @@
   "title": "결함 허용 시스템 (FTS, Fault Tolerant System)",
   "english": "",
   "keyPhrase": "고장에도 기능 유지",
-  "definition": "결함 허용 시스템은 결함을 감지·격리하고 중복 자원이나 오류 정정을 사용하여 지정 기능을 계속 제공하도록 설계한 시스템",
+  "definition": "하드웨어 혹은 소프트웨어의 결함 또는 고장이 발생하여도 정상적 혹은 부분적으로 기능을 수행할 수 있는 시스템",
   "studyExplanation": "설계 범위의 결함이 발생해도 지정 기능을 계속 제공한다. 대상에 초점을 맞추면, 삼중 모듈 중복에서 확인할 점은 ‘독립 연산 모듈의 결과’이고 오류 정정 코드에서 확인할 점은 ‘인코딩한 데이터의 비트 오류’입니다.",
   "sourceDefinition": "하드웨어 또는 소프트웨어에 결함이나 고장이 발생하더라도 정상 또는 부분적인 기능을 수행할 수 있는 시스템.",
   "keywords": [
@@ -72,6 +72,11 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "CA-016",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!630",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -96,5 +101,7 @@
   ],
   "verificationNotes": [
     "원문 정의 기반 학습용 초안."
-  ]
+  ],
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!630\n\n[기능] [감진통구] 결함 감지/ 결함 진단 / 결함 통제 / 결함 복구\n[기법]\n1) H/W :  [WST] 워싱턴\n- Watchdog Timer / Self-Purging Redundancy / TMR(Triple Modular Redundancy) / RAID / \n  Duplication with Comparison / Stand by Sparing\n2) S/W :  [N버전N셀프 RB]\n-  N version programming / N self-checking programming /  Recovery Block / Check point /\n   Conversation / Distributed Recovery Block\n3) DBMS : [회로체그] Rollback (Undo) / Log File 활용 회복 / Check Point / Shadow Paging\n[구성방식] 1) 롤백(Roll-back) 방식  /  2) 이중화 방식 : ① 복제(Replication) ② 다중화(Redundancy) ③ 다양화(Diversification)\n[시스템 설계 단계]\n1) 초기 단계 설계 패턴 : 완화 단위 만들기, 검사하고 수정하기, 중복된 컴포넌트 및 기능, 사람들의 간섭 최소화, \n               유지보수 인터페이스 만들기, 책임자 두기, 단계적으로 확대, 결함 감시자 두기, 소프트웨어 업데이트\n2) 오류 감지 패턴 : 시스템 모니터, 심장박동, 받았다고 알리기, 실제 임계값, 체크섬 \n3) 오류 복구 패턴 : 재시작, 재시도 횟수 제한, 데이터 리셋\n4) 오류 완화 패턴 : 공평한 자원 할당, 리소스 할당 위해 큐에 넣기, 새로운 일부터 하기, 표시된 데이터\n5) 결함 치료 패턴 : 재통합(Reintegration), 근본 원인 분석(Root Cause Analysis)"
 }

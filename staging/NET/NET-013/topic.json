@@ -5,7 +5,7 @@
   "title": "DNS(Domain Name System)",
   "english": "Domain Name System",
   "keyPhrase": "이름으로 네트워크 주소 찾기",
-  "definition": "계층형 이름 공간과 권한 서버를 기반으로 도메인 이름을 IP 주소 등 자원 레코드로 해석하는 분산 이름 서비스",
+  "definition": "사람이 기억하기 쉬운 문자 형태의 도메인을 컴퓨터가 처리하기 용이한 숫자 형태의 IP 주소로 변경하는 시스템",
   "studyExplanation": "웹 주소를 입력했는데 그 이름의 IP 주소를 모르면, 먼저 DNS를 통해 접속할 주소를 확인합니다. 한 번 확인한 주소는 일정 시간 기억할 수 있어 같은 이름을 다시 찾을 때 시간을 줄입니다.",
   "sourceDefinition": "계층적으로 위임된 네임스페이스에서 재귀 해석기가 권한 서버를 찾아 레코드를 확인하거나 캐시에서 반환한다.",
   "background": "이름과 유형 질의",
@@ -68,13 +68,7 @@
   "limitations": [
     "TTL 동안 변경 전 레코드가 캐시에 남을 수 있으며 DNSSEC는 데이터 진위를 검증한다."
   ],
-  "mnemonic": "클재권결",
-  "mnemonicDetail": [
-    "클라이언트",
-    "재귀 해석기",
-    "권한 계층",
-    "결과"
-  ],
+  "mnemonic": "도네해리 / 주네정권 포메문",
   "drawingSteps": [
     "클라이언트 ? 재귀 해석기",
     "재귀 해석기 ? 권한 계층",
@@ -92,6 +86,16 @@
       "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!497",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!452",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 13
+  "requestOrder": 13,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!497\n\n```text\n[DNS정의] 사람이 기억하기 쉬운 문자 형태의 도메인을 컴퓨터가 처리하기 용이한 숫자 형태의 IP 주소로 변경하는 시스템\n[구성] [도네해리]\n-도메인네임스페이스, 네임서버, 해석기, 리소스레코드\n[DNS 관리정보] [주네정권 포메문]\n1 A 주소  /  2 NS 네임서버  /  5 CNAME 정규네임  /  6 SOA 권한개시정보\n12 PTR 포인터  /  15 MX 메일교환  /  16 TXT 문자열\n[동작원리] 재귀적(Recursive) 변환, 반복적(Iterative) DNS\n[암호화 기반 DNS 통신 표준기술]\n1) DoT(DNS over TLS) : 853 port, TCP, 4 계층(Transport Layer)\n2) DoH(DNS over HTTPS) : 443 port, HTTPS, HTTP/2, 7 계층(Application Layer)\n[공격유형]\n1) DOS 대상 공격 : 단순 DOS 공격, Recursive Attack, DNS 캐시 포이즈닝(Cache Poisoning), 버퍼 오버 플로우\n2) DNS 이용 공격 : DNS Spoofing, DNS 반사 공격(Reflection), DNS 증폭 공격(Amplification), \n                       DNS 리소스 소진(Resource Exhaustion), DNS 터널링 공격\n[대응]\n1) 서버 설정 : Recursion Query 제한, BIND 업데이트, Zone Transfer 제한\n2) 시스템활용 : DNSSEC 적용, KISA DDoS 대피소 활용, L7 스위치, DNS 싱크홀, DPI\n3) 관리적대응방안 : DNS의 물리적 분리 및 부하 분산, DNS 방화벽 정책 수립, DNS 내부 운영, 지속적인 DNS 보안 교육\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!452\n\n[기능] Name Resolution, Host Aliasing, Mail Server Aliasing, Load Distribution\n[구성] [도네해리] 도메인네임스페이스, 네임서버, 해석기, 리소스레코드\n[DNS 관리정보]\n1 A 주소  /  2 NS 네임서버  /  5 CNAME 정규네임  /  6 SOA 권한개시정보\n12 PTR 포인터  /  15 MX 메일교환  /  16 TXT 문자열\n[동작원리] 재귀적(Recursive) 변환, 반복적(Iterative) DNS\n[암호화 기반 DNS 통신 표준기술]\n1) DoT(DNS over TLS) : 853 port, TCP, 4 계층(Transport Layer)\n2) DoH(DNS over HTTPS) : 443 port, HTTPS, HTTP/2, 7 계층(Application Layer)\n[공격유형]\n1) DOS 대상 공격 : 단순 DOS 공격, Recursive Attack, DNS 캐시 포이즈닝(Cache Poisoning), 버퍼 오버 플로우\n2) DNS 이용 공격 : DNS Spoofing, DNS 반사 공격(Reflection), DNS 증폭 공격(Amplification), \n                       DNS 리소스 소진(Resource Exhaustion), DNS 터널링 공격\n[대응]\n1) 서버 설정 : Recursion Query 제한, BIND 업데이트, Zone Transfer 제한\n2) 시스템활용 : DNSSEC 적용, KISA DDoS 대피소 활용, L7 스위치, DNS 싱크홀, DPI\n3) 관리적대응방안 : DNS의 물리적 분리 및 부하 분산, DNS 방화벽 정책 수립, DNS 내부 운영, 지속적인 DNS 보안 교육",
+  "importance": "중"
 }

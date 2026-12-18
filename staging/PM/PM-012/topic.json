@@ -5,7 +5,7 @@
   "title": "EVM(획득 가치 관리)",
   "english": "Earned Value Management",
   "keyPhrase": "가치로 일정과 비용 측정",
-  "definition": "계획가치·획득가치·실제원가를 비교하여 일정과 원가 편차 및 성과를 통합 측정하는 프로젝트 통제 기법",
+  "definition": "프로젝트의 현 상황 파악 및 향후 예측을 하기 위하여, 획득 가치 기반으로 일정과 원가를 측정, 분석, 예측하는 기법",
   "studyExplanation": "예산 100 중 지금까지 50만큼 끝낼 계획이었는데 실제 완성한 작업의 계획상 가치가 40이고 비용은 60을 썼다면, 일정과 비용 양쪽에서 차이가 있습니다. 쓴 돈 자체를 진척으로 보지 않는 것이 핵심입니다.",
   "sourceDefinition": "계획가치 PV, 획득가치 EV, 실제원가 AC를 같은 기준일에 비교하여 일정과 비용 성과를 측정한다.",
   "background": "그날까지 계획한 가치",
@@ -68,13 +68,7 @@
   "limitations": [
     "가치 기준 일정 편차는 달력 지연 일수가 아니며 기준선과 완료 산정 방식이 중요하다."
   ],
-  "mnemonic": "PEA판",
-  "mnemonicDetail": [
-    "PV",
-    "EV",
-    "AC",
-    "판정"
-  ],
+  "mnemonic": "측분예",
   "drawingSteps": [
     "PV ? 판정",
     "EV ? 판정",
@@ -92,6 +86,16 @@
       "url": "https://www.energy.gov/em/earned-value-management",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!105",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!516",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 12
+  "requestOrder": 12,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!105\n\n```text\n[획득가치분석EVM 정의] 일정, 원가를 측정, 분석, 예측하여 현재상황 및 향후예측하는 관리기법\n[구성요소] [측분예]\n1)측정: PV, AC, EV, BAC\n2)분석: CV(EV-AC), CPI, SV(EV-PV), CPI\n3)예측: 기준체크\n - ETC(잔여분 산정치): (BAC-EV)/CPI, 정형(비현실), 비정형(CPI감안)\n - EAC(완료시점 산정치): AC+ETC\n - VAC(비용편차): BAC-EAC\n - TCPI(완료성과지수): (BAC-EV)/(BAC-AC)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!516\n\n[측정, 분석, 예측 요소] 획-차-추(획득가치 분석, 차이분석, 추세분석)\n1) 획득가치분석(측정요소) : PV, EV, AC, BAC\n2) 차이분석 (분석요소)\n - SV(계획대비 일정 차이) : EV - PV  if SV< 0, 일정 지연, SV >= 0 일정 양호\n - CV(계획대비 비용 차이) : EV - AC  if CV<0, 예산 초과, CV >=0 예산 양호\n - SPI(일정 성과 지표) : EV/PV.  if SPI < 1, 일정 지연, SPI >= 1 일정 양호\n - CPI(비용 성과 지표) : EV/AC.  if CPI < 1, 예산 초과, CPI >=1 예산 양호\n3) 추세분석(예측요소)\n  - ETC(완료시까지 예상되는 잔여 예상 원가  / 비정형 : BAC-EV  , 정형 : BAC-EV/CPI\n  - EAC(현 시점에서 예측대로 종료 시 발생될 전체 예산 (EAC = AC+ETC)\n  - VAC(프로젝트 완료 시점의 예산 차이 (VAC = BAC – EAC)\n  - TCPI(완료 성과 지수 (발휘할 효율)\n     : BAC 적용 : (BAC-EV)/(BAC-AC) /  EAC 적용 : (BAC-EV)/(EAC-AC)   / TCPI > 1 : 완료하기 어려운 상황, \n[위험요소]\n1) 일정: 불확실한 업무범위, 숙련된 전문가 부족, 부정확한 일정 계획, 개발자 중간 이탈\n2) 비용: 인력 비용, H/W, S/W 구매 비용, 프로젝트 공간 임대 비용\n[대응]\n1) 일정: 일정단축기법 활용, 인적 자원 추가 및 근무일정 통제, 일정 구체화를 위한 재추정 기법 이용, \n  변경관리로 과업범위 통제, 숙련된 기술 전문가 투입, 단위 모듈 개발자가 연계프로그램 병행 개발\n2) 원가: 비용 초과 원인 분석, 예비자원 분석을 통한 추가 예비 비용 확보, 업무 환경을 통제하여 기타비용 절약, \n  현실적인 원가 관리 산정방식 활용, SW 지속적변화관리 추진, 비핵심 기능 외주 개발, H/W, S/W 재배치로 인한 비용 절감",
+  "importance": "중"
 }

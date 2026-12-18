@@ -5,7 +5,7 @@
   "title": "PEC(Privacy-Enhancing Computation)",
   "english": "Privacy-Enhancing Computation",
   "keyPhrase": "데이터를 쓰면서 보호",
-  "definition": "민감정보가 분석과 교환에 쓰이는 동안 목적에 맞게 공개 정보와 신뢰 범위를 줄이는 기술군",
+  "definition": "기밀성을 손상하지 않고 처리할 수 있도록 데이터 및 알고리즘을 변환, 처리 및 분석, 안전한 신뢰 환경을 제공하는 다양한 기술들의 총칭",
   "studyExplanation": "여러 기관이 원본 고객 명단을 공유하지 않고 허용된 집계 수치를 계산한다. 핵심 차이에 초점을 맞추면, MPC에서 확인할 점은 ‘참여자 간 비밀 분산 계산’이고 TEE에서 확인할 점은 ‘격리된 환경에서 계산’입니다.",
   "sourceDefinition": "민감정보가 분석과 교환에 쓰이는 동안 목적에 맞게 공개 정보와 신뢰 범위를 줄이는 기술군이다.",
   "background": "공개 가능 범위 정의",
@@ -68,13 +68,7 @@
   "limitations": [
     "입력 보호를 적용해도 작은 집단의 결과값을 통해 개인이 추론될 수 있다."
   ],
-  "mnemonic": "목기출검",
-  "mnemonicDetail": [
-    "목적",
-    "기술",
-    "출력 보호",
-    "검증"
-  ],
+  "mnemonic": "데소하 변분신 차동재 다영연",
   "drawingSteps": [
     "목적 ? 기술",
     "목적 ? 출력 보호",
@@ -87,6 +81,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "PEC(Privacy-Enhancing Computation)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!600",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!381",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -95,5 +99,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!600\n\n```text\n[PEC정의] 기밀성 손상 않고 처리할수 있도록 데이터 변환, 분석, 안전한 신뢰 환경을 제공하는 기술\n[기술유형] [데소하 변분신 차동재 다영연 기]\n■ Data Transformation(변환) : 재현데이터(인공적 생성), 동형암호(연산), 차분프라이버시(수학적 알고리즘)\n■ SW Computation(분석) : 다자간 컴퓨팅 알고리즘(분산 컴퓨팅), 영지식증명(정보 공유없이 증명), 연합학습(다중 데이터셋 기계학습)\n■ HW Environment(신뢰 환경) : 기밀컴퓨팅(TEE:Trusted-Execution Environment, 무결성)\n*재현데이터 : 원본과 통계적으로 유사하나 가상으로 만들어진 합성데이터\n[분류] 완전, 부분, 복합 재현데이터\n[기법] 베이지안, 기계학습모형, 차등정보보호\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!381\n\n[기술] [데소하] [재동차 다영 기]\n1) 데이터 변환: 재현 데이터, 동형 암호, 차분 프라이버시\n2) 소프트웨어: 다자간 컴퓨팅 알고리즘, 영지식 증명, 연합 학습\n3) 하드웨어: 기밀 컴퓨팅(Enclave)",
+  "importance": "상"
 }

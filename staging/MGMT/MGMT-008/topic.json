@@ -5,7 +5,7 @@
   "title": "DRS",
   "english": "Disaster Recovery System",
   "keyPhrase": "재해 후 IT 시스템 복구",
-  "definition": "재해로 운영 시설을 쓸 수 없을 때 다른 장소에서 IT 서비스와 데이터를 복구할 수 있게 만든 체계",
+  "definition": "정보시스템에 대한 비상 대비체계 유지와 각 업무 조직별 비상사태에 대비한 복구계획 수립을 통한 업무 연속성을 유지할 수 있는 체제",
   "studyExplanation": "데이터 보호와 서비스의 전환 및 복귀 절차를 포함한다. 핵심 차이에 초점을 맞추면, RTO에서 확인할 점은 ‘서비스 복구 목표 시간’이고 RPO에서 확인할 점은 ‘허용 가능한 데이터 손실 시점’입니다.",
   "sourceDefinition": "IT 서비스와 데이터를 재해 시 복구하도록 별도 위치의 인프라, 데이터 보호, 전환 및 복귀 절차를 갖춘 체계다.",
   "background": "서비스와 변경 데이터",
@@ -68,13 +68,7 @@
   "limitations": [
     "동기 복제도 논리 손상을 전파할 수 있으므로 복원 가능한 백업이 필요하다."
   ],
-  "mnemonic": "운보재복",
-  "mnemonicDetail": [
-    "운영계",
-    "보호",
-    "재해복구계",
-    "복귀"
-  ],
+  "mnemonic": "전네백가 / 미핫웜콜 / TPSC MBTA / 상공외독",
   "drawingSteps": [
     "주 센터와 복구 센터의 전환·복귀",
     "평상시·복귀 경로: 운영계 처리 — 업무 데이터 생성 → 복제·독립 백업 — 복제 지연·복구 지점 확인 → 원래 센터 복귀 — 역동기화와 업무 인수",
@@ -99,6 +93,16 @@
       "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!13",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!213",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -121,5 +125,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 8
+  "requestOrder": 8,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!13\n\n```text\n[DRS정의] 정보시스템의  비상사태에 대비한 복구계획 수립\n업무 연속성을 유지할 수 있는 체제 \n[기술요소] [전네백가]\n1)센터전환 :Fail-Over, Fail-Back\n2)네트워크 : 전용선, VPN, DWDM, CDP\n3)백업 : IP-SAN(SAN Traffic을 IP Packet에 실어 전송)\n,DWDM(Dense Wavelength Division Multiplexing)\n4)가용성확보 : RAID, FTS(실시간복구 가능 시스템),\nHA(H/W Clustering, Stand-By)\n[DR센터 구축유형] [미핫웜콜]\nMirror(RTO = 0), Hot(RTO <= 2H) \nWarm(RTO <= 1W), Cold(수개월)\n[지표] [TPSC MBTA] RTO,RPO,RSO,RCO, BCO\n[RTO] 재해복구 시간(재정영향/업무중단기간, 지수형)\n[RPO] 재해복구 지점(데이터 Loss/복구시점시간차, 직선)\n[RSO(Recovery Scope Objective)] 재해 복구 범위\n[RCO(Recovery Communication Objective)] NW 복구 목표 \n[BCO(Backup Center Objective)] 백업센터 구축목표\n[운영형태] [상공외독]\n상호계약형, 공동계약형, 외주위탁형, 독립구축형\n[구축절차]\n재해복구전략수립-업무영향분석-DRS설계-DRS구축-DRS운영/모의훈련\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!213\n\n[구성]\n1) 네트워크측면: L2/L3/L4 Switch, Backbone Router, Routing, QoS, WAN, FDDI\n2) 시스템측면: Web/WAS Server, DBMS, Storage, 데이터 동기화, DWDM/CWDM\n[기술]\n1) 시스템: HA(High Availability), Clustering, FT(Fault Tolerant), 분산 컴퓨팅\n2) 데이터베이스: Redo, Undo, Log File 활용기법, Check point, Shadow paging, 분산처리 \n3) 네트워크: IP-SAN, DWDM\n4) 스토리지: RAID, Data Replication\n[Data 복제방식] [운디D] 운영체제, 디스크장치, DBMS 이용\n[Data 전송] [비동근] 비동기 방식, 동기 방식, 근접 동기식\n[구축절차] [기분전설유]\n1) 기본계획: 환경분석 및 위험정의\n2) 분석: 위험분석(RA : Risk Analysis), 업무영향도 분석(BIA : Business Impact Analysis)\n3) 전략수립,개발: 복구전략, 계획개발\n4) 설계,구축: DR시스템, 대체사업장 구축\n5) 유지관리: 모니터링/ 테스트\n[구축유형] [MHWC] Mirror, Hot, Warm, Cold\n[운영형태] [독상공위] 독자구축, 상호구축, 공동구축, 위탁운영",
+  "importance": "중"
 }

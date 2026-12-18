@@ -6,7 +6,7 @@
   "title": "STPA(System-Theoretic Process Analysis)",
   "english": "System-Theoretic Process Analysis",
   "keyPhrase": "위험을 만드는 제어 동작",
-  "definition": "시스템의 각 요소 간 상호작용이 시스템의 안전성을 위협하는지를 분석하는 기법으로, 제어구조와 부적절한 제어행동을 분석하여 위험과 안전 제약을 도출하는 방법",
+  "definition": "STAMP를 기반으로 하는 위험분석 기법으로, 시스템의 각 요소간의 상호작용이 시스템의 안전성에 위협가능한 지 분석하는 기법",
   "studyExplanation": "핵심 차이에 초점을 맞추면, STPA에서 확인할 점은 ‘제어 관계의 위험’이고 부품 고장 분석에서 확인할 점은 ‘기능 고장’입니다.",
   "sourceDefinition": "시스템의 각 요소 간 상호작용이 시스템의 안전성을 위협하는지를 분석하는 기법으로, 제어구조와 부적절한 제어행동을 분석해 위험과 안전 제약을 도출하는 방법.",
   "importance": "상",
@@ -75,6 +75,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-070 / Scan_20261121_225734.pdf 14페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "소공!450",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!604",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -101,5 +111,6 @@
     "제어 구조",
     "안전 제약"
   ],
-  "diagramType": "cycle"
+  "diagramType": "cycle",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 소공!450\n\n```text\nSTAMP를 기반으로 하는 위험분석 기법으로, 시스템의 각 요소간의 상호작용이 시스템의 안전성에 위협가능한 지 분석하는 기법\n\n[특징] 제어계 관점 분석, 개발단계 위험식별, 안전 요건 도출\n[프로세스] 1) 사고 및 위험 정의 2) Control Structure 도식화 3) Unsafe Control Action 도출 4) 원인 시나리오 도출\n\n[Control Structure] 위험이 Control의 문제에서 발생함을 착안하여, 시스템을 Control과 Feedback 관점으로 추상화, 단순화하여 표현하는 기법\n[특징] 기능 중심, 실행 가능 모델, 추상화\n[구성] Controller, Controlled Process, Control Algorithm, Process Model, Control Action, Feedback\n\n[UCA(Unsafe Control Action)] 시스템의 위험을 유발할 수 있는 Control Action의 불안전한(Unsafe) 형태\n[유형] Not Providing Causes Hazard, Providing Causes Hazard, Too Late, Too Soon, Out of Order, Stopped Too Soon / Applied Too Long\n\n[O&SHA] 시스템 운영 및 유지보수 상황에서 작업자가 수행하는 일련의 작업활동을 나열하고, 작업 수행 중 발생할 수 있는 위험원들을 사전에 도출하여 필요한 안전조치를 각 운영 절차에 걸쳐 수립하는 분석 기법\n[O&SHA 절차] 1) 대상 선정 및 분석 2) 사용자 작업절차 열거 3) 작업 절차별 위험 파악 4) 위험 경감 대책 수립\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!604\n\n[특징] 제어계 관점 분석, 개발단계 위험식별, 안전 요건 도출\n[프로세스] [사컨언원] 1) 사고 및 위험 정의 2) Control Structure 도식화 3) Unsafe Control Action 도출 4) 원인 시나리오 도출\n\n[Control Structure] 위험이 Control의 문제에서 발생함을 착안하여, 시스템을 Control과 Feedback 관점으로 추상화, 단순화하여 표현하는 기법\n[특징] 기능 중심, 실행 가능 모델, 추상화\n[구성] Controller, Controlled Process, Control Algorithm, Process Model, Control Action, Feedback\n\n[UCA(Unsafe Control Action)] 시스템의 위험을 유발할 수 있는 Control Action의 불안전한(Unsafe) 형태\n[유형] Not Providing Causes Hazard, Providing Causes Hazard, Too Late, Too Soon, Out of Order, Stopped Too Soon / Applied Too Long\n\n[O&SHA] 시스템 운영 및 유지보수 상황에서 작업자가 수행하는 일련의 작업활동을 나열하고, 작업 수행 중 발생할 수 있는 위험원들을 사전에 도출하여 필요한 안전조치를 각 운영 절차에 걸쳐 수립하는 분석 기법\n[O&SHA 절차] 1) 대상 선정 및 분석 2) 사용자 작업절차 열거 3) 작업 절차별 위험 파악 4) 위험 경감 대책 수립"
 }

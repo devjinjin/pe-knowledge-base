@@ -5,7 +5,7 @@
   "title": "ISO/IEC 11179",
   "english": "Metadata Registries",
   "keyPhrase": "데이터 항목 등록과 관리",
-  "definition": "데이터 요소의 의미·표현·분류·등록을 일관되게 관리하는 메타데이터 레지스트리 국제표준군",
+  "definition": "데이터의 공유, 교환을 지원하고 데이터의 의미, 구문, 표현을 표준화하기 위한 메타데이터의 명명, 식별, 관리 표준",
   "studyExplanation": "기관마다 ‘등록일’을 다르게 정의하면 같은 이름의 열을 합쳐도 뜻이 어긋납니다. 이름, 정의, 값의 형식을 등록하고 공유하도록 만들어 의미를 맞추는 표준입니다.",
   "sourceDefinition": "데이터 요소의 의미·표현·분류·등록을 일관되게 관리하는 메타데이터 레지스트리 국제표준군.",
   "background": "대상·속성의 의미",
@@ -92,6 +92,16 @@
       "url": "https://www.iso.org/obp/ui?_escaped_fragment_=iso%3Astd%3Aiso-iec%3A11179%3A-6%3Aed-4%3Av1%3Aen",
       "type": "external-reference",
       "scope": "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "DB!279",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!304",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -101,5 +111,7 @@
     "첨부한 공개 자료의 관련 개념과 판본만 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · DB!279\n\n```text\n데이터의 공유, 교환을 지원하고 데이터의 의미, 구문, 표현을 표준화하기 위한 메타데이터의 명명, 식별, 관리 표준\n\n[구성]\nISO/IEC 11179-1: 2015 Framework\nISO/IEC 11179-2: 2005 Classification\nISO/IEC 11179-3: 2013 Registry metamodel and basic attributes\nISO/IEC 11179-4: 2004 Formulation of data Definitions\nISO/IEC 11179-5: 2015 Naming and identification principles\nISO/IEC 11179-6: 2015 Registration\nISO/IEC 11179-7: 2019 Metamodel for data set registration(MDR)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!304\n\n[구성]\nISO/IEC 11179-1: 2015 Framework\nISO/IEC 11179-2: 2005 Classification\nISO/IEC 11179-3: 2013 Registry metamodel and basic attributes\nISO/IEC 11179-4: 2004 Formulation of data Definitions\nISO/IEC 11179-5: 2015 Naming and identification principles\nISO/IEC 11179-6: 2015 Registration\nISO/IEC 11179-7: 2019 Metamodel for data set registration(MDR)",
+  "importance": "하"
 }

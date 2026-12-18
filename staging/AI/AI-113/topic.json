@@ -5,7 +5,7 @@
   "title": "인공지능 경영시스템(ISO/IEC 42001:2023)",
   "english": "AI Management System",
   "keyPhrase": "조직의 AI 관리 체계",
-  "definition": "AI의 책임 있는 개발·제공·사용을 위해 조직이 정책과 목표·프로세스를 수립하고 운영·유지·지속 개선하도록 요구하는 경영시스템 표준",
+  "definition": "조직의 상황 내에서 인공지능 관리(경영)시스템(AIMS: Artificial Intelligence Management System)을 수립 및 구축, 실행, 유지 및 지속적으로 개선하기 위한 국제 표준",
   "studyExplanation": "조직 안에서 AI를 누가 승인하고 문제를 어떻게 보고하며 운영을 어떻게 고칠지 정하는 관리 방식입니다. 제품 하나가 얼마나 잘 작동하는지를 보는 시험이라기보다, 조직이 AI를 책임 있게 관리할 수 있는지를 봅니다.",
   "sourceDefinition": "조직의 인공지능 경영시스템 수립·구현·유지·개선을 위한 요구사항을 정의한 국제표준.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "ISO — ISO/IEC 42001:2023",
       "url": "https://www.iso.org/standard/42001",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!102",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "원문 정의와 공개 자료를 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!102\n\n[목표] [투윤위의] 투명성, AI 윤리, 위험관리, 의무 준수\n[구성] [범창용 조리계 지운성개]\nPART 1. Scope (범위),  PART 2. Normative references(참조 규격),  PART 3. Terms and definitions(용어 및 정의), \nPART 4. Context of the organization(조직의 상황), PART 5. Leadership (리더십),  PART 6. Planning (계획), \nPART 7. Support (지원), PART 8. Operation (운영), PART 9. Performance evaluation(성과 평가), PART 10. Improvement(개선)\n[요구사항] [목위 투책윤]\n1) 기획측면: 목적과 범위 설정, 리스크 관리\n2) 운영측면: 투명성, 책임성, 윤리 준수"
 }

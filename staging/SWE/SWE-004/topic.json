@@ -6,7 +6,7 @@
   "title": "객체지향 설계 원리",
   "english": "",
   "keyPhrase": "객체 책임을 나누는 원칙",
-  "definition": "SOLID 원리를 활용하여 클래스의 책임, 확장 방식, 계약과 의존 방향을 정하는 객체지향 설계 원칙",
+  "definition": "객체 지향 관점에서 자기 자신 클래스 안에 응집도는 내부적으로 높이고, 타 클래스들 간 결합도는 낮추는 High Cohesion - Loose Coupling 원칙",
   "studyExplanation": "결제 정책이 특정 결제사 구현을 직접 참조하면 교체가 상위 정책에 전파된다. 초점에 초점을 맞추면, OCP에서 확인할 점은 ‘기존 코드를 유지하며 동작 확장’이고 DIP에서 확인할 점은 ‘의존성의 방향’입니다.",
   "sourceDefinition": "소프트웨어 개발 및 유지보수성 향상을 위한 설계 관점상의 기본 원칙.",
   "importance": "상",
@@ -79,6 +79,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-004 / Scan_20261121_225734.pdf 2페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!168",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!539",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -99,12 +109,7 @@
     "객체지향 설계 -> SRP · 단일 책임 / OCP · 개방 폐쇄 / LSP · 리스코프 치환 / ISP · 인터페이스 분리 / DIP · 의존성 역전",
     "책임을 분리한 뒤에도 호출 계약과 의존 방향을 함께 점검한다."
   ],
-  "mnemonic": "책확계의",
-  "mnemonicDetail": [
-    "책임: SRP의 변경 이유",
-    "확장: OCP의 확장점",
-    "계약: LSP의 치환과 ISP의 계약 분리",
-    "의존: DIP의 추상 의존"
-  ],
-  "diagramType": "tree"
+  "mnemonic": "SOLID",
+  "diagramType": "tree",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!168\n\n```text\n[객체지향 설계원리 정의] 소프트웨어 개발 및 유지보수성 향상을 위한 설계관점의 기본원칙\n1. 단일책임의 원칙(SRP: Single Response Principle )\n- 모듈화: 결합도 응집도\n- 객체는 하나의 책임만, 기능한개만\n- 클래스 메소드 분리 구성도\n2. 개방 폐쇄(OCP: Open Closed Principle) \n- Side Effect 제거\n- 확장에는 열림 수정에는 닫힘\n- 클래스 상속 구성도 정도만\n3. 리스코프 치환(LSP:Liskov Substitution P)\n- 부모 클래스 > 자식클래스 대체 되도 이상 없음\n- 정사각형 extends 사각형 \n  > 정사각형 에서 높이 너비를 동일하게 셋팅 오류\n- 메소드 접근제어, 상속관계 재확인\n4. 인터페이스 분리(ISP: Interface Segregation P)\n- 하나의 일반인터페이스 > 구체 인터페이스\n- 영향최소화, 결합도 낮추기\n- 반대: Facade 패턴\n5. 의존성 역전의 원칙(DIP: Dependency Inversion P)\n- 구체클래스 말고 추상클래스에 의존\n- 알람클래스(추상), 시계 타이머 등에 의존하면 안됌\n- 느슨한 결합도\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!539\n\n[특징] 유지보수성, 재사용성, 이식성, 응집도 높이고, 결합도 낮추고\n[설계원칙] [SOLID] [RCSSI] SRP, OCP, LSP, ISP, DIP \n  [단개리인의] 단일책임, 개방폐쇄, 리스코프 치환, 인터페이스 분리, 의존관계 역전"
 }

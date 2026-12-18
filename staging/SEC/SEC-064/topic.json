@@ -5,7 +5,7 @@
   "title": "EDR",
   "english": "Endpoint Detection and Response",
   "keyPhrase": "단말에서 침해 탐지·대응",
-  "definition": "단말의 프로세스·파일·연결 활동을 관측하여 이상을 탐지하고 조사·격리하는 보안 솔루션",
+  "definition": "엔드포인트 레벨에서 행위기반으로 지속적인 침해를 모니터링하고 그에 대해 탐지하고 대응하는 보안 솔루션",
   "studyExplanation": "직원 PC에서 평소와 다른 프로그램 실행이나 통신이 이어지면 보안 담당자가 어떤 파일과 동작이 연결됐는지 확인합니다. 필요하면 PC를 네트워크에서 격리해 다른 기기에 영향을 줄이는 대응도 할 수 있습니다.",
   "sourceDefinition": "단말의 프로세스·파일·연결 활동을 관측하여 이상을 탐지하고 조사·격리한다.",
   "background": "단말 행동 기록",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "EDR",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "보안!489",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!374",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 보안!489\n\n```text\n엔드포인트 레벨에서 행위기반으로 지속적인 침해를 모니터링하고 그에 대해 탐지하고 대응하는 보안 솔루션\n\n[기능] [예방탐대] 예측, 예방, 탐지, 대응\n1) 예측(Predict)기술 : 기본 보안 태세(Baseline Security Posture), 위협 예측(Anticipate Threats), \n                   위험 평가(Risk Assessment)\n2) 예방(Prevent)기술 : 시스템 강화(Harden System), 시스템 격리(Isolate System), 공격 방지(Prevent Attacks)\n3) 탐지(Detect)기술 : 사고 탐지(Detect Incidents), 사건 포함(Contain Incidents), \n               위험 확인 및 우선순위 지정(Confirm and Prioritize Risk)\n4) 대응(Response)기술 : 보안 위협 억제 및 대응, 자동화 침해사고 대응\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!374\n\n[보안위협]\n1) 악성코드 감염: 바이러스, 랜섬웨어\n2) 소셜 공격 위협: 피싱, 파밍, APT 공격\n3) 취약성 공격 위협: 약한 인증 및 접근제어, 보안 업데이트 누락\n4) 물리적 보안 위협: 손상된 USB 장치, 공유 파일 드라이브\n[대응기술]\n1) 바이러스 백신: 안티 바이러스, 악성코드 탐지\n2) 보안 솔루션: 보호 플랫폼, 감지 및 대응\n3) 취약점 대응: 취약점 스캐닝, 최신 보안 업데이트\n4) 인증 및 교육: 사용자 교육 및 인지, 다중 요소 인증\n\n[기능] [예방탐대] 예측, 예방, 탐지, 대응\n1) 예측(Predict)기술 : 기본 보안 태세(Baseline Security Posture), 위협 예측(Anticipate Threats), \n                   위험 평가(Risk Assessment)\n2) 예방(Prevent)기술 : 시스템 강화(Harden System), 시스템 격리(Isolate System), 공격 방지(Prevent Attacks)\n3) 탐지(Detect)기술 : 사고 탐지(Detect Incidents), 사건 포함(Contain Incidents), \n               위험 확인 및 우선순위 지정(Confirm and Prioritize Risk)\n4) 대응(Response)기술 : 보안 위협 억제 및 대응, 자동화 침해사고 대응",
+  "importance": "중"
 }

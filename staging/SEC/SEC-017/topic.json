@@ -5,7 +5,7 @@
   "title": "스니핑",
   "english": "Network Sniffing",
   "keyPhrase": "네트워크 통신 엿보기",
-  "definition": "통신 경로에서 패킷을 관측하는 행위로, 평문 데이터가 노출될 수 있는 위험",
+  "definition": "컴퓨터 네트워크 상에서 자신이 아닌 다른 상대방들의 패킷 교환을 엿듣는 도청 행위(소극적 공격)",
   "studyExplanation": "운영 모니터링은 허가된 지점에서 트래픽을 분석할 수 있다. 핵심 차이에 초점을 맞추면, 패킷 관측에서 확인할 점은 ‘전송 정보 확인’이고 애플리케이션 인증에서 확인할 점은 ‘통신 상대 확인’입니다.",
   "sourceDefinition": "통신 경로에서 패킷을 관측하는 행위로, 평문 데이터가 노출될 수 있는 위험이다.",
   "background": "관측 가능 구간",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "스니핑",
       "type": "user-request"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "6주차_디지털 시큐리티!41",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,6 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 6주차_디지털 시큐리티!41\n\n```text\n컴퓨터 네트워크 상에서 자신이 아닌 다른 상대방들의 패킷 교환을 엿듣는\n도청 행위(소극적 공격)\nSwitch Jamming, ARP Redirect, ICMP Redirect, ICMP Router Advertisement\n\n네트워크 카드 모드 변경 필요 : promiscuous mode\n```"
 }

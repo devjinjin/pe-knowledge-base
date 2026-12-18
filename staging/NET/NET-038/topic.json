@@ -5,7 +5,7 @@
   "title": "6G",
   "english": "IMT-2030 Framework",
   "keyPhrase": "차세대 이동통신 비전",
-  "definition": "2030년 이후 몰입형 통신, 초고신뢰 통신, AI 연계, 통신과 감지의 결합 등을 목표로 하는 차세대 이동통신 구상",
+  "definition": "1Tbps의 전송속도와 1Gbps의 체감 전송속도를 갖는 무선간 1ms 이하 Latency의 6세대 이동통신",
   "studyExplanation": "미래 이동형 로봇 서비스에서 통신 지연과 위치 감지를 함께 평가하는 실증 조건을 설계할 수 있다. 핵심 차이에 초점을 맞추면, ITU-R 프레임워크에서 확인할 점은 ‘목표·사용 시나리오’이고 구현 표준에서 확인할 점은 ‘표준화가 정한 구체 기술’입니다.",
   "sourceDefinition": "ITU-R IMT-2030 프레임워크는 2030년 이후 이동통신의 목표와 몰입형·초고신뢰·대규모·유비쿼터스·AI 연계·ISAC 시나리오를 제시한다.",
   "background": "여섯 사용 유형과 요구",
@@ -68,13 +68,7 @@
   "limitations": [
     "연구 목표, 후보 기술, 상용 기능을 구분하고 일정과 성능 수치를 확정값으로 취급하지 않는다."
   ],
-  "mnemonic": "시무통평",
-  "mnemonicDetail": [
-    "시나리오",
-    "무선",
-    "통합",
-    "평가"
-  ],
+  "mnemonic": "성대현지정공 / 테통네공",
   "drawingSteps": [
     "시나리오 ? 무선",
     "시나리오 ? 통합",
@@ -93,6 +87,16 @@
       "url": "https://www.itu.int/rec/R-REC-M.2160/en",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!476",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!477",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 38
+  "requestOrder": 38,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!476\n\n```text\n[6G 정의] 5G(20Gbps)보다 50빠른 1Tbps최대 전송 용량과 10배 우사한 1Gbps 사용자 체감 속도을 지원하는 이동통신 기술\n[키워드] [성대현지정공]\n초성능(1Tbps), 초대역(100GHz), 초현실(XR, 6DoF)\n초지능(Native AI, 연결형 AI), 초정밀(0.1msec) \n초공간(1000km/h이하, 지상10km이하)\n[기반기술] [테통네공]\n테라 헤르츠 대역 지원 기술\n통신-컴퓨팅 융합\n네이티브 AI(핸드오버 성능향상, 이상징후예측)\nAdvanced eMBB(enhanced Mobile Broad Band, 초고속) \nAdvanced mMTC(massive Machine Type comm, 초연결)\nAdvanced URLLC(Ultra Reliable Low Latency, 초저지연)\nSensing, 3D Coverage, AI/ML\n[6G AI/ML적용]\n1)Core : NWDAF(Network Data Analytics Function), Vertical Data(AI서비스 관련 데이터), UE Data(단말기 데이터), Network Data, OAM Data\n2) O-RAN : SMO(RAN총괄 컨트롤러), RAN Functions, O-Cloud\n3)에너지 : 셀스위치, SON/MDT\n4)물리계층 : 위치정밀도, CSI예측, 빔관리\n기술, 협력, 생태계, 법/제도, R&D, 인프라, 투자\n[대표서비스]\nAI응급의료, 지능형NW, 자율주행, 촉각인터넷, 홀로그램, UAM\n- 초실감 확장 현실(Truly Immersive XR), \n- 고정밀 모바일 홀로그램(High-Fidelity Mobile Hologram), \n- 디지털 복제(Digital Replica)가 전망\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!477\n\n[5G한계점]\n1) 초성능,초대역 : 유선, 종단간 지연 미고려 / 2) 초신뢰 : 융합 서비스 실현 한계\n3) 초공간 : 공간활용 커버리지 미고려 / 4) 초지능 : AI 적용 초기단계 / 5) 초신뢰 : 보안기능 지속적 추가필요\n[성능목표] [성대공정지신] 초성능, 초대역, 초공간, 초정밀, 초지능, 초신뢰\n1) 초성능 : (최대 전송 속도) 1Tbps (체감전송속도) 1Gbps이상 (광엑세스 용량) Tbps 급 \n2) 초대역 : (주파수 대역) 100GHz 대역 포함 / (대역폭) 수십GHz\n3) 초공간 : (지원고도) 지상 10km이하/(지원속도) 1,000km/h이하\n4) 초정밀 : (무선구간 지연)0.1ms 이하/(종단간 지연) 수 ms\n5) 초지능 : AI 학습기반 이동통신\n6) 초신뢰 : 융합서비스 상시 보안 보장\n[기술]\n1) 초성능 : Tbps 급 무선통신 기술\n2) 초대역 : THz 주파수 활용 기술\n3) 초정밀 : 종단간 초정밀 네트워크 기술\n4) 초공간 : 공간활용 커버리지 확대 기술\n5) 초지능 : 지능형 네트워크 기술\n6) 초신뢰 : 6G 품질 상시 보장 보안 기술\n[5G 한계를 극복하는 6G 상용화를 위한 핵심 기술]\n1) 융합 서비스 실현 한계 : Tbps 급무선통신기술, Tbps급 광통신인프라 기술, 테라헤르츠RF 부품 기술, \n                                테라헤르츠 주파수 활용 기술\n2) 종단간 지연미고려 : 초정밀네트워크 기술\n3) 지상중심 커버리지 : 3 차원 공간이동통신 기술, 저궤도위성통신 기술\n4) AI 부분적용 : 지능형무선망 및 모바일코어 기술\n5) 보안기능확대 필요 : 보안품질보장 기술\n[주파수 동향]\n1) 테라헤르츠 대역: 100GHz~10THz\n2) Sub-THz 대역: 7~24GHz\n3) 미리미터파(mmWave) 대역: 30~100GHz 대역",
+  "importance": "상"
 }

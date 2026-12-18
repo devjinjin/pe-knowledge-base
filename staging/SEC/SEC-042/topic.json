@@ -5,7 +5,7 @@
   "title": "VPN",
   "english": "Virtual Private Network",
   "keyPhrase": "공용망 위의 보호된 연결",
-  "definition": "공유망 위에 암호화·인증된 통신 경로를 구성하여 원격 또는 네트워크 간 연결을 보호하는 기술",
+  "definition": "암호화된 터널을 통해 인터넷에 연결함으로써 공중망(인터넷망)을 사설망(전용회선)처럼 이용할 수 있는 네트워크",
   "studyExplanation": "원격 근무자는 터널을 열어 업무망에 접속하되 직무별로 허용된 서비스만 사용한다. 핵심 차이에 초점을 맞추면, 원격 접속 VPN에서 확인할 점은 ‘단말에서 기관 네트워크로’이고 사이트 간 VPN에서 확인할 점은 ‘네트워크 게이트웨이 간 연결’입니다.",
   "sourceDefinition": "공유망 위에 암호화·인증된 통신 경로를 구성해 원격 또는 네트워크 간 연결을 보호하는 기술.",
   "background": "계정·단말 확인",
@@ -68,13 +68,7 @@
   "limitations": [
     "VPN 접속 성공은 내부 전 자원에 접근할 권한을 뜻하지 않는다."
   ],
-  "mnemonic": "접터정관",
-  "mnemonicDetail": [
-    "접속자",
-    "터널",
-    "정책",
-    "관측"
-  ],
+  "mnemonic": "SSL, IPsec, MPLS, 계층별, AH, ESP, 전송, 터널",
   "drawingSteps": [
     "접속자 ? 터널",
     "터널 ? 정책",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 보안 토픽 목록",
       "locator": "VPN",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!532",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!353",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +98,7 @@
     "학습용 자체 작성. 정의·흐름·예시·한계를 검토했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!532\n\n```text\n[VPN정의] 터널링 기법을 통해 공중망을 사설망처럼 활용하는 가상 네트워크 서비스\n[필요기술] 터널링, 암호화, 인증, 키관리, 복수프로토콜처리\n-SSL VPN: SSl/TLS이용, 핸드쉐이크, 공개키기반\n-IPSec VPN\n  -TCP/IP > IPSec엔진(암호화) > IP/AH/ESP \n    > 인터넷 > IP/AH/ESP > IPSec엔진(복호화) > TCP/IP\n  -전송모드: 데이터부분만 암호화처리\n  -터널모드: 전체를 암호화 하고 새로 IP Header를 붙임\n  -AH:Authentication Header: 인증만 처리\n  -Encapsulating Security Payload: 암호화만 처리\n-MPLS: 패킷 스위칭 기술인 MPLS 환경을 통해 VPN 구현\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!353\n\n[특징] 뛰어난 보안성, 유연한 확장성, 저렴한 구축비용, , 투명성 제공, 경제성, 커스터마이징\n[기술] [인터암키복접]\n1) 인증 : PKI, 해시함수(MD5, SHA-1)\n2) 터널링 : IPSec\n3) 암호화 : DES, 3-DES, AES, SEED 등의 블록 암호화 알고리즘\n4) 키 관리 : IKE(Internet Key Exchange), IPSec \n5) 복수 프로토콜 지원\n6) 접근 제어 : 패킷 필터링\n[유형] [SIM] SSL VPN, IPSec VPN, MPLS VPN, Mobile VPN, VoVPN\n[취약점]\n1) 키 탈취 : 복호화 키 탈취\n2) 권한 : 파일 읽기, 파일다운로드, 사용자 암호 수정\n3) 인증 : 공격 명령 삽입\n4) 원격코드 실행 : 원격코드 임의적 실행\n[대응]\n1) 관리적 : 최소 권한 정책(접근통제, 제로트러스트), 사용 매뉴얼 배포(체크리스트)\n2) 기술적 : 멀티팩터 인증(MOTP, FIDO, 토큰, SMS), 키관리/보안패치(SHA-2)",
+  "importance": "중"
 }

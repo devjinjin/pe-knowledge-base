@@ -5,7 +5,7 @@
   "title": "VAE(변분 오토인코더)",
   "english": "Variational Autoencoder",
   "keyPhrase": "확률적 잠재공간에서 생성",
-  "definition": "인코더로 입력의 잠재 확률분포를 추정하고 잠재 표본을 디코더로 복원하도록 학습하는 확률적 생성 모델",
+  "definition": "평균(μ)과 표준편차(σ)를 학습하여 사후확률을 최대화하여 입력 데이터와 유사한 새로운 데이터를 생성하는 AI 기술",
   "studyExplanation": "손글씨 숫자마다 하나의 고정된 점만 저장하면 새 글씨 모양을 만들기 어렵습니다. 비슷한 숫자들이 모이는 범위에서 값을 조금씩 바꿔 뽑으면, 같은 숫자라도 획이나 기울기가 다른 결과를 만들 수 있습니다.",
   "sourceDefinition": "입력 데이터를 잠재 확률분포로 인코딩하고 해당 분포에서 새로운 데이터를 생성하는 확률적 생성 모델.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-042",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!132",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!39",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -103,5 +113,7 @@
   "verificationNotes": [
     "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
   ],
-  "diagramType": "branching"
+  "diagramType": "branching",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!132\n\n```text\n평균(μ)과 표준편차(σ)를 학습하여 사후확률을 최대화하여 입력 데이터와 유사한 새로운 데이터를 생성하는 AI 기술\n\n[구성]\n1) Encoder: Input Layer, Encoder\n2) Latent Space: 평균, 표준편차 벡터, Sample Latent \n3) Decoder: Decoder, Output Layer \n\n[CVAE(Conditional VAE)] 레이블 정보(데이터 셋에서 알고 있는 정보)를 알고 있는 경우 인코더, 디코더에 레이블 정보를 사용하여 VAE 학습을 하는 방법\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!39\n\n[구성]\n1) Encoder: Input Layer, Encoder\n2) Latent Space: 평균, 표준편차 벡터, Sample Latent \n3) Decoder: Decoder, Output Layer \n\n[CVAE(Conditional VAE)] 레이블 정보(데이터 셋에서 알고 있는 정보)를 알고 있는 경우 인코더, 디코더에 레이블 정보를 사용하여 VAE 학습을 하는 방법",
+  "importance": "상"
 }

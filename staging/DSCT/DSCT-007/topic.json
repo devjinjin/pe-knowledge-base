@@ -5,7 +5,7 @@
   "title": "AVL 트리",
   "english": "AVL Tree",
   "keyPhrase": "회전으로 높이 균형 유지",
-  "definition": "모든 노드에서 좌우 서브트리의 높이 차를 1 이하로 유지하고 갱신 시 회전으로 균형을 복구하는 이진탐색트리",
+  "definition": "각 노드의 왼쪽 서브트리와 오른쪽 서브트리의 높이 차이가 절대값 1이하인 이진탐색트리",
   "studyExplanation": "30, 20, 10을 차례로 넣으면 모두 왼쪽으로 몰릴 수 있습니다. 20을 위로 올리고 10과 30을 좌우에 놓으면 작은 값이 왼쪽이라는 규칙을 지키면서 탐색 단계를 줄일 수 있습니다.",
   "sourceDefinition": "모든 노드에서 좌우 부분트리 높이 차의 절댓값이 1 이하인 자기 균형 이진탐색트리.",
   "background": "삽입·삭제 / 균형 인수 / 불균형 없음 / 불균형 발견",
@@ -68,13 +68,7 @@
   "limitations": [
     "높이 정보와 회전 유지 비용이 필요하다. 삭제 뒤에는 조상에서도 균형을 다시 확인한다."
   ],
-  "mnemonic": "삽균불불",
-  "mnemonicDetail": [
-    "삽입·삭제",
-    "균형 인수",
-    "불균형 없음",
-    "불균형 발견"
-  ],
+  "mnemonic": "밸시 / LL, RR, LR, RL",
   "drawingSteps": [
     "삽입·삭제 ? 균형 인수",
     "균형 인수 ? 불균형 없음",
@@ -90,6 +84,16 @@
       "title": "Virginia Tech OpenDSA — AVL Tree",
       "url": "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/fall-2024/TR_130/html/AVL.html",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!784",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!418",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -98,5 +102,7 @@
     "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!784\n\n```text\n[AVL트리 정의] 왼쪽, 오른쪽 서브트리의 높이 차이가 1이하인 이진탐색트리\n[특징] [밸시]\n균형인자(Balance Factor) : 왼쪽, 오른쪽 트리 높이 차이값\n시간복잡도 : O(log n)\n[동작] [LL, RR, LR, RL 11 3 13]\nLL타입(R회전, 1<2<3, 3만 오른쪽 회전)\nRR타입(L회전, 1>2>3, 1만 왼쪽 회전)\nLR타입(LR회전<, 312, 2를 왼쪽, 3을 오른쪽)\nRL타입(RL회전>, 132, 2를 오른쪽, 1을 왼쪽)\n[풀이] 칸 설정\n삽입 3열 맨마지막 2열 / 높이 제목 4 5 5 6\n삭제 기법 왼오 대체 / 삭제 열 구 비교, 높이 6 6\n[Red-Black트리 정의] AVL트리보다 느슨한 회전 규칙을 가진 블랙,\n레드리프를 이용하는 자가 균형이진 탐색 트리 \n노드는 레드 혹은 블랙\n루트/모든리프/레드노드자식노드(블랙)\n[AVL트리와 레드블랙트리 비교]\n회전기준 : Balance Factor / Double Red\n회전방식 : L, R, LR, RL / Restructuring, Recoloring\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!418\n\n[특징] 1) 균형상태(±1이하)  2) 시간복잡도:O(logn) 3) 균형 인수(balance factor)=왼쪽 트리 높이-오른쪽 트리 높이\n[동작] [삽삭회] 삽입, 삭제, 회전 \n[회전] 단일 회전(LL, RR)  / 이중 회전(RL, LR)",
+  "importance": "중"
 }

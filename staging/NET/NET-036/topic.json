@@ -5,7 +5,7 @@
   "title": "네트워크 지능",
   "english": "Network Intelligence",
   "keyPhrase": "망 데이터를 활용한 운영 판단",
-  "definition": "관제 데이터와 운영 맥락을 분석하여 장애·품질을 예측하고 망 운영을 보조하거나 자동화하는 운영 방식",
+  "definition": "네트워크 제어 및 운용관리 기술을 AI기반으로 완전 자동화 방식으로 운용되는 네트워크",
   "studyExplanation": "여러 링크의 지연 상승을 토폴로지와 연결해 공통 병목을 찾고, 승인된 경로 변경 후 효과를 살펴본다. 핵심 차이에 초점을 맞추면, 규칙 기반에서 확인할 점은 ‘정의한 기준과 절차 적용’이고 학습 기반에서 확인할 점은 ‘데이터로 패턴과 예측 생성’입니다.",
   "sourceDefinition": "관제 데이터와 운영 맥락을 분석해 장애·품질을 예측하고 망 운영을 보조하거나 자동화한다.",
   "background": "KPI·이벤트·토폴로지",
@@ -68,13 +68,7 @@
   "limitations": [
     "분포 변화, 오탐, 자동화 영향에 대비해 승인·롤백·검증 절차를 둔다."
   ],
-  "mnemonic": "관분조확",
-  "mnemonicDetail": [
-    "관측",
-    "분석",
-    "조치",
-    "확인"
-  ],
+  "mnemonic": "네제AI자동화 / 엣지, SDN/NFV / 인운오서",
   "drawingSteps": [
     "관측 ? 분석",
     "분석 ? 조치",
@@ -87,6 +81,11 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "네트워크 지능",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!500",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +96,6 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 36
+  "requestOrder": 36,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!500\n\n```text\n[네트워크지능 정의] 네트워크 제어 및 운용관리 기술을 AI기반으로 완전 자동화 방식으로 운용되는 네트워크\n[기술요소]\nAI, ML, 빅데이터분석기술, 클라우드 엣지 컴퓨팅 가상화 기술, SDN/NFV\n[관리요소]\n폐쇄형 반복제어, OAM(운용관리유지보수)/MAMO\n[활용분야] [인운오서]\n1)네트워크 인프라관리(트래픽 조정, 처리)\n2)네트워크 운용(IP주소관리, 무선 커버리지 최적화)\n3)서비스 오케스트레이션(네트워크 슬라이싱, SD-WAN)\n4)서비스/요구사항보장(NW오류식별 예측)\n```"
 }

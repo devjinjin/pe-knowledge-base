@@ -5,7 +5,7 @@
   "title": "5G 특화망",
   "english": "Private 5G Network",
   "keyPhrase": "특정 장소용 5G 망",
-  "definition": "공장이나 건물 등 한정된 장소와 업무의 연결 조건에 맞춰 별도로 구축하는 5G 망",
+  "definition": "특정지역(건물, 공장 등)에 한해 사용 가능한 5G망으로서, 해당지역에서 도입하고자 하는 서비스에 특화된 맞춤형 네트워크",
   "studyExplanation": "공장 내 이동 로봇의 통신을 위해 작업 구간의 커버리지와 장애 전환을 시험한다. 핵심 차이에 초점을 맞추면, 전용 구축에서 확인할 점은 ‘사업장 통제 범위를 확대’이고 공중망 연계에서 확인할 점은 ‘사업자 기능과 연동’입니다.",
   "sourceDefinition": "특정 장소와 업무의 연결 요구에 맞게 구축하는 5G망으로 국내에서는 이음5G 제도와 연계된다.",
   "background": "구역과 업무 SLA 정의",
@@ -92,6 +92,16 @@
       "url": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=26231&cbIdx=90549",
       "type": "external-reference",
       "scope": "공식 자료를 대조한 범위에 한함"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!352",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!472",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +113,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 33
+  "requestOrder": 33,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!352\n\n```text\n특정지역(건물, 공장 등)에 한해 사용 가능한 5G망으로서, 해당지역에서 도입하고자 하는 서비스에 특화된 맞춤형 네트워크\n\n[공급대역] \n1) 28㎓대역: 28.9~29.5GHz을 50MHz폭 12개 블록 총 600Mhz 폭\n2) 4.7㎓(Sub-6㎓) 대역: 4.72~4.82GHz, 10MHz 폭 10개 블록, 총 100MHz 폭\n[주파수이용유형] 1) 주파수 할당 : 기간통신사업자로 등록, 2) 주파수 지정 : 자가망으로 무선국을 설치\n[구축유형] 수요기업이 자가망 설치자로 신고(Type 1), 수요기업이 기간통신사업자로 등록(Type 2), 제3자 등이 기간통신사업자로 등록(Type 2)\n[이음 5G망의 구성요소]\n1) 5G Core Control Plane(5G 코어 제어부): AMF, SMF, PCF, NSSF, AUSF, UDM, UDR\n2) 5G Core User Plane(5G 코어 데이터부): UPF\n3) 5G RAN(5G 기지국): CU, DU, RU\n4) 5G UE: 폰, CPE\n5) 디바이스\n6) MEC\n[이음 5G 구축 모델 유형] 자가 구축(On-Premise형), 5G Core 제어부 공유형, 5G Core 전체 공유형\n[구성요소] \n1) 특화망 단말\n2) 특화망 액세스망: 주파수 대역별 구성 방안 / 기지국 장비별 구성 방안(RU, DU, CU)\n3) 특화망 코어망 : 5G코어 독립구축 모델, 5G코어 일부 공유 모델, 5G코어 전부 공유방식\n4) 네트워크 운용‧관리 시스템 : EMS(Element Management System), NMS(Network Management System)\n[구축방식]\n1) 독립형 : 기업 자가구축형 5G LAN(Local 5G Frequency, Full Private, No-Sharing), 이동통신사 구축형 5G LAN (Licensed Frequency, Full Private, No-Sharing)\n2) 공유형 : 사설망과 공중망 간에 기지국만 공유형(RAN Sharing), 사설망과 공중망간 RAN과 5G Control Plane을공유(RAN and Control Plane Sharing), 사설망과 공중망 간에 RAN and Core Sharing(End-to-End Network Slicing)\n[구축방안]\n1) 상용망과 완전분리하는 모델 : 특화망 주파수로 구현, 이동통신사 주파수로 구현\n2) 상용망과 일부 공유하는 모델 : RAN 공유형 구현, CP 공유형 구현\n3) 상용망과 완전 공유하는 모델 : RAN+CP+DP 공유형 구현, 완전 공유형 구현\n[네트워크 구축방안]\n1) 네트워크 기획 : ①사업 계획서 작성, ②사업 타당성 분석, ③제안요청서 작성, ④시스템 벤더사 선정\n2) 네트워크 설계 : ①설계목표 정립, ②현장실사, ③시뮬레이션, ④간섭 분석, ⑤설계완료\n3) 네트워크 시공\n4) 네트워크 검사 : ① 준공검사, ② 무선국 검사\n5) 네트워크 인계·인수\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!472\n\n[공급대역] \n1) 28㎓대역: 28.9~29.5GHz을 50MHz폭 12개 블록 총 600Mhz 폭\n2) 4.7㎓(Sub-6㎓) 대역: 4.72~4.82GHz, 10MHz 폭 10개 블록, 총 100MHz 폭\n[주파수이용유형] 1) 주파수 할당 : 기간통신사업자로 등록, 2) 주파수 지정 : 자가망으로 무선국을 설치\n[구축유형] 수요기업이 자가망 설치자로 신고(Type 1), 수요기업이 기간통신사업자로 등록(Type 2), 제3자 등이 기간통신사업자로 등록(Type 2)\n[이음 5G망의 구성요소]\n1) 5G Core Control Plane(5G 코어 제어부): AMF, SMF, PCF, NSSF, AUSF, UDM, UDR\n2) 5G Core User Plane(5G 코어 데이터부): UPF\n3) 5G RAN(5G 기지국): CU, DU, RU\n4) 5G UE: 폰, CPE\n5) 디바이스\n6) MEC\n[이음 5G 구축 모델 유형] [자사코전] 자가 구축 On-Premise 형, 이음 5G 사업자 On-Premise 형, 이음 5G 사업자 5G Core CP 공유형, 이음 5G 사업자 5G Core 전체 공유형\n[구성요소] \n1) 특화망 단말\n2) 특화망 액세스망: 주파수 대역별 구성 방안 / 기지국 장비별 구성 방안(RU, DU, CU)\n3) 특화망 코어망 : 5G코어 독립구축 모델, 5G코어 일부 공유 모델, 5G코어 전부 공유방식\n4) 네트워크 운용‧관리 시스템 : EMS(Element Management System), NMS(Network Management System)\n[구축방식]\n1) 독립형 : 기업 자가구축형 5G LAN(Local 5G Frequency, Full Private, No-Sharing), 이동통신사 구축형 5G LAN (Licensed Frequency, Full Private, No-Sharing)\n2) 공유형 : 사설망과 공중망 간에 기지국만 공유형(RAN Sharing), 사설망과 공중망간 RAN과 5G Control Plane을공유(RAN and Control Plane Sharing), 사설망과 공중망 간에 RAN and Core Sharing(End-to-End Network Slicing)\n[구축방안]\n1) 상용망과 완전분리하는 모델 : 특화망 주파수로 구현, 이동통신사 주파수로 구현\n2) 상용망과 일부 공유하는 모델 : RAN 공유형 구현, CP 공유형 구현\n3) 상용망과 완전 공유하는 모델 : RAN+CP+DP 공유형 구현, 완전 공유형 구현\n[네트워크 구축방안]\n1) 네트워크 기획 : ①사업 계획서 작성, ②사업 타당성 분석, ③제안요청서 작성, ④시스템 벤더사 선정\n2) 네트워크 설계 : ①설계목표 정립, ②현장실사, ③시뮬레이션, ④간섭 분석, ⑤설계완료\n3) 네트워크 시공\n4) 네트워크 검사 : ① 준공검사, ② 무선국 검사\n5) 네트워크 인계·인수\n\n[구축 고려사항] 주파수 소요량, 안정성 및 신뢰성 확보, QoS 보장방안, 간섭회피 방안, 특화망 사이트의 원격지 연동\n[네트워크 구축단계 안정성 및 신뢰성 확보 방안 ]\n1. 네트워크 보안 인증\n1) 보안제품‧솔루션: CC인증\n2) 국제CC인증 제품 및 L3이상 네트워크 장비, 가상화(SDN) 제품: 보안적합성검증\n3) 암호화 모듈: KCMVP\n2. 이중화 기술 적용 \n1) 기지국 이중화: 셀 중첩 설계를 통한 가상셀(Virtual Cell) 적용, RU교번배치, 주요 장비 Active/Standby 운용\n2) 전송망 이중화: 백홀(Backhaul)구간 전송망 이중화, 링형 토폴로지 등을 통한 물리적 이중화\n[네트워크 구축단계 간섭회피 방안]\n1) 기획: 최적 주파수 대역, 대역폭 선정\n2) 설계: 설계 결과 기술검토\n3) 시공: 준공신고서 제출, 네트워크 성능 검사\n4) 운영: 상/하향 슬롯 비율 조정",
+  "importance": "중"
 }

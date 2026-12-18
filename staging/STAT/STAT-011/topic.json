@@ -5,7 +5,7 @@
   "title": "베이즈 정리",
   "english": "Bayes’ Theorem",
   "keyPhrase": "새 증거로 확률 갱신",
-  "definition": "사전확률과 관측 증거의 가능도로부터 해당 사건의 사후확률을 산출하는 정리",
+  "definition": "두 확률변수의 사전확률(Prior Probability)과 사후확률(Posterior Probability)간의 관계를 나타내는 확률이론",
   "studyExplanation": "검사 양성이라는 같은 증거라도 해당 상태가 원래 매우 드문 집단과 흔한 집단에서는 해석이 달라질 수 있습니다. 베이즈 정리는 증거를 보기 전의 가능성과 그 증거가 나타날 가능성을 함께 반영합니다.",
   "sourceDefinition": "관측된 증거를 이용해 사건의 사전확률을 사후확률로 갱신하는 조건부 확률 공식.",
   "background": "사전 P(A) / 가능도 P(B∣A) / 증거 P(B) / 사후 P(A∣B)",
@@ -85,6 +85,16 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "베이즈 정리",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "통계!15",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!496",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -93,5 +103,7 @@
     "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 통계!15\n\n```text\n두 확률 변수의 사전 확률과 사후 확률 사이의 관계를 나타내는 정리, 사전확률로부터 사후확률을 구하는 방법\n\n[수식] 사전확률, 우도, 사후확률\n[이론] [전조베꼽] 전체 확률의 법칙, 조건부 확률, 베이즈 정리, 곱셈정리\n[증명] 1) 조건부 확률 계산 2) 교환법칙과 곱셈법칙 \n         3) 전체확률의 법칙 4) 베이즈 정리\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!496\n\n[수식] [전우후] 사전확률, 우도, 사후확률\n[이론] [전조베꼽] 전확률의 법칙, 조건부 확률, 베이즈 정리, 곱셈정리\n[증명] 1) 조건부 확률 계산 2) 교환법칙과 곱셈법칙 \n         3) 전체확률의 법칙 4) 베이즈 정리",
+  "importance": "중"
 }

@@ -6,10 +6,10 @@
   "title": "유스케이스 다이어그램(Use Case Diagram)",
   "english": "Use Case Diagram",
   "keyPhrase": "사용자 목표와 시스템 기능",
-  "definition": "액터와 시스템 기능 및 상호작용 범위를 표현하는 UML 행위 다이어그램",
+  "definition": "시스템이 제공하고 있는 기능 및 그와 관련된 외부요소를 사용자의 관점에서 직관적으로 표현하는 다이어그램",
   "studyExplanation": "핵심 차이에 초점을 맞추면, 포함에서 확인할 점은 ‘공통 동작 포함’이고 확장에서 확인할 점은 ‘조건부 동작 부가’입니다.",
   "sourceDefinition": "액터와 시스템 기능 및 상호작용 범위를 표현하는 UML 행위 다이어그램.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "디자인 패턴·모델링",
     "포함",
@@ -80,6 +80,16 @@
       "title": "OMG UML 2.5.1",
       "url": "https://www.omg.org/spec/UML/2.5.1",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!189",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!565",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -101,11 +111,7 @@
     "시스템 경계 밖에 고객, 안에 유스케이스를 배치한다.",
     "포함과 확장의 화살표 방향을 구별한다."
   ],
-  "mnemonic": "행목관",
-  "mnemonicDetail": [
-    "행위자",
-    "목표",
-    "관계"
-  ],
-  "diagramType": "process"
+  "mnemonic": "액유시 / 연확포일그 / 비액유식 유다명실 / 명개관우 선이후기",
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!189\n\n```text\n[유스케이스 다이어그램정의] Actor와 Use Case간 관계 및 상호작용을 표현한 동적 다이어그램\n[구성요소] [액유시]\n-Actor, UseCase(제공서비스), System\n-관계: [연확포일그]\n  연관, 확장, 포함, 일반화, 그룹화\n-스테레오타입(점선)\n <<include>> 필수, <<extend>> Opt, 상위방향\n[작성절차][비액유식 유다명실]\n-비지니스식별\n-액터식별\n-유즈케이스식별\n-유즈케이스다이어그램 작성\n-유즈케이스명세서작성\n-유즈케이스실체화\n[명세서작성] [명개관우 선이후기]\n-유즈케이스명, 개요, 관련액터, 우선순위\n-선행조건, 이벤트흐름, 후행조건, 기타\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!565\n\n[특징] 직관적 사용자 대화수단, Usecase/Actor간의 관계 표현, 요구사항 도출 \n[구성] [USA]  [연그일(지)확포]\n- 기본구성: Usecase(제공 기능) / System(전체 시스템) / Actor(행위자, 수행 역할)  \n- 관계표현: 연관(Association):관계(실선) / 그룹화(Grouping):usecase집합 / 일반화(Generalization):상속\n     확장(Extend):특별조건 수행 / 포함(Include):필수수행 \n[절차]  [분사유 다명실]\n시스템 상황을 분석->Actor(사용자) 식별->Usecase(유스케이스) 식별->Usecase 다이어그램 작성\n-> usecase 명세서 작성 -> usecase 실체화\n[명세서] Use case명, 개요, 관련 액터, 우선 순위, 선행 조건, 이벤트 흐름, 후행 조건, 기타 요구 사항"
 }

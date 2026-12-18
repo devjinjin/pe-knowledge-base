@@ -89,11 +89,21 @@
       "url": "https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html",
       "type": "external-reference",
       "scope": "층별 배율이 일정하다는 단순 예에서 크기가 0.7인 인자를 반복하면 기울기가 감소하고, 1.35를 반복하면 증가한다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!682",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!19",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-022",
   "category": "AI · 신경망 학습과 데이터 처리",
-  "importance": "상",
+  "importance": "하",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -113,12 +123,7 @@
     "로그 눈금에서 감소와 증가의 방향을 대조한다."
   ],
   "drawingTimeSeconds": 40,
-  "mnemonic": "연소폭대",
-  "mnemonicDetail": [
-    "연쇄 곱",
-    "소실",
-    "폭주",
-    "대응"
-  ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "mnemonic": "학활가 LD 렐리은 초배",
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!682\n\n```text\n[기울기소실문제 정의] 역전파 과정에서 기울기가 점차 작아져 0으로 수렴하는 현상\n[원인]활성화함수(시그모이드사용): 소실(0또는 1에 수렴) / 폭주(임계값을 넘어간 기울기)\n[해결방안] [학활가 LD 렐리은 초배]\n1)학습효율\n >메모리기반 LSTM활용: Long Short-Term Memory 통한 장기의존성 문제 해결, Forget Gate \n >사전학습기반 DBN(Deep Belief Network)활용: 심층신뢰신경망, Pre-Training 수행, 예측 값 정확성 개선\n2)활성함수개선\n >미분값보전 ReLU함수 활용\n >음의 값 활용, Leaky ReLU사용\n >은닉층에서 시그모이드 함수 지양\n3)가중치측면\n >가중치초기화: 모델의 적합한 가중치 적용\n >배치정규화: 입력을 평균 0과 분산 1으로 정규화\n-Input 미니배치 계산-BN층 활성화-활성은닉층 적용-Output\n-학습속도개선, 가중치초기값 의존성감소\n[기울기소실 vs 기울기폭주]\n개념 : 비정상적 작은값 수렴/ 비정상적 큰값 발산\n전달가중치 : 0 수렴 / 임계값 이상 발산\n해결기술 : 가중치초기화, 배치정규화 / 기울기자름(Gradient Clipping)\n발생 : 인공신경망 전체 / RNN 발생\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!19\n\n[Gradient Vanishing Problem]심층신경망에서 역전파를 통해 가중치 수정 시, 기울기 값이 매우 작아져 가중치가 거의 전달되지 않는 문제\n[원인] [시가] Sigmoid function, 가중치 영향\n[해결]\n1) 학습 효율성 향상 측면 : [LD] 메모리 기억 기반 LSTM 활용, 사전 학습 기반 DBN 활용\n2) 활성함수 개선 측면 : [RL] 미분 값 보존 ReLU 함수 활용, 음의 값 활용 Leaky ReLU 활용\n3) 가중치 초기화: [XH] Xaiver 초기화, He 초기화\n4) 정규화: [배층] 배치 정규화, 층 정규화\n\n[기울기 폭주(Gradient Exploding)] 깊은 인공 신경망 학습 시, 역전파 과정에서 기울기(Gradient)가 점차 커져, 가중치들이 비정상적인 큰 값으로 발산하는 현상"
 }

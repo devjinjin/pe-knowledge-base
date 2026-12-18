@@ -5,7 +5,7 @@
   "title": "RAN(Radio Access Network) Sharing",
   "english": "Radio Access Network Sharing",
   "keyPhrase": "이동통신 접속망 공동 사용",
-  "definition": "여러 사업자가 사이트 또는 무선 장비와 주파수 자원을 계약·기술 방식에 맞춰 공유하는 공동 이용 방식",
+  "definition": "다른 LTE 무선 접속망(RAN)의 통화권 내에 위치한 단말이 본래의 LTE서비스를 이용하기 위하여, 다른 LTE 무선접속망의 기지국 설비를 공유하여 트래픽을 전달하는 기술",
   "studyExplanation": "농어촌에서는 사이트와 무선망을 공유하고 가입자는 각 사업자의 코어망에서 인증할 수 있다. 핵심 차이에 초점을 맞추면, MORAN에서 확인할 점은 ‘분리된 사업자 주파수’이고 MOCN에서 확인할 점은 ‘공유 주파수와 개별 코어’입니다.",
   "sourceDefinition": "복수 사업자가 사이트 또는 무선 장비와 주파수 자원을 계약·기술 방식에 맞춰 공유한다.",
   "background": "공유 범위와 SLA 정의",
@@ -68,13 +68,7 @@
   "limitations": [
     "주파수 이용 조건, 장애 책임과 사업자별 성능·과금의 분리를 검토한다."
   ],
-  "mnemonic": "사MM운",
-  "mnemonicDetail": [
-    "사업자",
-    "MORAN",
-    "MOCN",
-    "운영"
-  ],
+  "mnemonic": "모랜 OCN 게이트",
   "drawingSteps": [
     "사업자 ? MORAN",
     "사업자 ? MOCN",
@@ -87,6 +81,16 @@
       "title": "사용자 요청 네트워크 토픽 목록",
       "locator": "RAN(Radio Access Network) Sharing",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!504",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!465",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 26
+  "requestOrder": 26,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!504\n\n```text\n[RAN Sharing정의] MORAN, MOCN, GWCN 기술 활용하는 무선 인프라 공유 기술\n기지국, 코어망, Gateway 공유 사용함으로써 무선 인프라 공유하는 기술\n[특징] 비용절감, 품질향상, 친환경 \n[기술방식] [모랜 OCN 게이트]\n1) MORAN (Multi-operator RAN): 기지국(eNB, gNB)만 공유하고 주파수는 공유하지 않는 RAN-Sharing 기법\nCore N/W(OP-A OP-B)-기지국(Shared)-Spectrum(OP-A OP-B)\n2) MOCN (Multi-operator core network): 기지국과 주파수까지 공유하는 RAN-Sharing 기법\nCore N/W(OP-A OP-B)-기지국(Shared)-Spectrum(Shared)\n3) GWCN (Gateway core network): MOCN에 더하여 코어 네트워크(msc,sgsn)도 공유하는 기술\nCore N/W(Shared)-기지국(Shared)-Spectrum(Shared)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!465\n\n[목적]\n1) 망구성 측면 : 최적화된 망 구축, 간섭 최소화, 비용 절감\n2) 망활용 측면 : 서비스 연속성 확보, 재난 피해 감소, 주파수 활용\n[기술] [랜CG] MORAN(Multi-operator RAN), MOCN(Multi-operator core network), GWCN(Gateway core network)\n\n[MOCN] 코어 네트워크만 통신사의 소유이고 eNB/gNB의 기지국과 주파수 스펙트럼은 통신사 간 공유하는 Ran Sharing 기법\n[특징] 비용절감, 품질향상, 친환경\n[동작] ① OP Broadcast ② UE Message 전송  ③ Node에 응답  ④ 채널 사용 승인  ⑤ 통신망 접속",
+  "importance": "하"
 }

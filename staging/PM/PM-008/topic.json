@@ -5,7 +5,7 @@
   "title": "활동기간 산정기법",
   "english": "Activity Duration Estimating",
   "keyPhrase": "작업에 필요한 시간 추정",
-  "definition": "작업량·가용 자원·생산성을 기반으로 일정 활동의 소요 기간과 불확실성을 추정하는 추정 기법",
+  "definition": "한정된 자원으로 각 활동을 수행하는데 소요될 기간을 추정하는 프로세스",
   "studyExplanation": "낙관 4일, 최빈 7일, 비관 16일이면 PERT 가중치 (4+4×7+16)÷6으로 8일이다. 핵심 차이에 초점을 맞추면, 유사 산정에서 확인할 점은 ‘과거 유사 작업 참조’이고 모수 산정에서 확인할 점은 ‘수량과 단위 생산성 활용’입니다.",
   "sourceDefinition": "작업량·가용 자원·생산성을 토대로 일정 활동의 소요 기간과 불확실성을 추정한다.",
   "background": "작업량·자원·달력 확인",
@@ -68,13 +68,7 @@
   "limitations": [
     "노력 공수와 달력 기간을 구분하고 공유 자원과 휴무를 반영한다."
   ],
-  "mnemonic": "입참불결",
-  "mnemonicDetail": [
-    "입력",
-    "참조",
-    "불확실성",
-    "결과"
-  ],
+  "mnemonic": "유모3판",
   "drawingSteps": [
     "입력 ? 참조",
     "입력 ? 불확실성",
@@ -87,6 +81,16 @@
       "title": "사용자 요청 프로젝트관리 토픽 목록",
       "locator": "활동기간 산정기법",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "프관!67",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!512",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -97,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 8
+  "requestOrder": 8,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 프관!67\n\n```text\n한정된 자원으로 각 활동을 수행하는데 소요될 기간을 추정하는 프로세스\n\n[기법] [유모3판] \n유사산정, 모수산정, 3점산정, 전문가판단, 상향식 산정, 데이터 분석, 의사결정, 미팅\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!512\n\n[기법] [유모3판 상데의미] \n유사산정, 모수산정, 3점산정, 전문가판단, 상향식 산정, 데이터 분석, 의사결정, 미팅",
+  "importance": "하"
 }

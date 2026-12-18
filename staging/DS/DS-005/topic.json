@@ -5,7 +5,7 @@
   "title": "오토 스케일링(Auto-Scaling)",
   "english": "Auto Scaling",
   "keyPhrase": "부하에 맞춰 자원 조절",
-  "definition": "수요·자원 지표에 따라 처리 용량을 조절하여 성능 목표와 비용을 균형 있게 관리하는 기술",
+  "definition": "클라우드의 유연성을 돋보이게 하는 핵심기술로 CPU, 메모리, 디스크, 네트워크 트래픽과 같은 시스템 자원들의 메트릭(Metric) 값을 모니터링 하여 서버 사이즈를 자동으로 조절하는 기술",
   "studyExplanation": "행사 시간에 사이트 접속이 몰리면 서버를 자동으로 늘리고, 평소 수준으로 돌아오면 일부를 줄입니다. 언제 늘리거나 줄일지는 요청 수나 CPU 사용 정도를 바탕으로 정할 수 있습니다.",
   "sourceDefinition": "수요·자원 지표에 따라 처리 용량을 조절하여 성능 목표와 비용을 균형 있게 관리한다.",
   "background": "CPU·큐 길이·요청률",
@@ -68,13 +68,7 @@
   "limitations": [
     "콜드 스타트, 진동, 쿼터 및 저장소 병목이 효과를 제한한다."
   ],
-  "mnemonic": "관증축검",
-  "mnemonicDetail": [
-    "관측",
-    "증설",
-    "축소",
-    "검증"
-  ],
+  "mnemonic": "Auto Scale Up / Auto Scale Out",
   "drawingSteps": [
     "관측 ? 증설 (목표 초과)",
     "관측 ? 축소 (낮은 수요 지속)",
@@ -93,6 +87,16 @@
       "url": "https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!247",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!121",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +108,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 5
+  "requestOrder": 5,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!247\n\n```text\n클라우드의 유연성을 돋보이게 하는 핵심기술로 CPU, 메모리, 디스크, 네트워크 트래픽과 같은 시스템 자원들의 메트릭(Metric) 값을 모니터링 하여 서버 사이즈를 자동으로 조절하는 기술\n\n[특징] 고 가용성 제공, 요금 절감, 웹 방화벽 자동연결\n[기능]\n1) 서비스 자동화: Schedule 기반 자동 증/감, 리소스 부하 기반 자동 증/감, 서비스 자동 투입\n2) 관리 자동화: Monitoring, Alarm\n[자원할당정책] Manual, Scheduled, Dynamic(Simple 방식, Step 방식)\n[지표] CPU 사용률, NW Packets, Disk I/O\n[동작절차]\n1 단계 : LB/서버 정보 수집, Metrics\n2 단계 : 알람(Alarm), 정책 트리거\n3 단계 : 스케일 아웃 발생\n4 단계 : 서버 프로비저닝\n5 단계 : LB Health check\n6 단계 : AutoScaling 그룹\n→ 수직확장(CPU, 메모리, 디스크) 수평확장(VM인스턴스)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!121\n\n[특징] 고 가용성 제공, 요금 절감, 웹 방화벽 자동연결\n[기능]\n1) 서비스 자동화: [스부서] Schedule 기반 자동 증/감, 리소스 부하 기반 자동 증/감, 서비스 자동 투입\n2) 관리 자동화: [모알] Monitoring, Alarm\n[구성]\n1) 설정 및 정책: [템그정] Launch templates, 오토스케일 그룹, 오토스케일 정책\n2) 모니터링 및 관리: [지알헬] 메트릭 지표, 알림, Health Checks\n[자원할당정책] [스매다] Scheduled, Manual, Dynamic(Simple 방식, Step 방식)\n[지표] [사패I] CPU 사용률, NW Packets, Disk I/O\n[동작절차]\n1 단계 : LB/서버 정보 수집, Metrics  /  2 단계 : 알람(Alarm), 정책 트리거  /  3 단계 : 스케일 아웃 발생\n4 단계 : 서버 프로비저닝  /  5 단계 : LB Health check  /  6 단계 : AutoScaling 그룹",
+  "importance": "중"
 }

@@ -5,7 +5,7 @@
   "title": "A2A 프로토콜(Agent to Agent)",
   "english": "Agent2Agent Protocol",
   "keyPhrase": "에이전트 간 작업 교환",
-  "definition": "독립적으로 구현된 에이전트가 기능을 발견하고 메시지, 작업 상태, 산출물을 교환하는 상호운용 프로토콜",
+  "definition": "멀티 에이전트형 시스템 구현을 위해 AI 에이전트 간 JSON-RPC, SSE 표준 기반 상호작용하며 작업을 조율하는 개방형 프로토콜",
   "studyExplanation": "항공편을 알아보는 에이전트가 다른 회사의 숙소 에이전트에 일을 맡기는 경우입니다. 상대가 어떤 일을 할 수 있는지 먼저 알아보고, 요청한 작업의 진행 상황과 결과를 같은 형식으로 받습니다.",
   "sourceDefinition": "AI 에이전트가 다양한 엔터프라이즈 플랫폼과 애플리케이션에서 상호 통신할 수 있도록 하는 개방형 프로토콜.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "A2A Protocol — Specification",
       "url": "https://a2a-protocol.org/latest/specification/agent-card/",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!96",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -103,5 +108,7 @@
   "verificationNotes": [
     "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
   ],
-  "diagramType": "branching"
+  "diagramType": "branching",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!96\n\n[설계 원칙] ① 에이전트 중심 기능 지원, ② 개방형 표준 준수, ③ 기본적으로 보안 강화, ④ 장기 실행 작업 지원, ⑤ 다양한 모달리티 수용\n[구성]\n1) Agent 측면: [사클서] 사용자(User), A2A 클라이언트(Client Agent), A2A 서버(Remote Agent)\n2) A2A 연동 측면: [카타메파아] 에이전트 카드(Agent Card), 태스크 (Task), 메시지(Message), 파트 (Part), 아티팩트(Artifact)\n[수행방식] [리스푸] Request/Response(Polling), Streaming(Server-SentEvents, SSE), Push Notifications"
 }

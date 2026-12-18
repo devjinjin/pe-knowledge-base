@@ -5,7 +5,7 @@
   "title": "PDCA",
   "english": "Plan–Do–Check–Act",
   "keyPhrase": "계획·실행·점검·개선",
-  "definition": "계획을 세워 실행하고 결과를 확인하여 효과가 있는 방법을 표준화하거나 부족한 부분을 수정하는 반복 개선 방식",
+  "definition": "사업 활동에서 생산 및 품질 등을 관리하는 방법으로 Plan, Do, Check, Act의 4단계를 반복하여 업무를 지속적으로 개선하는 기법",
   "studyExplanation": "고객 문의 대기를 줄이려고 먼저 상담 인력을 재배치해 본 뒤 대기 시간이 얼마나 줄었는지 확인합니다. 효과가 있으면 표준 절차에 반영하고, 없으면 원인을 살펴 다음 방법을 시험합니다.",
   "sourceDefinition": "목표와 방법을 계획하고 수행한 결과를 검증해 표준화 또는 시정·재실험하는 반복 개선 방식이다.",
   "background": "목표·기준·검증 방법",
@@ -94,6 +94,16 @@
       "url": "https://asq.org/quality-resources/pdca-cycle",
       "type": "external-reference",
       "scope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "경영전탹!187",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!225",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +114,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
-  "requestOrder": 20
+  "requestOrder": 20,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 경영전탹!187\n\n```text\n사업 활동에서 생산 및 품질 등을 관리하는 방법으로 Plan, Do, Check, Act의 4단계를 반복하여 업무를 지속적으로 개선하는 기법\n\n[구성] Plan(계획), Do(실행), Check(점검), Act(조치)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!225\n\n[구성] Plan(계획), Do(실행), Check(점검), Act(조치)",
+  "importance": "하"
 }

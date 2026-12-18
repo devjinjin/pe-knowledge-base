@@ -6,10 +6,10 @@
   "title": "TDD(Test Driven Development)",
   "english": "Test Driven Development",
   "keyPhrase": "테스트부터 작성하는 개발",
-  "definition": "요구 동작을 검증하는 테스트를 우선 작성한 뒤 통과하는 최소 구현과 리팩토링을 반복하는 개발 방법",
+  "definition": "Simple Code의 추구를 목적으로 Test Case를 먼저 개발하고 Test Case를 통과하는 실제코드를 나중에 개발하는 Agile 개발방법",
   "studyExplanation": "가격과 개수를 받아 합계를 계산하는 기능이라면, 먼저 단가 500원에 3개의 합계가 1,500원이어야 한다는 테스트를 적습니다. 그 테스트를 통과할 코드를 만들고 동작을 유지하면서 정리합니다.",
   "sourceDefinition": "테스트 케이스를 먼저 개발하고 이를 통과하는 실제 코드를 나중에 개발하는 애자일 방법.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "SW 개발방법론",
     "TDD",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-035 / Scan_20261121_225734.pdf 7페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!242",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!569",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -89,11 +99,7 @@
   "drawingSteps": [
     "Red -> Green; Green -> Refactor; Refactor -> 행동 확인; 행동 확인 -> Red (다음 요구로 반복)"
   ],
-  "mnemonic": "RGR",
-  "mnemonicDetail": [
-    "Red",
-    "Green",
-    "Refactor"
-  ],
-  "diagramType": "cycle"
+  "mnemonic": "요테코리체 / 빨초테디유",
+  "diagramType": "cycle",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!242\n\n```text\n[TDD정의] Test Case 선개발하고 Test Case통과하는 실제코드를 개발하는 Agile개발방법\n[절차] [요테코리체]\n-요구사항분석, 테스트케이스 작성, 코드 작성, 리팩토링, 체크인\n-테스트 자동화\n[패턴] [빨초테디유] 빨강막대(실패), 초록막대(통과), 테스트 패턴, 디자인 패턴, xUnit 패턴\"\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!569\n\n[절차] [요테코리체] 요구사항분석, 테스트케이스 작성, 코드 작성, 리팩토링, 체크인\n[패턴] [빨초테디유] 빨강막대, 초록막대, 테스트 패턴, 디자인 패턴, xUnit 패턴\n\n[BDD(Behavior Driven Development)] 테스트를 작성하고 어떻게 테스트할 것인가 하는 관점이 아닌, 행위(behavior)에 초점을 두고 개발을 수행하는 개발 프로세스\n[프로세스]\n1) 행위를 표현하는 스토리를 작성 -> 2) 스토리를 실행 (실패하는) -> 3) 첫 번째 단계를 정의 -> \n4) 테스트에 성공하도록 어플리케이션 코드작성 -> 5) 시나리오가 통과될 때 까지 4,5번 과정을 반복하여 리팩토링 -> \n6) 시나리오 통과 -> 7) Application 리팩토링"
 }

@@ -5,7 +5,7 @@
   "title": "XAI(설명 가능한 인공지능)",
   "english": "Explainable Artificial Intelligence",
   "keyPhrase": "AI 판단 근거 설명",
-  "definition": "AI 판단의 근거와 한계를 대상 사용자가 이해하고 평가할 수 있는 형태로 제공하는 기술과 설계 접근",
+  "definition": "사용자가 인공지능 시스템의 동작과 최종 결과를 이해하고 올바르게 해석하여 결과물이 생성되는 과정을 설명 가능하도록 해주는 기술",
   "studyExplanation": "모델이 어떤 사진을 ‘고양이’로 분류했을 때 귀나 수염 부분이 판단에 크게 쓰였음을 보여 주는 경우입니다. 사람이 모델이 무엇을 참고했는지, 엉뚱한 배경에 의존하지 않았는지 점검할 수 있습니다.",
   "sourceDefinition": "인공지능의 판단 과정과 논리를 사람이 이해하고 설명할 수 있도록 하는 인공지능.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "NISTIR 8312 — Four Principles of Explainable AI",
       "url": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!737",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!73",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -89,18 +99,14 @@
   "limitations": [
     "간결한 설명과 모델 충실도 사이에 절충이 생길 수 있음"
   ],
-  "mnemonic": "범생충한",
-  "mnemonicDetail": [
-    "범위: 개별 판단 또는 전체 동작",
-    "생성: 사용자에게 맞는 설명 구성",
-    "충실도: 실제 모델 행동과 대조",
-    "한계: 근거가 약하거나 적용이 어려운 경우 안내"
-  ],
+  "mnemonic": "AI결과물 설명 / 비종 / 라비샵 / 엘디룰제",
   "drawingSteps": [
     "모델 예측 / 국소 설명 / 전역 설명 / 충실도·한계 / 사용자",
     "모델 충실도와 사람이 이해할 수 있는 설명인지 둘 다 확인한다."
   ],
   "verificationNotes": [
     "핵심 개념을 공개 연구 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!737\n\n```text\n[XAI 정의] 인공지능 최종 결과 이해하고 결과물 생성과정이 설명가능하도록 해주는 기술\n[구현기법] [비종 라비샵 엘디롤제]\n1) 모델 비종속적(블랙박스 귀납적 추론)\nLIME : 설명 가능한 데이터 주변에서 희소 선형 결합을 통해 국부적으로 설명 가능하게 만듬\nBRL : 고차원 다변수 특징공간을 간단한 해석 가능한 조건문\nSHAP : Shapley 값 계산을 통해 입력 데이터 Features가 학습된 모델 출력 값에 대해 어떠한 공헌도를 가지는지 설명하는 방법\n2) 모델 종속적(아키텍처 지식 기반)\nLRP : 기여도 히트맵 형태 시각화\nDGNN : 격자 사이에 있는 샘플 어림짐작 가능한 방식\nRule Extraction : 신경망 구조 IF-THEN과 같은 형태의 의사결정 나무와 같은 규칙을 추출하는 접근법\nZero shot learning : 전이학습 기반해 한번도 처리한적 없는 데이터를 분류할 수 있도록 학습하는 방법론\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!73\n\n[특징] 인공지능 블랙박스 문제 대응, 사용자 정보 활용 근거 제공, 적용 영역 확대 기반\n[주요기술] [국전] [기어적 은]\n1) 국소 설명(Local Explanation): 기울기 기반 설명, 어텐션 기반 설명, 적대적 공격 검증\n2) 전역 설명(Global Explanation): 은닉 상태 프로빙\n[구현기법] [비종]\n1) 모델 비종속적(Model -agonistic; 블랙박스에 대한 귀납적 추론 기반) : [LBS] LIME, BRL, SHAP\n2) 모델 종속적(Model-specific; 매개변수, 아키텍쳐에 대한 지식 기반) : \n           LRP, DGNN의 생성 경계를 고려한 탐색적 샘플링 방식, Rule extraction, Zero shot learning\n[LLM의 XAI 기술]\n1) 특성 기반 설명: 기울기 기반 설명, 어텐션 기반 설명, 대리 모델 기반 설명, 입력 변동값 기반 설명\n2) 인과성 기반 설명: 적대적 예시, 반사실적 설명\n3) 프로빙(Probing): 분산 단어 임베딩 프로빙, 은닉 상태 프로빙(Hidden State Probing)\n[DARPA 프레임워크 기반 구현 기법]\n1) 설명가능 모델 : 심층설명 학습, BLP, And-Or-Graph\n2) 근거설명 인터페이스 : 설명가능 I/F, 정정가능 I/F, 모델귀납 I/F\n2) Model-Agnostic 및 시각화 측면\n- Model-Agnostic : LIME, BRL, SHAP\n- 시각화 및 자료생성 : LRP, 자동 통계학자\n[평가방법] 평가대상 : 상세대상(평가기준)\n1) 최종 설명 산출물 : 설명내용(정확성), 설명근거(타당성), 제공환경(만족성), 제공 품질(확장성)\n2) Mental : 개정문구(범용성)\n3) Model : 재사용 여부(일반성)\n4) 시스템 작업 대상 : 모델규모(신속성), 모델연계(이식성)",
+  "importance": "상"
 }

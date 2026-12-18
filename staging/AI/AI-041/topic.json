@@ -5,7 +5,7 @@
   "title": "GAN(생성적 적대 신경망)",
   "english": "Generative Adversarial Network",
   "keyPhrase": "생성과 판별의 경쟁",
-  "definition": "생성자와 판별자를 적대적 목적에 따라 학습시켜 학습 데이터의 분포와 유사한 표본을 생성하는 신경망 모델",
+  "definition": "Generate와 Discriminator의 적대적 학습 통한 상호 성능 향상 목적, 준지도 학습 기반 병행 학습 딥러닝 알고리즘",
   "studyExplanation": "한 모델은 가짜 손글씨를 만들고, 다른 모델은 실제 손글씨인지 맞힙니다. 만든 쪽은 감별을 피할 만큼 자연스럽게 만들도록 배우고, 맞히는 쪽은 둘을 더 잘 구분하도록 배웁니다.",
   "sourceDefinition": "생성 모델과 판별 모델을 적대적으로 학습시켜 실제와 유사한 데이터를 생성하는 모델.",
   "keywords": [
@@ -71,6 +71,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-041",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "AI!93",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!38",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -84,13 +94,7 @@
   "limitations": [
     "모드 붕괴 가능"
   ],
-  "mnemonic": "잠생판갱",
-  "mnemonicDetail": [
-    "잠재 벡터 z 표본화",
-    "생성자: 거짓 표본 G(z) 생성",
-    "판별자: 실제·생성 표본 구별",
-    "갱신: 서로 다른 목적함수로 학습"
-  ],
+  "mnemonic": "디스코 3사S",
   "drawingSteps": [
     "실제 데이터 -> 판별자 D (실제 표본); 잠재 표본 -> 생성자 G; 생성자 G -> 판별자 D (생성 표본); 판별자 D -> 판별자 손실; 판별자 D -> 생성자 손실; 생성자 손실 -> 생성자 G (판별 경로를 통해 생성자 갱신)",
     "판별자와 생성자는 서로 다른 목적에 따라 갱신된다. 생성자가 학습할 때 판별 경로에서 얻은 기울기를 사용한다."
@@ -98,5 +102,7 @@
   "verificationNotes": [
     "원본과 대조한 학습 초안. 상세 답안 공식 검증 미완료."
   ],
-  "diagramType": "cycle"
+  "diagramType": "cycle",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · AI!93\n\n```text\nGenerate와 Discriminator의 적대적 학습 통한 상호 성능 향상 목적, 준지도 학습 기반 병행 학습 딥러닝 알고리즘\n\n[특징] Min-Max 학습, 준지도 학습\n[구성] Generator, Discriminator, Fine Tune Training\n[원리]\n1) 생성자 : D(G(z)) = 1 / V(D,G)에서 최소화(min)하는 방향\n2) 판별자 : D(x) = 1, D(G(z)) = 0 / V(D,G)에서 최대화(max)하는 방향\n3) 학습데이터 X(Real Data)\n4) Loss Function [GD(가) V(하고) DG(어)] min(G) max(D) V(D, G)\n\n\n\n\n\n\n\n\n[문제점]\n1) 모드 진동 : Generator와 Discriminator를 번갈아 학습시키는 과정에서 서로 속고 속이는 학습만 진행하며 특정 모드에만 머무는 현상\n2) 모드 붕괴 : Generator가 Discriminator를 속이는 것에만 집중\n[해결] 생성자/구분자 균형 유지 필요, 텍스트 적용 제한\n[유형] [디스코 3사S] DCGAN, 스택 GAN, 디스코 GAN, 3D-GAN, 사이클 GAN, SRGAN\nDCGAN, SRGAN, Stack GAN, 3D-GAN, CycleGAN, DiscoGAN, Perceptual GAN, TAC-GAN, C-RNN-GAN, MalGAN, ReDO\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!38\n\n[특징] Min-Max 학습, 준지도 학습\n[구성] Generator, Discriminator, Fine Tune Training\n[원리]\n1) 생성자 : D(G(z)) = 1 / V(D,G)에서 최소화(min)하는 방향\n2) 판별자 : D(x) = 1, D(G(z)) = 0 / V(D,G)에서 최대화(max)하는 방향\n3) 학습데이터 X(Real Data)\n4) Loss Function [GD(가) V(하고) DG(어)] min(G) max(D) V(D, G)\n\n\n\n\n\n\n\n\n[문제점]\n1) 모드 진동 : Generator와 Discriminator를 번갈아 학습시키는 과정에서 서로 속고 속이는 학습만 진행하며 특정 모드에만 머무는 현상\n2) 모드 붕괴 : Generator가 Discriminator를 속이는 것에만 집중\n[해결] 생성자/구분자 균형 유지 필요, 텍스트 적용 제한\n[유형] [디스코 3사S] DCGAN, 스택 GAN, 디스코 GAN, 3D-GAN, 사이클 GAN, SRGAN\nDCGAN, SRGAN, Stack GAN, 3D-GAN, CycleGAN, DiscoGAN, Perceptual GAN, TAC-GAN, C-RNN-GAN, MalGAN, ReDO",
+  "importance": "상"
 }

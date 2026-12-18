@@ -5,7 +5,7 @@
   "title": "IEC 62443",
   "english": "Industrial Automation and Control Systems Security",
   "keyPhrase": "산업제어 시스템 보안",
-  "definition": "산업 자동화·제어 시스템의 보안을 조직 운영, 시스템 설계, 제품 개발과 구성요소 요구사항에 걸쳐 다루는 표준군",
+  "definition": "산업제어시스템(IACS) 보안관리 요구사항과 보안기술, 제품의 개발 요구사항 및 구성요소에 대한 기술적 보안 요구사항 등이 정의되어 있는 산업제어시스템 보안 국제 표준",
   "studyExplanation": "생산 셀의 제어기와 업무망을 다른 구역으로 두고 승인된 통신만 통과하도록 설계한다. 핵심 차이에 초점을 맞추면, Zone에서 확인할 점은 ‘공통 보안 요건의 자산 묶음’이고 Conduit에서 확인할 점은 ‘구역 사이 통신 경로와 통제’입니다.",
   "sourceDefinition": "산업 자동화·제어 시스템의 보안을 조직 운영, 시스템 설계, 제품 개발과 구성요소 요구사항에 걸쳐 다루는 표준군이다.",
   "background": "설비와 안전 영향 식별",
@@ -68,13 +68,7 @@
   "limitations": [
     "공장 정지와 안전 영향 때문에 조치의 검증 및 변경 절차가 중요하다."
   ],
-  "mnemonic": "자구통검",
-  "mnemonicDetail": [
-    "자산",
-    "구역",
-    "통신 경로",
-    "검증"
-  ],
+  "mnemonic": "제팔시컴 용약메유 보관환공 기영시 제컴",
   "drawingSteps": [
     "자산 ? 구역",
     "구역 ? 통신 경로",
@@ -92,6 +86,16 @@
       "url": "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!590",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!388",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -101,5 +105,7 @@
     "링크한 공식 자료와 문서 판본을 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "partial-external-review"
+  "verificationStatus": "partial-external-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!590\n\n```text\n[IEC62443 정의] 산업제어시스템 보안관리, 기술보안 요구사항이 정의된 국제표준 \n[프로세스] [제팔시컴 용약메유 보관환공 기영시 제컴]\nPart1) General(용어정의<컵셉,모델>, 약어사전, Metric, 유즈케이스)\nPart2) Policy&Procedure(보안 프로그램, 관리가이드, 환경패치관리, 공급업체 준수요구사항) \nPart3) System(IACS보안기술, 영역전송에 대한 보안수준, 시스템 보안요구사항 및 수준) \nPart4) Component(제품개발요구사항, IACS컴포넌트 요구사항)\n* IACS : 산업제어시스템\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!388\n\n[구성] \n1) General(Part 1): 용어 정의, 컨셉, 모델, 용어, 약어 사전, 시스템 보안 적합 Metric, 라이프사이클 및 유즈케이스\n2) Policy &Procedure(Part 2): IACS 보안 프로그램 수립, IACS 보안 관리 가이드 작성, IACS 환경 패치 관리, \n                                  IACS 공급 업체 준수 요구사항\n3) System(Part 3): IACS 보안 기술, 영역, 전송에 대한 보안 수준, 시스템 보안 요구 사항 및 수준\n4) Component(Part 4): 제품 개발 요구 사항, IACS 컴포넌트 요구 사항\n[Security Assurance Level]\nSL 0 : 특정 요구 사항 또는 보안 보호 요구 사항 없음\nSL 1 : 우연한 위반, 위협에 대한 보호 필요\nSL 2 : 의도적 위협에 대한 낮은 자원, 일반적 기술 및 간단한 보호 수단 필요\nSL 3 : 의도적 위협에 대한 적합한 자원, 특정 기술 및 일반적 보호 수단 필요\nSL 4 : 의도적 위협에 대한 광범위한 자원, 특정 기술 및 정교한 보호 수단 필요",
+  "importance": "중"
 }

@@ -5,7 +5,7 @@
   "title": "방향성 비순환 그래프(DAG)",
   "english": "Directed Acyclic Graph",
   "keyPhrase": "되돌아오는 경로 없는 방향 그래프",
-  "definition": "간선의 방향을 따라 출발 정점으로 되돌아오는 순환 경로가 존재하지 않는 방향 그래프",
+  "definition": "개별 요소들이 특정한 방향을 향하고 있으며, 서로 순환하지 않는 구조로 구성된 그래프",
   "studyExplanation": "수강 과목 A를 마쳐야 B를 들을 수 있다면 A→B로 표시합니다. B를 마쳐야 다시 A를 들을 수 있다는 연결까지 생기면 시작할 과목을 고를 수 없으므로, 이런 용도의 그래프에서는 돌아오는 길을 두지 않습니다.",
   "sourceDefinition": "간선에 방향이 있고 방향을 따라 출발점으로 돌아오는 사이클이 없는 그래프.",
   "background": "A / B / C / D",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "방향성 비순환 그래프(DAG)",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!421",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,7 @@
     "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!421\n\n[특징] 비 순환 그래프, 유향성, 높은 트랜잭션 속도, 저렴한 수수료, 뛰어난 확장성\n[활용] 아이오타(IOTA), 하이퍼캐시(Hypercash), 로커스체인(Locus Chain), 해시그래프(Hashgraph)"
 }

@@ -5,7 +5,7 @@
   "title": "IoT Matter",
   "english": "Matter Smart Home Interoperability",
   "keyPhrase": "스마트홈 기기의 공통 규약",
-  "definition": "서로 다른 제조사의 스마트홈 기기가 IP 네트워크에서 연결되고 공통 방식으로 제어되도록 하는 규격",
+  "definition": "각기 다른 벤더들 간 파편화를 줄이고 각기 다른 제공업체의 스마트 홈 기기들과 사물인터넷(IoT) 플랫폼 간 상호운용성을 달성하기 위한 개방형 스마트홈 연동 표준",
   "studyExplanation": "등록한 Thread 전구를 IP 경계 라우터를 통해 호환 컨트롤러에서 제어한다. 핵심 차이에 초점을 맞추면, Matter에서 확인할 점은 ‘응용 계층 호환성’이고 Thread에서 확인할 점은 ‘저전력 IP 메시 네트워크’입니다.",
   "sourceDefinition": "CSA의 Matter는 IP 기반 스마트홈 응용 계층 규격으로 기기 발견·등록·보안 세션과 공통 데이터 모델을 제공한다.",
   "background": "코드로 기기와 소유권 확인",
@@ -68,13 +68,7 @@
   "limitations": [
     "제품이 지원하는 장치 유형과 기능, 국외 접근 시 필요한 컨트롤러를 확인한다."
   ],
-  "mnemonic": "등전모제",
-  "mnemonicDetail": [
-    "등록",
-    "전송",
-    "모델",
-    "제어"
-  ],
+  "mnemonic": "스마트홈 IOT 표준통합 / TCP/IP UDP BLE IP Wi-Fi Thread 802 11 15.4 / 단상신기 멀로",
   "drawingSteps": [
     "등록 ? 전송",
     "전송 ? 모델",
@@ -92,6 +86,16 @@
       "url": "https://csa-iot.org/all-solutions/matter/",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!479",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!483",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 1,
-  "requestOrder": 44
+  "requestOrder": 44,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!479\n\n```text\n[매터 정의] IoT 기기간 연결을 제공하는 IP기반 개방형 스마트홈 IoT 통합 표준 프로토콜\n[Matter 목표] [단상신기] \n단순성, 상호연동성, 신뢰성, 기능성\n[구성도]\n스마트홈 매터 플랫폼 - 매터전용허브 - 매티지원디바이스\n[통신아키텍쳐]\n-매터지원제품 - Wifi / Zigbee / IPv6 / BLE - TCP - 매터표준\n[통신프로토콜스택] [TCP/IP UDP BLE IP Wi-Fi Thread 802 11 15.4]\n- Applicaiton : 스마트홈 Matter표준 \n- Transport : TCP/IP, UDP, Bluetooth LE (여기부터) \n- Network : IPv6(128bit 주소체계)\n- DataLink : Wi-Fi(6기반, 기기영향최소), Thread(매쉬, SPOF방지)\n- Radio : 802.11, 802.15.4 , Bluetooth LE (여기까지)\n- IoT Devices : Matter-enabled Products \n[매터 특징] [멀로] \n- Multi Admin (IPv6 기반으로 동작하여 개별 Device가 모두 고유의 Device ID를 가짐) \n- Local Control (클라우드를 거치지 않고 로컬 허브를 통해 제어)\n*CSA(Connectivity Standards Alliance)개발 \nDwelling, D2D, D2C, C2C(Cloud) 타 기기와 연동\n[Matter와 OCF비교]\n단순성 : 단순기능만 정의 / 연동되는 디바이스별 정의\n연동중심 : 사용자 중심 / 제조사별 프로토콜\n상호연동성 : Multi-Admin지원 / 상호연동 안됨\n종속성 : 종속성 Free / 종속성 발생\n통신신뢰성 : IP주소기반 통신 / 다양한 통신프로토콜(신뢰성떨어짐)\n기능성 : 로컬기반 제어 / 클라우드 기반 동작(반응성 낮음)\n아키텍처 : 플랫폼-APP-다수디바이스 / 플랫폼-다수APP-다수디바이스\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!483\n\n[특징] 단순성(Simplicity), 상호 연동성(Interoperability), 신뢰성(Reliability), 안전성(Security), IP기반 동작\n[구성] [플허디] 매터 플랫폼, 매터 허브, 매터 디바이스\n[기술]\n1) 연계 방식 : 매터 브리지, 멀티 어드민, IP 기반 저전력 무선 프로토콜, OTA(Over The Air) 방식, 저전력 블루투스\n2) 스택 및 데이터 모델 : 응용계층\n3) 주요 프로토콜 : Wi-Fi, Thread, BLE\n[데이터 모델] 엔드포인트, 클러스터, 어트리뷰트",
+  "importance": "하"
 }

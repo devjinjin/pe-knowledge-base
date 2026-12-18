@@ -5,7 +5,7 @@
   "title": "스마트 팩토리 시스템",
   "english": "Smart Factory System",
   "keyPhrase": "데이터로 생산 공정 운영",
-  "definition": "설비·제조실행·경영 시스템을 연계하여 생산 상태를 실시간으로 관측하고 품질과 공정을 개선하는 제조 시스템",
+  "definition": "전통적인 제조산업에 첨단 ICT 분야를 접목시켜 설비, 공정이 네트워킹되어 생산데이터가 실시간으로 활용되어 최적화되고 효율적인 생산운영이 가능한 공장",
   "studyExplanation": "측정 이상을 MES의 작업 이력과 대조하고 현장 제어는 안전 경계 안에서 수행한다. 핵심 차이에 초점을 맞추면, MES에서 확인할 점은 ‘작업 지시·생산 이력 관리’이고 ERP에서 확인할 점은 ‘자원·구매·회계 등 전사 관리’입니다.",
   "sourceDefinition": "설비·제조실행·경영 시스템을 연계해 생산 상태를 실시간으로 관측하고 품질과 공정을 개선한다.",
   "background": "센서·PLC와 안전 제어",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "스마트 팩토리 시스템",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!286",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!164",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +106,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 48
+  "requestOrder": 48,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!286\n\n```text\n전통적인 제조산업에 첨단 ICT 분야를 접목시켜 설비, 공정이 네트워킹되어 생산데이터가 실시간으로 활용되어 최적화되고 효율적인 생산운영이 가능한 공장\n\n[구성]\n1) 응용시스템 SW : MES, SCM\n2) 제어 자동화 : PLC, HMI, CNC\n3) 현장 자동화 : Field Device, Sensor\n4) 기반 기술 : Cloud Platform, CPPS, AI 지능형 기술\n[기술]\n1) 공장/현장자동화 관리 : IoT/사물통신, 머신비전, 스마트센서, 협동로봇, PLC, 수치제어장치, 무인반송차, POP\n2) 공장운영관리 : CPS, 디지털트윈, 에너지관리, MES, 데이터분석기술, 통합제어시스템, 제어시스템\n3) 기업자원관리 : ERP\n4) 제품개발관리 : 3D프린팅, PLM, CAD/CAE/CAM, VR/AR/XR, 홀로그램\n5) 공급사슬관리 : SCM, CRM\n6) 공통기술 : 클라우드 기반 애플리케이션, 인공지능, 엣지컴퓨팅, 빅데이터, 5G, NFC, RFID, 정보보안\n[5단계] [고중2기미] 고도화, 중간2, 중간1, 기초, ICT미적용\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!164\n\n[구성] [응제현기]\n1) 응용시스템 SW : [MS] MES, SCM\n2) 제어 자동화 : [CPH] CNC, PLC, HMI\n3) 현장 자동화 : [디센] Field Device, Sensor\n4) 기반 기술 : [인클C] AI 지능형 기술, Cloud Platform, CPPS, \n[핵심기술]\n1. 지능화 측면 핵심기술 [인지클]\n1) 인공 지능: [머생비] 머신러닝 자가재조정, 생성형 AI 접목, 머신 비전 기술\n2) 디지털 트윈: [3C] 제조설비 3D Model, 팩토리 CPS\n3) 클라우드, [사파이엣] SaaS / PaaS / IaaS, Edge/Fog Computing\n2. 생산 측면 핵심기술 [머데제]\n1) 생산 머신: [프협] 생산품 3D 프린팅, 협동 로봇(Cobot), \n2) 생산 데이터: [아센분] IIoT, IoT Sensor, 생산 Data & Analytics\n3) 생산 제어: [가모] 제어시스템 가상화, 생산 Monitoring\n[아키텍처]\n1) 인공지능: 머신러닝 자가재조정 , 생성형 AI 접목 , 머신 비전 기술 \n2) 모델링 기술: 디지털트윈, 제조설비 3D Model , 팩토리 CPS\n3) 클라우드: IaaS / PaaS / SaaS , Edge/Fog Computing \n4) 제조: 생산품 3D 프린팅 \n5) 생산 데이터: IIoT, IoT Sensor, 생산 Data & Analytics \n6) 생산 제어: 제어시스템 가상화 , 생산 Monitoring \n7) 로봇: 협동 로봇(Cobot) , AGV, AMR\n\n[Industry 5.0 스마트팩토리 기반 핵심 기술 ]\n1) 디지털 트윈: 드론/GIS/CAD/BIM 기반 3D 모델링, IoT/빅데이터/AI 기반  데이터 수집 · 분석, \n           시뮬레이션/AR/VR/MR 기반 예측 · 최적화\n2) 인공지능: 머신 비전 기술, 지능형 설비 기술, 이상 탐지 기술, 지능형 실감 인터렉션 가이드 기술, 스마트 작업대 기술, \n             제너레이티브 디자인 기술\n3) IoT: IoT 센서, IoT 네트워크, IoT 플랫폼, OT 보안\n\n[기술]\n1) 공장/현장자동화 관리 : IoT/사물통신, 머신비전, 스마트센서, 협동로봇, PLC, 수치제어장치, 무인반송차, POP\n2) 공장운영관리 : CPS, 디지털트윈, 에너지관리, MES, 데이터분석기술, 통합제어시스템, 제어시스템\n3) 기업자원관리 : ERP\n4) 제품개발관리 : 3D프린팅, PLM, CAD/CAE/CAM, VR/AR/XR, 홀로그램\n5) 공급사슬관리 : SCM, CRM\n6) 공통기술 : 클라우드 기반 애플리케이션, 인공지능, 엣지컴퓨팅, 빅데이터, 5G, NFC, RFID, 정보보안\n\n[5단계] [고중2기미] 고도화, 중간2, 중간1, 기초, ICT미적용",
+  "importance": "상"
 }

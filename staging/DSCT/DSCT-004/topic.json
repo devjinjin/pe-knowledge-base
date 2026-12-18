@@ -5,7 +5,7 @@
   "title": "Stack",
   "english": "Stack",
   "keyPhrase": "나중에 넣은 것부터",
-  "definition": "삽입과 삭제가 한쪽 끝에서 이루어져 후입선출 순서를 따르는 선형 자료구조",
+  "definition": "나중에 삽입된 자료가 가장 먼저 삭제되는 후입선출(LIFO)방식으로 리스트의 한쪽 끝으로만 자료의 삽입, 삭제 작업이 이루어지는 자료구조",
   "studyExplanation": "브라우저의 실행 취소 기능처럼 가장 최근에 한 작업부터 꺼내는 상황에 적합합니다. A 다음 B를 넣으면 꺼낼 때 B가 먼저 나옵니다.",
   "sourceDefinition": "마지막에 넣은 원소를 가장 먼저 꺼내는 후입선출 자료구조.",
   "background": "push / top / pop / 빈 상태",
@@ -85,6 +85,16 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "Stack",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "자료구조!6",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!415",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -93,5 +103,7 @@
     "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 자료구조!6\n\n```text\n나중에 삽입된 자료가 가장 먼저 삭제되는 후입선출(LIFO)방식으로 리스트의 한쪽 끝으로만 자료의 삽입, 삭제 작업이 이루어지는 자료구조\n\n[스리] (스택은 LIFO)\n[주요 연산과 발생 예외]\n1) 연산: push(), pop(), init(), isEmpty()\n2) 발생 예외 : Overflow, Underflow\n3) 위치 : TOP, Bottom\n[활용] 자료저장소 / 수식계산 / 시스템스택 / 순서 제어(함수호출) / 복귀주소 저장(인터럽트) / 명령어의 자료저장\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!415\n\n[스리] (스택은 LIFO)\n[주요 연산과 발생 예외]\n1) 연산: push(), pop(), init(), isEmpty()\n2) 발생 예외 : Overflow, Underflow\n3) 위치 : TOP, Bottom\n[활용] 자료저장소 / 수식계산 / 시스템스택 / 순서 제어(함수호출) / 복귀주소 저장(인터럽트) / 명령어의 자료저장",
+  "importance": "상"
 }

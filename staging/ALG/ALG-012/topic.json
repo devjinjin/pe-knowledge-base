@@ -5,7 +5,7 @@
   "title": "런랭스 코딩",
   "english": "Run-Length Encoding",
   "keyPhrase": "연속 반복을 횟수로 표현",
-  "definition": "연속해서 나타나는 동일 기호를 기호와 반복 횟수의 쌍으로 표현하는 무손실 압축",
+  "definition": "데이터에서 같은 값이 연속해서 나타나는 것을 그 개수와 반복되는 값만으로 표현하는 데이터 압축 알고리즘",
   "studyExplanation": "‘AAAAABB’를 A가 5번, B가 2번으로 적으면 같은 글자가 길게 이어질 때 짧아집니다. 글자가 계속 바뀌면 매번 횟수를 함께 적어야 하므로 압축 효과가 작아집니다.",
   "sourceDefinition": "연속해서 나타나는 동일 기호를 기호와 반복 횟수의 쌍으로 표현하는 무손실 압축.",
   "background": "AAAABBCC는 (A,4)(B,2)(C,2)로 표현할 수 있다. 복호기는 각 기호를 횟수만큼 반복한다. 입력 n개를 한 번 순회하므로 인코딩 시간은 O(n)이다.",
@@ -100,6 +100,16 @@
       "title": "알고리즘 토픽 작성 요청",
       "locator": "런랭스 코딩",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "알고리즘!66",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!434",
+      "type": "workbook"
     }
   ],
   "relatedSourceIds": [],
@@ -108,5 +118,7 @@
     "사용자 요청에 따라 작성한 학습용 정의와 상세 초안."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 알고리즘!66\n\n```text\n데이터에서 같은 값이 연속해서 나타나는 것을 그 개수와 반복되는 값만으로 표현하는 데이터 압축 알고리즘\n\n[동작]\n1) 인코딩 : 1) 문자열 조사, 2) 중복 검사\n2) 디코딩 : 1) 문자열 조사, 2) 반복문자 검사\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!434\n\n[동작]\n1) 인코딩 : [문중] 1) 문자열 조사, 2) 중복 검사\n2) 디코딩 : [문반] 1) 문자열 조사, 2) 반복문자 검사",
+  "importance": "중"
 }

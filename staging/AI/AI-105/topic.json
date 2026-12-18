@@ -5,7 +5,7 @@
   "title": "MAS(Multi-Agent System)",
   "english": "Multi-Agent System",
   "keyPhrase": "여러 에이전트의 협력",
-  "definition": "둘 이상의 에이전트가 역할을 나누고 메시지나 공유 상태를 통해 상호작용하며 과업을 수행하는 시스템",
+  "definition": "여러 개의 자율적·지능적 에이전트가 서로 협력·조정·경쟁하며 공동의 목표를 달성하는 분산 인공지능 시스템",
   "studyExplanation": "여행 계획을 만들 때 한 AI는 교통편, 다른 AI는 숙소를 찾고, 각 결과를 모아 세 번째가 일정을 조정할 수 있습니다. 각 참가자가 맡은 일과 공유할 결과를 나누는 것이 핵심입니다.",
   "sourceDefinition": "여러 에이전트가 서로 상호작용하고 협력 또는 경쟁하여 복잡한 문제를 분산적으로 해결하는 시스템.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "Wu et al. — AutoGen",
       "url": "https://arxiv.org/abs/2308.08155",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!95",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "원문 정의와 공식 문서 또는 논문을 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!95\n\n[특징] 자율성, 협력성, 분산성, 적응성\n[작동방식] [인추의행상조]\n1) 작업 이해: ① 인식 (Perception), ② 추론 (Reasoning)\n2) 작업 수행: ③ 의사결정 (Decision-making), ④ 행동 (Action)\n3) 협업 및 관리: ⑤ 상호작용 (Interaction), ⑥ 조정 (Orchestration)\n[기술] [통추역전지구보] \n1) 통신: [AM메 체트작의스계] A2A(Agent-to-Agent), MCP(Model Context Protocol), 메시지/이벤트 기반 통신(FIPA ACL, MQTT/Kafka)\n2) 추론·계획: [체트계의스계] 체인-오브-소트(CoT), 트리-오브-소트(ToT), 작업 계획(Task Planning), 의사결정·전략 생성, Multi-Agent Task Scheduler, Multi-Agent Planning/ Negotiation\n3) 역할 구조: [서리역] 서브 에이전트(Worker/Expert Agent), 리더 에이전트(Supervisor Agent), 역할 기반 오케스트레이션\n4) 전문가 모델·결과 통합: [전결메] 전문가 에이전트(Expert Agents), 결과 통합(Ensemble/Result Aggregation), 메타 에이전트(Meta-Reasoner)\n5) 지능·학습: [B강외] BDI 모델, 멀티 에이전트 강화학습(MARL), LLM + 외부 Tool 결합\n6) 구조·아키텍처: [오분서] 에이전트 오케스트레이션, 분산 MAS 플랫폼(JADE, SPADE), 서비스 분해(MSA/SOA 기반)\n7) 보안·신뢰: [인합상] 인증·인가(AuthN/AuthZ), 분산 합의(PBFT, RAFT), 신뢰도 기반 상호작용(Reputation System)\n[유형] [협독]\n1) Cooperative(협력형): [비통숙협] 비통신형(Non-communicating), 통신형(Communicating), 숙고형(Deliberative), 협상형(Negotiating), \n2) Independent(독립형): [이자] 이산형(Discrete), 자발적 협력형(Emergent Cooperation)"
 }

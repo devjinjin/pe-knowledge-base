@@ -5,7 +5,7 @@
   "title": "플랫폼 엔지니어링",
   "english": "Platform Engineering",
   "keyPhrase": "개발자를 위한 내부 플랫폼",
-  "definition": "개발팀마다 배포나 운영 도구를 따로 마련할 필요를 줄이도록, 공통 기능을 내부 플랫폼에서 제공하고 개발자가 필요할 때 직접 사용할 수 있게 하는 방식",
+  "definition": "여러 애플리케이션과 서비스를 지원하고 수명 주기를 관리하기 위해 소프트웨어 플랫폼을 설계하고 구축하여 (내부) 사용자에게 제공하는 엔지니어링",
   "studyExplanation": "개발자가 승인된 템플릿으로 서비스를 생성하면 배포 파이프라인과 관측 설정이 함께 제공된다. 핵심 차이에 초점을 맞추면, DevOps에서 확인할 점은 ‘협업과 전달·운영 문화’이고 플랫폼 엔지니어링에서 확인할 점은 ‘공통 경험과 기능을 제품화’입니다.",
   "sourceDefinition": "공통 개발·배포·운영 능력을 내부 개발자 플랫폼으로 제품화하여 팀의 셀프서비스와 표준화를 지원한다.",
   "background": "개발자의 반복 업무 파악",
@@ -93,6 +93,16 @@
       "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!716",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!202",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +114,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 86
+  "requestOrder": 86,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!716\n\n```text\n여러 애플리케이션과 서비스를 지원하고 수명 주기를 관리하기 위해 소프트웨어 플랫폼을 설계하고 구축하여 (내부) 사용자에게 제공하는 엔지니어링\n\n[역할] 인프라 자동화, 분산 시스템 설계, 확장성과 성능 최적화, 모니터링 및 로깅, 보안\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!202\n\n[도구] IDE, CI/CD\n[역할] [확보인분모] 확장성과 성능 최적화, 보안, 인프라 자동화, 분산 시스템 설계, 모니터링 및 로깅",
+  "importance": "중"
 }

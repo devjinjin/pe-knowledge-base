@@ -4,7 +4,7 @@
   "title": "머신러닝 옵티마이저",
   "english": "Optimizer",
   "keyPhrase": "오차를 줄이는 값 조정",
-  "definition": "손실 함수의 기울기 등의 정보를 이용하여 손실이 감소하는 방향으로 모델 매개변수를 갱신하는 최적화 알고리즘",
+  "definition": "딥러닝에서 손실함수의 최소값을 찾기 위해 딥러닝 신경망의 가중치를 갱신하여 딥러닝 신경망 모델을 최적화하는 알고리즘",
   "studyExplanation": "산에서 낮은 곳을 찾아 내려가듯, 모델의 오차를 줄이는 방향을 살펴 내부 값을 조금씩 움직입니다. 옵티마이저마다 어느 쪽으로 얼마나 움직일지 정하는 규칙이 다릅니다.",
   "background": "보완 학습: 역전파는 기울기 계산, 옵티마이저는 갱신",
   "purpose": "학습 수렴 및 효율 개선",
@@ -83,11 +83,21 @@
       "url": "https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html",
       "type": "external-reference",
       "scope": "관련 개념 부분 확인; 전체 답안 검증 아님"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!722",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!18",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-021",
   "category": "AI · 기계학습 기본 개념",
-  "importance": "상",
+  "importance": "중",
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "verificationNotes": [
@@ -105,12 +115,7 @@
     "손실→기울기→옵티마이저→가중치→손실"
   ],
   "drawingTimeSeconds": 40,
-  "mnemonic": "손기최가",
-  "mnemonicDetail": [
-    "손실",
-    "기울기",
-    "최적화",
-    "가중치"
-  ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "mnemonic": "기관학복 GS모나카 아다그데RAN 아담",
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!722\n\n```text\n[옵티마이저 정의] 손실함수 최소값 찾기위해 가중치 갱신하여 신경망모델을 최적화하는 알고리즘\n[옵티마이저 유형] [기관학복 GS모나카 아다그데RAN 아담]\n[기울기 기반] [GS]\n- Gradient Descent : Weight Cost 그래프 미분 통한 최소 기울기 값으로 비용 최소값 산출\n- Stochastic Gradient Descent : 손실함수 기울기 계산 후 학습률 반영, 결과 값으로 가중치 값 갱신 / 오버슈팅, 지역 최소점 문제가 발생\n[관성 기반] [모나카]\n- Momentum : 관성개념 적용 지역 최소점 문제 해결 / 관성으로 최적값 지나칠수 있음\n- NAG : 과거 이동 방향 이동 후 기울기를 구해서 기울기만큼 추가 이동 / 관성이점 전역최소점 효과적 제동으로 오버슈팅해결\n[학습률 기반] [아다그데RAN]\n- Adagrad : 기울기에 따라 학습률을 조정 후 이동 / 최적화된 파라미터 변화 / 학습률이 0에 가까워져 학습 불가\n- AdaDelta : Adagrad의 학습률 0 수렴 문제를 해결 하기 위한 방식, 가중치 업데이트하는 과정에서 학습률 사용하지 않음 / 훈련동안 지속적으로 학습률 작아짐\n- RMSProp : 최근 기울기 정보에 대한 가중치를 주어 학습률을 조정 지수이동 평균법 이용 / 무한학습 갱신\n[복합형] [아담]\n- ADAM : 매개 변수의 탐색 속도 가속(Momentum) + 학습률(RMSProp) 반영\n- NADAM : 매개 변수의 탐색 속도 가속(Momentum) + 기울기(NAG) 반영\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!18\n\n[유형] [기관학복] [GS모나 그대RAN] GD, SGD, Momentum, NAG, Adagrad, AdaDelta, RMSProp, ADAM, NADAM\n1) 기울기 기반 : Gradient Descent, Stochastic GD\n2) 관성 기반 : Momentum, NAG\n3) 학습률 기반 : Adagrad, AdaDelta, RMSProp\n4) 복합형 : ADAM, NADAM"
 }

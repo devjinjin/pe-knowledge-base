@@ -5,7 +5,7 @@
   "title": "분산DB",
   "english": "Distributed Database",
   "keyPhrase": "여러 노드에서 하나의 DB",
-  "definition": "여러 노드에 데이터를 분할·복제하면서 논리적으로 하나의 데이터 시스템처럼 관리하는 구조",
+  "definition": "논리적으로 하나의 가상 시스템으로 구현되어 있으나, 물리적으로 네트워크를 통하여 분산화 된 형태로 관리되는 데이터베이스",
   "studyExplanation": "서울과 부산의 자료를 각각 가까운 서버에 보관하면서도, 이용자에게는 한 데이터베이스에 조회하는 것처럼 보여 줄 수 있습니다. 어느 곳에 저장할지와 여러 곳의 변경을 맞추는 일이 필요합니다.",
   "sourceDefinition": "여러 노드에 데이터를 분할·복제하면서 논리적으로 하나의 데이터 시스템처럼 관리하는 구조.",
   "background": "질의·갱신 요청",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 데이터베이스 토픽 목록",
       "locator": "분산DB",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "DB!64",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!263",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · DB!64\n\n```text\n논리적으로 하나의 가상 시스템으로 구현되어 있으나, 물리적으로 네트워크를 통하여 분산화 된 형태로 관리되는 데이터베이스\n\n[목적] 데이터 처리의 지역화, 데이터 운영 및 관리의 지역화, 데이터 처리 부하의 분산 및 병렬 데이터 처리, \n         데이터의 가용도와 신뢰성 향상\n[요건] 투명성 : [위복병분장] 위치, 중복, 병행, 분할, 장애 투명성\n[설계] Top Down, Bottom Up, Hybrid\n[분할] Horizontal, Vertical, Hybrid\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!263\n\n[목적] 데이터 처리의 지역화, 데이터 운영 및 관리의 지역화, 데이터 처리 부하의 분산 및 병렬 데이터 처리, \n         데이터의 가용도와 신뢰성 향상\n[요건] 투명성 : [위복병분장] 위치, 중복, 병행, 분할, 장애 투명성\n[설계] Top Down, Bottom Up, Hybrid\n[분할] Horizontal, Vertical, Hybrid",
+  "importance": "중"
 }

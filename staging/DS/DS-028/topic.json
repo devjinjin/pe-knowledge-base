@@ -5,7 +5,7 @@
   "title": "MaaS(Mobility as a Service)",
   "english": "Mobility as a Service",
   "keyPhrase": "이동 수단 통합 이용",
-  "definition": "여러 교통수단을 통합하여 경로 안내, 예약, 결제와 여정 관리를 서비스로 제공하는 이동 서비스",
+  "definition": "개인 교통 수단을 포함한 기차, 택시, 버스 등 재중 교통 수단과 주차, 숙박, 결제 등 통합 하여 사용자 요구에 적합한 방법을 원스톱으로 제공하는 통합 서비스 플랫폼",
   "studyExplanation": "버스와 공유 자전거를 잇는 여정을 추천하고 취소·환불은 공급자별 조건을 적용한다. 핵심 차이에 초점을 맞추면, 통합 조회에서 확인할 점은 ‘여정과 가격 정보 제공’이고 통합 이용에서 확인할 점은 ‘예약·결제·정산까지 연계’입니다.",
   "sourceDefinition": "여러 교통수단을 통합하여 경로 안내, 예약, 결제와 여정 관리를 서비스로 제공한다.",
   "background": "목적·시간·접근성 조건",
@@ -68,13 +68,7 @@
   "limitations": [
     "공급자 데이터 최신성과 환승 보장, 접근성 범위를 표시한다."
   ],
-  "mnemonic": "수연구이",
-  "mnemonicDetail": [
-    "수요",
-    "연계",
-    "구성",
-    "이용"
-  ],
+  "mnemonic": "[공제편승]",
   "drawingSteps": [
     "수요 ? 연계",
     "연계 ? 구성",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "MaaS(Mobility as a Service)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!528",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!144",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 28
+  "requestOrder": 28,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!528\n\n```text\n개인 교통 수단을 포함한 기차, 택시, 버스 등 재중 교통 수단과 주차, 숙박, 결제 등 통합 하여 사용자 요구에 적합한 방법을 원스톱으로 제공하는 통합 서비스 플랫폼\n\n[특징] Connectivity, Autonomous Vehicle, Sharing & Service, Electrification\n[기술] [공제편승] \n1) 교통수단 공유 : 교통 공유 시스템(스마트폰, GPS, App, 전자결제)\n2) 교통제어 : 실시간 교통관리(V2V, V2I, V2P, C2X, GPS, ITS, RSE, AI), 차량 고장 관리(e-Call 단말, OBD, \n                  GPS, E-Call 관제센터), 차량간 연결관리(V2V, V2X, VMS, AVI, 자율주행)\n3) 교통편의제공 : 스마트 주차관리(접속단말, 스마트센서, IoT), 도로 요금청구(RFID, 영상인식, 스마트톨링, TCS), \n                        스마트 지불 시스템(OR코드, 전자지갑, 능동/수동 RF)\n4) 교통환승 : 멀티모달 환승 서비스(스케줄링, 머신러닝, NFC)\n\n[이동수단] 전기자동차, 개인이동수나, 자율주행, Connected Vehicle\n[서비스 제공] MaaS 플랫폼, Smart 결제 시스템, Multimodal Interface, C-ITS\n[성숙도레벨] 1) 정보의 통합 2) 예약과 결제의 통합 3) 서비스 제공의 통합 4) 정책의 통합\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!144\n\n[특징] Connectivity, Autonomous Vehicle, Sharing & Service, Electrification\n[기술] [공제편승] \n1) 교통수단 공유 : 교통 공유 시스템(스마트폰, GPS, App, 전자결제)\n2) 교통제어 : 실시간 교통관리(V2V, V2I, V2P, C2X, GPS, ITS, RSE, AI), 차량 고장 관리(e-Call 단말, OBD, \n                  GPS, E-Call 관제센터), 차량간 연결관리(V2V, V2X, VMS, AVI, 자율주행)\n3) 교통편의제공 : 스마트 주차관리(접속단말, 스마트센서, IoT), 도로 요금청구(RFID, 영상인식, 스마트톨링, TCS), \n                        스마트 지불 시스템(OR코드, 전자지갑, 능동/수동 RF)\n4) 교통환승 : 멀티모달 환승 서비스(스케줄링, 머신러닝, NFC)\n\n[이동수단] 전기자동차, 개인이동수나, 자율주행, Connected Vehicle\n[서비스 제공] MaaS 플랫폼, Smart 결제 시스템, Multimodal Interface, C-ITS\n[성숙도레벨] [정예서정] 1) 정보의 통합 2) 예약과 결제의 통합 3) 서비스 제공의 통합 4) 정책의 통합",
+  "importance": "중"
 }

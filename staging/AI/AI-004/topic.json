@@ -4,7 +4,7 @@
   "title": "강화학습",
   "english": "Reinforcement Learning",
   "keyPhrase": "행동과 누적 보상",
-  "definition": "에이전트가 환경과의 상호작용에서 얻는 보상 신호를 기반으로 기대 누적 보상을 최대화하는 정책을 학습하는 방법",
+  "definition": "어떤 환경 안에서 정의된 에이전트가 현재의 상태를 인식하여, 선택 가능한 행동들 중 보상을 최대화하는 행동 혹은 행동 순서를 선택하는 방법",
   "studyExplanation": "미로를 푸는 프로그램에 출구에 도착하면 보상을 주고, 길을 한 칸 지날 때마다 작은 비용을 줄 수 있습니다. 프로그램은 당장 손해가 있어도 나중에 더 큰 보상을 얻는 행동을 배웁니다.",
   "background": "보완 학습: 즉시 보상보다 기대 누적 보상이 핵심",
   "purpose": "순차 의사결정 최적화",
@@ -77,6 +77,11 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-004",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "9주차_AI!14",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-004",
@@ -108,5 +113,6 @@
     "환경",
     "보상(상태·보상)"
   ],
-  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인."
+  "supplementProvenance": "원본은 첨부 DOCX; 보완 정의·구성도·표·두음은 별도 작성한 학습 초안. 외부 출처는 관련 개념만 확인.",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 9주차_AI!14\n\n```text\n어떤 환경 안에서 정의된 에이전트가 현재의 상태를 인식하여, 선택 가능한 행동들 중 \n보상을 최대화하는 행동 혹은 행동 순서를 선택하는 방법\nAgent,행동,환경,리워드,상태[에행환리상]\n역강화학습, 모방학습\n[강화학습 종류] 브몬마 큐다디\n- Brute force(모든 경우의 수 계산), Monte Carlo methods(샘플 평균, 결정값 Gt), \nMDP(Markov Decision Processes)-( Agent, Enviroment, Markov property)\nQ-Learning, Dynamic Programming(동적 계획법), DQN\n```"
 }

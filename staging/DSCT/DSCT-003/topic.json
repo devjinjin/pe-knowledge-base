@@ -5,7 +5,7 @@
   "title": "링크드 리스트",
   "english": "Linked List",
   "keyPhrase": "다음 원소를 가리키는 목록",
-  "definition": "데이터와 연결 정보를 담은 노드들을 링크로 연결하여 논리 순서를 표현하는 자료구조",
+  "definition": "연결리스트, Single Linked List\n[연결리스트] 각 노드가 데이터와 포인터를 가지고 한 줄로 연결되어 있는 방식으로 데이터를 저장하는 자료 구조\n[Single Linked List] 각 노드들은 오직 하나의 링크를 갖기 때문에 하나의 노드만을 가리킴 (단방향성)\n\nDouble Linked List\n이전 노드를 가리키는 링크필드가 추가된 역탐색이 가능한 자료구조\n\nCircular Linked List(환형)\n단순 연결 리스트에서 마지막 노드가 리스트의 첫 번째 노드를 가리키게 하여 리스트의 구조를 원형으로 만든 자료구조",
   "studyExplanation": "종이마다 다음 종이가 있는 장소를 적어 두면 종이들이 떨어져 있어도 목록의 순서대로 읽을 수 있습니다. 사이에 한 장을 넣을 때는 관련 종이의 연결을 바꾸면 됩니다.",
   "sourceDefinition": "데이터와 연결 정보를 담은 노드들을 링크로 연결해 논리 순서를 표현하는 자료구조.",
   "background": "head / A / B / C",
@@ -68,13 +68,7 @@
   "limitations": [
     "순차 탐색 비용과 링크 저장 비용이 있고 배열보다 메모리 지역성이 낮을 수 있다."
   ],
-  "mnemonic": "hABC",
-  "mnemonicDetail": [
-    "head",
-    "A",
-    "B",
-    "C"
-  ],
+  "mnemonic": "단더환천",
   "drawingSteps": [
     "head ? A",
     "A ? B",
@@ -85,6 +79,16 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "링크드 리스트",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!801",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!414",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -93,5 +97,7 @@
     "학습용 자체 작성. 정의와 예시, 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!801\n\n```text\n[링크드리스트 정의] 노드가 데이터와 포인터를 가지고 연결된 자료구조\n[링크드리스트 유형] [단더환천]\n1)단일연결 리스트 : 노드(데이터+포인터), 마지막NULL\n2)더블링크드 리스트 : 노드(데이터+이전/다음 포인터)\n3)단일환형 연결리스트 : 마지막 노드가 처음노드 가르킴\n4)더블환형 연결리스트\n5)Chunked List : 배열과 리스트 장점 결합, Buddy Memory Allocator 자료구조사용\n[삽입, 삭제 알고리즘]\n삽입 : 포인터 연결\n삭제 : 노드 제거\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!414\n\n연결리스트, Single Linked List\n[구성] Head(시작점) / Tail(종료점) / Node(Data, pointer)\n[유형] [이단원] 이중연결리스트, 단순연결리스트, 원형연결리스트, 원형이중 연결리스트\n\nDouble Linked List\n[구성] Head, Prev, Data, Next, Node\n\nCircular Linked List(환형)\n[구성] Head, Tail, Prev, Data, Next, Node\n[유형] \n1) Single Circular Linked List : 마지막 노드가 NULL이 아닌 처음 노드를 가리키는 것을 제외하고 Single Linked List와 동일\n2) Double Circular Linked List : 처음과 마지막 노드가 NULL이 아닌 처음 노드를 가리키는 것을 제외하고 Double Linked List와 동일",
+  "importance": "중"
 }

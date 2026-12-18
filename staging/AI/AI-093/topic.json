@@ -5,7 +5,7 @@
   "title": "AI 시스템 테스트",
   "english": "AI System Testing",
   "keyPhrase": "데이터·모델·시스템 검증",
-  "definition": "AI 모델과 데이터, 통합 시스템이 요구된 기능·품질·안전 조건을 충족하는지 검증하는 활동",
+  "definition": "인공지능 시스템(모델의 성능, 기능 및 안전성)을 출시하기 전에 잠재적인 문제점을 식별하고 해결하기 위해 수행 평가하는 과정",
   "studyExplanation": "길을 찾는 AI를 시험할 때는 평소 도로에서 맞는 경로를 찾는지뿐 아니라 공사 구간이나 신호가 없는 경우에도 안전한지 봅니다. 모델뿐 아니라 입력 자료와 실제 서비스 연결까지 시험합니다.",
   "sourceDefinition": "유기적으로 이루어진 AI 모델의 특성과 학습 데이터에 따른 결과를 확인하기 위한 테스트.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "NIST — TEVV-Athlon",
       "url": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!83",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -102,5 +107,7 @@
   ],
   "verificationNotes": [
     "핵심 개념을 공개 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!83\n\n[테스트 방법] [벤기신사]\n1) 벤치마크테스트: [메지BM] 메타모픽 테스트, 지식 테스트, BLEU, MMLU\n2) 비기능적테스트: [응확보] 응답속도 테스트, 확장성 테스트, 보안 테스트\n3) 신뢰성/윤리적 테스트: [편공] 편향 테스트, 공정성 테스트\n4) 사용자경험 테스트: [챗감] Chat Bot Arena, 감성지능 테스트\n[테스트 설계기법] [페백변탐A] Pair wise(페어와이즈) 테스팅, Back-to-Back 테스팅, Metamorphic (변성)테스팅,\n                Exploratory(탐색적)테스팅, A/B 테스팅, \n\n[변성 테스팅 (Metamorphic Testing)] 기존 입력과 출력의 관계를 기반으로 새로운 출력을 예측하고, 실제 출력과 예측값을 비교하여 오류를 검출하는 테스트 기법\n\n[인공신경망 테스트 커버리지] 인공신경망이 다양한 입력에 대해 얼마나 효과적으로 동작하는지를 평가하기 위해 테스트 시 얼마나 많은 부분이 테스트되었는지를 측정하는 지표\n[Metric] Neuron Coverage, Layer Coverage, Sign-sign Coverage, Strong Neuron Coverage\n[테스트 기법] 메타모픽 테스팅, 뉴런 커버리지 테스트, 최대 안전 반경 테스팅, 커버리지 기반 테스팅\n\n[품질속성(ISO/IEC DIS 25059:2022)] 기능 정확성 (Functional Correctness), 기능 적응성 (Functional Adaptability), \n          제어 가능성 (Controllability), 투명성 (Transparency), 강건성 (Robustness), 개입 가능성 (Intervenability)"
 }

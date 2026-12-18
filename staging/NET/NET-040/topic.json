@@ -5,7 +5,7 @@
   "title": "디지털 트윈 네트워크(Digital Twin Network)",
   "english": "Digital Twin Network",
   "keyPhrase": "가상 네트워크에서 변화 검증",
-  "definition": "실제 운영망의 연결 구조와 상태를 가상 모델에 반영해, 네트워크 설정을 바꿀 때 어떤 영향이 생길지 미리 확인하는 방식",
+  "definition": "네트워크 운영관리를 최적화하기 위해 데이터, 모델 및 인터페이스 기반 네트워크를 실시간 매칭, 분석, 진단, 에뮬레이션 및 제어하는 양방향 네트워크 매핑기술",
   "studyExplanation": "링크 장애를 트윈에서 가정해 대체 경로 용량을 확인한 뒤 운영망에서 소규모로 적용한다. 핵심 차이에 초점을 맞추면, 에뮬레이션에서 확인할 점은 ‘정해진 환경 모사’이고 트윈에서 확인할 점은 ‘운영 대상과 상태 연계’입니다.",
   "sourceDefinition": "운영망의 상태와 토폴로지를 가상 모델과 동기화하여 변경 영향과 정책을 검증한다.",
   "background": "토폴로지·상태 관측",
@@ -93,6 +93,16 @@
       "url": "https://datatracker.ietf.org/doc/draft-irtf-nmrg-network-digital-twin-arch/",
       "type": "external-reference",
       "scope": "공식 자료를 대조한 범위에 한함"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!582",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!479",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -104,5 +114,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 2,
-  "requestOrder": 40
+  "requestOrder": 40,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!582\n\n```text\n물리적 네트워크를 실시간 복제하여 6G 무선네트워크의 설계, 진단, 분석, AI/ML 기반 실시간 최적화 및 제어를 하기 위한 네트워크\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!479\n\n[핵심요소] [데모인매] 데이터(data), 모델(model), 인터페이스(interface), 매핑(mapping)\n[요구사항]\n1) 기능 요구 사항: 효율적 데이터 수집, 효율적이고 통합된 데이터 저장소, 네트워크 애플리케이션을 위한 통합 데이터 모델, \n               개방형 표준의 Southbound & Northbound 인터페이스\n2) 서비스 요구 사항: 호환성(compatibility), 확장성(Scalability), 신뢰성(Reliability), 보안성(Security), \n               개인 정보 보호(Privacy), 유연성(Flexibility), 시각화(Visualization), 동기화(Synchronization)\n[구성] [데모인네] [수저서-서데세-사인노-일다]\n1) 데이터: 수집 데이터, 데이터 저장소, 데이터 서비스\n2) 모델: 서비스 모델, 데이터 모델, 데이터 세트 모델\n3) 인터페이스: 트윈 사우스 바운드 인터페이스, 트윈 인터널 인터페이스, 트윈 노스 바운드 인터페이스\n4) 매핑: 일대일(1:1) 매핑, 일대다(1:N) 매핑\n[계층] [물디네] [모코사-저매트-운네]\n1) 물리 네트워크 계층: 모바일, 액세스/코어 네트워크, 산업 사물 인터넷 \n2) 디지털 트윈 계층: 데이터 저장소, 서비스 매핑 모델, 디지털 트윈 네트워크 관리\n3) 네트워크 응용 계층: OAM 어플리케이션, 네트워크 최적화 및 라우팅 어플리케이션\n[아키텍처] \n1) Layer: 물리 네트워크, 디지털 트윈(데이터, 모델, 관리 도메인), 네트워크 어플리케이션\n2) 구성요소: 데이터, 모델, 인터페이스\n[DTN 플랫폼 구성]\n1) 네트워크 장비 계층 측면: IoT, SDx, NFV, 물리적 NW장비, 5G Network\n2) 디지털트윈 계층 측면: Cloud, Bigdata, AI/ML\n3) Application 계층 측면: 3D Modeling, XR, IaC\n4) 데이터 측면: 구성 데이터, 학습 데이터",
+  "importance": "중"
 }

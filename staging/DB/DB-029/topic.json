@@ -5,7 +5,7 @@
   "title": "SQL",
   "english": "Structured Query Language",
   "keyPhrase": "데이터 조회와 변경 언어",
-  "definition": "관계형 데이터의 정의·질의·변경·권한·트랜잭션을 기술하는 언어",
+  "definition": "관계형 데이터베이스에서 데이터 정의, 데이터 조작,데이터 제어들을 하기 위해 사용되는 언어",
   "studyExplanation": "주문표에서 ‘금액이 5만 원 이상인 주문만 보여 줘’라는 조건을 적거나 새 주문을 등록할 수 있습니다. SQL은 데이터베이스에 이런 조회와 변경을 요청하는 언어입니다.",
   "sourceDefinition": "관계형 데이터의 정의·질의·변경·권한·트랜잭션을 기술하는 언어.",
   "background": "CREATE·ALTER",
@@ -86,6 +86,16 @@
       "title": "사용자 요청 데이터베이스 토픽 목록",
       "locator": "SQL",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "DB!145",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!272",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +104,7 @@
     "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · DB!145\n\n```text\n관계형 데이터베이스에서 데이터 정의, 데이터 조작,데이터 제어들을 하기 위해 사용되는 언어\n\n[특징]  비절차적 언어 / ANSI/ISO SQL-99(1999년)\n[처리과정] [구실인] 구문분석, 실행, 인출\n1) 구문분석(Parsing) : Syntax Check-> Semantic Check -> Shared Pool Check-> Optimization-> QEP -> Execution Plan\n2) 실행(Execution) : 캐쉬 데이터 검색 -> 데이터 파일 검색\n3) 인출(Fetch) : 데이터 인출\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!272\n\n[특징]  비절차적 언어 / ANSI/ISO SQL-99(1999년)\n[처리과정] [구실인] 구문분석, 실행, 인출\n1) 구문분석(Parsing) : Syntax Check-> Semantic Check -> Shared Pool Check-> Optimization-> QEP -> Execution Plan\n2) 실행(Execution) : 캐쉬 데이터 검색 -> 데이터 파일 검색\n3) 인출(Fetch) : 데이터 인출",
+  "importance": "하"
 }

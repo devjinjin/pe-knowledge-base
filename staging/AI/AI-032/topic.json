@@ -4,7 +4,7 @@
   "title": "DBSCAN",
   "english": "Density-Based Spatial Clustering of Applications with Noise",
   "keyPhrase": "밀집 영역과 잡음 구분",
-  "definition": "지정 반경 내 이웃 수로 핵심점을 식별하고 밀도 연결성을 기준으로 군집과 잡음을 구분하는 군집화 알고리즘",
+  "definition": "임의의 클러스터 중심을 이동시키며 중심으로부터 정해진 반경 거리 내에 최소 데이터 포인트 개수를 확인하며 밀도 기반으로 군집화를 수행하는 알고리즘",
   "studyExplanation": "사람이 촘촘히 모여 있는 장소와 떨어져 있는 한두 사람을 떠올려 보세요. 밀집된 곳을 이어 하나의 그룹으로 보고, 어느 그룹과도 연결되지 않는 점은 잡음으로 둘 수 있습니다.",
   "background": "DBSCAN은 핵심점을 통해 군집을 확장하고 밀도가 충분하지 않은 표본은 잡음으로 분류할 수 있다.",
   "purpose": "반경 이웃 ? 핵심점 판정 ? 군집 확장 ? 잡음 구분",
@@ -87,6 +87,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-032",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!692",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!29",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-032",
@@ -103,11 +113,7 @@
     "핵심점의 ε 반경을 그리고 MinPts 기준을 표기한다.",
     "경계점과 잡음점의 차이를 보이고 확장 조건을 적는다."
   ],
-  "mnemonic": "반핵확잡",
-  "mnemonicDetail": [
-    "반경 ε로 이웃 탐색",
-    "핵심점: 이웃 수가 MinPts 이상",
-    "확장: 연결된 핵심점에서 계속",
-    "잡음: 어느 군집에도 속하지 않는 점"
-  ]
+  "mnemonic": "코입노보커 입민코보",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!692\n\n```text\n[DBSCAN 정의] MinPts(점)와 Eps(반경)설정후 밀도기반으로 군집화 수행하는 알고리즘\n[특징] 비지도학습, 밀도연결, Outliear검출\n[구성요소] [코입노보커]\n1) Core Point : Epsilon내  minPts 조건 충족\n2) Epsilon : 최소 반경 거리\n3) Noise Point : 어떤 점을 중심으로 하여도 조건 미충족\n4) Border Point : Epsilon내 속하지만, minPts 조건 미충족\n5) Connected : 코어 포인트 간의 연결\n[동작방식] [입민코보]\n① Epsilon 설정: 두 인스턴스 최대 허용 거리\n② minPts 설정: Epsilon내 인스턴스의 최소 개수\n③ Core point 분류\n④ Border Point 분류\n[장단점]\n장점 : 클러스터 개수 미정의, 밀도 기반 클러스터링, 비선형 경계 클러스터링\n단점 : 데이터순서 영향, 차원의 저주, 밀도 높은 탐색저하\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!29\n\n[장점] 클러스터 개수 미정의, 밀도 기반 클러스터링, 비선형 경계 클러스터링\n[단점] 데이터 순서 영향, 차원의 저주, 밀도 높은 탐색 저하\n[구성] [노코보커e] Noise Point, Core Point, Border Point, Connected, epsilon\n[동작] [엡민코보] ① Epsilon 설정 ② minPts 설정 ③ Core point 분류 ④ Border Point 분류",
+  "importance": "상"
 }

@@ -5,7 +5,7 @@
   "title": "ITIL",
   "english": "ITIL Framework",
   "keyPhrase": "IT 서비스 관리 실천",
-  "definition": "디지털 제품과 서비스의 가치 창출을 위해 조직 운영과 서비스 관리 관행을 안내하는 프레임워크",
+  "definition": "IT 서비스의 ITSM 의 효율적인 관리와 프레임워크 구축을 위해 Agile, DevOps, Tailoring 등을 반영한 서비스 가치와 가치 기반 연결 중심의 Best Practice",
   "studyExplanation": "PeopleCert는 Version 5를 단계적으로 출시하고 있다. 핵심 차이에 초점을 맞추면, ITIL에서 확인할 점은 ‘서비스 관리의 좋은 관행’이고 ISO/IEC 20000-1에서 확인할 점은 ‘서비스 관리체계 요구사항’입니다.",
   "sourceDefinition": "디지털 제품과 서비스의 가치 창출을 위해 조직 운영과 서비스 관리 관행을 안내하는 프레임워크다. PeopleCert는 Version 5를 단계적으로 출시하고 있다.",
   "background": "이해관계자 수요와 결과",
@@ -68,13 +68,7 @@
   "limitations": [
     "Version 5 안내와 ITIL 4의 모델·용어를 판본별로 확인해 인용한다."
   ],
-  "mnemonic": "가관제개",
-  "mnemonicDetail": [
-    "가치",
-    "관리 관행",
-    "제품·서비스",
-    "개선"
-  ],
+  "mnemonic": "조정파가 / 지거서지실 / SVS(가거S프컨) / 계참설획제개 / 플인디오딜프 / 일서기 / 26프34랙 97원 생가  AD",
   "drawingSteps": [
     "제품·서비스 관행이 수요를 성과로 전환",
     "수요와 기회 → 제품·서비스 설계 / 운영·지원 관행",
@@ -98,6 +92,16 @@
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다.",
       "diagramScope": "구성도의 핵심 관계와 분류 기준을 참고했다. 배치와 예시는 학습용으로 재구성했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!17",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!207",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [
@@ -115,5 +119,7 @@
   ],
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
-  "requestOrder": 2
+  "requestOrder": 2,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!17\n\n```text\n[ITIL4.0정의] 비즈니스 영속성 및 ITSM을 위한 ICT관리의 Best Practice 모음집\n[특징] 4차원모델, SVS:Service Value System\n[구성도 및 구성 요소]\n■4차원모델 [조정파가]\n-조직과 사람들: 고객과 이해관계자\n-정보 및 기술: 정보 및 클라우드 서비스\n-파트너 및 공급업체: 협력업체와 가치창출\n-가치흐름과 프로세스: 제품서비스 > 가치창출\n■SVS(가치Value) [지거서지실]\n-Guiding principles: 지도원칙\n-Gervernance: 거버넌스, 모니터링, 통제\n-SVC(Service Value Chain): 서비스가치사슬\n-Continual improvement: 지속적개선\n-Practices: 실행\n* Guiding Principle(Waste를 줄이는 원칙)\n[SVC] [계참설획수개 플인디오딜프] \n계획-참여-설계-획득-수행-개선                                                  \nPlan, Engage, Design/Trasition, Obtain/Build, Delivery&Support, Improve\n[관리 Practices] [일서기]\n-일반관리: 전략, 아키텍쳐, 위험관리\n-서비스관리: SLM, 가용성, 서비스데스크\n-기술관리: 배포, 인프라 플랫폼, SW개발관리\n[ITIL V3 vs V4] [26프34랙 97원 생가  AD]\n구성 : 26 프로세스 / 34 Practice\n원칙 : 9원칙 / 7원칙\n특징 : 서비스 생명주기(프로세스) / 서비스 가치 사슬(Agile, DevOps)\n프로세스 : 전설전운지 / 계참설획수개\n관점 : 4P(사프파제) / 4차원모델(조정파가)\n[ITIL 3.0] 전설전운지\n-전략, 설계, 전환(이행), 운영, 지속적개선\n-4P(사람, 프로세스, 파트너, 제품)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!207\n\n[개정] [TDMA] Tailoring, Devops, Many Practical 예제 반영, Agile 도입\n[버전] ITIL V1(기술/기능) -> ITIL V2(프로세스) -> ITIL V3(라이프사이클) -> ITIL V4.0(서비스가치사슬)\n[서비스가치시스템] [지거서지실] 지도원칙, 거버넌스, 서비스 가치사슬, 지속적 개선, 실행\n[서비스가치사슬] [계참설구제개] 계획(Plan), 참여(Engage), 설계와 전환(Design and Transition), 획득/구축(Obtain/Build), 제공과 지원(Deliver and Support), 개선(Improve)\n[4차원모델] [조정공가] 조직과 사람들, 정보 및 기술, 파트너 및 공급업체, 가치 흐름과 프로세스\n[7대원칙] [가현피협 전단최]\n①가치에 집중(Focus on value)   /  ② 현재 위치에서 시작(Start where you are)\n③피드백을 통해 반복적 개선(Progress iteratively with feedback)  /  ④협력과 가시성 증진(Collaborate and promote visibility)\n⑤전체적으로 생각하고 일하라(Think and work holistically)  /  ⑥단순하고 실용적으로 유지(Keep it simple and practical)\n⑦최적화하고 자동화(Optimize and automate)",
+  "importance": "상"
 }

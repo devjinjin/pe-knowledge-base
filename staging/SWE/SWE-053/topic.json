@@ -6,10 +6,10 @@
   "title": "성능 테스트(Performance Testing)",
   "english": "Performance Testing",
   "keyPhrase": "속도·처리량·자원 측정",
-  "definition": "개발된 시스템이 주어진 환경에서 요구사항의 목표치 달성 여부를 확인하는 테스트",
+  "definition": "시스템에서 요구되는 성능, 즉 사용자가 시스템을 사용하기에 필요한 성능에 대해 시스템의 처리 능력을 검증하는 테스트",
   "studyExplanation": "핵심 차이에 초점을 맞추면, 부하 시험에서 확인할 점은 ‘예상 운영 부하’이고 스트레스 시험에서 확인할 점은 ‘한계 수준 부하’입니다.",
   "sourceDefinition": "개발된 시스템이 주어진 환경에서 요구사항의 목표치 달성 여부를 확인하는 테스트.",
-  "importance": "상",
+  "importance": "중",
   "keywords": [
     "SW 테스트",
     "부하 시험",
@@ -75,6 +75,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-053 / Scan_20261121_225734.pdf 10페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!213",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!587",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -96,11 +106,7 @@
     "좌우 패널에 P95 응답시간과 오류율을 수치로 표시",
     "부하별 변화와 시험 조건을 비교"
   ],
-  "mnemonic": "부관분",
-  "mnemonicDetail": [
-    "부하 모델",
-    "관측",
-    "분석"
-  ],
-  "diagramType": "chart"
+  "mnemonic": "처시사 부과용 / 단복임 루스티확가 / 똥티요",
+  "diagramType": "chart",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!213\n\n```text\n[성능테스트 정의] 요구되는 성능에 대해 시스템의 처리 능력을 검증하는 테스트 \n[특징] 리틀의 법칙(공간내 머무르는 객체수는 유입과 머무는시간 비례)\nL(동시사용자수)= λ(Thoughput)*W(응답시간)\n[지표] [처시사]\n+처리지표 [활티응]\n -TPS = AU(Active User)/MRT(Mean Response Time)\n -Throughput: 단위시간당 처리되는 건수\n -자원사용량\n+시간지표\n -Response Time\n -Think Time(서비스제공후 다음서비스 요청 대기 시간)\n -Request Interval Time(다음클릭)\n  동시사용자(Concurrent User) = TPS * 요청간격(Request Interval) [똥티요]\n+사용자 지표: Named User(모든사용자), Concurrent(동시접속), Active(응답대기자)\n[테스트 종류][단복임 루스티확가]\n1)목적 :단위(업무단위), 복합(여러시스템), 성능(임계)\n2)방법\n  -Loop Back: 신호원점회기분석, 업무병목분석\n  -Spike: 동시모든장비기동, 임계측정목표\n  -Tier: 서버클라간 테스트, 네트워크구간병목\n  -확장성 테스트: 물리증설과 성능의 비교, 확장성\n  -가용성 테스트: 장기간거래 발생, 가용성측정\n[테스트 구성요소] 테스트조직, 대상, 도구, 스크립트, 테스트컨트롤러, 테스트 Agent, 로그수집기, 테스트 계획서, 결과서\n[절차] 테스트계획/설계(시나리오)->테스트수행(성능진단)->성능개선(튜닝) [PDCA]\n[리틀의 법칙을 적용한 성능 결과 분석]\n그래프 그리기: y응답속도, x시간, TPS, MRT\n[유형][부과용]\n-부하테스트: 정의된 성능 만족 테스트, 최대부하주기(한계치)\n-과부하테스트:과부하상황테스트, 최대이상부하주기(넘어서)\n-용량테스트: 필요용량확인, 부하 성능 만족 자원산정(자원)\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!587\n\n[목표] 성능 측정, 결함제거, 병목현상 제거, 용량 검증/산정\n[구성] 성능 테스트 조직 (계획 수립), 성능 테스트 대상 (테스트 설계), 성능 테스트 도구 (테스트 실행), \n        성능 Test Script (테스트 결과 보고), 성능 지표\n[지표]\n1) 처리지표: [트처사효자가신] TPS(Transaction/Second), Throughput, 자원 사용량(Utilization), 효율성(Efficiency), Resource Usage, 가용도(Avalibility), 신뢰도(Releablility)\n2) 시간지표: [응대요] Response Time, Think Time, Request Interval Time\n3) 사용자 지표: [전동활비] Named User, Concurrent User, Active User, In Active User\n[지표] [처응자효/TRUE] 처리량(Throughput), 응답시간(Response Time) , 자원사용량(Utilization), 효율성(Efficiency), Resource Usage, 가용도(Avalibility), 신뢰도(Releablility)\n[수행절차] [요계설구수종] 테스트 요구사항 정의 -> 성능 테스트 계획 -> 성능테스트 설계 -> 성능테스트 구현 -> 성능테스트 수행 -> 성능테스트 종료\n[절차]\n1) 계획단계 : 테스트 요구사항 수집, 현행 시스템 부하 분석, 성능테스트 계획 수립\n2) 설계/구현단계 : 테스트 스크립트 설계, 테스트 데이터 준비, 테스트 시나리오 설계\n3) 수행/종료단계 : 테스트 수행, 성능 튜닝, 테스트 결과 정리\n[세부활동]\n1) 테스트계획/설계: 1. workload 분석, 2. 대상업무 선정, 3. 스크립트 작성, 4. 성능테스트 시나리오 수립\n2) 성능테스트 수행: 1. 시나리오 부하 발생, 2. 성능 모니터링, 3. 성능 진단 및 분석, 4. 성능 테스트 결과 보고서 작성\n3) 성능개선: 1. 네트워크 점검, 2. OS커널 파라미터 튜닝, 3. Application/SQL 튜닝, 4. Web/WAS/DB 서버튜닝\n[종류] [단복임 - 루스티확가]\n1) 목적분류 : 단위 성능 / 복합성능 / 임계 성능 테스트 / 장시간 테스트\n2) 방법분류  : Loop Back Test /  Spike Test / Tier Test / 확장성 테스트/ 가용성 테스트 / Endurance Test / Breakpoint Test / Availability test\n\n[Little’s Law] 공간 내에 머무는 객체 수는 객체의 공간유입량과 객체가 머무는 시간에 비례한다는 법칙\n[Little’s Law를 통한 성능테스트의 목적]\n- 수학적 이론에 근거한 테스트 수행 : TPS = AU/ MRT(평균응답시간(Mean Response Time)\n- 시스템 성능 및 용량 관리 / - 장애 예방"
 }

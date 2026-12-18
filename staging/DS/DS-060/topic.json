@@ -5,7 +5,7 @@
   "title": "AMR(Autonomous Mobile Robot)",
   "english": "Autonomous Mobile Robot",
   "keyPhrase": "현장을 인식해 스스로 이동",
-  "definition": "센서와 지도, 경로 계획을 이용하여 이동 작업을 스스로 수행하며 장애물과 운행 상황에 대응하는 로봇",
+  "definition": "카메라, Lidar, IMU 센서 활용해 장애물을 인식하고, 인공지능 기술 기반으로 작업장을 자유롭게 돌아디니며, 자동으로 물류 및 공정 작업을 자동으로 수행하는 로봇",
   "studyExplanation": "창고 통로가 막히면 안전 조건을 유지하며 대체 경로를 찾고 불가능하면 정지한다. 핵심 차이에 초점을 맞추면, AGV에서 확인할 점은 ‘정해진 유도 경로 중심’이고 AMR에서 확인할 점은 ‘센서·지도 기반 동적 경로 판단’입니다.",
   "sourceDefinition": "센서와 지도, 경로 계획을 이용해 이동 작업을 스스로 수행하며 장애물과 운행 상황에 대응하는 로봇이다.",
   "background": "주변 장애물·위치 추정",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "AMR(Autonomous Mobile Robot)",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!176",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 3,
-  "requestOrder": 60
+  "requestOrder": 60,
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!176\n\n[기술]\n1) 센서: 카메라, Lidar , IMU \n2) 로봇 위치 제어: HDMap, SLAM\n3) AI기술: sLLM, 온디바이스AI, Multimodal\n4) 로봇 모션 제어: 물류 장애물 회피, Piece Picking, 모션 컨트롤러\n5) 네트워크: 5G 특화망, IoT\n6) 관리: 통합 대시보드, FMS"
 }

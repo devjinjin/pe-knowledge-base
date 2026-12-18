@@ -6,7 +6,7 @@
   "title": "경험 기반 테스트(Experience-based Testing)",
   "english": "Experience-based Testing",
   "keyPhrase": "시험자의 경험 활용",
-  "definition": "테스터의 경험과 직관·도메인 지식을 활용하여 결함을 탐지하는 테스트 기법",
+  "definition": "이전에 테스터가 다루었던 유사 기술에서의 경험, 직관, 테스터의 기술 능력으로부터 테스트 케이스를 추출하는 기법",
   "studyExplanation": "핵심 차이에 초점을 맞추면, 오류 추정에서 확인할 점은 ‘결함 가설’이고 체크리스트에서 확인할 점은 ‘항목 목록’입니다.",
   "sourceDefinition": "테스터의 경험과 직관·도메인 지식을 활용하여 결함을 찾아내는 테스트 기법.",
   "importance": "상",
@@ -70,6 +70,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-049 / Scan_20261121_225734.pdf 9페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!212",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!583",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -90,11 +100,7 @@
     "과거 결함 -> 시험 사례; 경험 목록 -> 시험 사례; 차터와 관찰 -> 시험 사례; 시험 사례 -> 기록",
     "결함 이력, 검증 목록, 실행 중 관찰은 각각 다른 근거로 추가 시험을 이끌어 낸다."
   ],
-  "mnemonic": "경가기",
-  "mnemonicDetail": [
-    "경험",
-    "가설",
-    "기록"
-  ],
-  "diagramType": "process"
+  "mnemonic": "경탐오체분 펀인스서",
+  "diagramType": "process",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!212\n\n```text\n[경험기반테스트 정의] 테스터의 지식이나 경험, 직관, 기술능력으로 테스트 케이스를 도출 테스트를 하는 기법\n[기법][경탐오체분]\n-탐색적 테스팅: 휴리스틱, 타임박싱 - 시간 없을때\n-오류추정: Ad-hoc, 결함예측하여 - 막바지\n-체크리스트: 경험으로 체크리스트 만들기, -공식보완\n-분류트리: SW일부 전체를 분류 시각화 테스트, - 중복회피\n\n[위험 기반 테스팅] [펀인스서]\n우선순위 높은 부분테스팅 자원 집중\n식별>분석>대응계획>TEST계획>분석/모니터링\n기술적, 사업적 리스크\n- FTA(Fundamental Test Area): 개발자\n- ITA(Intensive Test Area): 발생률, 개발자, 테스트\n- STTA(Strong Test Area): RISK, 테스터\n- STA(SevereTest Area):RISK, 발생률, 전문가 필요\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!583\n\n[유형] [경탐오체분] 탐색적, 오류 추정, 체크리스트, 분류 트리"
 }

@@ -4,7 +4,7 @@
   "title": "차원 축소",
   "english": "Dimensionality Reduction",
   "keyPhrase": "정보를 압축한 표현",
-  "definition": "고차원 특징에서 일부 변수를 선택하거나 새 특징으로 변환하여 더 작은 표현을 만드는 기법",
+  "definition": "[차원저주] 데이터의 차원이 증가할수록, 해당 공간의 크기가 기하급수적으로 증가하여, 필요한 데이터의 개수가 기하급수적으로 증가하고, 성능이 하락하는 문제",
   "studyExplanation": "키, 팔 길이, 다리 길이를 따로 저장하더라도 세 값이 함께 커지는 경향이 있다면 ‘몸의 전체적인 크기’처럼 더 적은 수의 값으로 특징을 요약할 수 있습니다. 요약한 만큼 일부 세부 차이는 없어질 수 있습니다.",
   "background": "차원을 줄이더라도 원변수 해석이 필요하면 선택을, 새로운 저차원 표현을 만들려면 추출을 검토한다.",
   "purpose": "계산량을 줄이고 후속 모델에 필요한 정보를 유지",
@@ -82,6 +82,16 @@
       "title": "정보관리기술사_CA-OS_AI_통합_핵심토픽_147개_A4가로.docx",
       "locator": "AI-037",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "9주차_AI!52",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!34",
+      "type": "workbook"
     }
   ],
   "sourceId": "AI-037",
@@ -104,5 +114,7 @@
     "선택: 특징 선택 또는 추출",
     "차원: 성능과 비용으로 크기 결정",
     "평가: 동일 변환으로 검증"
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 9주차_AI!52\n\n```text\n증가하는 특징(Feature)로 인해 발생하는 학습, 인식 속도 저하, 필요 학습 집합 증가 \n해결을 통해 학습 데이터 결과의 품질 향상을 위한 기법\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!34\n\n[차원저주 문제점] 필요 자원 증가, 과적합 발생, 설명력 저하\n[발생영향] [희복오] 데이터 희박성, 계산 복잡성 증가, 오버피팅\n[차원저주 해결방안]\n1) Feature Selection: [필랩임] Filter-based method, Wrapper-based method, Embedded method\n2) Feature Extraction: [PLt]  PCA, LDA, t-SNE\n\n[차원 축소] 고차원 데이터의 중요한 정보를 최대한 유지하면서 더 낮은 차원으로 변환하여 데이터의 복잡성을 줄이는 기법\n[특징] 과적합 방지, 노이즈 감소, 연합 효율성\n[유형] [선비]\n1) 선형: [주선독특] 주성분 분석 (PCA), 선형 판별 분석(LDA), 독립 성분 분석 (ICA), 특이값 분해(SVD), 요인 분석\n2_ 비선형: Isomap (Isometric Mapping), 로컬 선형 임베딩 (LLE), t-SNE (t-distributed Stochastic Neighbor Embedding), AutoEncoder, SOM(Self-Organizing Map)",
+  "importance": "상"
 }

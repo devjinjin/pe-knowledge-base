@@ -5,7 +5,7 @@
   "title": "가트너(Gartner) 2026",
   "english": "Gartner Top Strategic Technology Trends for 2026",
   "keyPhrase": "2026년 전략 기술 동향",
-  "definition": "기술 기반 구축, 기술 조합, 신뢰·보호의 세 관점으로 정리한 Gartner의 2026년 전략 기술 동향",
+  "definition": "가트너(Gartner)에서 매년 발표되는 세계에 폭넓은 영향력을 미치거나 향후 5년 내에 정점에 달할 잠재력을 가진 전략 기술",
   "studyExplanation": "조직은 2026년 발표 항목을 과제 후보로 매핑하되 규제와 성숙도, 실제 비용을 함께 평가한다. 핵심 차이에 초점을 맞추면, 2026 목록에서 확인할 점은 ‘해당 연도의 Gartner 발표’이고 기술 도입에서 확인할 점은 ‘조직 요구에 따른 타당성 판단’입니다.",
   "sourceDefinition": "Gartner의 2026 전략 기술 동향 10개는 기술 기반 구축, 기술 조합, 신뢰·보호라는 세 관점으로 제시된다.",
   "background": "개발·연산·기밀 기반",
@@ -157,6 +157,11 @@
       "url": "https://www.gartner.com/en/information-technology/topics/technology-trends?RewriteStatus=3",
       "type": "external-reference",
       "scope": "공개 자료의 해당 목차 또는 분류 대조"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!200",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -169,5 +174,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 84
+  "requestOrder": 84,
+  "importance": "상",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!200\n\n[2026 3대 테마]The Architect(AI 기반 인프라의 진화), The Synthesist(AI의 융합과 확장), The Vanguard(보안과 가치 보호 미래)\n[2026 10대 기술] [설융개]\n1) The Architect(설계자): [기네슈기] 기밀 컴퓨팅 (Confidential Computing), AI 네이티브 개발 플랫폼 (AI-Native Development Platforms), AI 슈퍼컴퓨팅 플랫폼 (AI Supercomputing Platforms), ③ \n2) The Synthesist(융합자): [멀도피] 멀티에이전트 시스템 (Multiagent Systems), 도메인 특화 언어 모델 (Domain-Specific Language Models), 피지컬 AI(Physical AI)\n3) The Vanguard(개척자): [보패선출] AI 보안 플랫폼 (AI Security Platforms), 지오패트리에이션(Geopatriation), 선제적 사이버 보안 (Preemptive Cybersecurity), 디지털 출처 (Digital Provenance)"
 }

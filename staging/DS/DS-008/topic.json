@@ -5,7 +5,7 @@
   "title": "엣지컴퓨팅과 포그컴퓨팅",
   "english": "Edge and Fog Computing",
   "keyPhrase": "데이터 발생지 가까이서 처리",
-  "definition": "데이터가 생긴 곳 가까이에서 계산하는 엣지 컴퓨팅과, 기기와 클라우드 사이의 여러 장치에 계산·저장을 나누는 포그 컴퓨팅",
+  "definition": "엣지 컴퓨팅:\n단말기기에서 발생하는 데이터를 중앙센터로 보내지 않고 발생 현장 또는 근거리에서 실시간으로 처리하는 컴퓨팅 기술\n\n포그 컴퓨팅:\n강력한 서버로 구성된 중앙센터가 아닌, 작고 분산된 컴퓨터들로 구성된, 네트워크 Edge 단의 디바이스/센서데이터를 분석하고 활용가능한 정보로 신속하게 전달하는 분산 인텔리전스 아키텍쳐",
   "studyExplanation": "카메라가 가까운 장치에서 이상을 바로 감지하면 멀리 있는 클라우드의 답을 기다리지 않아도 됩니다. 중간의 지역 서버에서 카메라 여러 대의 결과를 합쳐 처리하는 구조도 만들 수 있습니다.",
   "sourceDefinition": "엣지는 데이터 발생지 가까이에서 처리하고 포그는 단말과 클라우드 사이의 분산 중간 층을 조직한다.",
   "background": "센서에서 데이터 생성",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "엣지컴퓨팅과 포그컴퓨팅",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!124",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 8
+  "requestOrder": 8,
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!124\n\n엣지 컴퓨팅\n[특징] Low Latency, 고성능 컴퓨팅 리소스, 대역폭 효율화, 데이터 로컬 처리, 분산된 구조\n[장점] 대기시간(Latency)의 감소, 비용 절감, 스마트 애플리케이션의 증가, 보안 및 개인정보 보호\n[단점] 데이터 보전성 문제, 데이터 해킹에 대한 문제, 대량화에 대한 문제\n[구성기술] [인데실] 인델리전스 레이어, 데이터 소스, 실천 가능한 인사이트\n1) Intelligence Layer: Machine Learning, Interface, Cloud Data Center \n2) Data Source: Smart Device, Application, Fast Data, 5G/WiFi \n3) Actionable Layer: Decision Marking, Data Application \n[세부기술]\n1) Device : Sensor, Edge Gateway, SDM (Software Defined Machine)\n2) Architecture : Open Compute Projet Router, Edge to Cloud, Micro Datacenter\n3) 알고리즘 : 실시간 분석, 빅데이터 분석, 기계학습\n[추가기술]\n1) 엣지 장치 및 인프라: [사게서모산] 사물 인터넷(IoT) 장치, 에지 게이트웨이, 에지 서버, 모바일 장치, 산업 제어 시스템\n2) 엣지 컴퓨팅 기술: [분기추전보] 에지 분석, 에지에서의 기계 학습, AI 추론, 데이터 필터링 및 전처리, 에지 기반 보안\n3) 클라우드 통합: [중클저동A] 중앙 집중식 클라우드 서버, 클라우드 기반 분석, 데이터 저장, 데이터 동기화, 클라우드 기반 AI 교육\n\n포그 컴퓨팅\n[특징] Low Latency, Location Awareness, High Reliability, QoS for streaming & real-time , Heterogenity Support \n[구성도] Cloud Server, Control Plane, Data Plane, Fog Server\n[구성] 1) End Point(스마트폰, 센서)  2) Fog Computing(FOG노드) 3) DataCenter/Cloud (IDC 센터)\n[구성]\n1) Fog Network Architecture : 다중 계층 방식, 엣지로의 분산 컴퓨팅, 계층적 구조, 수용 계층으로서의 Fog\n2) Fog Computing Platform : Fog Node Architecture, Endpoint App 개발, Fogrammers : 신종 App 개발자"
 }

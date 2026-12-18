@@ -5,7 +5,7 @@
   "title": "OSI 7 Layer (ISO 7498)",
   "english": "OSI Basic Reference Model",
   "keyPhrase": "통신 기능을 일곱 층으로",
-  "definition": "통신 기능을 물리·데이터링크·네트워크·전송·세션·표현·응용의 일곱 층으로 나눈 ISO/IEC 7498-1 참조 모델",
+  "definition": "모든 네트워크 통신에서 생기는 여러 가지 충돌 문제를 완화하기 위하여, 국제표준기구(ISO)에서 표준화된 네트워크 구조를 제시한 기본 모델",
   "studyExplanation": "송신 측은 하위 계층으로 내려가며 캡슐화하고 수신 측은 반대로 계층별 정보를 처리한다. 핵심 차이에 초점을 맞추면, 서비스에서 확인할 점은 ‘인접 상·하위 계층의 이용 관계’이고 프로토콜에서 확인할 점은 ‘양 끝 같은 계층의 통신 규칙’입니다.",
   "sourceDefinition": "ISO/IEC 7498-1의 7계층 참조 모델은 통신 기능을 물리·데이터링크·네트워크·전송·세션·표현·응용으로 분리한다.",
   "background": "응용·표현·세션",
@@ -68,13 +68,7 @@
   "limitations": [
     "인터넷 프로토콜 스택과 OSI 계층은 일대일로 대응하지 않을 수 있다."
   ],
-  "mnemonic": "상전네하",
-  "mnemonicDetail": [
-    "상위 계층",
-    "전송 계층",
-    "네트워크",
-    "하위 계층"
-  ],
+  "mnemonic": "아파서티네다피 BFPS",
   "drawingSteps": [
     "송신 측 응용 계층에서 물리 계층 방향으로 처리한다.",
     "물리 매체로 신호를 전달한다.",
@@ -92,6 +86,16 @@
       "url": "https://www.iso.org/standard/20269.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!444",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!441",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +107,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 3,
-  "requestOrder": 2
+  "requestOrder": 2,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!444\n\n```text\n[OSI 7계층, 데이터, 프토토콜/장비] [이파서티네다피 BFPS]\nApplication | Data | HTTP, FTP, Telnet, SMTP, SNMP\nPresentation | Data | 압축,암호화, JPEG, MPEG, XDR, SMB\nSession | Data | 연결,세션유지,종료, RPC, TLS, SSL, SSH, NetBIOS\nTransport | segment | 흐름제어,TCP, UDP, SCTP, SPX\nNetwork | packet  | 라우팅, IP,IGMP(멀티캐스트), IP, ICMP, IGMP, ARP, RARP, BGP, OSPF, RIP, IPX\nDatalink | frame | 통신경로, 오류제어, Ethernet, PPTP, MPLS, L2F, PPP, FDDI\nPhysical | bits  | 물리전송, 회선, 리피터 RS485, RS232C, ISDN\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!441\n\n[특징] 통합표준, 참조모델, 계층구조, 캡슐화, 역캡슐화\n[구조] [아파서티네다] Application, Presentation, Session, Transport, Network, Data Link, Physical\n[단위] [데세패프비] (7~5)data, (4)segment, (3)packet, (2)frame, (1)bits\n[장비] [게4라 보스 허리] (7)G/W, (6)G/W, (5)G/W, (4)G/W, (3)Router, (2)브리지/스위치, (1)허브/리피터\n[프로토콜]\n7) 응용 : HTTP, SMTP, FTP, Telnet\n6) 표현 : JPEG, MPEG, SMB\n5) 세션 : TLS, SSH, SO8377\n4) 전송 : TCP, UDP, RTP, SCTP\n3) 네트워크 : IP, ICMP, ARP, RARP\n2) 데이터링크 : Ethernet, FR, ATM, HDLC\n1) 물리 : RS232C, RS449/442/423, X21",
+  "importance": "상"
 }

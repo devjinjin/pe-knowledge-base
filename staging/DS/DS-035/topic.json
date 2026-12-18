@@ -5,7 +5,7 @@
   "title": "에듀테크(EduTech)",
   "english": "Education Technology",
   "keyPhrase": "기술을 활용한 교육 개선",
-  "definition": "학습 플랫폼·콘텐츠·분석 기술로 교수·학습 과정과 피드백을 지원하는 교육 기술",
+  "definition": "Education과 Technology의 합성어로 전통적 기존 교육과 미디어, 디자인, 소프트웨어, VR, AR, 3D 등 ICT 기술 이 융합하여 지금과는 완전히 다른 학습 경험을 제공하는 기술",
   "studyExplanation": "퀴즈 오답 유형으로 보충 자료를 제공하고 교사가 실제 이해 향상을 수업에서 확인한다. 핵심 차이에 초점을 맞추면, LMS에서 확인할 점은 ‘운영·과제·기록 중심’이고 적응형 학습에서 확인할 점은 ‘수행에 따라 경로 조정’입니다.",
   "sourceDefinition": "학습 플랫폼·콘텐츠·분석 기술로 교수·학습 과정과 피드백을 지원한다.",
   "background": "목표·평가 기준 설정",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "에듀테크(EduTech)",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "디지털서비스!605",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +101,6 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 2,
-  "requestOrder": 35
+  "requestOrder": 35,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 디지털서비스!605\n\n```text\nEducation과 Technology의 합성어로 전통적 기존 교육과 미디어, 디자인, 소프트웨어, VR, AR, 3D 등 ICT 기술 이 융합하여 지금과는 완전히 다른 학습 경험을 제공하는 기술\n```"
 }

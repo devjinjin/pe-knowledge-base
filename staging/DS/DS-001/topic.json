@@ -5,7 +5,7 @@
   "title": "하이퍼바이저(Hypervisor)",
   "english": "Hypervisor",
   "keyPhrase": "하드웨어를 여러 가상머신에 배분",
-  "definition": "물리 CPU·메모리·입출력 자원을 가상화하여 가상머신의 자원 할당·격리·실행을 제어하는 소프트웨어 또는 펌웨어",
+  "definition": "호스트 컴퓨터에서 다수의 운영체제를 동시에 실행하기 위한 논리적 플랫폼으로, 여러 개의 OS가 단일 하드웨어 호스트를 공유할 수 있도록 하는 기술",
   "studyExplanation": "서버형 하이퍼바이저는 게스트의 특권 동작을 제어하고 vCPU와 메모리 페이지를 물리 자원에 매핑한다. 핵심 차이에 초점을 맞추면, VM에서 확인할 점은 ‘게스트별 OS 커널’이고 컨테이너에서 확인할 점은 ‘호스트 커널 공유’입니다.",
   "sourceDefinition": "물리 CPU·메모리·I/O를 가상화해 여러 게스트 OS의 실행과 격리를 제어한다.",
   "background": "CPU·메모리·장치",
@@ -68,13 +68,7 @@
   "limitations": [
     "장치 에뮬레이션 비용과 하이퍼바이저 관리 경계를 점검한다."
   ],
-  "mnemonic": "하TTV",
-  "mnemonicDetail": [
-    "하드웨어",
-    "Type 1",
-    "Type 2",
-    "VM"
-  ],
+  "mnemonic": "타베호가전반",
   "drawingSteps": [
     "물리 자원 위에 Type 1 직접 배치",
     "호스트 OS 위에서 Type 2 실행",
@@ -86,6 +80,16 @@
       "title": "사용자 요청 디지털서비스 토픽 목록",
       "locator": "하이퍼바이저(Hypervisor)",
       "type": "user-request"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!323",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!117",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -96,5 +100,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "internal-review",
   "studyPriority": 1,
-  "requestOrder": 1
+  "requestOrder": 1,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!323\n\n```text\n[하이퍼바이저 정의] 호스트 컴퓨터에서 다수의 운영체제를 동시에 실행하기 위한 논리적 플랫폼\n[구성도] 반가상화, 전가상화\n[유형] [타베호가전반]\n-호스트타입: Native/Bare-metal방식(하드웨어위 바로 구동, Type1, 향상된 성능 세팅복잡, Xen), Hosted 기반형(하드웨어위 호스트 운영체제, Type2, 성능 떨어짐, VMWare)\n-가상화방식 : 전가상화(Full Virtualization, 하드웨어 전체 가상화, 게스트OS수정없이 바로 사용가능, VMware ESX, CPU도움필요), 반가상화(Para Virtualization, 하드웨어 반정도만 가상화 실제HW그대로 사용, 속도 빠름, hypercalls, 게스트OS커널 수정 필요, XENExperss)\n-H/W 드라이버 레벨: Monolithic Kernel(하이퍼바이저 내부 드라이버), Micro Kernel(가상머신내부 드라이버)\n[전가상화 반가상화] [전일바 반영하]\n-전가상화, Ring 1에 Guest OS, OS명령어는 Binary Translation\n-반가상화, Ring 0에 Guest OS, OS명령어는 HyperCalls\n  >하이퍼콜: 하이퍼바이저콜, 반가상화에서 직접서비스 접근\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!117\n\n[분류] \n1) 호스트 타입 : [베호] Bare-Metal, Hosted\n2) 가상화 방식 : [전반] 전가상화(Full Virtualization), 반가상화(Para Virtualization)\n3) H/W 드라이버 레벨 : Monolithic Kernel, Micro Kernel\n\n[VM(Virtual Machine)] 물리적 하드웨어 시스템(오프프레미스 또는 온프레미스에 위치)에 구축되어 자체 CPU, 메모리, 네트워크 인터페이스 및 스토리지를 갖추고 가상 컴퓨터 시스템으로 작동하는 가상 기술\n[구성요소] 하이퍼 바이저, 호스트 OS, 게스트 OS\n[가상화 방식] 전가상화, 반가상화\n[HW 관리] Type-1(Native/Bare Metal), Type-2(Hosted)",
+  "importance": "하"
 }

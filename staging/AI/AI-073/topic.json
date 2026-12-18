@@ -5,7 +5,7 @@
   "title": "멀티모달 데이터 품질 검증",
   "english": "Multimodal Data Quality Validation",
   "keyPhrase": "형식과 의미의 일치",
-  "definition": "각 모달의 데이터 품질과 모달 사이의 의미·시간·식별자 정합성을 함께 검사하는 활동",
+  "definition": "동영상, 이미지, 오디오, 텍스트 등 여러 형식으로 구성된 데이터로, 두 개 이상의 데이터 형식이 입력되는. 멀티모달 인공지능 모델의 학습에 필요한 데이터",
   "studyExplanation": "고양이 사진 파일이 정상으로 열리고 설명 글에도 오타가 없어도, 글이 ‘강아지가 달린다’라면 사진과 설명을 한 쌍으로 쓰기 어렵습니다. 각각의 상태와 둘의 연결을 함께 검사해야 합니다.",
   "sourceDefinition": "여러 모달리티의 데이터에 대해 의미 정확성·유효성·일관성·결합 관계 등을 검증하는 활동.",
   "keywords": [
@@ -76,6 +76,11 @@
       "title": "Gadre et al. — DataComp",
       "url": "https://arxiv.org/abs/2304.14108",
       "type": "external-reference"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!70",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -103,5 +108,7 @@
   "verificationNotes": [
     "핵심 개념을 원 논문 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
   ],
-  "diagramType": "cycle"
+  "diagramType": "cycle",
+  "importance": "하",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!70\n\n[품질특성]\n1) REP-SEM: 표현성(Representation)\n2) TRA-SEM: 변환 (일치)성 (Translation)\n3) ALI-SEM: 정렬 (관계)성 (Alignment)\n[생성 데이터 유형별 유효성 검증 방법]\n1) 텍스트 생성 모델: BLEU (Bilingual Evaluation Understudy), ROUGE-N(Recall-Oriented Understudy for Gisting Evaluation), \n            PPL (perplexity), Meteor (Metric for Evaluation of Translation with Explicit ORdering), \n            CIDEr (Consensus-based Image Description Evaluation), SPICE (Semantic Propositional Image Caption Evaluation)\n2) 이미지 생성 모델: IS (Inception Score), FID (Fréchet Inception distance), Improved Precision and Recall, \n                    Density and Coverage"
 }

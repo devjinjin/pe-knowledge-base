@@ -5,7 +5,7 @@
   "title": "ANOVA",
   "english": "Analysis of Variance",
   "keyPhrase": "변동을 나눠 평균 비교",
-  "definition": "전체 변동을 집단 간 변동과 집단 내 변동으로 분리하여 집단 평균의 동일성을 검정하는 통계 기법",
+  "definition": "서로 독립적인 3개 이상의 모집단에 대해서 서로 평균(비율)에 대해 차이가 있는지 검정하는 기법",
   "studyExplanation": "세 반의 평균 점수가 다르더라도 각 반에서 학생 점수의 차이가 매우 크면 평균 차이가 우연히 생겼을 수 있습니다. 분산분석은 반 사이 차이를 반 안의 자연스러운 차이와 비교합니다.",
   "sourceDefinition": "집단 간 평균 차이를 집단 사이 변동과 집단 내부 변동의 비교로 검정하는 방법.",
   "background": "총 변동 / 집단 간 / 집단 내 / F 검정 / 후속 비교",
@@ -94,6 +94,16 @@
       "title": "사용자 요청 토픽 목록",
       "locator": "ANOVA",
       "type": "user-request"
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "통계!35",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!504",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -102,5 +112,7 @@
     "학습용 자체 작성. 정의, 수치 예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · 통계!35\n\n```text\n서로 독립적인 3개 이상의 모집단에 대해서 서로 평균(비율)에 대해 차이가 있는지 검정하는 기법\n\n[가정] 정규성, 등분산성, 독립성\n[종류] [일반이반] 일원 분산분석, 반복측정 분산분석, 이원 분산분석, 이원 반복 측정 분산분석\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!504\n\n[가정] [정분독] 정규성, 등분산성, 독립성\n[종류] [일반이반] 일원 분산분석, 반복측정 분산분석, 이원 분산분석, 이원 반복 측정 분산분석",
+  "importance": "중"
 }

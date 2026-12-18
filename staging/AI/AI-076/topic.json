@@ -5,7 +5,7 @@
   "title": "정밀도(Precision)",
   "english": "Precision",
   "keyPhrase": "양성 예측 중 실제 양성",
-  "definition": "양성으로 예측한 표본 중 실제 양성 표본이 차지하는 비율",
+  "definition": "True로 예측 한것 중에서 실제 정답(True)인 확률",
   "studyExplanation": "스팸이라고 표시한 메일 10개 중 8개가 실제 스팸이라면 정밀도는 80%입니다. 기준이 되는 수는 모델이 스팸이라고 표시한 10개입니다.",
   "sourceDefinition": "모델이 정답이라고 예측한 결과 중 실제 정답인 비율.",
   "keywords": [
@@ -75,6 +75,11 @@
       "title": "Google ML Crash Course — Classification metrics",
       "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
       "type": "external-reference"
+    },
+    {
+      "title": "기본필수반 실전심화반 서브노트.xlsx",
+      "locator": "9주차_AI!66",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -99,5 +104,6 @@
   ],
   "verificationNotes": [
     "핵심 개념을 참고 자료와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 기본필수반 실전심화반 서브노트.xlsx · 9주차_AI!66\n\n```text\n정밀도 - 정예실 : True로 예측 한것 중에서 실제 정답(True)인 확률\n재현율 - 재정맞: 실제 정답(True)에서 내가 맞춘(True) 확률\n           ( 전체 100개 중에서 90개 맞춤(Hit) = 90% 48:58 )\n```"
 }

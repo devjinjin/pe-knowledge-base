@@ -5,7 +5,7 @@
   "title": "데이터 리니지",
   "english": "Data Lineage",
   "keyPhrase": "데이터의 출처와 이동 경로",
-  "definition": "데이터의 출처·변환·이동·활용 경로와 의존관계를 추적할 수 있도록 기록한 데이터 계보 정보",
+  "definition": "데이터를 처음 생성하거나 수집한 시점부터 최종적으로 활용되는 지점까지의 흐름과 변환 과정을 추적하는 작업",
   "studyExplanation": "보고서의 매출 합계가 잘못되었다면 어느 지점 자료가 들어왔고, 중간에 어떤 계산이나 필터를 거쳤는지 따라가 볼 수 있습니다. 이 이동과 처리 이력을 기록한 것이 데이터 리니지입니다.",
   "sourceDefinition": "자료가 어디에서 왔고 어떤 변환을 거쳐 어떤 결과에 사용됐는지 계보를 기록하는 활동.",
   "background": "데이터셋·필드·버전",
@@ -86,6 +86,11 @@
       "title": "사용자 요청 데이터베이스 토픽 목록",
       "locator": "데이터 리니지",
       "type": "user-request"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!305",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -94,5 +99,7 @@
     "학습용 자체 작성. 사용자 요청 순서로 식별자를 부여하고 정의·예시와 구성도를 대조했다."
   ],
   "contentStatus": "detailed-draft",
-  "verificationStatus": "internal-review"
+  "verificationStatus": "internal-review",
+  "importance": "중",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!305\n\n[기본구성] [출변경종메] 데이터 출처(Source), 데이터변환(Transformation), 데이터 경로(Path), 데이터 종착지(Destination), 메타데이터(Metadata)\n[기술요소] [프메카자시] ETL/ELT 프로세스 추적, 메타데이터 관리, 데이터 카탈로그, 자동화 도구, 시각화 도구\n[주요기술]\n1) 수집/분석: EDF (Enterprise Data Framework), BI/DW, ETL, CDC, EAI, ESB\n2) 적재/매핑/관리: 매핑 정보, 메타데이터\n3) 시각화: 데이터 흐름 정보, 컬럼 매핑 정보, 컬럼 흐름 정보"
 }

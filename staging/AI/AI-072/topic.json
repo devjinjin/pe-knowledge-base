@@ -5,7 +5,7 @@
   "title": "클래스 불균형(Class Imbalance)",
   "english": "Class Imbalance",
   "keyPhrase": "범주별 표본 수 격차",
-  "definition": "클래스별 표본 빈도가 크게 달라 학습과 평가가 다수 클래스에 치우칠 수 있는 상태",
+  "definition": "다수 클래스(majority class)의 수가 소수 클래스(minority class)의 수보다 월등히 많은 학습 상황을 의미",
   "studyExplanation": "정상 물건이 990개, 불량이 10개일 때 전부 정상이라고만 답해도 99%를 맞힙니다. 그런데 불량은 하나도 찾지 못했으므로, 드문 범주도 성능을 따로 확인해야 합니다.",
   "sourceDefinition": "분류 데이터에서 특정 클래스의 표본 수가 다른 클래스보다 과도하게 많거나 적은 데이터 상태.",
   "keywords": [
@@ -76,6 +76,16 @@
       "title": "Chawla et al. — SMOTE",
       "url": "https://arxiv.org/abs/1106.1813",
       "type": "external-reference"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!724",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!69",
+      "type": "workbook"
     }
   ],
   "contentStatus": "detailed-draft",
@@ -89,18 +99,14 @@
   "limitations": [
     "재표집이나 가중치가 오탐·과적합을 늘릴 수 있음"
   ],
-  "mnemonic": "분표비평",
-  "mnemonicDetail": [
-    "분포 진단",
-    "표본 조정",
-    "비용 조정",
-    "평가"
-  ],
+  "mnemonic": "무과정예 / 렌아스블디 / 큰작큰큰 / 렌토이발 / 작큰작작",
   "drawingSteps": [
     "편중된 분포 / 표본 조정 / 비용 조정 / 클래스별 평가",
     "모두 정상으로 예측하면 정확도 99%지만 이상 재현율은 0%다."
   ],
   "verificationNotes": [
     "핵심 개념을 원 논문 또는 공식 문서와 대조한 학습용 초안. 답안 전체 검증 미완료."
-  ]
+  ],
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!724\n\n```text\n[클래스불균형 정의] 다수 클래스의 수가 소수 클래스의 수보다 월등히 많은 학습 상황\n[클래스 불균형 데이터의 문제] [무과정예]\n- 모델이 소수의 데이터를 무시하는 경향 발생\n- 과적합 문제 발생 가능\n- 정확도(accuracy) 높지만 재현율(recall-rate) 낮음\n- 예측 threshold 값(기본 0.5)이 달라져야 하는 문제가 생김\n[해결방안]\n□ 오버 샘플링(Over-Sampling) [랜아스블디] [큰작 큰큰]\n소수 클래스 데이터를 복제 또는 생성하여 데이터 비율을 맞추는 방법\n- Random Over Sampling : 소수 데이터 랜덤복제\n- ADASYN : Adaptive Synthetic(인조) Sampling, 가상의 소수 클래스 데이터 생성\n- SMOTE (Synthetic Minority Over-sampling Technique) : KNN 적용 후 데이터 생성\n- BLSMOTE : Borderline SMOTE\n- DBSMOTE : DBSCAN SMOTE\n특징 : 과적합 초래, 검증성능 이슈\n□ 언더 샘플링 (Under-Sampling) [랜토이발] [작큰 작작]\n다수 클래스 데이터 일부만 선택하여 데이터 비율을 맞추는 방법\n- Random Under Sampling : 다수 데이터 랜덤샘플링\n- Tomek Links : 거리 기반 다수 데이터 제거\n- EasyEnsemble(앙상블) : 동일수 랜덤샘플링\n- BalanceCascade : N번 랜덤샘플링\n특징 : 데이터 소실, 상대적 계산시간 감소\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!69\n\n[클래스 불균형 데이터의 문제]\n모델이 소수의 데이터를 무시하는 경향 발생 / 과적합 문제 발생 가능\n정확도(accuracy)가 높아도 데이터 개수가 적은 클래스의 재현율(recall-rate)이 급격히 작아지는 현상이 발생\n예측 threshold 값(기본 0.5)이 달라져야 하는 문제가 생김.\n[해결 방안]\n1) Resampling method : 오버샘플링(Over-Sampling), 언더샘플링(Under-Sampling),\n                                    복합샘플링(Combining Over-and Under-Sampling)\n2) Cost-sensitive learning : Class의 오분류에 대한 cost 의 가중치를 조절하여 학습하는 방법\n\n[데이터 측면 해결방안]\n1) 언더 샘플링(Under-Sampling) : Down Sampling 라고도 불리며 데이터의 분포가 높은 값을 낮은 값으로 맞춰주는 방법\n- [유형] Random Under Sampling, Tomek Links, EasyEnsemble, BalanceCascade\n2) 오버 샘플링(Over-Sampling) : 소수의 데이터를 부풀리는 방법\n- (유형) Random Over Sampling, ADASYN, SMOTE, BLSMOTE, DBSMOTE\n3) 복합 샘플링: SMOTE + ENN, SMOTE + TOMEK\n[Loss Function 측면 해결방안] Weighted Cross Entropy, Focal Loss\n\n[클래스 불균형 문제에서 사용하는 모델 성능 지표] G-mean, F1 measure, 정밀도, 재현율, 특이도, ROC curve, AUC\n\n[임계값 이동(Cut-Off Value Moving)] 임곗값을 데이터가 많은 쪽으로 이동시키는 방법",
+  "importance": "중"
 }

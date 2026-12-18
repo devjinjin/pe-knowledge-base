@@ -5,7 +5,7 @@
   "title": "ARP(Address Resolution Protocol)",
   "english": "Address Resolution Protocol",
   "keyPhrase": "IPv4에서 MAC 주소 찾기",
-  "definition": "동일 링크에서 다음 홉의 IPv4 주소에 대응하는 링크 계층 MAC 주소를 질의·해석하는 프로토콜",
+  "definition": "[ARP] LAN환경에서 논리주소인 IP주소를 물리주소인 MAC주소로 변환해 주는 네트워크 계층의 프로토콜\n[ARP 동작] (1) ARP Cache 확인 -> (2) ARP Request Broadcast -> (3) ARP Reply -> (4) ARP Cache 저장\n[취약점] ARP Spoofing, ARP Redirect\n[대응] 정적 ARP테이블 관리, 중요패킷 암호화, 보안수준 강화, MAC Flooding 관리, ARP 패킷 검사, 사설 VLAN 기능 활용\n\n[MAC(Media Access Control)] 물리적으로 연결되어 있는 노드들 간 프레임 전송을 위해 데이터 링크계층에서 사용하는 주소 체계(물리주소)\n[구성] OUI번호 ( 앞 6개 주소 ), 호스트식별자 ( 뒤 6개 주소 )",
   "studyExplanation": "다른 서브넷의 목적지로 전송할 때 호스트는 목적지 IP가 아닌 기본 게이트웨이의 MAC 주소를 구한다. 핵심 차이에 초점을 맞추면, ARP에서 확인할 점은 ‘IPv4에서 링크 주소 해석’이고 ND에서 확인할 점은 ‘IPv6에서 이웃·라우터 탐색’입니다.",
   "sourceDefinition": "IPv4 노드가 같은 링크에 있는 다음 홉의 IPv4 주소를 MAC 주소로 해석한다.",
   "background": "대상 또는 게이트웨이 결정",
@@ -92,6 +92,16 @@
       "url": "https://www.rfc-editor.org/rfc/rfc826.html",
       "type": "external-reference",
       "scope": "링크한 공식 자료와 문서 판본을 대조했다."
+    },
+    {
+      "title": "00. 키노트(all).xls",
+      "locator": "NW!151",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!455",
+      "type": "workbook"
     }
   ],
   "relatedTopics": [],
@@ -103,5 +113,7 @@
   "contentStatus": "detailed-draft",
   "verificationStatus": "partial-external-review",
   "studyPriority": 1,
-  "requestOrder": 16
+  "requestOrder": 16,
+  "markdown": "## 엑셀 학습 내용\n\n출처: 00. 키노트(all).xls · NW!151\n\n```text\nLAN환경에서 논리주소인 IP주소를 물리주소인 MAC주소로 변환해 주는 네트워크 계층의 프로토콜\n\n[ARP 동작] 1) ARP Request(Broadcast) -> 2) ARP Reply(Unicast)\n[취약점] ARP Spoofing, ARP Redirect\n[대응] 정적 ARP테이블 관리, 중요패킷 암호화, 보안수준 강화, MAC Flooding 관리, ARP 패킷 검사, 사설 VLAN 기능 활용\n\n[MAC(Media Access Control)] 물리적으로 연결되어 있는 노드들 간 프레임 전송을 위해 데이터 링크계층에서 사용하는 주소 체계(물리주소)\n[구성] OUI번호 ( 앞 6개 주소 ), 호스트식별자 ( 뒤 6개 주소 )\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!455\n\n",
+  "importance": "하"
 }

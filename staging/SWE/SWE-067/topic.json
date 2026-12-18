@@ -6,7 +6,7 @@
   "title": "FMEA(Failure Mode and Effects Analysis)",
   "english": "Failure Mode and Effects Analysis",
   "keyPhrase": "개별 고장과 영향 분석",
-  "definition": "구성요소별로 어떻게 고장 날 수 있는지, 그 원인과 영향은 무엇인지 살펴 대응 순서를 정하는 분석 기법",
+  "definition": "시스템의 고장 요인을 도출하고 영향도에 따른 우선순위 등급을 결정하여 등급에 맞는 사전 대응방법 수행하는 귀납적 분석기법",
   "studyExplanation": "핵심 차이에 초점을 맞추면, FMEA에서 확인할 점은 ‘부품 또는 기능’이고 FTA에서 확인할 점은 ‘원치 않는 상위 사건’입니다.",
   "sourceDefinition": "구성요소별 고장 형태·원인·영향을 분석하여 위험을 예방하고 우선순위화하는 귀납적 기법으로, 시스템의 고장 모드를 도출하고 영향도에 따라 우선순위를 결정한다.",
   "importance": "상",
@@ -75,6 +75,16 @@
       "title": "정보관리기술사_SW공학_82토픽_통합정리.md",
       "locator": "SWE-067 / Scan_20261121_225734.pdf 13페이지",
       "type": "uploaded-study-note"
+    },
+    {
+      "title": "정보관리기술사 암기장(공유용)_20240301 (1).xlsx",
+      "locator": "암기장!255",
+      "type": "workbook"
+    },
+    {
+      "title": "2027토픽_전체분야_20261218 (1).csv",
+      "locator": "CSV!601",
+      "type": "workbook"
     }
   ],
   "verificationNotes": [
@@ -95,11 +105,7 @@
     "설비 기능을 먼저 적는다.",
     "각 고장 형태를 한 행에 배치하고 원인·영향·조치를 연결한다."
   ],
-  "mnemonic": "고원조",
-  "mnemonicDetail": [
-    "고장 형태",
-    "원인·영향",
-    "조치"
-  ],
-  "diagramType": "table"
+  "mnemonic": "SOD심발검 RPN DRP",
+  "diagramType": "table",
+  "markdown": "## 엑셀 학습 내용\n\n출처: 정보관리기술사 암기장(공유용)_20240301 (1).xlsx · 암기장!255\n\n```text\n[FMEA정의] 시스템 고장원인의 심각도, 발생도, 검출도 도출하여 우선순위 분석하는 방법\n[특징]\n-위험관리, 정량화, 우선순위, Bottom UP 방식, 귀납적\n[개념도](각 축으로 3차원 그림 때려주기)\n-RPN(Risk Priority Number)=셋다곱합(S*O*D)\n[평가방법] [SOD심발검 RPN]\n-심각도(Severity): 1노심각, 10개심각\n-발생도(Occurrecnce): 1발생빈도 낮음, 10발생빈도높음\n-검출도(Defaction): 1검출가능성높음, 10검충가능성낮음\n[유형] [DRP]\n-DFMEA(Design): 설계신뢰성 향상, 구상/상세/최종 설계단계\n-RFMEA(Reverse): 가설검증, 식별 및 실패 재평가, 모든단계\n-PFMEA(Process): 부문별 프로세스 기능과 특성 분석, 양산이전\n```\n\n## 엑셀 학습 내용\n\n출처: 2027토픽_전체분야_20261218 (1).csv · CSV!601\n\n[평가] [심발검] (RPN=심각도x발생도x검출도)\n[FMEA 유형] DFMEA(Design FMEA), PFMEA(Process FMEA), RFMEA(Reverse FMEA)\n[FMEA의 확장 유형] FMECA(FME + Criticality Analysis), FMEDA(FME + Diagnostic analysis)\n[유형] [설공시] 설계, 공정, 시스템\n[프로세스] [정도분영권] 분석 대상 및 범위 정의 -> 고장모드 도출 -> 고장모드 분석 -> 영향 분석 -> 권고사항 도출"
 }
